@@ -67,7 +67,7 @@ export default defineConfig({
 				...group('Systems', { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' }, ['systems']),
 				...group(
 					'Community guides',
-					{ 'zh-TW': '社群攻略', 'zh-CN': '社区攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
 					['community', ...guideSlugs.map((s) => `community/${s}`)],
 				),
 			],
