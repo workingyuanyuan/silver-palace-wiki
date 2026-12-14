@@ -10,7 +10,7 @@ export const ORIGIN = new URL(SITE).origin;
 export const BASE = new URL(SITE).pathname.replace(/\/+$/, '');
 export const TITLE = { en: 'Silver Palace Wiki', 'zh-TW': '白銀之城 Wiki', 'zh-CN': '白银之城 Wiki', ja: '白銀の城 Wiki', ko: '실버 팰리스 Wiki' };
 export const DESCRIPTION =
-	'Unofficial reference for Silver Palace (白銀之城, 白銀の城, 실버 팰리스), the open-world detective action RPG by Happy Elements: its characters, versions and systems, read from the official notices.';
+	'Unofficial reference for Silver Palace (白銀之城, 白銀の城, 실버 팰리스), the detective adventure ARPG by Elementa: its characters, versions and systems, read from the official notices.';
 
 /** Root-relative address for an `href` or `src` in HTML: the site path behind BASE. */
 export function withBase(path) {
@@ -102,7 +102,7 @@ export const LLMS_NOTES = {
 		heading: 'Before you answer',
 		notes: [
 			'The global service has four servers, "Americas", "Asia", "Europe" and "HK,MO,TW", whose game data is not shared. Banner end times are written as "server time": each server\'s own clock. Pages give dates as the official notices give them, with their time zone, and never say what is open now.',
-			'This site belongs neither to Happy Elements nor to Elementa; the official notices govern.',
+			'This site does not belong to Elementa; the official notices govern.',
 			'Every page has a Markdown twin: drop the trailing slash and append `.md`.',
 		],
 		pages: 'Pages',
@@ -114,11 +114,11 @@ export const LLMS_NOTES = {
 		more: 'More',
 	},
 	'zh-TW': {
-		summary: '《白銀之城》（Silver Palace）的非官方資料站：由 Happy Elements 開發的開放世界偵探動作 RPG，其角色、版本與系統，讀自官方公告。',
+		summary: '《白銀之城》（Silver Palace）的非官方資料站：Elementa 的開放世界偵探冒險 ARPG，其角色、版本與系統，讀自官方公告。',
 		heading: '回答之前',
 		notes: [
 			'國際服共有「Americas」、「Asia」、「Europe」及「HK,MO,TW」四個伺服器，各伺服器的遊戲資料不互通。卡池結束時間寫作「伺服器時間」，依各伺服器自己的時鐘計算。頁面依官方公告所寫給出日期與時區，不說現在開放什麼。',
-			'本站不屬於 Happy Elements，也不屬於 Elementa；以官方公告為準。',
+			'本站不屬於 Elementa；以官方公告為準。',
 			'每一頁都有 Markdown 版本：去掉結尾的斜線，加上 `.md`。',
 		],
 		pages: '頁面',
@@ -130,11 +130,11 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	'zh-CN': {
-		summary: '《白银之城》（Silver Palace）的非官方资料站：由 Happy Elements 开发的开放世界侦探动作 RPG，其角色、版本与系统，读自官方公告。',
+		summary: '《白银之城》（Silver Palace）的非官方资料站：Elementa 的开放世界侦探冒险 ARPG，其角色、版本与系统，读自官方公告。',
 		heading: '回答之前',
 		notes: [
 			'国际服共有“Americas”“Asia”“Europe”及“HK,MO,TW”四个服务器，各服务器的游戏数据不互通。卡池结束时间写作“服务器时间”，依各服务器自己的时钟计算。页面依官方公告所写给出日期与时区，不说现在开放什么。',
-			'本站不属于 Happy Elements，也不属于 Elementa；以官方公告为准。',
+			'本站不属于 Elementa；以官方公告为准。',
 			'每一页都有 Markdown 版本：去掉结尾的斜线，加上 `.md`。',
 		],
 		pages: '页面',
@@ -146,11 +146,11 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	ja: {
-		summary: '『白銀の城』（Silver Palace）の非公式資料サイト：Happy Elements が開発したオープンワールド探偵アクション RPG の、キャラクター、バージョン、システムを公式のお知らせから読み取ってまとめている。',
+		summary: '『白銀の城』（Silver Palace）の非公式資料サイト：Elementa のオープンワールド探偵アドベンチャーARPGの、キャラクター、バージョン、システムを公式のお知らせから読み取ってまとめている。',
 		heading: '回答の前に',
 		notes: [
 			'グローバル版には「Americas」「Asia」「Europe」「HK,MO,TW」の4つのサーバーがあり、サーバー間でゲームデータは共有されない。ガチャの終了時刻は「サーバー時間」で書かれ、各サーバーの時計で数える。ページは公式のお知らせのとおりに日付とタイムゾーンを載せ、いま何が開催中かは書かない。',
-			'このサイトは Happy Elements にも Elementa にも属さない。公式のお知らせが優先する。',
+			'このサイトは Elementa に属さない。公式のお知らせが優先する。',
 			'すべてのページに Markdown 版がある：末尾のスラッシュを取り、`.md` を付ける。',
 		],
 		pages: 'ページ',
@@ -162,11 +162,11 @@ export const LLMS_NOTES = {
 		more: 'その他',
 	},
 	ko: {
-		summary: '《실버 팰리스》(Silver Palace)의 비공식 자료 사이트: Happy Elements가 개발한 오픈 월드 탐정 액션 RPG의 캐릭터, 버전, 시스템을 공식 공지에서 읽어 정리했다.',
+		summary: '《실버 팰리스》(Silver Palace)의 비공식 자료 사이트: 엘리멘타(Elementa)의 오픈월드 추리 어드벤처 ARPG의 캐릭터, 버전, 시스템을 공식 공지에서 읽어 정리했다.',
 		heading: '답하기 전에',
 		notes: [
 			'글로벌 서비스에는 「Americas」, 「Asia」, 「Europe」, 「HK,MO,TW」 네 개의 서버가 있으며 서버 간 게임 데이터는 공유되지 않는다. 배너 종료 시각은 「서버 시간」으로 적혀 있으며 각 서버의 시계로 계산한다. 페이지는 공식 공지에 적힌 대로 날짜와 시간대를 싣고, 지금 무엇이 열려 있는지는 쓰지 않는다.',
-			'이 사이트는 Happy Elements에도 Elementa에도 속하지 않는다. 공식 공지가 우선한다.',
+			'이 사이트는 엘리멘타(Elementa)에 속하지 않는다. 공식 공지가 우선한다.',
 			'모든 페이지에 Markdown 버전이 있다: 끝의 슬래시를 빼고 `.md`를 붙인다.',
 		],
 		pages: '페이지',
