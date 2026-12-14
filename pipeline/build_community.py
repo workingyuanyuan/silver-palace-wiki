@@ -22,7 +22,7 @@ placeholders kept (agent). Without the opencc module the script runs itself agai
 Placeholders, each a Simplified name of the pinned game data (records/pins.json):
 {chr:X} release-roster `name` (雾宁 and 海基 are the Detective's two forms, shown with that form's
 epithet), {motive:X}, {suit:X}, {catalyst:X} (release-motives/-suits/-catalysts `name`), {el:X}
-(records/terms.json), {dupe:n}. Characters come from records/characters.json in each language;
+(records/terms.json), {dupe:n}, {term:X} (records/community-names.json `words`). Characters come from records/characters.json in each language;
 Motives from records/community-names.json where a notice gives an official name, otherwise the
 Simplified name in en, ja and ko and its s2tw conversion in zh-tw (owner, 2026-12-14); suits and
 catalysts the same. The data names are kept in records/community-terms.json, which this script
@@ -68,10 +68,23 @@ TOPICS = ('role', 'pulls', 'build', 'gear', 'teams', 'play')  # the h2 parts of 
 KINDS = ('tier', 'tip', 'reason', 'pull', 'gain', 'team', 'rotation', 'build')
 SERVERS = ('cn', 'global', 'preview', 'unknown')
 PLATFORMS = ('Bilibili',)
-TEXT_KEYS = ('text', 'value', 'cond', 'label', 'note')  # a claim's language objects
-PH = re.compile(r'\{(chr|motive|suit|catalyst|el|dupe):([^{}]+)\}')
-JOSA = r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])'
+TEXT_KEYS = ('text', 'value', 'cond', 'label', 'note', 'basis', 'variant')  # a claim's language objects
+PH = re.compile(r'\{(chr|motive|suit|catalyst|el|dupe|term):([^{}]+)\}')
+# A Korean particle after a placeholder, alone or in the pair form a writer uses when unsure (이(가)).
+JOSA = r'(은\(는\)|는\(은\)|이\(가\)|가\(이\)|을\(를\)|를\(을\)|과\(와\)|와\(과\)|\(으\)로|은|는|이|가|을|를|과|와|으로|로)(?![가-힣])'
 KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
+# The final consonant of a digit read in Sino-Korean (영 일 이 삼 사 오 육 칠 팔 구): 0 none, 8 ㄹ, else some.
+KO_DIGIT_JONG = {'0': 21, '1': 8, '2': 0, '3': 16, '4': 0, '5': 0, '6': 1, '7': 8, '8': 8, '9': 0}
+# The fields each kind of claim may have (community spec, draft 2); `part` with `at` for the second part of a video on.
+COMMON = {'source', 'subject', 'kind', 'at', 'part', 'reply'}
+FIELDS = {
+    'tier': {'value', 'cond', 'group', 'form'},
+    'tip': {'topic', 'text'}, 'reason': {'topic', 'text'}, 'pull': {'text'},
+    'gain': {'item', 'value', 'cond', 'basis'},
+    'team': {'key', 'label', 'members', 'note'},
+    'rotation': {'team', 'variant', 'steps', 'note'},
+    'build': {'motive', 'suit', 'catalyst', 'stats', 'revelation', 'skills', 'dupes', 'note'},
+}
 VOC = [('影片', '视频'), ('伺服器', '服务器'), ('機率', '概率')]  # Taiwan wording -> mainland, before tw2s
 GAME = {'en': 'Silver Palace', 'zh-tw': '《白銀之城》', 'zh-cn': '《白银之城》', 'ja': '『白銀の城』', 'ko': '〈실버 팰리스〉'}
 
@@ -82,7 +95,7 @@ T = {
         section='Community guides', guides='Guides', videos='Guide videos', sep=', ', or_=' or ', paren='{a} ({b})', colon=': ',
         creator='Creator', video='Guide', published='Published', server='Server', version='Version', pages='Pages', character='Character',
         element='Element', tier='Tier', scale='Tiers, best first', conditions='Conditions', note='Note', item='Item', gain='Gain',
-        members='Members', rotation='Rotation', tip='Tip', reason='Reason', advice='Advice', then=' → ', steps='; ', end='. ',
+        members='Members', rotation='Rotation', skills='Skill priority', basis='Measured against', tip='Tip', reason='Reason', advice='Advice', then=' → ', steps='; ', end='. ',
         cn='mainland China server', global_='global server', preview='creator preview server',
         vword='Version {v}', dates=('{a}', '{a} to {b}'),
         applies='{versions}{servers}; {n} guide{s} by {creators} ({platforms}, published {dates}; read {read})',
@@ -108,7 +121,7 @@ T = {
         section='社群攻略', guides='攻略', videos='攻略影片', sep='、', or_='或', paren='{a}（{b}）', colon='：',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', pages='頁面', character='角色',
         element='屬性', tier='梯度', scale='梯度（高到低）', conditions='條件', note='備註', item='項目', gain='收益',
-        members='成員', rotation='出招順序', tip='技巧', reason='理由', advice='建議', then=' → ', steps='；', end='。',
+        members='成員', rotation='出招順序', skills='技能加點順序', basis='比較基準', tip='技巧', reason='理由', advice='建議', then=' → ', steps='；', end='。',
         cn='國服', global_='國際服', preview='創作者體驗服',
         vword='{v} 版本', dates=('{a}', '{a} 至 {b}'),
         applies='{versions}{servers}；{creators}的 {n} 份攻略（{platforms}，{dates} 發布，{read} 讀取）',
@@ -134,7 +147,7 @@ T = {
         section='社群攻略', guides='攻略', videos='攻略视频', sep='、', or_='或', paren='{a}（{b}）', colon='：',
         creator='创作者', video='攻略', published='发布日期', server='服务器', version='游戏版本', pages='页面', character='角色',
         element='属性', tier='梯度', scale='梯度（高到低）', conditions='条件', note='备注', item='项目', gain='收益',
-        members='成员', rotation='出招顺序', tip='技巧', reason='理由', advice='建议', then=' → ', steps='；', end='。',
+        members='成员', rotation='出招顺序', skills='技能加点顺序', basis='比较基准', tip='技巧', reason='理由', advice='建议', then=' → ', steps='；', end='。',
         cn='国服', global_='国际服', preview='创作者体验服',
         vword='{v} 版本', dates=('{a}', '{a} 至 {b}'),
         applies='{versions}{servers}；{creators}的 {n} 份攻略（{platforms}，{dates} 发布，{read} 读取）',
@@ -160,7 +173,7 @@ T = {
         section='コミュニティ攻略', guides='攻略', videos='攻略動画', sep='、', or_='または', paren='{a}（{b}）', colon='：',
         creator='投稿者', video='攻略', published='投稿日', server='サーバー', version='ゲームバージョン', pages='ページ', character='キャラクター',
         element='属性', tier='ランク', scale='ランク（上から順）', conditions='条件', note='注記', item='項目', gain='効果',
-        members='メンバー', rotation='スキル回し', tip='コツ', reason='理由', advice='推奨', then=' → ', steps='；', end='。',
+        members='メンバー', rotation='スキル回し', skills='スキル強化の優先順', basis='比較の基準', tip='コツ', reason='理由', advice='推奨', then=' → ', steps='；', end='。',
         cn='中国本土サーバー', global_='グローバル版', preview='クリエイター体験サーバー',
         vword='バージョン{v}', dates=('{a}', '{a}〜{b}'),
         applies='{versions}{servers}；{creators}の攻略 {n} 件（{platforms}、{dates} 投稿、{read} 確認）',
@@ -186,7 +199,7 @@ T = {
         section='커뮤니티 공략', guides='공략', videos='공략 영상', sep=', ', or_=' 또는 ', paren='{a}({b})', colon=': ',
         creator='제작자', video='공략', published='게시일', server='서버', version='게임 버전', pages='페이지', character='캐릭터',
         element='속성', tier='티어', scale='티어(높은 순)', conditions='조건', note='비고', item='항목', gain='효과',
-        members='멤버', rotation='스킬 순서', tip='팁', reason='이유', advice='추천', then=' → ', steps='; ', end='. ',
+        members='멤버', rotation='스킬 순서', skills='스킬 레벨 우선순위', basis='비교 기준', tip='팁', reason='이유', advice='추천', then=' → ', steps='; ', end='. ',
         cn='중국 본토 서버', global_='글로벌 서버', preview='크리에이터 체험 서버',
         vword='{v} 버전', dates=('{a}', '{a}~{b}'),
         applies='{versions}{servers}; {creators}의 공략 {n}건({platforms}, {dates} 게시, {read} 확인)',
@@ -300,6 +313,7 @@ class Names:
             die('cache/lab/ and records/community-terms.json are both missing: run python3 -I pipeline/fetch_official.py')
         self.forms = {k: v for k, v in self.hand['detective_forms'].items() if not k.startswith('_')}
         self.actions = {k: v for k, v in self.hand['actions'].items() if not k.startswith('_')}
+        self.words = {k: v for k, v in self.hand['words'].items() if not k.startswith('_')}
 
     def _from_lab(self):
         def table_of(file, items_key=None):
@@ -368,10 +382,34 @@ class Names:
             if not re.fullmatch(r'[0-6]', arg):
                 raise Bad(f'{{dupe:{arg}}}: n is 0 to 6')
             return self.hand['dupe'][REC_LANG[lang]].format(n=arg)
+        if kind == 'term':
+            if arg not in self.words:
+                raise Bad(f'{{term:{arg}}}: not a word of records/community-names.json `words` ({" ".join(self.words)})')
+            return self.words[arg][REC_LANG[lang]]
         return self.thing(kind, arg, lang)
 
     def word(self, key, lang):
-        return self.hand['words'][key][REC_LANG[lang]]
+        """A word of a table (`words`, key: the Simplified word)."""
+        return self.words[key][REC_LANG[lang]]
+
+    def skill(self, what, lang):
+        """A skill-priority entry: a word of `words`, else of `actions`."""
+        got = self.words.get(what) or self.actions.get(what)
+        if not got:
+            raise Bad(f'skills: {what!r} is no word of records/community-names.json `words` or `actions`')
+        return got[REC_LANG[lang]]
+
+    def form(self, name):
+        """A tier claim's `form` (a roster name of the Detective) -> the form index."""
+        slug, form = self.char(name)
+        if form is None:
+            raise Bad(f'form {name!r}: not a form of a character with two forms')
+        return slug, form
+
+    def thing_s(self, name, lang):
+        """A name no data file has, or a creator's figure or text as written: Simplified, and its s2tw
+        conversion on zh-tw pages, as for a name with no official string (owner, 2026-12-14)."""
+        return cc('s2tw').convert(name) if lang == 'zh-tw' else name
 
     def acts(self, do, lang):
         """'普攻*3 > 战技 > 奇袭技' -> the actions in order, in the page's language."""
@@ -396,17 +434,20 @@ def make_fill(names):
             def josa(m):
                 name, shown, p = names.one(m.group(1), m.group(2), lang), one(m), m.group(3)
                 last = name.rstrip(')）]」』\'" ')[-1:]
-                if not ('가' <= last <= '힣'):
-                    return shown + p
-                jong = (ord(last) - 0xAC00) % 28
-                if p in ('로', '으로'):
+                if '가' <= last <= '힣':
+                    jong = (ord(last) - 0xAC00) % 28
+                elif last in KO_DIGIT_JONG:
+                    jong = KO_DIGIT_JONG[last]
+                else:
+                    return shown + p  # a name in another script keeps the particle as written
+                if p in ('로', '으로', '(으)로'):
                     return shown + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
-                pair = KO_JOSA[p]
+                pair = KO_JOSA[p[0]]
                 return shown + (pair[0] if jong else pair[1])
             text = re.sub(PH.pattern + JOSA, josa, text)
         out = PH.sub(one, text)
         if re.search(r'[{}]', out):
-            raise Bad(f'a brace left in {text!r} (a placeholder is {{chr|motive|suit|catalyst|el|dupe:…}})')
+            raise Bad(f'a brace left in {text!r} (a placeholder is {{chr|motive|suit|catalyst|el|dupe|term:…}})')
         return out
     return fill
 
@@ -482,10 +523,15 @@ def validate(claims, sources, names, fill, errs, converted=False):
         if kind not in KINDS:
             errs.append(f'{where}: kind is one of {", ".join(KINDS)}')
             continue
+        extra = sorted(set(c) - COMMON - FIELDS[kind])
+        if extra:
+            errs.append(f'{where}: a {kind} claim has no field {", ".join(extra)} (fields: {", ".join(sorted(FIELDS[kind]))})')
         if ('at' in c) == ('reply' in c):
             errs.append(f'{where}: a claim rests on one of at (second of the video) or reply (rpid of the creator\'s comment)')
         if 'at' in c and not (isinstance(c['at'], int) and c['at'] >= 0):
             errs.append(f'{where}: at is a whole number of seconds')
+        if 'part' in c and not (isinstance(c['part'], int) and c['part'] >= 2 and 'at' in c):
+            errs.append(f'{where}: part is the part (分P) of the video, 2 or more, that `at` counts within')
         if 'reply' in c and not re.fullmatch(r'\d+', str(c['reply'])):
             errs.append(f'{where}: reply is the rpid of the creator\'s comment')
         subj = c.get('subject')
@@ -496,6 +542,17 @@ def validate(claims, sources, names, fill, errs, converted=False):
         if kind == 'tier':
             if c.get('value') not in s.get('scale', []):
                 errs.append(f'{where}: value {c.get("value")!r} is not in the scale of {s["id"]} ({s.get("scale")})')
+            if 'cond' in c and not (isinstance(c['cond'], str) and PH.fullmatch(c['cond'])):
+                errs.append(f'{where}: a tier\'s cond is one placeholder, e.g. "{{dupe:6}}"')
+            if 'group' in c and not (isinstance(c['group'], str) and c['group'].strip()):
+                errs.append(f'{where}: group is the creator\'s column or row name, Simplified as written')
+            if 'form' in c:
+                try:
+                    slug, _ = names.form(str(c['form']))
+                    if slug != subj:
+                        errs.append(f'{where}: form {c["form"]!r} is a form of {slug}, not of {subj}')
+                except Bad as e:
+                    errs.append(f'{where}: {e}')
         if kind in ('tip', 'reason') and c.get('topic') not in TOPICS:
             errs.append(f'{where}: topic is one of {", ".join(TOPICS)}')
         if kind in ('tip', 'reason', 'pull'):
@@ -505,7 +562,10 @@ def validate(claims, sources, names, fill, errs, converted=False):
             m = PH.fullmatch(item) if isinstance(item, str) else None
             if not m or m.group(1) not in ('dupe', 'motive'):
                 errs.append(f'{where}: item is one {{dupe:n}} or {{motive:X}}')
-            lang_obj(c, 'value', errs, where, converted)
+            if not (isinstance(c.get('value'), str) and c['value'].strip()):
+                lang_obj(c, 'value', errs, where, converted)  # else the creator's figure as written
+            if 'basis' in c:
+                lang_obj(c, 'basis', errs, where, converted)
         if kind == 'team':
             if not c.get('key'):
                 errs.append(f'{where}: a team needs key (the creator\'s name for it, Simplified)')
@@ -516,8 +576,10 @@ def validate(claims, sources, names, fill, errs, converted=False):
                 for n, sl in enumerate(c['members']):
                     ph_list({'slot': sl}, 'slot', ('chr',), errs, f'{where} slot {n + 1}')
         if kind == 'rotation':
-            if (c['source'], c.get('team')) not in teams:
-                errs.append(f'{where}: team {c.get("team")!r} names no team of {c["source"]}')
+            if 'team' in c and (c['source'], c['team']) not in teams:
+                errs.append(f'{where}: team {c.get("team")!r} names no team of {c["source"]} (leave it out, and name a variant in `variant`)')
+            if 'variant' in c:
+                lang_obj(c, 'variant', errs, where, converted)
             steps = c.get('steps')
             if not (isinstance(steps, list) and steps):
                 errs.append(f'{where}: steps is a list of {{who, do, note}}')
@@ -526,6 +588,8 @@ def validate(claims, sources, names, fill, errs, converted=False):
                 if not isinstance(st, dict):
                     errs.append(f'{where} step {n + 1}: a step is an object')
                     continue
+                if set(st) - {'who', 'do', 'note'}:
+                    errs.append(f'{where} step {n + 1}: a step has only who, do and note')
                 if st.get('who') is not None and not (PH.fullmatch(str(st['who'])) and st['who'].startswith('{chr:')):
                     errs.append(f'{where} step {n + 1}: who is one {{chr:X}} or null')
                 if not st.get('do') and 'note' not in st:
@@ -533,8 +597,8 @@ def validate(claims, sources, names, fill, errs, converted=False):
                 if 'note' in st:
                     lang_obj(st, 'note', errs, f'{where} step {n + 1}', converted)
         if kind == 'build':
-            if not any(k in c for k in ('motive', 'suit', 'catalyst', 'stats')):
-                errs.append(f'{where}: a build needs one of motive, suit, catalyst, stats')
+            if not any(k in c for k in ('motive', 'suit', 'catalyst', 'stats', 'revelation', 'skills', 'dupes')):
+                errs.append(f'{where}: a build needs one of motive, suit, catalyst, stats, revelation, skills, dupes')
             for k in ('motive', 'suit', 'catalyst'):
                 if k in c:
                     ph_list(c, k, (k,), errs, where)
@@ -548,8 +612,25 @@ def validate(claims, sources, names, fill, errs, converted=False):
                             lang_obj(st, k, errs, f'{where} stats', converted)
                         elif not (isinstance(v, str) and v.strip()):
                             errs.append(f'{where}: stats.{k} is text')
+            if 'revelation' in c and not (isinstance(c['revelation'], list) and c['revelation'] and all(isinstance(x, str) and x.strip() and '{' not in x for x in c['revelation'])):
+                errs.append(f'{where}: revelation is a list of the 启示 names as shown, Simplified')
+            if 'skills' in c:
+                sk = c['skills']
+                if not (isinstance(sk, list) and sk and all(isinstance(x, dict) and set(x) <= {'what', 'share'} and isinstance(x.get('what'), str) for x in sk)):
+                    errs.append(f'{where}: skills is a list of {{"what": a word, "share": the creator\'s figure}}, highest priority first')
+                else:
+                    for x in sk:
+                        if 'share' in x and not (isinstance(x['share'], str) and x['share'].strip()):
+                            errs.append(f'{where}: skills share is the creator\'s figure as written')
+                        try:
+                            names.skill(x['what'], 'en')
+                        except Bad as e:
+                            errs.append(f'{where}: {e}')
+            if 'dupes' in c and not (isinstance(c['dupes'], list) and c['dupes'] and all(isinstance(n, int) and 0 <= n <= 6 for n in c['dupes'])
+                                     and len(set(c['dupes'])) == len(c['dupes'])):
+                errs.append(f'{where}: dupes is a list of the 本性 levels recommended, 0 to 6')
         for key in ('cond', 'note'):
-            if key in c:
+            if key in c and not (kind == 'tier' and key == 'cond'):
                 lang_obj(c, key, errs, where, converted)
         # Every placeholder and sentence resolves in every language.
         for lang in LANGS:
@@ -557,7 +638,8 @@ def validate(claims, sources, names, fill, errs, converted=False):
                 for key in TEXT_KEYS:
                     if isinstance(c.get(key), dict) and c[key].get(lang):
                         fill(c[key][lang], lang)
-                for x in [c.get('item')] + [m for sl in (c.get('members') or []) if isinstance(sl, list) for m in sl] \
+                for x in [c.get('item'), c.get('cond') if kind == 'tier' else None] \
+                        + [m for sl in (c.get('members') or []) if isinstance(sl, list) for m in sl] \
                         + [m for k in ('motive', 'suit', 'catalyst') for m in (c.get(k) or [])]:
                     if isinstance(x, str):
                         fill(x, lang)
@@ -621,6 +703,23 @@ def read_drafts(target):
     return sources, claim_sets
 
 
+# The game words a sentence writes as {term:X} (community spec, draft 2); records/community-names.json `words` resolves them.
+TERM_WORDS = ('动机', '启示', '行装', '谐振', '效应伤害', '催化剂', '反应釜', '普攻', '技能', '绝技', '奇袭技', '处决', '蓄力攻击')
+
+
+def literal_terms(claims):
+    """zh-tw sentences that write one of TERM_WORDS outside a placeholder (a note, not a failure: 技能 in 技能等級 is no Skill)."""
+    out = []
+    for i, c in enumerate(claims):
+        objs = [c[k] for k in TEXT_KEYS if isinstance(c.get(k), dict)] + [st['note'] for st in c.get('steps') or [] if isinstance(st, dict) and isinstance(st.get('note'), dict)]
+        for o in objs:
+            bare_text = PH.sub('', o.get('zh-tw', ''))
+            hits = [w for w in TERM_WORDS if cc('s2tw').convert(w) in bare_text]
+            if hits:
+                out.append(f'claim {i + 1} ({c.get("kind")}, {c.get("subject")}): {"、".join(hits)} in {o["zh-tw"][:40]!r}')
+    return out
+
+
 def check(target, sources_file):
     names = Names()
     fill = make_fill(names)
@@ -633,7 +732,7 @@ def check(target, sources_file):
     sources.update(drafts)
     if not claim_sets:
         die(f'no claims in {target}')
-    errs = []
+    errs, notes = [], []
     mine_src = set(drafts) | ({s['id'] for s in load(sources_file)['sources']} if sources_file else set())
     check_sources({k: v for k, v in sources.items() if k in mine_src}, errs)
     total = 0
@@ -645,7 +744,11 @@ def check(target, sources_file):
             add_zh_cn(claims)
             validate(claims, sources, names, fill, mine, converted=True)  # the converted zh-cn sentences resolve too
         errs += [f'{f.name}: {e}' for e in mine]
+        notes += [f'{f.name}: {n}' for n in literal_terms(claims)]
         total += len(claims)
+    if notes:
+        print('\n'.join(notes), file=sys.stderr)
+        print(f'note: {len(notes)} sentence(s) write a word that has a {{term:X}} placeholder; use the placeholder where the word means that game word', file=sys.stderr)
     if errs:
         print('\n'.join(errs), file=sys.stderr)
         print(f'FAIL: {len(errs)} problem(s) in {len(claim_sets)} claims file(s)', file=sys.stderr)
@@ -669,6 +772,11 @@ def part_of(c):
     if k == 'build':
         return 'gear'
     return c['topic']
+
+
+def row_of(c):
+    """A tier claim's row on the tier list: (character slug, form index or None)."""
+    return (c['subject'], c.get('_form'))
 
 
 def page_of(c):
@@ -701,7 +809,7 @@ def shown(claims, sources):
 
 
 def at(c):
-    return (1 if 'reply' in c else 0, c.get('at', 0), int(c.get('reply', 0) or 0))
+    return (1 if 'reply' in c else 0, c.get('part', 1), c.get('at', 0), int(c.get('reply', 0) or 0))
 
 
 def once_per_section(body, urls):
@@ -757,6 +865,9 @@ def build(rec):
     if errs:
         die('\n  ' + '\n  '.join(errs))
 
+    for c in claims:
+        if c['kind'] == 'tier' and 'form' in c:
+            c['_form'] = names.form(c['form'])[1]
     view = shown(claims, sources)
     tiers = [c for c in view if c['kind'] == 'tier']
     chars = [x for x in names.order if any(c['subject'] == x and c['kind'] != 'tier' for c in view)]
@@ -841,66 +952,125 @@ def build(rec):
         def text(c):
             return fill(c['text'][lang], lang, link=True)
 
+        def tier_cell(cs, group=True, form=False):
+            """One list's tiers for one row: the plain tier first, then each one the creator ties to a condition
+            (本性 6); the creator's group (主C, 辅助) as written; on a character page, the Detective's form."""
+            s = sources[cs[0]['source']]
+            cs = sorted(cs, key=lambda c: ('cond' in c, s['scale'].index(c['value'])))
+            out = []
+            for c in cs:
+                bits = ([fill(c['cond'], lang)] if c.get('cond') else []) \
+                    + ([names.by_slug[c['subject']]['forms'][c['_form']]['epithet'][REC_LANG[lang]]] if form and c.get('_form') is not None else [])
+                out.append(t['paren'].format(a=c['value'], b=t['sep'].join(bits)) if bits else c['value'])
+            groups = list(dict.fromkeys(c['group'] for c in cs if c.get('group')))
+            cell = t['sep'].join(out)
+            return f"「{'／'.join(groups)}」 {cell}" if group and groups else cell
+
         def parts(cs, corner):
             """cs: the claims of one page; corner: a one-item list, the first table's corner cell (then emptied)."""
             def cell():
                 return corner.pop() if corner else ''
             body = []
             srcs = srcs_of(cs)
+            subj = {c['subject'] for c in cs}
+            subj = next(iter(subj)) if len(subj) == 1 and next(iter(subj)) in names.by_slug else None
+
+            def who_of(st):
+                """A step's character, left out on that character's own page."""
+                if not st.get('who'):
+                    return ''
+                if subj and names.char(PH.fullmatch(st['who']).group(2))[0] == subj:
+                    return ''
+                return fill(st['who'], lang)
+
+            def rotation(r):
+                steps = []
+                for st in r['steps']:
+                    done = names.acts(st['do'], lang) if st.get('do') else ''
+                    note = fill(st['note'][lang], lang).rstrip('.。') if st.get('note') else ''  # no stop inside the brackets
+                    core = t['paren'].format(a=done, b=note) if done and note else done or note
+                    w = who_of(st)
+                    steps.append(f"{w}{t['colon']}{core}" if w else core)
+                tail = (t['end'] + fill(r['note'][lang], lang)) if r.get('note') else ''
+                return [fill(r['variant'][lang], lang) if r.get('variant') else t['rotation'], t['steps'].join(steps) + tail]
+
             for key in TOPICS:
                 got = []
                 if key == 'role':
-                    trows = [c for c in cs if c['kind'] == 'tier']
+                    trows = {}
+                    for c in cs:
+                        if c['kind'] == 'tier':
+                            trows.setdefault(c['source'], []).append(c)
                     if trows:
                         got.append(table([cell(), t['tier'], t['scale']],
-                                         [[head(sources[c['source']]), c['value'], ' > '.join(sources[c['source']]['scale'])] for c in trows]))
+                                         [[head(sources[sid]), tier_cell(tc, form=True), ' > '.join(sources[sid]['scale'])] for sid, tc in trows.items()]))
                 for s in srcs:
                     mine = sorted([c for c in cs if c['source'] == s['id'] and c['kind'] != 'tier' and part_of(c) == key], key=at)
-                    if not mine:
+                    # A build's skill priority and 本性 go under level and skills; its gear under Motives and gear.
+                    builds = sorted([c for c in cs if c['source'] == s['id'] and c['kind'] == 'build'], key=at)
+                    if not mine and not (key == 'build' and any(b.get('skills') or b.get('dupes') for b in builds)):
                         continue
+                    if key == 'build':
+                        for b in builds:
+                            rows = []
+                            if b.get('skills'):
+                                rows.append([t['skills'], ' > '.join(
+                                    t['paren'].format(a=names.skill(x['what'], lang), b=names.thing_s(x['share'], lang)) if x.get('share') else names.skill(x['what'], lang)
+                                    for x in b['skills'])])
+                            if b.get('dupes'):
+                                rows.append([names.word('本性', lang), t['sep'].join(names.one('dupe', str(n), lang) for n in b['dupes'])])
+                            if rows:
+                                got.append(table([cell(), head(s)], rows))
                     if key == 'gear':
                         for b in [c for c in mine if c['kind'] == 'build']:
                             rows = []
-                            for k in ('motive', 'suit', 'catalyst'):
+                            for k, w in (('motive', '动机'), ('suit', '套装'), ('catalyst', '催化剂')):
                                 if b.get(k):
-                                    rows.append([names.word(k, lang), t['sep'].join(fill(x, lang) for x in b[k])])
-                            for k in ('main', 'sub'):
+                                    rows.append([names.word(w, lang), t['sep'].join(fill(x, lang) for x in b[k])])
+                            if b.get('revelation'):
+                                rows.append([names.word('启示', lang), t['sep'].join(names.thing_s(x, lang) for x in b['revelation'])])
+                            for k, w in (('main', '主属性'), ('sub', '副属性')):
                                 v = (b.get('stats') or {}).get(k)
                                 if v:
-                                    rows.append([names.word('stats_' + k, lang), fill(v[lang], lang) if isinstance(v, dict) else v])
+                                    rows.append([names.word(w, lang), fill(v[lang], lang) if isinstance(v, dict) else names.thing_s(v, lang)])
                             if b.get('note'):
                                 rows.append([t['note'], fill(b['note'][lang], lang)])
-                            got.append(table([cell(), head(s)], rows))
+                            if rows:
+                                got.append(table([cell(), head(s)], rows))
                     gains = [c for c in mine if c['kind'] == 'gain']
-                    if gains:
-                        cond = any(c.get('cond') for c in gains)
-                        got.append(table([t['item'], t['gain'] + t['colon'] + head(s)] + ([t['conditions']] if cond else []),
-                                         [[fill(c['item'], lang), fill(c['value'][lang], lang)] + ([fill(c['cond'][lang], lang) if c.get('cond') else '—'] if cond else [])
-                                          for c in sorted(gains, key=lambda c: (c['item'], at(c)))]))
+                    # One table per basis: the figures measured against one thing, that thing in the last row.
+                    for basis in dict.fromkeys(json.dumps(c.get('basis'), sort_keys=True) for c in gains):
+                        gs = [c for c in gains if json.dumps(c.get('basis'), sort_keys=True) == basis]
+                        cond = any(c.get('cond') for c in gs)
+                        rows = [[fill(c['item'], lang), fill(c['value'][lang], lang) if isinstance(c['value'], dict) else names.thing_s(c['value'], lang)]
+                                + ([fill(c['cond'][lang], lang) if c.get('cond') else '—'] if cond else [])
+                                for c in sorted(gs, key=at)]  # the creator's order (stable within one second)
+                        if gs[0].get('basis'):
+                            rows.append([t['basis'], fill(gs[0]['basis'][lang], lang)] + ([''] if cond else []))
+                        got.append(table([t['item'], t['gain'] + t['colon'] + head(s)] + ([t['conditions']] if cond else []), rows))
                     tips = [c for c in mine if c['kind'] in ('tip', 'reason', 'pull')]
                     if tips:
                         got.append(table([cell(), head(s)], [[label(c), text(c)] for c in tips]))
                     if key == 'teams':
+                        team_keys = set()
                         for tm in [c for c in mine if c['kind'] == 'team']:
+                            team_keys.add(tm['key'])
                             rows = [[t['members'], ' + '.join(t['or_'].join(fill(x, lang, link=True) for x in sl) for sl in tm['members'])]]
                             if tm.get('note'):
                                 rows.append([t['note'], fill(tm['note'][lang], lang)])
-                            for r in [c for c in mine if c['kind'] == 'rotation' and c['team'] == tm['key']]:
-                                steps = []
-                                for st in r['steps']:
-                                    done = names.acts(st['do'], lang) if st.get('do') else ''
-                                    note = fill(st['note'][lang], lang) if st.get('note') else ''
-                                    core = t['paren'].format(a=done, b=note) if done and note else done or note
-                                    steps.append(f"{fill(st['who'], lang)}{t['colon']}{core}" if st.get('who') else core)
-                                tail = (t['end'] + fill(r['note'][lang], lang)) if r.get('note') else ''
-                                rows.append([t['rotation'], t['steps'].join(steps) + tail])
+                            rows += [rotation(r) for r in mine if r['kind'] == 'rotation' and r.get('team') == tm['key']]
                             got += [f"### {fill(tm['label'][lang], lang)}", '', table([cell(), head(s)], rows)]
+                        # Rotations of no team on this page (a cold start, a variant): one table, a row each.
+                        loose = [r for r in mine if r['kind'] == 'rotation' and r.get('team') not in team_keys]
+                        if loose:
+                            got.append(table([cell(), head(s)], [rotation(r) for r in loose]))
                 if got:
                     body += [f'## {t[key]}', ''] + got
             return body
 
         def topic_words(cs):
-            ks = [k for k in TOPICS if any((part_of(c) == k) or (k == 'role' and c['kind'] == 'tier') for c in cs)]
+            ks = [k for k in TOPICS if any((part_of(c) == k) or (k == 'role' and c['kind'] == 'tier')
+                                           or (k == 'build' and c['kind'] == 'build' and (c.get('skills') or c.get('dupes'))) for c in cs)]
             return t['sep'].join(t['w_' + k] for k in ks)
 
         # ---- character pages
@@ -931,24 +1101,28 @@ def build(rec):
             tsrcs = srcs_of(tiers)
             srcs = srcs_of(tiers + notes)
             used['tier-list'] = srcs
-            tier = {(c['source'], c['subject']): c for c in tiers}
-            rows_chars = [x for x in names.order if any((s['id'], x) in tier for s in tsrcs)]
+            # A row per character, and per form where a list rates the Detective's two forms apart.
+            tier = {}
+            for c in tiers:
+                tier.setdefault((c['source'], row_of(c)), []).append(c)
+            rows_keys = sorted({k[1] for k in tier}, key=lambda r: (names.order.index(r[0]), -1 if r[1] is None else r[1]))
             rows = []
-            for x in rows_chars:
-                el = names.elements[names.by_slug[x]['element']][REC_LANG[lang]]
-                rows.append([f'[{names.char_name(x, lang)}](/{p}characters/{x}/)', el] + [tier[(s['id'], x)]['value'] if (s['id'], x) in tier else '—' for s in tsrcs])
+            for r in rows_keys:
+                el = names.elements[names.by_slug[r[0]]['element']][REC_LANG[lang]]
+                rows.append([f'[{names.char_name(r[0], lang, r[1])}](/{p}characters/{r[0]}/)', el]
+                            + [tier_cell(tier[(s['id'], r)]) if (s['id'], r) in tier else '—' for s in tsrcs])
             body = [f"## {t['by_char']}", '', table([t['character'], t['element']] + [head(s) for s in tsrcs], rows)]
             # Comparisons: the same end of the scale on lists by two independent creators or more.
             agree = []
             for end, word in ((0, t['top']), (-1, t['bottom'])):
-                for x in rows_chars:
-                    on = [s for s in tsrcs if (s['id'], x) in tier and tier[(s['id'], x)]['value'] == s['scale'][end]]
+                for r in rows_keys:
+                    on = [s for s in tsrcs if any(c['value'] == s['scale'][end] for c in tier.get((s['id'], r), []))]
                     if len({s.get('group') or s['creator'] for s in on}) < 2:
                         continue
-                    where = t['sep'].join(f"[{who(s)}]({s['url']}) {tier[(s['id'], x)]['value']}" for s in on)
-                    others = [s for s in tsrcs if s not in on and (s['id'], x) in tier]
-                    rest = ''.join(t['steps'] + t['rest'].format(who=f"[{who(s)}]({s['url']})", v=tier[(s['id'], x)]['value']) for s in others)
-                    line = t['agree'].format(who=f'[{names.char_name(x, lang)}](/{p}characters/{x}/)', colon=t['colon'], end=word, n=len(on), where=where)
+                    where = t['sep'].join(f"[{who(s)}]({s['url']}) {tier_cell(tier[(s['id'], r)], group=False)}" for s in on)
+                    others = [s for s in tsrcs if s not in on and (s['id'], r) in tier]
+                    rest = ''.join(t['steps'] + t['rest'].format(who=f"[{who(s)}]({s['url']})", v=tier_cell(tier[(s['id'], r)], group=False)) for s in others)
+                    line = t['agree'].format(who=f'[{names.char_name(r[0], lang, r[1])}](/{p}characters/{r[0]}/)', colon=t['colon'], end=word, n=len(on), where=where)
                     agree.append(f"- {line}{rest}{t['end'].strip()}")
             if agree:
                 body += [f"## {t['same']}", '', *agree, '']
@@ -957,7 +1131,8 @@ def build(rec):
             if notes:
                 body += [f"## {t['notes']}" if ln.startswith('## ') else ln for ln in parts(notes, [])]
             k = len({s.get('group') or s['creator'] for s in tsrcs})
-            desc = t['tdesc'].format(k=k, ks='' if k == 1 else 's', m=len(rows_chars), platforms=plats(tsrcs))
+            m = len({r[0] for r in rows_keys})
+            desc = t['tdesc'].format(k=k, ks='' if k == 1 else 's', m=m, platforms=plats(tsrcs))
             write('tier-list.md', front(page_title('tier-list', lang), desc, applies(srcs), caveat(t['tcaveat'], srcs), srcs, aliases('tier-list')), '\n'.join(body))
 
         # ---- index: the guide pages, then the guide videos shown

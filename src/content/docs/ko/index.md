@@ -27,3 +27,4 @@ sources:
 | 플랫폼 | PC(공식 런처, Epic Games Store), iOS, Android, PlayStation 5 |
 | [조작 가능 캐릭터](/ko/characters/) | 1.0 버전 20명, 그중 5성 8명 |
 | [버전](/ko/versions/) | 1.0, 한정 공연과 한정 독백 각 1개 |
+| [커뮤니티 공략](/ko/community/) | 플레이어의 티어 리스트, 초보자 조언, 캐릭터 19명의 공략(Bilibili 영상 1편) |

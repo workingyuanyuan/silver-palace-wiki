@@ -6,7 +6,8 @@ Checks the body only (the frontmatter may name sources). Exit code 1 when a page
 Each hit is one of:
   SOURCE   the prose names a source; the page notes name it. Allowed only where two sources
            disagree on something a reader acts on; a fact from one secondary source alone
-           carries a footnote, whose note line is not checked.
+           carries a footnote, whose note line is not checked. Not checked under community/,
+           whose prose names the creator of each judgment (../COMMUNITY.md).
   HEDGE    a disclaimer: what is unknown, unannounced, not stated, or true "as of" a date.
   TIMED    time-limited content: events, sales, sign-ins, compensation, pre-downloads.
   SERVER   a server's name or a region label beside a date. The global service has four
@@ -79,7 +80,9 @@ def body_of(text):
 def check(path):
     norm = path.replace(os.sep, '/')
     rel = re.sub(r'^.*?src/content/docs/(zh-tw/|zh-cn/|ja/|ko/)?', '', norm)
-    allowed = ALLOW.get(rel, set())
+    allowed = set(ALLOW.get(rel, set()))
+    if rel.startswith('community/'):
+        allowed.add('SOURCE')  # the community section's prose names its creator: the attribution is the fact (../COMMUNITY.md)
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):

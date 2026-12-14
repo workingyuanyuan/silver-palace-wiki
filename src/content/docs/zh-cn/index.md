@@ -27,3 +27,4 @@ sources:
 | 平台 | PC（官方启动器、Epic Games Store）、iOS、Android、PlayStation 5 |
 | [可操作角色](/zh-cn/characters/) | 1.0 版本共 20 名，其中 8 名为五星 |
 | [版本](/zh-cn/versions/) | 1.0，限定角色卡池与限定动机卡池各一 |
+| [社群攻略](/zh-cn/community/) | 玩家的强度榜、新手建议与 19 名角色的攻略，出自 1 部 Bilibili 视频 |
