@@ -58,8 +58,22 @@ const SECTIONS = ['characters', 'versions', 'systems', 'community'].filter(hasPa
 // Section index pages that the home page links within its first 5,000 extracted characters, in
 // every language where they exist; each lists the pages of its section. None yet: add each
 // index page as its section is written.
-const INDEX_PAGES = [];
+const INDEX_PAGES = ['characters', 'versions'];
 
+// Each language's page cites its own language's edition of an official notice or page
+// (`/<lang>/newsDetail?id=<n>`, `/<lang>/roles`): the notice has another id in each language,
+// mapped in records/notices.json. The parity check counts the editions of one notice as one source.
+const NOTICES = JSON.parse(readFileSync(new URL('../records/notices.json', import.meta.url), 'utf8'));
+const NOTICE_KEY = new Map();
+for (const [key, editions] of Object.entries(NOTICES)) {
+	if (key.startsWith('_')) continue;
+	for (const [lang, n] of Object.entries(editions)) if (lang !== 'date') NOTICE_KEY.set(`${lang}:${n}`, key);
+}
+function sourceKey(url) {
+	const m = url.match(/^https:\/\/silverpalace\.elementagames\.com\/([a-z]{2}-[a-z]{2})\/(newsDetail\?id=(\d+)|roles)$/);
+	if (!m) return url;
+	return m[3] ? `notice:${NOTICE_KEY.get(`${m[1]}:${m[3]}`) ?? `${m[1]}:${m[3]}`}` : 'official:roles';
+}
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
 const normalize = (text) => text.replace(/\s+/g, ' ').trim();
 const fileOf = (id) => (htmlPath(id) + 'index.html').slice(1);
@@ -459,7 +473,7 @@ async function main() {
 			const names = (d) => (d.aliases ? [d.title, ...d.aliases].map(String).sort() : null);
 			if (Boolean(data.aliases) !== Boolean(twin.aliases)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
 			else if (data.aliases && !same(names(data), names(twin))) failHere(id, `title and aliases do not name the same set as ${otherId}`);
-			if (!same(data.sources?.map((s) => s.url), twin.sources?.map((s) => s.url))) failHere(id, `source URLs differ from ${otherId}`);
+			if (!same(data.sources?.map((s) => sourceKey(s.url)), twin.sources?.map((s) => sourceKey(s.url)))) failHere(id, `source URLs differ from ${otherId}`);
 			const otherMd = readTwin(otherId);
 			if (!same(codeBlocks(md), codeBlocks(otherMd))) failHere(id, `code blocks differ from ${otherId}`);
 			if (headings(md).length !== headings(otherMd).length) failHere(id, `number of headings differs from ${otherId}`);

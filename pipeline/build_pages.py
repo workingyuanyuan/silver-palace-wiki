@@ -1,0 +1,236 @@
+"""Write the character pages and the character list in every language from the records.
+
+Usage: python3 -I pipeline/build_pages.py   (after pipeline/build_records.py)
+
+Reads records/characters.json, records/terms.json, records/notices.json, records/banners.json
+and cache/art/; writes src/content/docs/[<lang>/]characters/, public/art/characters/<slug>.webp
+and src/sidebar.json `characters`. Never edit those pages by hand: change a record or a
+template (T) and run this again.
+
+Game text (quote, introduction) is shown as the official site gives it in each language,
+in a blockquote, never rewritten (owner, 2026-12-14).
+"""
+import datetime
+import json
+import pathlib
+import subprocess
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DOCS = ROOT / 'src' / 'content' / 'docs'
+SITE = 'https://silverpalace.elementagames.com'
+LAB = 'https://github.com/{repo}/blob/{commit}/{path}/release-roster.json'
+LANGS = {'en': ('', 'en-us'), 'zh-TW': ('zh-tw', 'zh-tw'), 'zh-CN': ('zh-cn', 'zh-cn'), 'ja': ('ja', 'ja-jp'), 'ko': ('ko', 'ko-kr')}
+VERIFIED = '2026-12-14'
+
+T = {
+    'en': {
+        'list_title': 'Characters', 'list_desc': 'The {n} playable characters of Silver Palace at version 1.0, with rarity and element.',
+        'list_caveat': 'The Detective is the protagonist, played in one of two forms chosen at the start.',
+        'cols': ['Character', 'Occupation', 'Rarity', 'Element'], 'stars': '{r}★',
+        'desc': '{name} is a {r}-star {el} character.', 'desc_t': '{name} is a {r}-star {el} character whose occupation is {title}.',
+        'caveat': 'Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site\'s own text.',
+        'caveat_lim': 'A limited character: the banner that features it does not add it to the permanent Standard Repertoire.',
+        'profile': 'Profile', 'rows': ['Name', 'Occupation', 'Epithet', 'Rarity', 'Element'], 'forms': 'Epithets of the two forms',
+        'obtain': 'How to obtain', 'intro': 'Introduction',
+        'lim': 'Limited 5-star character of the banner {b}, from server launch to {end} (server time); it is not added to {std}.',
+        'up': 'Rate-up 4-star character of the banner {b}, from server launch to {end} (server time).',
+        'fn': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
+        'src_ui': 'Official site, Characters (text table)', 'src_lab': 'AmicBeam/silver_palace_lab, release-roster.json',
+        'applies': 'Version 1.0',
+    },
+    'zh-TW': {
+        'list_title': '角色列表', 'list_desc': '《白銀之城》1.0 版本的 {n} 名可操作角色，附稀有度與屬性。',
+        'list_caveat': '偵探是主角，開局時從兩種形象擇一遊玩。',
+        'cols': ['角色', '職業', '稀有度', '屬性'], 'stars': '{r}★',
+        'desc': '「{name}」是{rz}星{el}屬性角色。', 'desc_t': '「{name}」是{rz}星{el}屬性角色，職業為{title}。',
+        'caveat': '稀有度與屬性取自 1.0.0.25 版遊戲資料；介紹文字為官方網站原文。',
+        'caveat_lim': '限定角色：其限定卡池結束後，不會加入常駐「固定劇目」。',
+        'profile': '基本資料', 'rows': ['名稱', '職業', '稱號', '稀有度', '屬性'], 'forms': '兩種形象的稱號',
+        'obtain': '取得方式', 'intro': '介紹',
+        'lim': '卡池{b}的限定五星角色，伺服器開放後至 {end}（伺服器時間）；不會加入{std}。',
+        'up': '卡池{b}的機率提升四星角色，伺服器開放後至 {end}（伺服器時間）。',
+        'fn': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
+        'src_ui': '官方網站：角色介紹（文字表）', 'src_lab': 'AmicBeam/silver_palace_lab：release-roster.json',
+        'applies': '1.0 版本',
+    },
+    'zh-CN': {
+        'list_title': '角色列表', 'list_desc': '《白银之城》1.0 版本的 {n} 名可操作角色，附稀有度与属性。',
+        'list_caveat': '侦探是主角，开局时从两种形象中选择一种游玩。',
+        'cols': ['角色', '职业', '稀有度', '属性'], 'stars': '{r}★',
+        'desc': '「{name}」是{rz}星{el}属性角色。', 'desc_t': '「{name}」是{rz}星{el}属性角色，职业为{title}。',
+        'caveat': '稀有度与属性取自 1.0.0.25 版游戏数据；介绍文字为官方网站原文。',
+        'caveat_lim': '限定角色：其限定卡池结束后，不会加入常驻「固定剧目」。',
+        'profile': '基本资料', 'rows': ['名称', '职业', '称号', '稀有度', '属性'], 'forms': '两种形象的称号',
+        'obtain': '获取方式', 'intro': '介绍',
+        'lim': '卡池{b}的限定5星角色，服务器开放后至 {end}（服务器时间）；不会加入{std}。',
+        'up': '卡池{b}的概率提升4星角色，服务器开放后至 {end}（服务器时间）。',
+        'fn': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开',
+        'src_ui': '官方网站：角色介绍（文字表）', 'src_lab': 'AmicBeam/silver_palace_lab：release-roster.json',
+        'applies': '1.0 版本',
+    },
+    'ja': {
+        'list_title': 'キャラクター一覧', 'list_desc': '『白銀の城』バージョン1.0の操作キャラクター{n}人と、そのレアリティ・属性。',
+        'list_caveat': '探偵は主人公で、ゲーム開始時に2つの姿から1つを選んで遊ぶ。',
+        'cols': ['キャラクター', '職業', 'レアリティ', '属性'], 'stars': '★{r}',
+        'desc': '「{name}」は★{r}・{el}属性のキャラクター。', 'desc_t': '「{name}」は★{r}・{el}属性のキャラクターで、職業は{title}。',
+        'caveat': 'レアリティと属性はバージョン1.0.0.25のゲームデータによる。紹介文は公式サイトの原文。',
+        'caveat_lim': '限定キャラクター：限定ガチャの終了後、常設の「常設演目」には追加されない。',
+        'profile': 'プロフィール', 'rows': ['名前', '職業', '二つ名', 'レアリティ', '属性'], 'forms': '2つの姿の二つ名',
+        'obtain': '入手方法', 'intro': '紹介',
+        'lim': 'ガチャ{b}の限定★5キャラクター。サーバーオープン後から {end}（サーバー時間）まで。{std}には追加されない。',
+        'up': 'ガチャ{b}のピックアップ★4キャラクター。サーバーオープン後から {end}（サーバー時間）まで。',
+        'fn': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
+        'src_ui': '公式サイト：キャラクター紹介（テキスト表）', 'src_lab': 'AmicBeam/silver_palace_lab：release-roster.json',
+        'applies': 'バージョン1.0',
+    },
+    'ko': {
+        'list_title': '캐릭터 목록', 'list_desc': '〈실버 팰리스〉 1.0 버전의 조작 가능 캐릭터 {n}명과 등급·속성.',
+        'list_caveat': '탐정은 주인공이며, 게임 시작 시 두 가지 모습 중 하나를 골라 플레이한다.',
+        'cols': ['캐릭터', '직업', '등급', '속성'], 'stars': '{r}성',
+        'desc': '「{name}」은(는) {r}성 {el} 속성 캐릭터다.', 'desc_t': '「{name}」은(는) {r}성 {el} 속성 캐릭터이며, 직업은 {title}이다.',
+        'caveat': '등급과 속성은 1.0.0.25 버전 게임 데이터에 따른다. 소개 문구는 공식 사이트의 원문이다.',
+        'caveat_lim': '한정 캐릭터: 한정 공연이 끝난 뒤 「상설 공연」에 추가되지 않는다.',
+        'profile': '프로필', 'rows': ['이름', '직업', '칭호', '등급', '속성'], 'forms': '두 모습의 칭호',
+        'obtain': '획득 방법', 'intro': '소개',
+        'lim': '공연 {b}의 한정 5성 캐릭터. 서버 오픈 후부터 {end}(서버 시간)까지. {std}에는 추가되지 않는다.',
+        'up': '공연 {b}의 확률 UP 4성 캐릭터. 서버 오픈 후부터 {end}(서버 시간)까지.',
+        'fn': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
+        'src_ui': '공식 사이트: 캐릭터 소개(텍스트 표)', 'src_lab': 'AmicBeam/silver_palace_lab: release-roster.json',
+        'applies': '1.0 버전',
+    },
+}
+ZH_NUM = {4: '四', 5: '五'}
+
+
+def yq(s):
+    return json.dumps(s, ensure_ascii=False)
+
+
+def bare(name):
+    return name.strip('『』“”"\'')
+
+
+def notice_url(key, lang):
+    n = json.loads((ROOT / 'records' / 'notices.json').read_text())[key]
+    return f'{SITE}/{LANGS[lang][1]}/newsDetail?id={n[LANGS[lang][1]]}', n['date']
+
+
+def notice_title(key, lang):
+    n = json.loads((ROOT / 'records' / 'notices.json').read_text())[key]
+    d = json.loads((ROOT / 'cache' / 'news' / LANGS[lang][1] / f'{n[LANGS[lang][1]]}.json').read_text())['data']
+    return d['title']
+
+
+def link(lang, path):
+    d = LANGS[lang][0]
+    return f'/{d}/{path}/' if d else f'/{path}/'
+
+
+def frontmatter(**kw):
+    out = ['---']
+    for k, v in kw.items():
+        if v is None:
+            continue
+        if isinstance(v, list):
+            out.append(f'{k}:')
+            for item in v:
+                out.append(f'  - title: {yq(item[0])}')
+                out.append(f'    url: {item[1]}')
+        else:
+            out.append(f'{k}: {v if k == "lastVerified" else yq(v)}')
+    out.append('---')
+    return '\n'.join(out) + '\n'
+
+
+def write(lang, path, text):
+    f = DOCS / LANGS[lang][0] / f'{path}.md'
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(text)
+
+
+def art(rec):
+    out = ROOT / 'public' / 'art' / 'characters'
+    out.mkdir(parents=True, exist_ok=True)
+    files = []
+    for i, form in enumerate(rec['forms']):
+        name = f"{rec['slug']}{'-' + str(i + 1) if len(rec['forms']) > 1 else ''}.webp"
+        target = out / name
+        if not target.exists():
+            subprocess.run(['magick', str(ROOT / 'cache' / 'art' / 'raw' / form['art']['file']), '-resize', '560x', '-quality', '86', str(target)], check=True)
+        files.append((name, form['art']['url']))
+    return files
+
+
+def main():
+    recs = json.loads((ROOT / 'records' / 'characters.json').read_text())
+    terms = json.loads((ROOT / 'records' / 'terms.json').read_text())['element']
+    banners = json.loads((ROOT / 'records' / 'banners.json').read_text())
+    pins = json.loads((ROOT / 'records' / 'pins.json').read_text())['lab']
+    lab_url = LAB.format(**pins)
+    for lang, t in T.items():
+        lab_src = (t['src_lab'], lab_url)
+        ui_src = (t['src_ui'], f'{SITE}/{LANGS[lang][1]}/roles')
+        rows = []
+        for r in recs:
+            name = bare(r['name'][lang])
+            el = terms[r['element']][lang]
+            rows.append(f"| [{name}]({link(lang, 'characters/' + r['slug'])}) | {r['title'][lang] or '—'} | {t['stars'].format(r=r['rarity'])} | {el} |")
+        body = (frontmatter(title=t['list_title'], description=t['list_desc'].format(n=len(recs)), appliesTo=t['applies'],
+                            caveat=t['list_caveat'], lastVerified=VERIFIED, sources=[ui_src, lab_src])
+                + f"\n| {' | '.join(t['cols'][:3])} | {t['cols'][3]}[^1] |\n| --- | --- | --- | --- |\n" + '\n'.join(rows)
+                + f"\n\n[^1]: {t['fn']}: [release-roster.json]({lab_url})\n")
+        write(lang, 'characters/index', body)
+        for r in recs:
+            files = art(r)
+            name, title = bare(r['name'][lang]), r['title'][lang]
+            el = terms[r['element']][lang]
+            rz = ZH_NUM.get(r['rarity'], str(r['rarity']))
+            desc = (t['desc_t'] if title else t['desc']).format(name=name, r=r['rarity'], rz=rz, el=el, title=title)
+            sources = [ui_src, lab_src]
+            obtain = []
+            for b in banners['characters']:
+                if r['slug'] == b['limited']:
+                    obtain.append(t['lim'].format(b=f"「{b['name'][lang]}」", end=b['end'], std=f"「{banners['standard'][lang]}」"))
+                elif r['slug'] in b['rateUp']:
+                    obtain.append(t['up'].format(b=f"「{b['name'][lang]}」", end=b['end']))
+                else:
+                    continue
+                url, date = notice_url(b['notice'], lang)
+                sources.append((f"{notice_title(b['notice'], lang)} ({date})", url))
+            limited = any(r['slug'] == b['limited'] for b in banners['characters'])
+            lines = []
+            for name_file, _ in files:
+                lines.append(f'![{name}](/art/characters/{name_file})')
+            lines.append('')
+            lines.append(f"## {t['profile']}\n")
+            lines.append(f'| {t["rows"][0]} | {r["name"][lang]} |\n| --- | --- |')
+            if title:
+                lines.append(f'| {t["rows"][1]} | {title} |')
+            if len(r['forms']) > 1:
+                lines.append(f'| {t["forms"]} | ' + ' / '.join(f"「{f['epithet'][lang]}」" for f in r['forms']) + ' |')
+            else:
+                lines.append(f"| {t['rows'][2]} | 「{r['forms'][0]['epithet'][lang]}」 |")
+            lines.append(f"| {t['rows'][3]} | {t['stars'].format(r=r['rarity'])} |")
+            lines.append(f"| {t['rows'][4]} | {el}[^1] |")
+            if obtain:
+                lines.append(f"\n## {t['obtain']}\n")
+                lines += [f'- {o}' for o in obtain]
+            lines.append(f"\n## {t['intro']}\n")
+            lines.append(f"> {r['quote'][lang]}\n>")
+            for para in r['intro'][lang].split('\n'):
+                lines.append(f'> {para}' if para.strip() else '>')
+            lines.append(f"\n[^1]: {t['fn']}: [release-roster.json]({lab_url})")
+            fm = frontmatter(title=name, description=desc, appliesTo=t['applies'],
+                             caveat=t['caveat_lim'] if limited else t['caveat'], lastVerified=VERIFIED,
+                             sources=sources)
+            art_fm = 'art:\n' + ''.join(f'  - title: {yq(t["src_ui"])}\n    url: {SITE}/{LANGS[lang][1]}/roles\n  - title: {yq(n)}\n    url: {u}\n' for n, u in files)
+            fm = fm[:-4] + art_fm + '---\n'
+            write(lang, f"characters/{r['slug']}", fm + '\n' + '\n'.join(lines) + '\n')
+    side = json.loads((ROOT / 'src' / 'sidebar.json').read_text()) if (ROOT / 'src' / 'sidebar.json').exists() else {}
+    side['characters'] = [r['slug'] for r in recs]
+    (ROOT / 'src' / 'sidebar.json').write_text(json.dumps(side, indent=1) + '\n')
+    print(f'{len(recs)} character pages in {len(T)} languages')
+
+
+if __name__ == '__main__':
+    main()

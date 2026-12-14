@@ -54,8 +54,11 @@ PATTERNS_JAKO = {
     'SERVER': [r'Asia ?サーバー', r'アジアサーバー', r'アメリカ', r'Asia 서버', r'아시아 서버', r'아메리카'],
     'SELF': [r'このサイト', r'当サイト', r'本サイト', r'運営(する|して|では)', r'(?<![0-9])([2-9]|[1-9][0-9]+) ?ページ', r'이 사이트', r'본 사이트', r'운영하지', r'(?<![0-9])([2-9]|[1-9][0-9]+) ?개 페이지'],
 }
-# Pages that use a pattern on purpose, each with the reason. None yet.
-ALLOW = {}
+# Pages that use a pattern on purpose, each with the reason.
+ALLOW = {
+    # The launch version page names the four servers once, with the fact that they share no data.
+    'versions/1-0.md': {'SERVER'},
+}
 
 
 def own_text(line):

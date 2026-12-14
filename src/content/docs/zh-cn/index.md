@@ -1,29 +1,33 @@
 ---
 title: "白银之城 Wiki"
-description: "《白银之城》（Silver Palace）是 Happy Elements 开发的开放世界侦探动作 RPG，2026-12-14 全球上线。"
-appliesTo: "1.0 版"
-caveat: "国际服有四个服务器，各服务器的数据不互通；卡池结束时间是各服务器自己的时间。"
+description: "《白银之城》是 Elementa 发行的开放世界侦探冒险 ARPG，2026-12-14 全球公测。"
+appliesTo: "1.0 版本"
+caveat: "全球服务分四个服务器，数据不互通；卡池结束时间以各服务器的时间为准。"
 lastVerified: 2026-12-14
 art:
-  - title: "官方网站（繁体中文）"
-    url: https://silverpalace.elementagames.com/zh-tw/
-  - title: "图档（主视觉）"
+  - title: "《白银之城》主视觉"
+    url: https://silverpalace.elementagames.com/zh-cn/
+  - title: "key-visual.webp"
     url: https://s.elementagames.com/uploads/file/20261212/6fae7887ce80e3f953580af4b50520c5.jpg
 sources:
-  - title: "官方公告：《白銀之城》公測常見問題（2026-12-11）"
-    url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=243
-  - title: "官方公告：「螻蟻的復仇」限時劇目開場（2026-12-14）"
-    url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=255
+  - title: "奇幻偵探冒險《白銀之城》事前預約今日開跑 (2025-05-13)"
+    url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=4
+  - title: "《白银之城》公测常见问题 (2026-12-11)"
+    url: https://silverpalace.elementagames.com/zh-cn/newsDetail?id=242
 ---
 
-![白银之城主视觉](/art/key-visual.webp)
+![《白银之城》主视觉](/art/key-visual.webp)
 
-## 平台
+## 游戏
 
-| 平台 | 上线时间 |
+| 类型 | 开放世界侦探冒险 ARPG |
 | --- | --- |
-| PC | 2026-12-14 11:00 (UTC+8) |
-| iOS | 2026-12-14 11:00 (UTC+8) |
-| Android | 2026-12-14 11:00 (UTC+8) |
-| PlayStation 5 | 2026-12-14 11:00 (UTC+8) |
-| Epic Games Store | 2026-12-14 11:00 (UTC+8) |
+| 发行 | Elementa |
+| 引擎 | 虚幻引擎 5 |
+| 全球公测 | 2026-12-14 11:00（UTC+8） |
+| 平台 | PC（官方启动器、Epic Games Store）、iOS、Android、PlayStation 5 |
+
+## 分区
+
+- [角色列表](/zh-cn/characters/): 1.0 版本的 20 名可操作角色：稀有度、属性、介绍
+- [版本列表](/zh-cn/versions/): 1.0 版本与其卡池

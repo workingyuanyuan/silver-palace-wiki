@@ -1,0 +1,28 @@
+{
+ "_source": "records/notices.json: banner-ants-revenge, banner-her-heart (each language's own notice). `end` is server time, which differs between the four servers.",
+ "standard": {"en": "Standard Repertoire", "zh-TW": "固定劇目", "zh-CN": "固定剧目", "ja": "常設演目", "ko": "상설 공연"},
+ "characters": [
+  {
+   "notice": "banner-ants-revenge",
+   "name": {"en": "The Ant's Revenge", "zh-TW": "螻蟻的復仇", "zh-CN": "蝼蚁的复仇", "ja": "復讐の蟻", "ko": "개미의 복수"},
+   "kind": {"en": "Limited-Time Repertoire", "zh-TW": "限時劇目", "zh-CN": "限时剧目", "ja": "期間限定演目", "ko": "기간 한정 공연"},
+   "limited": "cinderella",
+   "rateUp": ["bentham", "argos", "firtho"],
+   "start": "server launch",
+   "end": "2027-01-04 11:59:59",
+   "baseRate": "0.4%", "combinedRate": "1.4%", "guarantee": 100
+  }
+ ],
+ "motives": [
+  {
+   "notice": "banner-her-heart",
+   "name": {"en": "Her Heart, the Flames Within", "zh-TW": "她心、爐心", "zh-CN": "她心、炉芯", "ja": "彼女の心、炉心", "ko": "그녀의 마음, 용광로"},
+   "kind": {"en": "Limited-Time Monologue", "zh-TW": "限時獨白", "zh-CN": "限时独白", "ja": "期間限定モノローグ", "ko": "기간 한정 독백"},
+   "limited": {"en": "The Burning Stone Mystery", "zh-TW": "石中流火之謎", "zh-CN": "石中流火之谜", "ja": "石中を流れる炎の謎", "ko": "돌 속의 흐르는 불 수수께끼"},
+   "rateUp": {"en": ["The Office Mystery", "The Duplicity Mystery", "The Heart Rate Mystery"], "zh-TW": ["辦公室之謎", "假真心之謎", "心跳率之謎"], "zh-CN": ["办公室之谜", "假真心之谜", "心跳率之谜"], "ja": ["オフィスの謎", "偽心の謎", "心拍数の謎"], "ko": ["사무실 수수께끼", "거짓된 진심의 수수께끼", "심박수의 수수께끼"]},
+   "end": "2027-01-04 11:59:59",
+   "baseRate": "0.4%", "combinedRate": "1.5%", "guarantee": 80,
+   "standard": {"en": "Standard Monologue", "zh-TW": "固定獨白", "zh-CN": "固定独白", "ja": "常設モノローグ", "ko": "상설 독백"}
+  }
+ ]
+}

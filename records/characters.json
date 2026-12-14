@@ -1,0 +1,1057 @@
+[
+ {
+  "slug": "detective",
+  "roster": 0,
+  "id": "1001",
+  "rarity": 5,
+  "element": "重力",
+  "name": {
+   "en": "Detective",
+   "zh-TW": "偵探",
+   "zh-CN": "侦探",
+   "ja": "探偵",
+   "ko": "탐정"
+  },
+  "title": {
+   "en": "",
+   "zh-TW": "",
+   "zh-CN": "",
+   "ja": "",
+   "ko": ""
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Raven's Claws",
+     "zh-TW": "烏鴉的利爪",
+     "zh-CN": "乌鸦的利爪",
+     "ja": "大鴉の鉤爪",
+     "ko": "까마귀의 발톱"
+    },
+    "art": {
+     "file": "char_2d_img_0.yLe-tr5y.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_0.yLe-tr5y.png",
+     "width": 1179
+    }
+   },
+   {
+    "epithet": {
+     "en": "The Raven's Beak",
+     "zh-TW": "烏鴉的白喙",
+     "zh-CN": "乌鸦的白喙",
+     "ja": "大鴉の白嘴",
+     "ko": "까마귀의 부리"
+    },
+    "art": {
+     "file": "char_2d_img_1.DEPrQI-0.png",
+     "height": 2175,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_1.DEPrQI-0.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Let's cut to the chase. Can't have the witness dying before the testimony is taken.\"",
+   "zh-TW": "「切入正題吧，在你死無對證之前。」",
+   "zh-CN": "“切入正题吧，在你死无对证之前。”",
+   "ja": "「死人に口なし。そうなってしまう前に、本題に入ろう。」",
+   "ko": "\"본론으로 들어가지, 죽기 전에 증언을 마치도록 해.\""
+  },
+  "intro": {
+   "en": "The protagonist of this work. The Detective is rational, reliable, clear-minded, and efficient, gifted with powerful skills of observation and analysis. Driven by loss, they search for the truth behind the death of a loved one.\nAfter leaving Silvernia for three years following a disaster, the Detective has returned to the city.\nConspiracies fester beneath the facade of peace. A fragile justice system and opaque noble politics have set the stage for those who seek the truth. This is the golden age of detectives.\n",
+   "zh-TW": "本作的主角，理性而可靠的偵探，掌握強大的觀察和分析能力，頭腦清晰、行動高效，為了親人之死而奔走。\n因災難性的事件離開白銀城，三年後重回此處。\n陰謀埋藏在和平的假像之下，不成熟的治安體系與不透明的貴族政治為偵探提供了舞台。這是偵探的黃金時代。",
+   "zh-CN": "本作的主角，理性而可靠的侦探，掌握强大的观察和分析能力，头脑清晰、行动高效，为了亲人之死而奔走。 \n因灾难性的事件离开白银城，三年后重回此处。\n阴谋埋藏在和平的假象之下，不成熟的治安体系与不透明的贵族政治为侦探提供了舞台。\n这是侦探的黄金时代。",
+   "ja": "本作の主人公。理性的で頼れる探偵。優れた観察眼と分析力を備え、明晰な頭脳と的確な行動力で、近しい者の死を巡って奔走する。\n破滅的な事件を機にシルバニアを離れたが、三年後、再びこの街へ戻ってきた。\n平和の仮面の下には陰謀が潜み、未熟な治安体制と不透明な貴族政治が、探偵に舞台を与えている。今こそ、探偵の黄金時代だ。",
+   "ko": "본 작품의 주인공. 뛰어난 관찰력과 분석 능력을 지닌 이성적이고 믿음직한 탐정이다. 명석한 두뇌와 신속한 행동력을 바탕으로 가족의 죽음에 얽힌 진실을 좇고 있다.\n과거 끔찍한 사건을 겪고 실버니아를 떠났으나, 3년 만에 다시 돌아왔다.\n평화라는 이름의 허상 아래 음모가 도사리고 있으며, 미성숙한 치안 체계와 불투명한 귀족 정치가 탐정에게 활약할 무대를 내어준다. 바야흐로 탐정의 황금시대다."
+  }
+ },
+ {
+  "slug": "alf",
+  "roster": 2,
+  "id": "1004",
+  "rarity": 4,
+  "element": "燃烧",
+  "name": {
+   "en": "Alf",
+   "zh-TW": "阿芙",
+   "zh-CN": "阿芙",
+   "ja": "フウ",
+   "ko": "알프"
+  },
+  "title": {
+   "en": "Maid",
+   "zh-TW": "女僕",
+   "zh-CN": "女仆",
+   "ja": "メイド",
+   "ko": "메이드"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "A Story Truly Yours",
+     "zh-TW": "為你而生的故事",
+     "zh-CN": "为你而生的故事",
+     "ja": "あなただけのおとぎ話",
+     "ko": "당신만을 위한 이야기"
+    },
+    "art": {
+     "file": "char_2d_img_2.C3aRv7FK.png",
+     "height": 1392,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_2.C3aRv7FK.png",
+     "width": 1365
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Explosion? No bombs here, nope! Only flour. And Alf's flamethrower.\"",
+   "zh-TW": "「您說爆炸？這裡只有麵粉和噴火槍，沒有炸彈呀？」",
+   "zh-CN": "“您说爆炸？这里只有面粉和喷火枪，没有炸弹呀？”",
+   "ja": "「爆発、ですか？ここには小麦粉と火炎放射器だけ……爆弾なんてどこにもありませんよ？」",
+   "ko": "\"폭발한다고요? 여긴 밀가루랑 토치만 있고… 폭탄 같은 건\n 없는데요?\""
+  },
+  "intro": {
+   "en": "Maid No. 49 of MISS, as she introduced herself; a clueless yet determined girl.\nDespite being surprisingly reliable in the heat of battle, she is unfortunately blessed with zero common sense, the inability to read the room, and terrible housekeeping skills. You'd do well to keep her out of the kitchen.",
+   "zh-TW": "自稱女僕協會的第49號女僕，懵懂、笨拙又執著的女孩。\n沒有常識、做不好家事、聽不懂潛台詞，行動全憑本能，戰鬥方面反而意外地值得信賴……需要提醒她別在廚房裡用那一招。",
+   "zh-CN": "自称女仆协会的第49号女仆，懵懂、笨拙又执着的女孩。\n没有常识，做不好家务，听不懂潜台词，行动全凭本能，战斗方面倒是意外值得信赖……得提醒她别在厨房里用那一招。",
+   "ja": "メイド協会のNo.49メイドを自称する、純真で不器用な少女。\n世間知らずで家事は苦手、人の言葉の裏も読めず、何をするにも本能任せ。だが、戦いの場では意外と頼りになる……ただし、キッチンではあの技を使わないよう、念を押しておかなくては。",
+   "ko": "자칭 메이드 협회 49호 메이드. 세상 물정 모르고 어설프지만 고집스러운 소녀다.\n상식이 부족하고 집안일도 서툴며, 말의 숨은 뜻도 잘 못 알아듣는다. 행동은 전적으로 본능에 따르지만, 전투만큼은 의외로 듬직하다… 다만 부엌에선 그 기술을 쓰지 말라고 미리 일러둬야 한다."
+  }
+ },
+ {
+  "slug": "argos",
+  "roster": 3,
+  "id": "1007",
+  "rarity": 4,
+  "element": "凝结",
+  "name": {
+   "en": "Argos",
+   "zh-TW": "爾閣",
+   "zh-CN": "尔阁",
+   "ja": "アーガス",
+   "ko": "아르고스"
+  },
+  "title": {
+   "en": "Bartender",
+   "zh-TW": "酒保",
+   "zh-CN": "酒保",
+   "ja": "バーテンダー",
+   "ko": "바텐더"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Eye of Argos",
+     "zh-TW": "阿爾戈斯之眼",
+     "zh-CN": "阿耳戈斯之眼",
+     "ja": "アルゴスの目",
+     "ko": "아르고스의 눈"
+    },
+    "art": {
+     "file": "char_2d_img_3.BVO2aTFZ.png",
+     "height": 1392,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_3.BVO2aTFZ.png",
+     "width": 1365
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"My MISS level...? A gentleman never tells, I'm afraid... Oh, I'm just joking. It's nothing much.\"",
+   "zh-TW": "「我的編號？嘿，這個屬於商業機密……開玩笑的啦。」",
+   "zh-CN": "“我的编号？嘿，这可是商业机密……开玩笑的啦。”",
+   "ja": "「俺の番号？ハハッ、機密情報だ……なんつって。」",
+   "ko": "\"내 협회 번호? 후후, 이건 영업 비밀인데… 아, 농담이야, 농담~\""
+  },
+  "intro": {
+   "en": "A male member of the Maid Institute, Society, and Services; something of a rarity. Seemingly works as a normal bartender at the Memoir Bar, but there's more to him than meets the eye.\nA rather fine conversationalist, and a jack of all trades—apparently, he has considerable experience from working all kinds of jobs around High Peers.\nA master of the cocktail shaker... I might just go and order a little nightcap from him tonight.",
+   "zh-TW": "女僕協會少見的男性成員，回憶錄酒館的酒保，至少表面上是這樣。​\n相當擅長聊天，似乎什麼都會一點，據說是在爵區各處打工累積起來的。​\n調酒技術很不錯……睡前再去喝一杯吧。",
+   "zh-CN": "女仆协会少见的男性成员，回忆录酒馆的酒保，至少明面上是。\n相当擅长聊天，似乎什么都会一点——据说是在爵区各处打工的积累。\n调酒手艺很不错……睡前再去喝一杯吧。",
+   "ja": "メイド協会では珍しい男性会員。バー・メモワールのバーテンダーを務めている。少なくとも、表向きは。\n話し上手で、何でもひと通りこなせる器用な男ーーハイ・ピアーズ地区のあちこちで働いてきた経験が、その器用さにつながっているらしい。\nカクテル作りの腕も確かだ……寝る前に、もう一杯飲みに寄るとするか。",
+   "ko": "메이드 협회에서 보기 드문 남성 멤버. 적어도 겉으로는 메모아의 바텐더이다.\n말주변이 좋고, 뭐든 조금씩은 할 줄 아는 듯하다. 귀족구 곳곳에서 아르바이트를 하며 쌓은 경험이라고 한다.\n바텐딩 솜씨가 훌륭하다. 자기 전에 한 잔 더 하러 가자."
+  }
+ },
+ {
+  "slug": "cinderella",
+  "roster": 4,
+  "id": "1501",
+  "rarity": 5,
+  "element": "燃烧",
+  "name": {
+   "en": "\"Cinderella\"",
+   "zh-TW": "『灰姑娘』",
+   "zh-CN": "“灰姑娘”",
+   "ja": "『シンデレラ』",
+   "ko": "'신데렐라'"
+  },
+  "title": {
+   "en": "",
+   "zh-TW": "",
+   "zh-CN": "",
+   "ja": "",
+   "ko": ""
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Vengeful Ant",
+     "zh-TW": "螻蟻的復仇",
+     "zh-CN": "蝼蚁的复仇",
+     "ja": "復讐の蟻",
+     "ko": "개미의 복수"
+    },
+    "art": {
+     "file": "char_2d_img_4.DTK8VOev.png",
+     "height": 2399,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_4.DTK8VOev.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Truth and lies, kindness and deceit... I will be fooled by them no longer.\"",
+   "zh-TW": "「真話與謊言；善意與偽飾……如今，我不會再為其所困。」",
+   "zh-CN": "“真话与谎言，善意与伪饰……如今，我不会再被其所困。”",
+   "ja": "「真実と嘘、優しさと偽善……今のわたしは、もうそれらに囚われません。」",
+   "ko": "\"진실과 거짓, 선의와 위선… 이젠 더 이상 그런 것 때문에 헤매지 않을 거예요\""
+  },
+  "intro": {
+   "en": "A day where cold gives way to warmth. The glimmer of hope is shining again.\nA lady of secrets and a most meticulous planner of vengeance. Sharp, thrifty, and observant. Her identity has been a cause of her insecurity.\nShe approached the Detective for a common goal, only to drift away once their goals no longer aligned. Now, she is burning away the last vestiges of her life for a final showdown.\nA fiery burst of magma long suppressed, a body as enduring as stone. — Recorded in \"Cinderella\".",
+   "zh-TW": "冷熱交替的日子，再一次看到希望。\n身懷秘密，因身份而感到自卑，敏銳、拮据、懂得察言觀色的女性。心思縝密的復仇之人。\n因目標相同而接近偵探，又因目標改變而分離。如今，她展現出燃盡生命最後一搏的姿態。\n長久壓抑後迸發的岩漿，石頭一般不滅的軀體——記為《灰姑娘》。",
+   "zh-CN": "冷热交替的日子，再一次看到希望。\n身怀秘密，因身份而感到自卑，敏锐、拮据、懂得察言观色的女性。心思缜密的复仇之人。\n因目标相同而接近侦探，又因目标改变而分离。如今，她展现出燃尽生命最后一搏的姿态。\n长久压抑后迸发的岩浆，石头一般不灭的躯体——记为《灰姑娘》。",
+   "ja": "熱と冷たさが交錯する日々の中で、彼女は再び希望を見つけた。\n秘密を抱え、出自への劣等感を胸の奥に沈めている。貧しさの中で磨かれた洞察力によって他人の心を読み取る、思慮深い復讐者だ。\n目的が一致していたため探偵に近づいたが、その後、目的が変わり、手を切った。今、彼女は自らの命を懸け、最後の勝負に挑もうとしている。\n長い抑圧の果てに噴き上がったマグマ。灰の中から立ち上がる、不屈の意志——その名は……『シンデレラ』。",
+   "ko": "차가움과 따뜻함이 교차하는 날들 속, 다시 한번 희망이 보인다.\n가난한 출신 때문에 열등감을 느끼지만, 예리하고 눈치가 빠른 여성. 비밀을 안고 \n치밀하게 복수를 준비해 온 복수자.\n한때는 같은 목표로 탐정에게 다가섰지만, 목표가 바뀜에 따라 멀어지게 된다. \n지금의 그녀는 남은 생을 태워 마지막 일격을 준비하고 있다.\n오랜 억압 끝에 터져 나온 용암, 돌처럼 부서지지 않는 육체——⟪신데렐라⟫"
+  }
+ },
+ {
+  "slug": "cynthia-ii",
+  "roster": 5,
+  "id": "1505",
+  "rarity": 5,
+  "element": "纯化",
+  "name": {
+   "en": "Cynthia II",
+   "zh-TW": "馨西亞二世",
+   "zh-CN": "馨西亚二世",
+   "ja": "シンシア2世",
+   "ko": "신시아 2세"
+  },
+  "title": {
+   "en": "Luna's Scion",
+   "zh-TW": "千金",
+   "zh-CN": "千金",
+   "ja": "令嬢",
+   "ko": "영애"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Goldbud",
+     "zh-TW": "未熟的金枝",
+     "zh-CN": "未熟的金枝",
+     "ja": "未熟な令嬢",
+     "ko": "싹튼 황금 나뭇가지"
+    },
+    "art": {
+     "file": "char_2d_img_5.c-22FxrB.png",
+     "height": 1981,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_5.c-22FxrB.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"That stripy fellow is smart as anything. But the royal blue, grumpy one: he looks just like you! Perhaps I'll name one 'Detective'...\"",
+   "zh-TW": "「這隻花斑紋非常聰明，那隻擺臭臉的王室藍也很像你！要把哪隻取名叫偵探呢……」",
+   "zh-CN": "“这只花斑纹特别聪明，那只摆臭脸的王室蓝也很像你！给哪个起名叫侦探呢……”",
+   "ja": "「こっちのシマシマ猫ちゃんはとっても賢いし、あのブルーの猫ちゃんはいつも何か考えてるみたいで、あなたにそっくりなんだよ！どっちの名前を『探偵』にしようかな……」",
+   "ko": "\"이 꽃무늬 냥이는 똑똑하고, 저 파란 냥이는 뚱한 표정만 짓는 게 너랑 꼭 닮았어! 음, 어느 쪽을 탐정이라고 부를까…\""
+  },
+  "intro": {
+   "en": "A young descendant of House Luna, spoiled by affection, yet unexpectedly honest and warm-hearted.\nHer pampered noble persona belies the tender, sensitive character beneath it. She is every bit as playful, clever, and kind (if naive) as most girls her age, yet she carries a quiet loneliness, yearning for friendship and closeness with others.",
+   "zh-TW": "被朔那家族過度寵愛的金枝玉葉，卻意外地是個正直善良的好孩子。\n眾星捧月的高貴外表下藏著細膩敏感的內心。擁有與這個年紀的女孩相符的貪玩、機靈、善良和天真，同時有一點點孤獨，是渴望朋友、希望與人親近的小女孩。",
+   "zh-CN": "被朔那家族过度宠爱的金枝玉叶，却意外地是个正直善良的好孩子。\n众星捧月的高贵外表下藏着细腻敏感的内心。拥有与这个年纪的女孩相符的贪玩、机灵、善良和天真，同时有一点点孤独，渴望朋友、希望与人亲近的小女孩。",
+   "ja": "ルナ家に溺愛されて育った箱入りの令嬢。だが、意外にも素直で心優しい。\n誰もが羨む華やかな令嬢の姿の裏には、繊細で傷つきやすい心を隠している。年頃の少女らしく、遊び好きで利発、優しくて無邪気。それでいて少し寂しがり屋で、友達を欲しがり、人ともっと親しくなりたいと願っている。",
+   "ko": "루나 가문의 사랑을 독차지하는 금지옥엽이지만, 의외로 올바르고 선한 아이다.\n뭇사람이 떠받드는 고귀한 외모 뒤에는 섬세하고 여린 마음이 숨어 있다. 또래\n 소녀다운 장난기, 영리함, 선함과 천진난만함을 품고 있으면서도 한편으로는 \n외로움을 많이 타고 친구를 사귀며 사람을 만나고 싶은 여자아이다."
+  }
+ },
+ {
+  "slug": "firtho",
+  "roster": 6,
+  "id": "1003",
+  "rarity": 4,
+  "element": "辐射",
+  "name": {
+   "en": "Firtho",
+   "zh-TW": "法索",
+   "zh-CN": "法索",
+   "ja": "ファソ",
+   "ko": "퍼소"
+  },
+  "title": {
+   "en": "Doctor",
+   "zh-TW": "醫生",
+   "zh-CN": "医生",
+   "ja": "医者",
+   "ko": "의사"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Medical Lancet",
+     "zh-TW": "科學柳葉刀",
+     "zh-CN": "科学柳叶刀",
+     "ja": "科学のランセット",
+     "ko": "메디컬 랜싯"
+    },
+    "art": {
+     "file": "char_2d_img_6.DyLxpzd5.png",
+     "height": 1224,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_6.DyLxpzd5.png",
+     "width": 821
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Life has not been kind to me. Death, on the other hand... has been a truer friend.\"",
+   "zh-TW": "「生命對我總是十分嚴厲，相比起來……死亡要親切許多。」",
+   "zh-CN": "“生命对我总是十分严厉，相比起来……死亡要亲切许多。”",
+   "ja": "「生きるというのは難しいな。それに比べたら……死の方がずっとやさしい。」",
+   "ko": "\"삶은 항상 내게 엄격했어. 그에 비해… 죽음은 훨씬 친절하지\""
+  },
+  "intro": {
+   "en": "The Corner Clinic's doctor, the daughter of the Royal Academy scholar Erwing, and my childhood friend.\nShe was stricken with a congenital heart condition throughout her youth. Yet the mechanical heart that now beats within her allows her a new lease of life.\nShe fixed me with a somewhat resentful gaze upon my return to Silvernia, perhaps disgruntled that I left for three years without so much as a goodbye.",
+   "zh-TW": "斜角診所的醫生，皇家學會學者艾爾寧的女兒，也是我的童年好友。​\n童年記憶裡，她似乎一直在被先天性的心臟疾病糾纏著。現在，在機械心臟的幫助下，她已重獲新生。​\n這次回歸白銀城後，她看向我的眼神總帶有一絲怨氣，好像在不滿我三年前的不辭而別。",
+   "zh-CN": "斜角诊所的医生，皇家学会学者艾尔宁的女儿，也是我的童年好友。\n童年记忆里，她似乎一直在被先天性的心脏疾病纠缠着。现在，在机械心脏的帮助下，她已重获新生。\n这次回归白银城后，她看向我的眼神总带有一丝怨气，好像在不满我三年前的不辞而别。",
+   "ja": "コーナー・クリニックの医師であり、王立学会の学者エルニンの娘。探偵の幼なじみでもある。\n幼い頃から先天性の心臓病に苦しんできたが、人工心臓のおかげで、今は第二の人生を歩んでいる。\n探偵がシルバニアに戻ってきて以来、彼女はいつもどこか恨みがましい視線を向けてくる。三年前、何も告げずに街を去ったことを、まだ許していないらしい。",
+   "ko": "모퉁이 진료소의 의사. 왕립 학회 학자 어닝의 딸이자 내 소꿉친구다.\n어린 시절 기억 속 그녀는 선천성 심장 질환에 시달려 왔다. 지금은 기계 심장 \n덕분에 새 삶을 얻었다.\n실버니아로 돌아온 뒤 나를 바라보는 눈빛에 원망이 살짝 서려 있다. 3년 전 \n아무 말 없이 떠난 일을 아직도 마음에 두고 있는 듯하다."
+  }
+ },
+ {
+  "slug": "lorin",
+  "roster": 7,
+  "id": "1006",
+  "rarity": 4,
+  "element": "电激",
+  "name": {
+   "en": "Lorin",
+   "zh-TW": "勞倫",
+   "zh-CN": "劳伦",
+   "ja": "ローレン",
+   "ko": "로른"
+  },
+  "title": {
+   "en": "Chief Inspector",
+   "zh-TW": "警長",
+   "zh-CN": "警长",
+   "ja": "警視長",
+   "ko": "경감"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Indispensable",
+     "zh-TW": "不可或缺的一角",
+     "zh-CN": "不可或缺的一角",
+     "ja": "欠かせない存在",
+     "ko": "빠질 수 없는 조각"
+    },
+    "art": {
+     "file": "char_2d_img_7.CTdeW3nO.png",
+     "height": 2162,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_7.CTdeW3nO.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Let's keep those brats in check, and then we'll get to have our vacation in peace.\"",
+   "zh-TW": "「和我一起去禁足那些臭小鬼吧，然後放個不受打擾的假。」",
+   "zh-CN": "“和我一起去禁足那些小崽子吧——然后放个不被打扰的假。”",
+   "ja": "「さて、チンピラどもを逮捕しに行くぞ～。これが片付いたら休ませてもらうぜ。」",
+   "ko": "\"나랑 같이 놈들을 체포하자고. 그리고 방해받지 않는 편안한 \n휴가를 즐기는 거야\""
+  },
+  "intro": {
+   "en": "A mature and capable chief inspector of the River Constabulary, tasked with upholding order in High Peers.\nDedicated to his duty and kind at heart, with a drive for justice and genuine concern for the citizens he tirelessly serves. Seems to constantly have bags under his eyes.",
+   "zh-TW": "可靠的成年警察。擔任環河警隊的警長，負責爵區的治安工作。\n忠於職守的老好人，懷抱著樸素的正義之情，為城區的居民奔波勞心。\n由於身負極大量的工作，臉上象徵疲憊的黑眼圈，似乎永遠也無法消除。",
+   "zh-CN": "靠谱的成年警察。作为环河警队的警长，负责爵区的治安工作。\n忠于职守的老好人，怀抱着朴素的正义之情，为城区的居民奔走劳心。\n由于身负海量的工作，脸上象征疲惫的黑眼圈，似乎永远也无法消除了。",
+   "ja": "頼りになるリバーサイド警察の警部長、ハイ・ピアーズ地区の治安維持を担っている。\n職務に忠実なお人よしで、素朴な正義感を胸に、街の住民のために日々奔走している。山ほど仕事を抱えているせいか、目の下のクマはもはや消える気配もない。",
+   "ko": "믿음직한 성인 경찰. 강가 경찰대의 경감으로서 귀족구의 치안 업무를 책임지고 있다.\n맡은 바 소임을 다하는 성실한 사람으로, 소박한 정의감을 품고 관할 구역 주민들을 \n위해 헌신한다. 산더미 같은 업무량 때문에 얼굴에 피로의 상징처럼 자리 잡은 \n다크서클은 좀처럼 사라질 기미를 보이지 않는다."
+  }
+ },
+ {
+  "slug": "red-rose",
+  "roster": 8,
+  "id": "1504",
+  "rarity": 5,
+  "element": "燃烧",
+  "name": {
+   "en": "Red Rose",
+   "zh-TW": "紅薔薇",
+   "zh-CN": "红蔷薇",
+   "ja": "レッドローズ",
+   "ko": "붉은 장미"
+  },
+  "title": {
+   "en": "Dancer",
+   "zh-TW": "舞者",
+   "zh-CN": "舞者",
+   "ja": "ダンサー",
+   "ko": "댄서"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Rose as an Engine of War",
+     "zh-TW": "玫瑰是戰鬥的武器",
+     "zh-CN": "玫瑰是战斗的武器",
+     "ja": "バラこそが武器",
+     "ko": "장미는 살상용 무기"
+    },
+    "art": {
+     "file": "char_2d_img_8.BfB_Nwb3.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_8.BfB_Nwb3.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Hidden 'neath this rosy skirt are not just the ashen stems you adore... but also the prickling tips of some nasty thorns.\"",
+   "zh-TW": "「藏在薔薇色裙擺下的，不只是你喜歡的雪白色花莖……還有危險的尖刺唷～」",
+   "zh-CN": "“藏在蔷薇色裙摆下的，不只是你喜欢的雪白色花茎……还有危险的尖刺哦~”",
+   "ja": "「バラ色のスカートの下に隠れてるのは、白い花茎だけじゃないわ……触れたら、痛いトゲもあるのよ。」",
+   "ko": "\"장밋빛 치맛자락 아래엔 새하얀 꽃줄기만 있는 게 아니야… \n위험한 가시도 숨어 있지~\""
+  },
+  "intro": {
+   "en": "A most mysterious noble who can usually be found in the Midsummer Night's Ballroom. A star dancer of some renown under the spotlight, but also the one pulling the strings behind the scenes...\nAppears to run some kind of assassination business, and has close ties with House Flora.",
+   "zh-TW": "盤踞在仲夏夜宴會廳的神祕貴族女子，既是舞台中央的明星舞者，也是這裡的實際控制者。\n似乎在經營某種殺手生意。與緋落拉家族有著千絲萬縷的關係。",
+   "zh-CN": "盘踞在仲夏夜宴会厅的神秘贵族女子，既是舞台中央的明星舞者，也是这里的实际控制者。\n似乎在经营某种杀手生意。与绯落拉家族有着千丝万缕的关系。",
+   "ja": "ミッドサマーナイト・ボールルームを牛耳る、謎の貴族女性。舞台の花形ダンサーであり、この場所の実権も握っている。\nどうやら暗殺業にも手を染めているらしい。フローラ家とも、何やら複雑なつながりがあるようだ。",
+   "ko": "한여름 밤 무도회장을 장악한 신비로운 귀족 여인. 무대의 중심에서 가장 빛나는 스타 댄서이자 이곳의 실세이기도 하다.\n모종의 살인 청부업을 벌이고 있는 듯하며, 플로라 가문과 깊이 얽혀 있다."
+  }
+ },
+ {
+  "slug": "gratia",
+  "roster": 9,
+  "id": "1502",
+  "rarity": 5,
+  "element": "凝结",
+  "name": {
+   "en": "Gratia",
+   "zh-TW": "庫拉蒂",
+   "zh-CN": "库拉蒂",
+   "ja": "クラティ",
+   "ko": "그라티아"
+  },
+  "title": {
+   "en": "Knight",
+   "zh-TW": "騎士",
+   "zh-CN": "骑士",
+   "ja": "騎士",
+   "ko": "기사"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "Her Majesty's Protégé",
+     "zh-TW": "女王的恩寵",
+     "zh-CN": "女王的恩宠",
+     "ja": "女王の寵児",
+     "ko": "여왕의 은총"
+    },
+    "art": {
+     "file": "char_2d_img_9.D-KFcd8b.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_9.D-KFcd8b.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"My goal is to become a knight that everyone can be proud of! An agenda? What on earth is that?\"",
+   "zh-TW": "「我的目標是成為令所有的人都感到驕傲的騎士！計畫表？那是什麼？」",
+   "zh-CN": "“我的目标是成为令所有人都感到骄傲的骑士！计划表？那是什么？”",
+   "ja": "「私の夢は、誇り高い騎士になることだ！えっ、具体的に？どういう意味だ？」",
+   "ko": "\"내 목표는 모든 이들의 자랑스러운 기사가 되는 것이다! 계획? \n그게 뭐지?\""
+  },
+  "intro": {
+   "en": "A brave and righteous Order of the Tide knight who serves as a personal guard to the Queen.\nPure of heart and loyal to the bone, always quick to step up to help Her Majesty with any matter, big or small.\nThough her clumsy, soft-hearted nature may at first seem unbecoming of a knight, it's actually that which makes her so remarkable.",
+   "zh-TW": "女王親衛，英勇而正直的潮汐騎士團騎士。​\n單純忠誠，只要是女王的授意，無論多小的事都會全力以赴。​\n作為騎士過於迷糊心軟，但這或許正是她的可貴之處。",
+   "zh-CN": "女王亲卫，英勇而正直的潮汐骑士团骑士。\n单纯忠诚，只要是女王的授意，无论多小的事都会全力以赴。\n作为骑士过于迷糊心软，但这或许正是她的可贵之处。",
+   "ja": "女王の護衛を務める、タイド騎士団に所属する勇敢で誠実な騎士。\n女王への忠誠心は絶対で、ひとたび命を受ければ、どんな些細なことにも全力を尽くす。\n騎士にしては天然でお人好しなところもあるが、それもまた彼女の美点なのかもしれない。",
+   "ko": "여왕 친위대 소속이자 용맹하고 정직한 타이드 기사단의 기사.\n순수한 충성심을 지녔으며, 여왕의 명이라면 아무리 사소한 일이라도 전력을 다한다.\n기사치고 너무 덤벙대고 마음이 여리지만, 어쩌면 그것이 그녀만의 귀중한 점일지도."
+  }
+ },
+ {
+  "slug": "rex",
+  "roster": 10,
+  "id": "1503",
+  "rarity": 5,
+  "element": "电激",
+  "name": {
+   "en": "Rex",
+   "zh-TW": "雷可司",
+   "zh-CN": "雷可司",
+   "ja": "レックス",
+   "ko": "렉스"
+  },
+  "title": {
+   "en": "Superintendent",
+   "zh-TW": "督察",
+   "zh-CN": "督察",
+   "ja": "監察官",
+   "ko": "감독관"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Scales of Black and White",
+     "zh-TW": "黑與白的秤尺",
+     "zh-CN": "黑与白的秤尺",
+     "ja": "黒白の天秤",
+     "ko": "흑과 백의 천칭"
+    },
+    "art": {
+     "file": "char_2d_img_10.Dal3ONtP.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_10.Dal3ONtP.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Enforcers of the law must show no leniency to maintain its authority.\"",
+   "zh-TW": "「執法者必須寸步不讓，以樹立法律的威嚴。」",
+   "zh-CN": "“执法者必须分寸不让，以树立法律的威严。”",
+   "ja": "「法の威厳を打ち立てるために、法執行者は一切引かない。」",
+   "ko": "\"법의 권위를 세우기 위해, 법의 집행자는 한 발짝도 물러나선 \n안 돼\""
+  },
+  "intro": {
+   "en": "A young man appointed from the Royal Navy to the River Constabulary, and the \"dreaded\" superior that Lorin often mentions.\nA stern absolutist, he lives to uphold the law and detests all who go against it. His passion for order and justice borders on the obsessive, frankly.\nHe's no-nonsense, but it's undeniable that Silvernia needs him.",
+   "zh-TW": "海軍新派至環河警局的年輕督察，勞倫口中的「難纏」上司。​\n非黑即白的鐵血執法者，痛恨一切越界行為，\n對秩序和正義抱有過於極端的執著。​\n雖然麻煩，但不可否認，白銀城需要這樣的人存在。",
+   "zh-CN": "海军新派至环河警局的年轻督察，劳伦口中的“难缠”上司。\n非黑即白的铁血执法者，痛恨一切越界行为，\n对秩序和正义抱有过于极端的执着。\n虽然麻烦，但不可否认，白银城需要这样的人存在。",
+   "ja": "海軍からリバーサイド警察本部に派遣された若い監察官。ローレン曰く、「かなり厄介な上司」らしい。\n物事を白か黒かで割り切る、妥協を知らない法の執行者。一線を越える行為を何より嫌い、秩序と正義に対して極端なまでに執着している。\n厄介な人物には違いないが、シルバニアにはこういう人間も必要なのだろう。",
+   "ko": "해군에서 강가 경찰서로 새로 부임한 젊은 감독관. 로른의 표현을 빌리면 \n'까다로운' 상사다.\n흑백논리로 움직이는 철혈의 집행자이며, 선을 넘는 모든 행위를 증오하고 질서와 정의에 극단적으로 집착한다.\n까다롭기는 해도 실버니아가 이런 인물을 필요로 한다는 점은 부정할 수 없다."
+  }
+ },
+ {
+  "slug": "bentham",
+  "roster": 11,
+  "id": "1008",
+  "rarity": 4,
+  "element": "凝结",
+  "name": {
+   "en": "Bentham",
+   "zh-TW": "邊沁",
+   "zh-CN": "边沁",
+   "ja": "ベリンダ",
+   "ko": "벤담"
+  },
+  "title": {
+   "en": "Secretary",
+   "zh-TW": "祕書",
+   "zh-CN": "秘书",
+   "ja": "秘書",
+   "ko": "비서"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Quartz Net",
+     "zh-TW": "石英之網",
+     "zh-CN": "石英之网",
+     "ja": "クォーツの網",
+     "ko": "쿼츠 넷"
+    },
+    "art": {
+     "file": "char_2d_img_11.B0mVF2Dt.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_11.B0mVF2Dt.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.\"",
+   "zh-TW": "「這座城市的未來……需要更多『可控的變數』。偵探，您或許就是其中之一呀。」",
+   "zh-CN": "“这座城市的未来……需要更多‘可控的变数’，侦探您或许就是其中之一呢。”",
+   "ja": "「この街の未来には……『制御可能な変数』が、まだ足りません。あなたも、その一つかもしれませんね。」",
+   "ko": "\"이 도시의 미래에는… '통제 가능한 변수'가 더 필요해요. \n탐정님도 어쩌면 그중 하나일지도 모르겠네요\""
+  },
+  "intro": {
+   "en": "A professional with a gentle, humble, and polite air. Though she is technically the UMI Board Office secretary, it is entirely possible she may be the one holding the actual power at this stage.",
+   "zh-TW": "溫和、謙遜、禮貌的職場菁英女性，聯合礦物公司的總經辦祕書，或許也是他們現階段的實際掌權者。",
+   "zh-CN": "温和、谦逊、礼貌的职场精英女性，联合矿物公司的总经办秘书，或许也是他们现阶段的实际掌权者。",
+   "ja": "温和で謙虚、礼儀正しいエリート。ユナイテッド・ミネラル社のゼネラルマネージャー秘書だが、現在の会社の実権を握っているのも彼女なのかもしれない。",
+   "ko": "온화하고 겸손하며 예의 바른 커리어 우먼. UMI 경영전략실의 비서이자, 어쩌면 현시점의 실질적 실권자일지도 모른다."
+  }
+ },
+ {
+  "slug": "grimm",
+  "roster": 12,
+  "id": "1005",
+  "rarity": 4,
+  "element": "电激",
+  "name": {
+   "en": "Grimm",
+   "zh-TW": "格林",
+   "zh-CN": "格林",
+   "ja": "グリム",
+   "ko": "그림"
+  },
+  "title": {
+   "en": "Journalist",
+   "zh-TW": "記者",
+   "zh-CN": "记者",
+   "ja": "記者",
+   "ko": "기자"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "Silver-Tongued Headliner",
+     "zh-TW": "鐵筆與喉舌",
+     "zh-CN": "铁笔与喉舌",
+     "ja": "鉄のペンと毒舌",
+     "ko": "철펜의 독설가"
+    },
+    "art": {
+     "file": "char_2d_img_12.9WP2SFZn.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_12.9WP2SFZn.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Every fight in this world is a struggle for the right to dictate how things are done. Who's to say that you're a good person?\"",
+   "zh-TW": "「世上所有爭鬥都是敘事權的爭鬥。你是好人這件事，誰說了算？」",
+   "zh-CN": "“世上所有争斗都是叙事权的争斗，你是好人，谁说了算？”",
+   "ja": "「勝者の言うことが真実になる。だから争いが起きるんだ。お前は善人かもね。でも、それを決めるのはお前じゃないぜ？」",
+   "ko": "\"네가 착한지 아닌지는 중요하지 않아. 전부 언론을 통제하는 \n사람들이 결정하는 거라고. 그러니까 역사는 승리자가 기록하는 \n거야\""
+  },
+  "intro": {
+   "en": "A young journalist brimming with ambition who shot to significant renown by exposing aristocratic scandals.\nHas a rather grating personality and will stop at nothing to get the scoop. However, he's actually a pretty idealistic and well-principled fellow at heart.\nCertainly a reliable intelligence-gathering assistant... And his talent for ruffling feathers is second to none.",
+   "zh-TW": "野心勃勃的年輕記者，以揭露貴族醜聞出名。​\n性格惹人討厭、為了爆料不擇手段，但其實相當富有理想和正義感。​\n在打探情報方面的確是個得力的助手……激怒仇家的本領也無人能及。",
+   "zh-CN": "野心勃勃的年轻记者，以揭露贵族丑闻出名。\n性格惹人讨厌、为了爆料不择手段，但其实相当富有理想和正义感。\n在打探情报方面的确是个得力的助手……激怒仇家的本领也无人能及。",
+   "ja": "野心家の若き記者。貴族のスキャンダルを暴くことで名を馳せている。\n傲慢な性格で、スクープのためなら手段を選ばない。だが、その胸には熱い理想と正義感を秘めている。\n情報を探り出す腕は確かではあるが……人の怒りを買うことにかけては、彼の右に出る者はいない。",
+   "ko": "야심만만한 젊은 기자. 귀족의 스캔들을 폭로하며 유명해졌다.\n밉상인 성격에 기삿거리를 위해서라면 수단을 가리지 않지만, 이상과 정의감이 \n투철하다.\n정보 수집 능력만큼은 유능한 조수지만… 상대의 화를 돋우는 능력 또한 타의 \n추종을 불허한다."
+  }
+ },
+ {
+  "slug": "captain-kaboom",
+  "roster": 13,
+  "id": "1009",
+  "rarity": 4,
+  "element": "辐射",
+  "name": {
+   "en": "Captain Kaboom",
+   "zh-TW": "咯噔隊長",
+   "zh-CN": "咯噔队长",
+   "ja": "クランク隊長",
+   "ko": "덜커덩 팀장"
+  },
+  "title": {
+   "en": "Technician",
+   "zh-TW": "維修工",
+   "zh-CN": "维修工",
+   "ja": "修理工",
+   "ko": "수리공"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "Of Tinkers and Tunes",
+     "zh-TW": "扳手與童謠",
+     "zh-CN": "扳手与童谣",
+     "ja": "レンチと童謡",
+     "ko": "스패너와 동요"
+    },
+    "art": {
+     "file": "char_2d_img_13.DaIAvJBB.png",
+     "height": 1678,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_13.DaIAvJBB.png",
+     "width": 1392
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"People say Kabooms bring bad news, but that's not true. We're good kids, keeping things lit bright!\"",
+   "zh-TW": "「街坊鄰居們說咯噔的出現只會帶來壞消息，才不是這樣哩。咯噔其實是維護光明的好孩子唷！」",
+   "zh-CN": "“街坊们说咯噔的出现只会带来坏消息，才不是这样呢。咯噔可是维护光明的好孩子哦！”",
+   "ja": "「みんな、クランク隊が来ると悪いことが起こるって言うけど、違うもん！あたしたちは、みんなの光を守ってるんだ！」",
+   "ko": "\"사람들은 덜커덩이 나타나면 나쁜 일만 생긴다는데, 전혀 \n아니거든! 덜커덩 팀은 빛을 지키는 착한 아이들이라구~\""
+  },
+  "intro": {
+   "en": "Leader of the Kaboom Team employed by the United Mining Industry, a group tasked with Spinotrode maintenance in High Peers.\nA brusque child with a gentle side, quite domineering and very protective of her friends in the Kaboom Team, who appreciate and admire her greatly.\nMore independent and mature than others her age, yet she's still an outgoing and energetic kid at heart.",
+   "zh-TW": "「咯噔小隊」隊長，受雇於聯合礦物公司，負責爵區的極錐維護工作。​\n粗中有細的孩子王，強勢而護短，小咯噔們都很崇拜且依賴她。​\n相比同歲的孩子來說更有主見、更成熟，但本質還是個直爽、外向、有活力的小朋友。",
+   "zh-CN": "“咯噔小队”队长，受雇于联合矿物公司，负责爵区的极锥维护工作。\n粗中有细的孩子王，强势而护短，小咯噔们都很崇拜且依赖她。\n相比同龄人更有主见、更成熟，\n但本质还是个直爽、外向、有活力的小孩子。",
+   "ja": "「クランク隊」の隊長。ユナイテッド・ミネラル社に雇われ、ハイ・ピアーズ地区のスパイナル・ノードのメンテナンスを担当している。\n大ざっぱに見えて気が利く姉御肌、気が強く身内にはとことん甘い。隊の仲間たちからも慕われ、頼りにされている。\n同年代の子たちよりもしっかり者で、大人びている。本質は裏表がなく、元気いっぱいの女の子だ。",
+   "ko": "'덜커덩 팀' 팀장. UMI 소속으로 귀족구의 극추 유지보수를 담당한다.\n거칠지만 세심한 골목대장이며, 자기 사람을 아끼는 성격이다. 팀원들은 그녀를 매우 따르고 의지한다.\n또래보다 주관이 뚜렷하고 성숙하지만, 본질은 솔직하고 외향적이며 활기찬 아이다."
+  }
+ },
+ {
+  "slug": "gucia",
+  "roster": 14,
+  "id": "1016",
+  "rarity": 4,
+  "element": "纯化",
+  "name": {
+   "en": "Gucia",
+   "zh-TW": "古科",
+   "zh-CN": "古科",
+   "ja": "グシア",
+   "ko": "구시아"
+  },
+  "title": {
+   "en": "Apprentice",
+   "zh-TW": "學徒",
+   "zh-CN": "学徒",
+   "ja": "見習い",
+   "ko": "견습생"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "From the Ivory Tower",
+     "zh-TW": "自象牙塔",
+     "zh-CN": "自象牙塔",
+     "ja": "象牙の塔より",
+     "ko": "상아탑에서 온 자"
+    },
+    "art": {
+     "file": "char_2d_img_14.8Fdv07KT.png",
+     "height": 2556,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_14.8Fdv07KT.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "“I saw myself in those creatures, existing in a shade between life and un-life.”",
+   "zh-TW": "「在那些狀似生物卻並非生物的存在中，我看見了自己。」",
+   "zh-CN": "“在那些状似生物却并非生物的存在中，我看见了自己。”",
+   "ja": "「生物のようで、生物ではない存在……そこに、自分自身が重なって見える。」",
+   "ko": "“생명체처럼 보이지만 생명체가 아닌 존재들 속에서 날 봤어”"
+  },
+  "intro": {
+   "en": "A junior researcher obsessed with studying Silverium lifeforms, usually very busy helping out at her professor's second-hand shop.\nA definite eccentric with little interest in socialisation or any contact with the outside world at all, she can be quiet and withdrawn—unless topics that interest her come into play. Then, she's highly animated and talkative.",
+   "zh-TW": "熱衷於液銀生物研究的學妹，在教授的二手當鋪幫忙。​\n某種意義上的「怪人」，少言寡語、對人類交際和世俗生活毫無在意，\n一旦談起感興趣的非人生物研究課題，就變得興奮、大膽、滔滔不絕。",
+   "zh-CN": "热衷于液银生物研究的后辈，在教授的二手典当铺帮忙。\n某种意义上的“怪人”，少言寡语、对人类交际和世俗生活毫无在意，\n一旦谈起感兴趣的非人生物研究课题，就变得兴奋、大胆、滔滔不绝。",
+   "ja": "シルバーリキッド生物の研究に熱中する後輩。教授が営む質屋の手伝いをしている。\nちょっとした変わり者で、普段は無口。人付き合いや世間の暮らしにはほとんど関心がない。だが、興味のある人ならざる生物の研究となると一変。目を輝かせ、物怖じすることなく語り始める。",
+   "ko": "LS 생명체 연구에 푹 빠진 후배. 교수가 운영하는 전당포에서 일을 돕고 있다.\n어떤 의미에서는 '괴짜'라 할 수 있다. 말수가 적고 대인 관계나 세속적인 삶에는 전혀 관심이 없지만, 본인이 관심 있는 주제인 인간이 아닌 생물 연구 과제만 \n나오면 금세 흥분하며 거침없이 말을 쏟아낸다."
+  }
+ },
+ {
+  "slug": "morgane",
+  "roster": 15,
+  "id": "1507",
+  "rarity": 5,
+  "element": "腐化",
+  "name": {
+   "en": "Morgane",
+   "zh-TW": "摩戈",
+   "zh-CN": "摩戈",
+   "ja": "モルガーヌ",
+   "ko": "모르가네"
+  },
+  "title": {
+   "en": "Gravekeeper",
+   "zh-TW": "守墓人",
+   "zh-CN": "守墓人",
+   "ja": "墓守",
+   "ko": "묘지기"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Mind Witch",
+     "zh-TW": "窺心的魔女",
+     "zh-CN": "窥心的魔女",
+     "ja": "心読みの魔女",
+     "ko": "꿰뚫어 보는 마녀"
+    },
+    "art": {
+     "file": "char_2d_img_15.CvsI8Ion.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_15.CvsI8Ion.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Memories weigh upon the soul. Endure them, for they are the only path to truth.\"",
+   "zh-TW": "「記憶是靈魂的負累。承受它，這是通往真實唯一的窄門。」",
+   "zh-CN": "“记忆是灵魂的负累。承受它，这是通往真实唯一的窄门。”",
+   "ja": "「記憶は魂の重荷——受け止めなさい。それが、真実へ至る唯一の狭き門です。」",
+   "ko": "\"기억은 영혼의 짐이죠. 견뎌내세요. 그것만이 진실로 향하는 \n유일한 문이니\""
+  },
+  "intro": {
+   "en": "A mysterious woman who refers to herself as a gravekeeper. I first encountered her three years ago in the Cognito Sea.\nSo much remains unknown: her true identity, how she really makes a living, even where she lives. However, I can at least be certain that she harbours no ill intentions.\nIt seems she's endeavouring to keep something hidden, but... what could it be?",
+   "zh-TW": "自稱守墓人的神祕女性，三年前與我在思維之海中偶遇。\n她的存在形式、真實身分、所處地點都是未知，但可以確定的是，她並沒有惡意。\n她似乎在隱瞞某個不為人知的真相……那會是什麼？",
+   "zh-CN": "自称守墓人的神秘女性，三年前，与我在思维之海中偶遇。\n她的存在形式、真实身份、所处地点都是未知，但可以确定的是，对方并没有恶意。\n她似乎在保守某个隐秘的真相……那会是什么？",
+   "ja": "墓守を自称する謎の女性。三年前、マインドの海で探偵と偶然出会った。\n存在形態も正体も居場所も不明だが、悪意を持っていないことだけは確かだ。\n彼女は、ある秘密の真相を胸に秘めているらしい……それはいったい何なのだろうか？",
+   "ko": "스스로 묘지기라 칭하는 신비로운 여성. 3년 전 사고의 바다에서 탐정과 우연히 \n마주쳤다.\n존재 형태도, 진짜 정체도, 머무는 곳도 알 수 없지만, 악의가 없다는 것만은 \n확실하다.\n어떤 감춰진 진실을 간직하고 있는 듯한데… 대체 무엇일까?"
+  }
+ },
+ {
+  "slug": "cordelia",
+  "roster": 16,
+  "id": "1011",
+  "rarity": 4,
+  "element": "燃烧",
+  "name": {
+   "en": "Cordelia",
+   "zh-TW": "考狄萊",
+   "zh-CN": "考狄莱",
+   "ja": "コーディリア",
+   "ko": "코델리아"
+  },
+  "title": {
+   "en": "Delinquent",
+   "zh-TW": "壞學生",
+   "zh-CN": "坏学生",
+   "ja": "不良生徒",
+   "ko": "불량 학생"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "Hard Times",
+     "zh-TW": "艱難時刻",
+     "zh-CN": "艰难时刻",
+     "ja": "ハード・タイムズ",
+     "ko": "고난의 때"
+    },
+    "art": {
+     "file": "char_2d_img_16.sCw6Q1FV.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_16.sCw6Q1FV.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"School's nothing but brick-brained teacher's pets, while the rest of the city's crawling with horrible, stinky adults! Argh! This place is so booooring!\"",
+   "zh-TW": "「學校裡多的是死腦筋的乖乖牌，學校外多的是討人厭的大人。哼，這一切都無聊透頂。」",
+   "zh-CN": "“学校里多的是榆木脑袋的乖学生，学校外多的是讨人厌的大人。嘁，这一切都无聊透顶。”",
+   "ja": "「学校には頭の固いお利口さんばっかり。外にはムカつく大人ばっかり。チッ、どいつもこいつも退屈すぎ。」",
+   "ko": "\"학교엔 미련 곰탱이 같은 모범생들뿐이고, 학교 밖엔 짜증 나는 어른들 천지야. 쳇, 지루해 죽겠어\""
+  },
+  "intro": {
+   "en": "A student at the Oz School of Metallurgy.\nFormerly the leader of the Unruly Trio, she is apparently rather irked that her little hooligans have sworn allegiance to someone else.\nShe always shows up spoiling for a fight, though she is, in certain respects, remarkably easy to fool.",
+   "zh-TW": "盎世冶金學院的學生。\n原本是「叛逆三人組」的領袖，\n似乎因這幾個小混混另拜他人當老大而相當惱火。\n每次都會鬥志昂揚地前來挑戰，不過……某種程度上來說，相當好騙。",
+   "zh-CN": "盎世冶金学校的学生。\n原本是“叛逆三人组”的领袖，\n似乎因这几个小混混另拜他人当老大而相当恼火。\n每次都会斗志昂扬地前来挑战，不过……某种程度上来说，相当好骗。",
+   "ja": "オズ金属工学研究院の学生。\n以前は「反逆三人組」のリーダーだったが、ゴロツキたちが新しいボスに寝返ったことに怒りを覚えた。\n毎回、自信満々で戦いを挑んでくるのだが……ある意味では、かなり扱いやすい人物といえる。",
+   "ko": "오즈 금속공학 학교의 학생.\n원래 '불량아 3인방'의 우두머리였으나, 녀석들이 다른 사람을 두목으로 모시자 \n꽤 화가 난 모양이다.\n매번 투지에 불타 도전하러 오지만… 어떤 면에서는 꽤 속이기 쉽다."
+  }
+ },
+ {
+  "slug": "susan",
+  "roster": 17,
+  "id": "1013",
+  "rarity": 4,
+  "element": "重力",
+  "name": {
+   "en": "Susan",
+   "zh-TW": "梭閃",
+   "zh-CN": "梭闪",
+   "ja": "スーザン",
+   "ko": "수잔"
+  },
+  "title": {
+   "en": "Messenger",
+   "zh-TW": "信使",
+   "zh-CN": "信使",
+   "ja": "メッセンジャー",
+   "ko": "집배원"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Songless Bird, Lost",
+     "zh-TW": "迷途不鳴鳥",
+     "zh-CN": "迷途不鸣鸟",
+     "ja": "迷える鳴かぬ鳥",
+     "ko": "길 잃은 침묵의 새"
+    },
+    "art": {
+     "file": "char_2d_img_17.DopGoZcv.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_17.DopGoZcv.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"'Susan from Sparrow Post is here and ready to help!' ...T—Talking is hard. Sometimes it's easier to let... my little b—bird speak.\"",
+   "zh-TW": "「『雀鳥郵局的梭閃正在為您服務！』……說話很難，有些話，小鳥幫我說。」",
+   "zh-CN": "“‘雀鸟邮政处的梭闪正在为您服务！’……说话很难，有些话，小鸟帮我说。”",
+   "ja": "「『スパロウ郵便局のスーザンが、ただいまご用件を承ります！』……話すのは、難しい。言葉は……小鳥が、手伝う。」",
+   "ko": "\"'버드 우체국의 수잔입니다. 무엇을 도와드릴까요?' \n…말하는 건 어려워요, 어떤 말은, 새가 대신 해줘요\""
+  },
+  "intro": {
+   "en": "A courier at the Sparrow Post, forever dashing about to deliver letters for others, yet seldom speaking of herself.\nConveying one's true meaning is a challenge for most people, and especially so for Susan. Long stretches of silence have dulled her ability to express herself.\nShe is now working hard to recover, but still relies on her automavian for assistance. Do be patient with her.",
+   "zh-TW": "雀鳥郵局的郵差，為他人傳信而四處奔走，卻很少訴說自我。\n傳遞真意對大部分人來說都是個難題，對梭閃來說尤其如此，長時間的沉默鈍化了她的表達能力。\n如今她正在努力恢復，但仍需依賴機械鳥的輔助。多給她一些耐心吧。",
+   "zh-CN": "雀鸟邮政处的邮递员，为他人传信而四处奔走，却很少诉说自我。\n传递真意对大部分人来说都是个难题，对梭闪来说尤其如此，长时间的沉默钝化了她的表达能力。\n如今她正在努力恢复，但仍需依赖机械鸟的辅助。多给她一些耐心吧。",
+   "ja": "スパロウ郵便局の配達員。人々に手紙を届けるべく奔走し、自分のことは滅多に語らない。\n自分の思いを言葉にするのは、誰にとっても難しいもの、スーザンも例外ではない。長い間の沈黙は、彼女の言語能力を鈍らせてしまった。\nその回復に努める彼女だが、まだ機械鳥の助けが欠かせない。どうか、彼女の言葉を待ってあげてほしい。",
+   "ko": "버드 우체국의 우편배달부. 남의 편지를 전하러 사방을 뛰어다니지만, 정작 자기 이야기는 좀처럼 하지 않는다.\n진심을 전하는 일은 누구에게나 쉽지 않지만, 수잔에게는 특히 어렵다. 오랜 \n침묵으로 표현 능력이 무뎌졌기 때문이다.\n지금은 이를 되찾으려 애쓰고 있지만, 여전히 기계 새의 도움이 필요하다. 조금 더 여유를 갖고 기다려 주자."
+  }
+ },
+ {
+  "slug": "feys",
+  "roster": 18,
+  "id": "1014",
+  "rarity": 4,
+  "element": "重力",
+  "name": {
+   "en": "Feys",
+   "zh-TW": "菲斯",
+   "zh-CN": "菲斯",
+   "ja": "フェイス",
+   "ko": "페시"
+  },
+  "title": {
+   "en": "Host",
+   "zh-TW": "招待",
+   "zh-CN": "招待",
+   "ja": "受付係",
+   "ko": "리셉셔니스트"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "A Ship Adrift",
+     "zh-TW": "河中不繫舟",
+     "zh-CN": "河中不系舟",
+     "ja": "河に繋がれぬ舟",
+     "ko": "강을 떠도는 배"
+    },
+    "art": {
+     "file": "char_2d_img_18.DT_SIg7N.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_18.DT_SIg7N.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Plenty of rest might not take you the extra mile, but it sure feels good to get! Now, that's the sort of thinking that won't steer you wrong!\"",
+   "zh-TW": "「充足的休息未必能讓人走得更遠，但一定很舒服。這才是穩賺不賠的人生大智慧～」",
+   "zh-CN": "“充足的休息未必能让人走得更远，但一定很舒服。这才是保赚不赔的人生大智慧~”",
+   "ja": "「たっぷり休んだからって、遠くまで行けるとは限りません。でも、気持ちいいのは確かです。これこそ、絶対に損しない人生の知恵ですよ〜」",
+   "ko": "\"휴식이 꼭 더 멀리 나아가게 해주는 건 아니지만, 편안함은 \n보장하죠. 밑질 거 없는 인생의 지혜랍니다~\""
+  },
+  "intro": {
+   "en": "The Maid Institute, Society, and Services receptionist, Maid No. 85.\nWhile she plays the part of a perfect maid quite well when she gives it her all, it never lasts all that long.\nShe's shrewdly mischievous and often lazy, yet at heart, she's a good person and a reliable assistant.",
+   "zh-TW": "女僕協會的櫃檯接待，八十五號女僕。\n認真起來的確有幾分完美女僕的樣子，\n不過三分鐘熱度過後，又會原形畢露。\n雖然喜歡偷懶、愛耍小聰明，但是個本性不壞的可靠幫手。",
+   "zh-CN": "女仆协会的前台招待，八十五号女仆。\n认真起来的确有几分完美女仆的样子，\n不过三分钟热度过后，又会原形毕露。\n虽然喜欢偷懒、爱耍小聪明，但是个本性不坏的可靠帮手。",
+   "ja": "メイド協会の受付係、メイドNo.85。\n本気を出せば確かに完璧なメイドらしい姿を見せるが、長続きせず、すぐに地が出てしまう。\n怠けるのが好きで小賢しいところもあるが、根は悪くない頼れる助っ人。",
+   "ko": "메이드 협회의 프런트 리셉셔니스트, 85호 메이드.\n진지하게 일할 때는 제법 완벽한 메이드다운 모습을 보이지만, 그 열의도 잠시뿐이라 금세 본모습을 드러낸다.\n농땡이 피우기 좋아하고 잔머리도 곧잘 굴리지만, 본성은 나쁘지 않은 든든한 \n조력자다."
+  }
+ },
+ {
+  "slug": "skink",
+  "roster": 19,
+  "id": "1010",
+  "rarity": 4,
+  "element": "辐射",
+  "name": {
+   "en": "Skink",
+   "zh-TW": "藍舌",
+   "zh-CN": "蓝舌",
+   "ja": "ブルータング",
+   "ko": "블루텅"
+  },
+  "title": {
+   "en": "Strategist",
+   "zh-TW": "軍師",
+   "zh-CN": "军师",
+   "ja": "参謀",
+   "ko": "참모"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "The Honeyed Tongue",
+     "zh-TW": "口蜜劍",
+     "zh-CN": "口蜜剑",
+     "ja": "甘い言葉の罠",
+     "ko": "구밀복검"
+    },
+    "art": {
+     "file": "char_2d_img_19.Dx-kq0PQ.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_19.Dx-kq0PQ.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"Which is more deadly: venomous words that bloom in the shadows, or the butcher's knife thrust toward your back?\"",
+   "zh-TW": "「哪一個更致命？陰影中萌生的惡語，還是身後之人刺出的屠刀……」",
+   "zh-CN": "“哪一个更致命？阴影中萌生的恶语，还是身后之人刺出的屠刀……”",
+   "ja": "「より致命的なのはどちらでしょう。影に芽吹く悪しき言葉か、それとも背後の者が突き立てる凶刃か……」",
+   "ko": "\"어떤 게 더 치명적이려나? 어둠 속에 싹트는 악담일까, \n등 뒤에서 꽂히는 칼날일까…\""
+  },
+  "intro": {
+   "en": "A lizardkin lurking in Shadow's End on Middensea, employed by the Crag Edgers in a role akin to a strategist.\nHis appearance and position keep him out of the public eye, but he is said to be behind many of the gang's decisions and operations.",
+   "zh-TW": "潛伏於中島影尾的蜥蜴人，受僱於稜地幫，在其中擔任著某種類似於軍師的職位。\n受限於外貌和身分，很少拋頭露面，但據說稜地幫很多決策行動背後都有他的影子。",
+   "zh-CN": "潜伏于中岛影尾的蜥蜴人，受雇于棱地帮，在其中担任着某种类似于军师的职位。受限于外貌和身份很少抛头露脸，但据说棱地帮很多决策行动背后都有他的影子。",
+   "ja": "中島のシェードエンドに潜伏するリザードマン。クラッグエッジに雇われ、参謀のような役割を担っている。\nその外見と身分のせいで、ほとんど表に出ることはないが、クラッグエッジの多くの決断の陰には彼の存在があると言われている。",
+   "ko": "중도 그림자 꼬리에 잠복해 있는 리자드맨. 암석단에 고용되어 참모와 비슷한 \n직책을 맡고 있다.\n외모와 신분 탓에 좀처럼 모습을 드러내지 않지만, 암석단의 수많은 결정과 행동 뒤에는 그의 그림자가 드리워져 있다고 한다."
+  }
+ },
+ {
+  "slug": "tinsley",
+  "roster": 20,
+  "id": "1509",
+  "rarity": 5,
+  "element": "纯化",
+  "name": {
+   "en": "Tinsley",
+   "zh-TW": "汀思黎",
+   "zh-CN": "汀思黎",
+   "ja": "ティンズリー",
+   "ko": "틴슬리"
+  },
+  "title": {
+   "en": "Star Student",
+   "zh-TW": "優等生",
+   "zh-CN": "优等生",
+   "ja": "優等生",
+   "ko": "우등생"
+  },
+  "forms": [
+   {
+    "epithet": {
+     "en": "Great Expectations",
+     "zh-TW": "遠大前程",
+     "zh-CN": "远大前程",
+     "ja": "遠大なる前途",
+     "ko": "위대한 유산"
+    },
+    "art": {
+     "file": "char_2d_img_20.gzTagpTV.png",
+     "height": 2116,
+     "url": "https://silverpalace.elementagames.com/_nuxt/char_2d_img_20.gzTagpTV.png",
+     "width": 1179
+    }
+   }
+  ],
+  "quote": {
+   "en": "\"A perfect design is merely a foundation. I've a long way to go before I can call myself a truly great inventor.\"",
+   "zh-TW": "「完美的設計只是起點。真正偉大的發明家，我還離得很遠。」",
+   "zh-CN": "“完美的设计只是起点。真正伟大的发明家，我还离得很远。”",
+   "ja": "「完璧な設計は、ただの出発点。本当に偉大な発明家には、まだ遠く及ばない。」",
+   "ko": "\"완벽한 설계는 시작에 불과해. 진정 위대한 발명가가 되기엔, 난 아직 한참 멀었어\""
+  },
+  "intro": {
+   "en": "A star student of the Oz School of Metallurgy and a prodigy in mechanical engineering.\nShe has mastered the principles and formulae of the physical world, and applies that same analytical rigour to the workings of the human heart.\nYet beneath all that logic and precision, she still harbours her own unsolved equation.",
+   "zh-TW": "盎世冶金學校的高材生，深諳機械製造的天才少女。\n她對物理世界的原理和公式瞭若指掌，\n也用同樣的邏輯和思維揣摩著人心世界。\n不過，在這份理智和嚴謹下，她仍有自己的未解之題。",
+   "zh-CN": "盎世冶金学校的高材生，深谙机械制造的天才少女。\n她对物理世界的原理和公式了如指掌，\n也用同样的逻辑和思维揣摩着人心世界。\n不过，在这份理智和严谨下，她仍有自己的未解之题。",
+   "ja": "オズ金属工学研究院の優等生、機械製作にかけては天才的な才能を持つ少女。物理法則や数式を知り尽くし、人の心さえも同じ論理で読み解こうとする。\nだが、そんな彼女にも、いまだ答えを見つけられない問いがある。",
+   "ko": "오즈 금속공학 학교의 우등생이자 기계 제조에 정통한 천재 소녀.\n물리 세계의 원리와 공식을 훤히 꿰고 있으며, 같은 논리와 사고로 사람의 마음도 헤아리려 한다.\n하지만 이성적이고 치밀한 그녀에게도 아직 풀지 못한 자신만의 문제가 남아 있다."
+  }
+ }
+]

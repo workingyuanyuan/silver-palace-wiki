@@ -1,0 +1,12 @@
+{
+ "_source": "Elements: the Resonance section of notice 偵探實戰手冊・一 in each language (en 220, zh-tw 219, ja 221, ko 222); zh-CN from the game data's Simplified names (records/pins.json), as the global Simplified notice list has no field manual.",
+ "element": {
+  "凝结": {"en": "Glacies", "zh-TW": "凝結", "zh-CN": "凝结", "ja": "凍結", "ko": "응결"},
+  "燃烧": {"en": "Ignis", "zh-TW": "燃燒", "zh-CN": "燃烧", "ja": "燃焼", "ko": "연소"},
+  "电激": {"en": "Fulmen", "zh-TW": "電激", "zh-CN": "电激", "ja": "電撃", "ko": "전격"},
+  "重力": {"en": "Gravitas", "zh-TW": "重力", "zh-CN": "重力", "ja": "重力", "ko": "중력"},
+  "辐射": {"en": "Radiatio", "zh-TW": "輻射", "zh-CN": "辐射", "ja": "輝核", "ko": "방사"},
+  "纯化": {"en": "Alba", "zh-TW": "純化", "zh-CN": "纯化", "ja": "純化", "ko": "정화"},
+  "腐化": {"en": "Ferrugo", "zh-TW": "腐化", "zh-CN": "腐化", "ja": "腐食", "ko": "부식"}
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "_note": "The same notice has another id in each language. Address: https://silverpalace.elementagames.com/<lang>/newsDetail?id=<id>.",
+ "launch-faq": {
+  "date": "2026-12-11",
+  "en-us": 244,
+  "zh-tw": 243,
+  "zh-cn": 242,
+  "ja-jp": 245,
+  "ko-kr": 246
+ },
+ "banner-ants-revenge": {
+  "date": "2026-12-14",
+  "en-us": 256,
+  "zh-tw": 255,
+  "zh-cn": 254,
+  "ja-jp": 257,
+  "ko-kr": 258
+ },
+ "banner-her-heart": {
+  "date": "2026-12-14",
+  "en-us": 292,
+  "zh-tw": 291,
+  "zh-cn": 290,
+  "ja-jp": 293,
+  "ko-kr": 294
+ },
+ "field-manual-1": {
+  "date": "2026-12-11",
+  "en-us": 220,
+  "zh-tw": 219,
+  "ja-jp": 221,
+  "ko-kr": 222
+ },
+ "announcement": {
+  "date": "2025-05-13",
+  "en-us": 1,
+  "zh-tw": 4,
+  "ja-jp": 2,
+  "ko-kr": 3
+ }
+}
