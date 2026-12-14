@@ -255,13 +255,17 @@ function checkPageHtml({ id, data, mine }) {
 	// 5. No decoration leak into extracted text.
 	const visible = normalize(doc.body.textContent);
 	for (const [name, pattern] of [
-		// Add a pattern here for every piece of text the skin draws with CSS `content`. The
-		// placeholder skin (src/styles/silver.css) draws the footnote back-link glyph, and the
-		// brackets round a footnote mark, which are too common in code to match; the mark before
-		// the site name (SiteTitle.astro) is a shape with empty content.
+		// Add a pattern here for every piece of text the skin draws with CSS `content`. The skin
+		// (src/styles/silver.css) draws the footnote back-link glyph, the Roman numeral in each
+		// h2 medallion (checked on the headings below), and the brackets round a footnote mark,
+		// which are too common in code to match; the star before the site name (SiteTitle.astro),
+		// the dot under the title and the clip on the page notes are shapes with empty content.
 		['footnote back-link glyph', /↩/],
 	]) {
 		if (pattern.test(visible)) fail(id, `decoration leaked into page text: ${name}`);
+	}
+	for (const h of doc.querySelectorAll('.sl-markdown-content h2')) {
+		if (/^[IVXLC]+\b[.:、．\s]/.test(normalize(h.textContent))) fail(id, `decoration leaked into page text: Roman numeral in h2 "${normalize(h.textContent)}"`);
 	}
 
 	closeWindows();

@@ -223,7 +223,8 @@ def main():
             fm = frontmatter(title=name, description=desc, appliesTo=t['applies'],
                              caveat=t['caveat_lim'] if limited else t['caveat'], lastVerified=VERIFIED,
                              sources=sources)
-            art_fm = 'art:\n' + ''.join(f'  - title: {yq(t["src_ui"])}\n    url: {SITE}/{LANGS[lang][1]}/roles\n  - title: {yq(n)}\n    url: {u}\n' for n, u in files)
+            art_fm = (f'art:\n  - title: {yq(t["src_ui"])}\n    url: {SITE}/{LANGS[lang][1]}/roles\n'
+                      + ''.join(f'  - title: {yq(n)}\n    url: {u}\n' for n, u in files))
             fm = fm[:-4] + art_fm + '---\n'
             write(lang, f"characters/{r['slug']}", fm + '\n' + '\n'.join(lines) + '\n')
     side = json.loads((ROOT / 'src' / 'sidebar.json').read_text()) if (ROOT / 'src' / 'sidebar.json').exists() else {}

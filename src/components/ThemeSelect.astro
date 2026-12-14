@@ -39,9 +39,9 @@ const choices = [
 		display: inline-flex;
 		gap: 2px;
 		padding: 2px;
-		border: 1px solid var(--sl-color-gray-5);
+		border: 1px solid var(--sp-panel-edge);
 		border-radius: 0;
-		background: var(--sl-color-gray-6);
+		background: var(--sp-panel);
 	}
 	button {
 		margin: 0;
@@ -62,9 +62,11 @@ const choices = [
 		color: var(--sl-color-white);
 	}
 	/* The pressed choice. */
+	/* The pressed choice: the game's flat slate-blue button with a thin light border. */
 	button[aria-pressed='true'] {
-		background: var(--sl-color-white);
-		color: var(--sl-color-black);
+		background: #3a4682;
+		color: #eef0fa;
+		box-shadow: inset 0 0 0 1px rgb(200 210 255 / 0.45);
 	}
 </style>
 

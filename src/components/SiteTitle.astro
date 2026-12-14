@@ -4,8 +4,7 @@
 // order and labels. The Markdown twin, llms.txt and index.json are linked from the page notes
 // (MarkdownContent.astro).
 //
-// Placeholder look: the mark before the name is a plain square drawn in CSS. The real header
-// is designed with the skin (../../LOOK.md, Header and frame).
+// The look of the header is the skin's (src/styles/silver.css, head comment).
 import { LABELS, pageId, localeOf } from '../lib/site.mjs';
 
 const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
@@ -34,46 +33,56 @@ const sections = sidebar
 	.site-title {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.65rem;
-		font-size: 1.2rem;
-		font-weight: 600;
+		gap: 0.7rem;
+		font-family: 'Cormorant Garamond', 'Noto Serif TC', 'Noto Serif SC', 'Noto Serif JP', 'Noto Serif KR', serif;
+		font-size: 1.35rem;
+		font-weight: 700;
+		letter-spacing: 0.02em;
 		line-height: 1;
 		color: var(--sl-color-white);
 		text-decoration: none;
 		white-space: nowrap;
 	}
-	/* The mark: a plain silver square, drawn with no text so that it adds nothing to the page text. */
+	/* The mark: a four-point sparkle star in a thin gold ring, as at the corners of the game's
+	   card frames and on its menu icons. Drawn with no text: it adds nothing to the page text. */
 	.site-title::before {
 		content: '';
 		flex: none;
-		width: 0.85rem;
-		height: 0.85rem;
-		background: var(--sp-silver);
+		width: 1.3rem;
+		height: 1.3rem;
+		background: radial-gradient(circle, #fff6de 0 12%, var(--sp-gold) 35%, #9c7d3f 100%);
+		clip-path: polygon(50% 0, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0 50%, 41% 41%);
+		filter: drop-shadow(0 0 0.3rem rgb(216 184 120 / 0.7));
 	}
 	.unofficial {
 		padding: 0.25em 0.55em;
-		border: 1px solid var(--sl-color-gray-4);
-		color: var(--sl-color-gray-2);
-		font-size: 0.66rem;
+		border: 1px solid var(--sp-gold-dim);
+		color: var(--sp-gold);
+		font-family: system-ui, sans-serif;
+		font-size: 0.62rem;
 		font-weight: 600;
-		letter-spacing: 0.04em;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
 	}
 	@media (max-width: 50rem) {
 		.site-title {
 			gap: 0.45rem;
-			font-size: 1rem;
+			font-size: 1.1rem;
 		}
 		.unofficial {
 			padding: 0.2em 0.4em;
-			font-size: 0.6rem;
+			font-size: 0.56rem;
 		}
 	}
 	.sections {
 		display: none;
 		align-items: center;
-		gap: 0.25rem;
+		gap: 0.35rem;
 		margin-inline-start: 1.5rem;
-		font-size: 0.95rem;
+		font-family: 'Cormorant Garamond', 'Noto Serif TC', 'Noto Serif SC', 'Noto Serif JP', 'Noto Serif KR', serif;
+		font-size: 1.05rem;
+		font-weight: 600;
+		letter-spacing: 0.03em;
 		white-space: nowrap;
 	}
 	@media (min-width: 72rem) {
@@ -81,24 +90,20 @@ const sections = sidebar
 			display: flex;
 		}
 	}
-	@media (min-width: 72rem) and (max-width: 80rem) {
-		.sections {
-			gap: 0.1rem;
-			margin-inline-start: 1rem;
-		}
-	}
 	.sections a {
-		padding: 0.35em 0.9em;
+		padding: 0.35rem 0.9rem 0.35rem 0.7rem;
 		color: var(--sl-color-gray-2);
 		text-decoration: none;
+		border-radius: 999px 0 0 999px;
 	}
-	.sections a[aria-current] {
-		box-shadow: inset 0 -2px 0 var(--sp-silver);
+	.sections a:hover {
 		color: var(--sl-color-white);
-		font-weight: 600;
+		background: var(--sp-bar);
 	}
-	.sections a:not([aria-current]):hover,
-	.sections a:not([aria-current]):focus-visible {
+	/* The current section: the lighter sweep and a gold edge, as the selected Revelation item. */
+	.sections a[aria-current='true'] {
 		color: var(--sl-color-white);
+		background: var(--sp-bar-current);
+		box-shadow: inset 2px 0 0 var(--sp-gold);
 	}
 </style>

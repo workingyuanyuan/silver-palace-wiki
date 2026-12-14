@@ -1,33 +1,72 @@
 /*
- * Placeholder skin for the Silver Palace wiki: neutral colours (a dark navy ground, silver-grey
- * text) on Starlight's standard HTML, so that the build and the checks run. The real look is
- * designed later from a study of the game's own interface (../../../LOOK.md, Design).
+ * Skin of the Silver Palace wiki, taken from the game's own menus as the official launch preview
+ * stream (2026-12-05) shows them in play: the Revelation screen of a character, the Motive card
+ * screen, the event and reward panels, and the clue board of a case.
+ *
+ * Traits taken:
+ * - Ground: midnight navy with indigo and violet nebula haze (Revelation and Motive screens);
+ *   the light theme is the pale grey-cream paper of the case documents and reward cards.
+ * - Glowing blue-violet spiral eddies and drifting light motes behind the screen: the motion
+ *   that keeps going, in the margins only.
+ * - A gold-ringed medallion with a Roman numeral before each item of the Revelation list:
+ *   the mark before each h2, numbered by a CSS counter.
+ * - The item label on a dark bar that fades to the right, the current item a lighter blue sweep:
+ *   h2 bars, the current sidebar entry and header section.
+ * - Thin gold hairlines that end in a dot (panel edges of the clue board) and the thin gold
+ *   progress bar of the Motive screen: rules under the title and around tables.
+ * - Pale slate-blue flat buttons with a thin light border: the theme buttons.
+ * - Four-point sparkle stars at the corner of card frames: the mark before the site name.
+ * - The case document on the clue board: a pale paper sheet held by a clip, for the page notes.
+ * - Serif titles (Cormorant Garamond for Latin, Noto Serif for CJK; both SIL OFL 1.1).
+ *
  * Rule: every decorative character is drawn with CSS `content`, never written into the page
  * text, and scripts/check-dist.mjs has a pattern for each (check 5).
  */
 
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/700.css';
+@import '@fontsource/noto-serif-tc/600.css';
+@import '@fontsource/noto-serif-sc/600.css';
+@import '@fontsource/noto-serif-jp/600.css';
+@import '@fontsource/noto-serif-kr/600.css';
+
 :root,
 ::backdrop {
-	--sp-silver: #b9c2cf;
+	--sp-gold: #d8b878;
+	--sp-gold-dim: #8c7442;
+	--sp-ink: #0a0e24;
+	--sp-panel: rgb(22 29 66 / 0.72);
+	--sp-panel-edge: rgb(155 170 230 / 0.22);
+	--sp-bar: linear-gradient(90deg, rgb(54 68 140 / 0.75), rgb(54 68 140 / 0) 85%);
+	--sp-bar-current: linear-gradient(90deg, rgb(98 128 236 / 0.55), rgb(98 128 236 / 0) 90%);
+	--sp-paper: #e9e6dd;
+	--sp-paper-ink: #1d2140;
+	--sp-paper-edge: #b9b3a3;
+	--sp-serif: 'Cormorant Garamond', 'Noto Serif TC', 'Noto Serif SC', 'Noto Serif JP', 'Noto Serif KR', Georgia, serif;
 
-	--sl-color-white: #eef1f6;
-	--sl-color-gray-1: #d9dee7;
-	--sl-color-gray-2: #b9c0cc;
-	--sl-color-gray-3: #8a93a3;
-	--sl-color-gray-4: #4d566a;
-	--sl-color-gray-5: #2b3348;
-	--sl-color-gray-6: #172036;
-	--sl-color-black: #0e1526;
+	--sl-color-white: #eef0fa;
+	--sl-color-gray-1: #d8dcf0;
+	--sl-color-gray-2: #b5bcdc;
+	--sl-color-gray-3: #8790b8;
+	--sl-color-gray-4: #4f5888;
+	--sl-color-gray-5: #2c3462;
+	--sl-color-gray-6: #161c40;
+	--sl-color-black: #0a0e24;
 
-	--sl-color-accent-low: #1f2c4a;
-	--sl-color-accent: #9fb0cc;
-	--sl-color-accent-high: #dbe3f0;
+	--sl-color-accent-low: #1d2656;
+	--sl-color-accent: #93a6f2;
+	--sl-color-accent-high: #c8d2ff;
+	--sl-color-text-accent: #b4c2ff;
 
-	--sl-color-bg-nav: var(--sl-color-black);
-	--sl-color-bg-sidebar: var(--sl-color-black);
-	--sl-color-hairline: var(--sl-color-gray-5);
-	--sl-color-hairline-shade: var(--sl-color-gray-5);
+	--sl-color-bg: #0a0e24;
+	--sl-color-bg-nav: rgb(10 14 36 / 0.92);
+	--sl-color-bg-sidebar: transparent;
+	--sl-color-hairline: rgb(155 170 230 / 0.18);
+	--sl-color-hairline-light: rgb(155 170 230 / 0.26);
+	--sl-color-hairline-shade: rgb(0 0 0 / 0.4);
 
+	--sl-font: system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', 'Microsoft JhengHei', 'Yu Gothic', 'Malgun Gothic', sans-serif;
 	--sl-text-h1: 1.75rem;
 	--sl-text-h2: 1.375rem;
 	--sl-text-h3: 1.15rem;
@@ -37,26 +76,38 @@
 
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
-	--sp-silver: #6b7585;
+	--sp-gold: #8a6a2a;
+	--sp-gold-dim: #b49b66;
+	--sp-ink: #1d2140;
+	--sp-panel: rgb(255 255 255 / 0.55);
+	--sp-panel-edge: rgb(60 62 90 / 0.2);
+	--sp-bar: linear-gradient(90deg, rgb(40 52 110 / 0.14), rgb(40 52 110 / 0) 85%);
+	--sp-bar-current: linear-gradient(90deg, rgb(52 76 180 / 0.2), rgb(52 76 180 / 0) 90%);
+	--sp-paper: #f6f4ee;
+	--sp-paper-ink: #1d2140;
+	--sp-paper-edge: #c4bdaa;
 
-	--sl-color-white: #121a2b;
-	--sl-color-gray-1: #1f2838;
-	--sl-color-gray-2: #343e50;
-	--sl-color-gray-3: #576174;
-	--sl-color-gray-4: #8a93a3;
-	--sl-color-gray-5: #c6ccd6;
-	--sl-color-gray-6: #e3e7ee;
-	--sl-color-gray-7: #eef1f5;
-	--sl-color-black: #f7f8fb;
+	--sl-color-white: #141834;
+	--sl-color-gray-1: #20264a;
+	--sl-color-gray-2: #353c62;
+	--sl-color-gray-3: #5a6085;
+	--sl-color-gray-4: #8d90a8;
+	--sl-color-gray-5: #c9c6ba;
+	--sl-color-gray-6: #e2ded2;
+	--sl-color-gray-7: #ece9e0;
+	--sl-color-black: #eeebe3;
 
-	--sl-color-accent-low: #d6deec;
-	--sl-color-accent: #34507f;
-	--sl-color-accent-high: #1b2c4d;
+	--sl-color-accent-low: #d9dcee;
+	--sl-color-accent: #2f43a0;
+	--sl-color-accent-high: #1c2a6e;
+	--sl-color-text-accent: #2b3d9a;
 
-	--sl-color-bg-nav: var(--sl-color-black);
-	--sl-color-bg-sidebar: var(--sl-color-black);
-	--sl-color-hairline: var(--sl-color-gray-5);
-	--sl-color-hairline-shade: var(--sl-color-gray-5);
+	--sl-color-bg: #eeebe3;
+	--sl-color-bg-nav: rgb(238 235 227 / 0.94);
+	--sl-color-bg-sidebar: transparent;
+	--sl-color-hairline: rgb(60 62 90 / 0.18);
+	--sl-color-hairline-light: rgb(60 62 90 / 0.24);
+	--sl-color-hairline-shade: rgb(60 62 90 / 0.3);
 }
 
 @media (min-width: 50em) {
@@ -318,16 +369,332 @@ starlight-toc a[aria-current='true'] {
 	padding-top: 1.5rem;
 }
 
-/* The key visual spans the text column on the home page. */
+/* ---------- Ground: night haze (dark) or paper (light) ---------- */
+
+body {
+	background:
+		radial-gradient(60rem 40rem at 12% 8%, rgb(70 60 170 / 0.22), transparent 70%),
+		radial-gradient(50rem 36rem at 92% 30%, rgb(110 70 190 / 0.16), transparent 70%),
+		radial-gradient(70rem 40rem at 50% 110%, rgb(160 170 230 / 0.1), transparent 70%),
+		var(--sl-color-bg);
+	background-attachment: fixed;
+}
+:root[data-theme='light'] body {
+	background:
+		radial-gradient(60rem 40rem at 10% 0%, rgb(120 130 200 / 0.12), transparent 70%),
+		radial-gradient(60rem 40rem at 95% 100%, rgb(190 170 120 / 0.12), transparent 70%),
+		var(--sl-color-bg);
+	background-attachment: fixed;
+}
+header.header {
+	border-bottom: 1px solid var(--sl-color-hairline);
+	backdrop-filter: blur(6px);
+}
+@media (min-width: 50rem) {
+	sl-sidebar-pane.sidebar-pane {
+		background: transparent;
+	}
+}
+
+/* ---------- Motion: spiral eddies and drifting motes in the margins ----------
+   Two fixed layers behind everything. A mask keeps them out of the text column; behind the
+   sidebars they stay faint, so that their links read as on a still ground (../../../LOOK.md). */
+
+body::before,
+body::after {
+	content: '';
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	--col: min(100vw, calc(var(--sl-content-width) + 4rem));
+	mask-image: linear-gradient(90deg, #000 0, rgb(0 0 0 / 0.55) calc(50% - var(--col) / 2 - 6rem), transparent calc(50% - var(--col) / 2), transparent calc(50% + var(--col) / 2), rgb(0 0 0 / 0.55) calc(50% + var(--col) / 2 + 6rem), #000 100%);
+}
+/* The eddies: rings of blue and violet light, as behind the Revelation screen. */
+body::before {
+	background:
+		repeating-radial-gradient(circle at 8% 78%, transparent 0 2.2rem, rgb(110 130 255 / 0.11) 2.35rem, transparent 2.6rem 4.4rem),
+		repeating-radial-gradient(circle at 93% 22%, transparent 0 1.8rem, rgb(160 120 255 / 0.1) 1.95rem, transparent 2.2rem 3.6rem),
+		radial-gradient(18rem 18rem at 8% 78%, rgb(90 110 255 / 0.16), transparent 70%),
+		radial-gradient(16rem 16rem at 93% 22%, rgb(150 100 255 / 0.14), transparent 70%);
+}
+/* The motes: small points of light, each layer with a tile of its own size (STACK.md, rain). */
+body::after {
+	background-image:
+		radial-gradient(1.6px 1.6px at 30% 40%, rgb(220 228 255 / 0.85), transparent 70%),
+		radial-gradient(1.2px 1.2px at 70% 20%, rgb(200 190 255 / 0.75), transparent 70%),
+		radial-gradient(2px 2px at 50% 80%, rgb(232 214 160 / 0.7), transparent 70%);
+	background-size: 23rem 29rem, 31rem 19rem, 41rem 37rem;
+}
+:root[data-theme='light'] body::before {
+	opacity: 0.55;
+}
+:root[data-theme='light'] body::after {
+	opacity: 0.35;
+	filter: invert(0.75);
+}
+@media (prefers-reduced-motion: no-preference) {
+	body::before {
+		animation: sp-eddy 38s ease-in-out infinite alternate;
+	}
+	body::after {
+		animation: sp-motes 90s linear infinite;
+	}
+	@keyframes sp-eddy {
+		from { opacity: 0.7; transform: scale(1) rotate(0deg); }
+		to { opacity: 1; transform: scale(1.06) rotate(2deg); }
+	}
+	/* Each layer moves a whole number of its own tiles per loop: no jump at the seam. */
+	@keyframes sp-motes {
+		from { background-position: 0 0, 0 0, 0 0; }
+		to { background-position: 0 -29rem, 31rem -38rem, -41rem -37rem; }
+	}
+}
+:root[data-theme='light'] body::before {
+	animation-name: none;
+}
+
+/* ---------- Type ---------- */
+
+:root {
+	--sp-title-font: var(--sp-serif);
+}
+:root[lang='zh-TW'] { --sp-title-font: 'Cormorant Garamond', 'Noto Serif TC', serif; }
+:root[lang='zh-CN'] { --sp-title-font: 'Cormorant Garamond', 'Noto Serif SC', serif; }
+:root[lang='ja'] { --sp-title-font: 'Cormorant Garamond', 'Noto Serif JP', serif; }
+:root[lang='ko'] { --sp-title-font: 'Cormorant Garamond', 'Noto Serif KR', serif; }
+:root[lang='ko'] { --sl-font: system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+:root[lang='ja'] { --sl-font: system-ui, -apple-system, 'Segoe UI', 'Yu Gothic', 'Hiragino Sans', 'Noto Sans JP', sans-serif; }
+:root[lang='zh-CN'] { --sl-font: system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+/* Cormorant draws old-style figures by default; dates and versions read better in lining ones. */
+:root { font-variant-numeric: lining-nums; }
+
+h1#_top,
+.sl-markdown-content :is(h2, h3, h4) {
+	font-family: var(--sp-title-font);
+	font-weight: 600;
+	letter-spacing: 0.01em;
+	color: var(--sl-color-white);
+}
+h1#_top {
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+/* Cormorant runs small for its size beside CJK: Latin titles get a little more. */
+:root[lang='en'] h1#_top { font-size: calc(var(--sl-text-h1) * 1.12); }
+:root[lang='en'] .sl-markdown-content h2 { font-size: calc(var(--sl-text-h2) * 1.1); }
+:root[lang='en'] .sl-markdown-content h3 { font-size: calc(var(--sl-text-h3) * 1.08); }
+
+/* The rule under the title: a gold hairline that ends in a dot, as on the clue board panels. */
+.content-panel + .content-panel > .sl-container {
+	border-top: 0;
+	background:
+		radial-gradient(circle, var(--sp-gold) 0 2.5px, transparent 3px) left top / 7px 7px no-repeat,
+		linear-gradient(90deg, var(--sp-gold), var(--sp-gold-dim) 40%, transparent) 6px 3px / calc(100% - 6px) 1px no-repeat;
+}
+
+/* h2: a gold-ringed medallion with a Roman numeral, on a bar that fades to the right
+   (the Revelation list). The numeral is a CSS counter. */
+.sl-markdown-content {
+	counter-reset: sp-h2;
+}
+.sl-markdown-content h2 {
+	counter-increment: sp-h2;
+	display: flex;
+	align-items: center;
+	gap: 0.7rem;
+	margin-top: 2.25rem;
+	padding: 0.3rem 0.6rem 0.3rem 0.3rem;
+	background: var(--sp-bar);
+	border-radius: 999px 0 0 999px;
+}
+.sl-markdown-content h2::before {
+	content: counter(sp-h2, upper-roman);
+	flex: none;
+	display: grid;
+	place-items: center;
+	width: 2.1rem;
+	height: 2.1rem;
+	border-radius: 50%;
+	border: 1.5px solid var(--sp-gold);
+	box-shadow: inset 0 0 0 2.5px var(--sl-color-bg), inset 0 0 0 3.5px var(--sp-gold-dim);
+	background: radial-gradient(circle at 40% 35%, rgb(60 70 130), var(--sp-ink) 75%);
+	color: var(--sp-gold);
+	font-family: 'Cormorant Garamond', serif;
+	font-size: 0.95rem;
+	font-weight: 700;
+	line-height: 1;
+}
+/* The h2 is a flex bar, so Starlight's anchor link would wrap onto a line of its own below it;
+   both share one grid cell and the link sits at the bar's right end. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	display: grid;
+	margin-top: 2.25rem;
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 > * {
+	grid-area: 1 / 1;
+	margin: 0;
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 > .sl-anchor-link {
+	justify-self: end;
+	align-self: center;
+	margin-inline-end: 0.8rem;
+}
+:root[data-theme='light'] .sl-markdown-content h2::before {
+	background: radial-gradient(circle at 40% 35%, #fffdf6, #e6e0cf 80%);
+	box-shadow: inset 0 0 0 2.5px #fffdf6, inset 0 0 0 3.5px var(--sp-gold-dim);
+}
+.sl-markdown-content h3 {
+	padding-inline-start: 0.7rem;
+	border-inline-start: 2px solid var(--sp-gold-dim);
+}
+
+/* Links */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--sl-color-text-accent);
+	text-decoration-color: color-mix(in srgb, var(--sl-color-text-accent) 45%, transparent);
+	text-underline-offset: 0.2em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	text-decoration-color: var(--sp-gold);
+}
+
+/* ---------- The one-sentence answer ---------- */
+.sl-markdown-content .answer {
+	font-family: var(--sp-title-font);
+	font-size: 1.15rem;
+	font-weight: 600;
+	color: var(--sl-color-gray-1);
+	padding-inline-start: 0.9rem;
+	border-inline-start: 2px solid var(--sp-gold);
+}
+
+/* ---------- Tables: panels with gold edges, header in spaced small capitals ---------- */
+.sl-markdown-content table:not(:where(.not-content *)) {
+	border-collapse: separate;
+	border-spacing: 0;
+	background: var(--sp-panel);
+	border-top: 1px solid var(--sp-gold-dim);
+	border-bottom: 1px solid var(--sp-gold-dim);
+	box-shadow: 0 0 0 1px var(--sp-panel-edge);
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+	border-bottom: 1px solid var(--sl-color-hairline);
+	padding: 0.5rem 0.8rem;
+}
+.sl-markdown-content tr:last-child td:not(:where(.not-content *)) {
+	border-bottom: 0;
+}
+/* The header bar is one gradient across the whole row, not one per cell. */
+.sl-markdown-content thead tr:not(:where(.not-content *)) {
+	background: var(--sp-bar);
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+	background: transparent;
+	color: var(--sl-color-gray-2);
+	font-size: var(--sl-text-xs);
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	text-align: start;
+	vertical-align: bottom;
+}
+/* A two-column table of facts: its first row is a fact, not a header, so it reads like the
+   rows under it; the label column reads as labels. */
+.sl-markdown-content table:has(thead th:nth-child(2):last-child) thead tr {
+	background: transparent;
+}
+.sl-markdown-content table:has(thead th:nth-child(2):last-child) thead th {
+	vertical-align: top;
+	color: var(--sl-color-white);
+	font-size: inherit;
+	font-weight: 400;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.sl-markdown-content table:has(thead th:nth-child(2):last-child) tbody td:first-child,
+.sl-markdown-content table:has(thead th:nth-child(2):last-child) thead th:first-child {
+	color: var(--sl-color-gray-3);
+	white-space: nowrap;
+}
+.sl-markdown-content tbody tr:hover td:not(:where(.not-content *)) {
+	background: var(--sp-bar-current);
+}
+
+/* ---------- Images ---------- */
 .sl-markdown-content img[src*='/art/'] {
 	display: block;
 }
+/* The key visual spans the text column on the home page, in a thin silver frame. */
 .sl-markdown-content img[src*='/art/key-visual.'] {
 	width: 100%;
 	height: auto;
+	border: 1px solid rgb(200 210 240 / 0.45);
+	box-shadow: 0 0 0 4px var(--sl-color-bg), 0 0 0 5px var(--sp-gold-dim);
+	margin-block: 0.5rem 1.5rem;
+}
+/* Character art: the whole figure beside the start of the page on a wide window; above the
+   table on a phone (../../../LOOK.md, Images). */
+.sl-markdown-content p:has(> img[src*='/art/characters/']) {
+	display: flex;
+	gap: 0.5rem;
+	justify-content: center;
+	margin: 0;
+}
+.sl-markdown-content img[src*='/art/characters/'] {
+	width: auto;
+	max-width: 100%;
+	max-height: min(34rem, 60vh);
+	filter: drop-shadow(0 0 1.4rem rgb(120 130 255 / 0.25));
+}
+@media (min-width: 50rem) {
+	/* The figure takes a column of fixed width, so the first table can take the rest of the
+	   line beside it: a table that asks for the whole line would drop below a float. */
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) {
+		float: inline-end;
+		width: var(--sp-art-w);
+		margin: 0 0 1rem 1.5rem;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) img {
+		min-width: 0;
+		flex: 1 1 0;
+		max-height: 34rem;
+		object-fit: contain;
+		object-position: top center;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ h2:first-of-type {
+		margin-top: 0.5rem;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type {
+		display: table;
+		width: calc(100% - var(--sp-art-w) - 1.5rem);
+	}
+}
+.sl-markdown-content { --sp-art-w: clamp(13rem, 34%, 19rem); }
+
+/* ---------- Blockquotes: the game's own text ---------- */
+.sl-markdown-content blockquote {
+	border-inline-start: 2px solid var(--sp-gold-dim);
+	background: linear-gradient(90deg, rgb(120 110 200 / 0.12), transparent 80%);
+	padding: 0.6rem 1rem;
+	font-style: normal;
+	color: var(--sl-color-gray-1);
+}
+.sl-markdown-content blockquote p:first-child {
+	font-family: var(--sp-title-font);
+	font-size: 1.08rem;
+	font-weight: 600;
 }
 
-/* Tables: on a phone a wide table scrolls inside itself, and no column folds to one character. */
+/* On a wide window a table spans the text column, so its rows reach the panel's right edge. */
+@media (min-width: 50rem) {
+	.sl-markdown-content table:not(:where(.not-content *)) {
+		display: table;
+		width: 100%;
+	}
+}
+
+/* ---------- Tables on a phone: a wide table scrolls inside itself ---------- */
 @media (max-width: 50rem) {
 	.sl-markdown-content table:not(:where(.not-content *)) {
 		display: block;
@@ -341,25 +708,47 @@ starlight-toc a[aria-current='true'] {
 	}
 }
 
-/* The page notes. */
+/* ---------- The page notes: a case document held by a clip ---------- */
 .sl-markdown-content .facts.facts {
 	clear: both;
-	border: 1px solid var(--sl-color-hairline);
-	background: var(--sl-color-gray-6);
+	position: relative;
+	margin-top: 3rem;
+	padding: 1.6rem 1.2rem 1rem;
+	background: var(--sp-paper);
+	color: var(--sp-paper-ink);
+	border: 1px solid var(--sp-paper-edge);
+	box-shadow: 0 0.6rem 1.6rem rgb(0 0 0 / 0.35);
+}
+.sl-markdown-content .facts.facts::before {
+	content: '';
+	position: absolute;
+	top: -0.7rem;
+	left: 50%;
+	width: 4.5rem;
+	height: 1.1rem;
+	transform: translateX(-50%);
+	border: 2px solid #8e94a8;
+	border-bottom: 0;
+	border-radius: 0.6rem 0.6rem 0 0;
+	background: linear-gradient(#c9ccd8, #9ca2b6);
 }
 .sl-markdown-content .facts dt {
-	color: var(--sl-color-gray-3);
-	font-weight: 600;
+	color: #5c5f78;
+	font-weight: 700;
+	font-size: var(--sl-text-xs);
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+.sl-markdown-content .facts dd {
+	color: var(--sp-paper-ink);
+}
+.sl-markdown-content .facts a {
+	color: #2b3d9a;
 }
 
-/* The one-sentence answer: a silver bar at its start. */
-.sl-markdown-content .answer {
-	border-inline-start: 3px solid var(--sp-silver);
-}
-
-/* Footnotes (a fact from one secondary source): the brackets around the mark and the glyph of
-   the back link are drawn here, since the plugin in src/lib/hast-base.mjs leaves the link without text. */
+/* ---------- Footnotes ---------- */
 .sl-markdown-content section.footnotes {
+	clear: both;
 	margin-top: 2rem;
 	border-top: 1px solid var(--sl-color-hairline);
 	padding-top: 0.75rem;
@@ -370,3 +759,18 @@ starlight-toc a[aria-current='true'] {
 .sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
 .sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
 .sl-markdown-content .data-footnote-backref::after { content: '↩'; }
+
+/* ---------- Sidebar: the current entry as the lighter sweep of the Revelation list ---------- */
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover {
+	background: var(--sp-bar-current);
+	color: var(--sl-color-white);
+	font-weight: 600;
+	border-inline-start: 2px solid var(--sp-gold);
+}
+.sidebar-content .group-label .large {
+	font-family: var(--sp-title-font);
+	font-weight: 600;
+	color: var(--sp-gold);
+	letter-spacing: 0.04em;
+}

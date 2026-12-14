@@ -14,8 +14,6 @@ art:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "detective-1.webp"
     url: https://silverpalace.elementagames.com/_nuxt/char_2d_img_0.yLe-tr5y.png
-  - title: "Official site, Characters (text table)"
-    url: https://silverpalace.elementagames.com/en-us/roles
   - title: "detective-2.webp"
     url: https://silverpalace.elementagames.com/_nuxt/char_2d_img_1.DEPrQI-0.png
 ---
