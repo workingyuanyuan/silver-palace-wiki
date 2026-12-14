@@ -16,7 +16,8 @@ Each hit is one of:
            it covers, how many pages a section has. The header's "unofficial" label and
            llms.txt say it is unofficial; the description says what the page is about.
 With no argument (as in `pnpm verify`), checks every page. Text the page quotes as given is
-left out before matching: a blockquote line, a link's text read without its address, and a
+left out before matching: a blockquote line, a link's text read without its address, a
+link to a guide video with its text (the title or creator as published; community/), and a
 name in 「」 or 『』. Footnote lines are not checked.
 TODO: once pages show the game's own text from records, leave that text out here too (as
 endfield-wiki/pipeline/check_prose.py does with its game text): a client string may say anything.
@@ -65,6 +66,7 @@ def own_text(line):
     """A body line without the text it quotes as given (see the docstring)."""
     if line.lstrip().startswith('>'):
         return ''
+    line = re.sub(r'\[[^\]]*\]\(https://www\.bilibili\.com/[^)\s]*\)', '', line)  # a guide video's title or creator, as published
     line = re.sub(r'\[([^\]]*)\]\([^)\s]*\)', r'\1', line)  # a link: its text
     return re.sub(r'「[^」]*」|『[^』]*』', '「」', line)
 

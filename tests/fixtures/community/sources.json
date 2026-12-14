@@ -1,0 +1,8 @@
+{
+ "_about": "A made-up fixture for pipeline/build_community.py: two fake tier-list guides and one fake character guide. Not a real creator or video; never copied into records/community/.",
+ "sources": [
+  {"id": "fixture-a-tier", "creator": "测试创作者甲", "platform": "Bilibili", "title": "【白银之城】测试用强度榜（假资料）", "url": "https://www.bilibili.com/video/BV1FixtureAA/", "published": "2026-12-12", "read": "2026-12-14", "server": "preview", "version": "1.0", "conditions": "测试条件：满级满技能", "scale": ["T0", "T1", "T2"]},
+  {"id": "fixture-b-tier", "creator": "测试创作者乙", "platform": "Bilibili", "title": "【白银之城】测试用节奏榜（假资料）", "url": "https://www.bilibili.com/video/BV1FixtureBB/", "published": "2026-12-14", "read": "2026-12-14", "server": "cn", "version": "1.0", "conditions": "测试条件：开荒期", "scale": ["S", "A", "B"]},
+  {"id": "fixture-a-rex", "creator": "测试创作者甲", "platform": "Bilibili", "title": "【白银之城】测试用雷可司攻略（假资料）", "url": "https://www.bilibili.com/video/BV1FixtureCC/", "published": "2026-12-13", "read": "2026-12-14", "server": "unknown", "version": "1.0"}
+ ]
+}

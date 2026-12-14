@@ -4,6 +4,6 @@
   "commit": "cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8",
   "path": "packages/engine/src/data",
   "gameVersion": "1.0.0.25",
-  "files": ["meta.json", "release-roster.json", "characters.json", "characterBanners.json"]
+  "files": ["meta.json", "release-roster.json", "characters.json", "characterBanners.json", "release-motives.json", "release-suits.json", "release-catalysts.json"]
  }
 }

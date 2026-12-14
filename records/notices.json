@@ -45,5 +45,36 @@
   "zh-cn": 278,
   "ja-jp": 281,
   "ko-kr": 282
+ },
+ "field-manual-2": {
+  "date": "2026-12-12",
+  "en-us": 236,
+  "zh-tw": 235,
+  "ja-jp": 237,
+  "ko-kr": 238
+ },
+ "packs-launch": {
+  "date": "2026-12-11",
+  "en-us": 268,
+  "zh-tw": 267,
+  "zh-cn": 266,
+  "ja-jp": 269,
+  "ko-kr": 270
+ },
+ "combat-edition": {
+  "date": "2026-07-22",
+  "en-us": 93,
+  "zh-tw": 92,
+  "zh-cn": 91,
+  "ja-jp": 94,
+  "ko-kr": 95
+ },
+ "feedback-dichotomy": {
+  "date": "2026-08-22",
+  "en-us": 107,
+  "zh-tw": 106,
+  "zh-cn": 105,
+  "ja-jp": 108,
+  "ko-kr": 109
  }
 }
