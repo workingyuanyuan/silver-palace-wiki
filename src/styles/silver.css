@@ -1,23 +1,31 @@
 /*
  * Skin of the Silver Palace wiki, taken from the game's own menus as the official launch preview
  * stream (2026-12-05) shows them in play: the Revelation screen of a character, the Motive card
- * screen, the event and reward panels, and the clue board of a case.
+ * screen, the event and reward panels, and the clue board of a case; refined from the character,
+ * Revelation, team, trial, difficulty and skill tree screens as creators' guide videos of the
+ * preview and launch builds show them.
  *
  * Traits taken:
- * - Ground: midnight navy with indigo and violet nebula haze (Revelation and Motive screens);
- *   the light theme is the pale grey-cream paper of the case documents and reward cards.
- * - Glowing blue-violet spiral eddies and drifting light motes behind the screen: the motion
- *   that keeps going, in the margins only.
- * - A gold-ringed medallion with a Roman numeral before each item of the Revelation list:
- *   the mark before each h2, numbered by a CSS counter.
- * - The item label on a dark bar that fades to the right, the current item a lighter blue sweep:
- *   h2 bars, the current sidebar entry and header section.
- * - Thin gold hairlines that end in a dot (panel edges of the clue board) and the thin gold
- *   progress bar of the Motive screen: rules under the title and around tables.
- * - Pale slate-blue flat buttons with a thin light border: the theme buttons.
+ * - Ground: near-black indigo with a violet haze high in the corners and a pale lavender fog
+ *   along the foot (character screens, main menu); the light theme is the white-lavender mist
+ *   of the skill tree screen.
+ * - Glowing blue-violet spiral eddies, a still dust of fine stars and drifting light motes behind
+ *   the screen: the motion that keeps going, in the margins only.
+ * - A round button of the character screen's left rail (thin ring, dark disc) holding the
+ *   Revelation list's italic serif numeral: the mark before each h2, numbered by a CSS counter.
+ * - The label band of the difficulty headers, indigo-violet fading to the right over a hairline:
+ *   h2 bars; the current item a lighter lavender sweep: the current sidebar entry.
+ * - Near-black square panels with a cream hairline all round and a slate title strip (trial and
+ *   difficulty screens): tables.
+ * - The trial screen's tab bar: slate tabs with a small diamond, a hairline behind them, the
+ *   current tab pale silver with dark ink: header section links and theme buttons; the diamond
+ *   alone before each h3.
+ * - Silver and gold filigree that meets in a diamond (top of the difficulty screen): the rule
+ *   under the title and the diamond on the header's lower edge.
  * - Four-point sparkle stars at the corner of card frames: the mark before the site name.
  * - The case document on the clue board: a pale paper sheet held by a clip, for the page notes.
- * - Serif titles (Cormorant Garamond for Latin, Noto Serif for CJK; both SIL OFL 1.1).
+ * - Serif titles and italic serif numerals (Cormorant Garamond for Latin, Noto Serif for CJK;
+ *   both SIL OFL 1.1).
  *
  * Rule: every decorative character is drawn with CSS `content`, never written into the page
  * text, and scripts/check-dist.mjs has a pattern for each (check 5).
@@ -26,6 +34,7 @@
 @import '@fontsource/cormorant-garamond/500.css';
 @import '@fontsource/cormorant-garamond/600.css';
 @import '@fontsource/cormorant-garamond/700.css';
+@import '@fontsource/cormorant-garamond/600-italic.css';
 @import '@fontsource/noto-serif-tc/600.css';
 @import '@fontsource/noto-serif-sc/600.css';
 @import '@fontsource/noto-serif-jp/600.css';
@@ -35,35 +44,44 @@
 ::backdrop {
 	--sp-gold: #d8b878;
 	--sp-gold-dim: #8c7442;
-	--sp-ink: #0a0e24;
-	--sp-panel: rgb(22 29 66 / 0.72);
-	--sp-panel-edge: rgb(155 170 230 / 0.22);
-	--sp-bar: linear-gradient(90deg, rgb(54 68 140 / 0.75), rgb(54 68 140 / 0) 85%);
-	--sp-bar-current: linear-gradient(90deg, rgb(98 128 236 / 0.55), rgb(98 128 236 / 0) 90%);
+	--sp-ink: #090b1a;
+	/* Panels: the near-black translucent boxes of the trial and difficulty screens, edged by a
+	   cream hairline rather than a coloured one. */
+	--sp-panel: rgb(17 18 38 / 0.78);
+	--sp-panel-edge: rgb(232 226 244 / 0.2);
+	--sp-panel-head: linear-gradient(180deg, rgb(44 44 82 / 0.9), rgb(30 30 60 / 0.9));
+	/* The label band of the difficulty headers (难度.1): indigo-violet, fading to the right. */
+	--sp-bar: linear-gradient(90deg, rgb(74 64 150 / 0.72), rgb(74 64 150 / 0.18) 55%, rgb(74 64 150 / 0) 88%);
+	--sp-bar-current: linear-gradient(90deg, rgb(150 138 240 / 0.4), rgb(150 138 240 / 0) 90%);
+	--sp-lavender: #b9b0f0;
 	--sp-paper: #e9e6dd;
 	--sp-paper-ink: #1d2140;
 	--sp-paper-edge: #b9b3a3;
 	--sp-serif: 'Cormorant Garamond', 'Noto Serif TC', 'Noto Serif SC', 'Noto Serif JP', 'Noto Serif KR', Georgia, serif;
+	/* The tab bars of the trial screen: slate tabs, the current one pale silver with dark ink. */
+	--sp-tab: rgb(40 42 74 / 0.7);
+	--sp-tab-current: #dcdbe8;
+	--sp-tab-current-ink: #15162c;
 
-	--sl-color-white: #eef0fa;
-	--sl-color-gray-1: #d8dcf0;
-	--sl-color-gray-2: #b5bcdc;
-	--sl-color-gray-3: #8790b8;
-	--sl-color-gray-4: #4f5888;
-	--sl-color-gray-5: #2c3462;
-	--sl-color-gray-6: #161c40;
-	--sl-color-black: #0a0e24;
+	--sl-color-white: #f1f0f8;
+	--sl-color-gray-1: #dddcec;
+	--sl-color-gray-2: #bebdd8;
+	--sl-color-gray-3: #9997bb;
+	--sl-color-gray-4: #56557c;
+	--sl-color-gray-5: #2f2f54;
+	--sl-color-gray-6: #181934;
+	--sl-color-black: #090b1a;
 
-	--sl-color-accent-low: #1d2656;
-	--sl-color-accent: #93a6f2;
-	--sl-color-accent-high: #c8d2ff;
-	--sl-color-text-accent: #b4c2ff;
+	--sl-color-accent-low: #201d4a;
+	--sl-color-accent: #a59ef0;
+	--sl-color-accent-high: #ddd8ff;
+	--sl-color-text-accent: #c6c0fa;
 
-	--sl-color-bg: #0a0e24;
-	--sl-color-bg-nav: rgb(10 14 36 / 0.92);
+	--sl-color-bg: #090b1a;
+	--sl-color-bg-nav: rgb(9 11 26 / 0.9);
 	--sl-color-bg-sidebar: transparent;
-	--sl-color-hairline: rgb(155 170 230 / 0.18);
-	--sl-color-hairline-light: rgb(155 170 230 / 0.26);
+	--sl-color-hairline: rgb(226 220 244 / 0.14);
+	--sl-color-hairline-light: rgb(226 220 244 / 0.22);
 	--sl-color-hairline-shade: rgb(0 0 0 / 0.4);
 
 	--sl-font: system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', 'Microsoft JhengHei', 'Yu Gothic', 'Malgun Gothic', sans-serif;
@@ -78,36 +96,42 @@
 [data-theme='light'] ::backdrop {
 	--sp-gold: #8a6a2a;
 	--sp-gold-dim: #b49b66;
-	--sp-ink: #1d2140;
-	--sp-panel: rgb(255 255 255 / 0.55);
-	--sp-panel-edge: rgb(60 62 90 / 0.2);
-	--sp-bar: linear-gradient(90deg, rgb(40 52 110 / 0.14), rgb(40 52 110 / 0) 85%);
-	--sp-bar-current: linear-gradient(90deg, rgb(52 76 180 / 0.2), rgb(52 76 180 / 0) 90%);
-	--sp-paper: #f6f4ee;
+	--sp-ink: #1c1d3a;
+	/* Light: the pale lavender mist of the skill tree screen, with grey-indigo ink. */
+	--sp-panel: rgb(255 255 255 / 0.6);
+	--sp-panel-edge: rgb(58 56 96 / 0.22);
+	--sp-panel-head: linear-gradient(180deg, rgb(222 220 236 / 0.95), rgb(210 208 228 / 0.95));
+	--sp-bar: linear-gradient(90deg, rgb(70 60 150 / 0.16), rgb(70 60 150 / 0.05) 55%, rgb(70 60 150 / 0) 88%);
+	--sp-bar-current: linear-gradient(90deg, rgb(80 66 190 / 0.18), rgb(80 66 190 / 0) 90%);
+	--sp-lavender: #5a4fae;
+	--sp-paper: #f7f5ef;
 	--sp-paper-ink: #1d2140;
 	--sp-paper-edge: #c4bdaa;
+	--sp-tab: rgb(255 255 255 / 0.55);
+	--sp-tab-current: #23244a;
+	--sp-tab-current-ink: #f1f0f8;
 
-	--sl-color-white: #141834;
-	--sl-color-gray-1: #20264a;
-	--sl-color-gray-2: #353c62;
-	--sl-color-gray-3: #5a6085;
-	--sl-color-gray-4: #8d90a8;
-	--sl-color-gray-5: #c9c6ba;
-	--sl-color-gray-6: #e2ded2;
-	--sl-color-gray-7: #ece9e0;
-	--sl-color-black: #eeebe3;
+	--sl-color-white: #15163a;
+	--sl-color-gray-1: #212249;
+	--sl-color-gray-2: #35365e;
+	--sl-color-gray-3: #52527a;
+	--sl-color-gray-4: #8e8ea8;
+	--sl-color-gray-5: #c9c7d6;
+	--sl-color-gray-6: #e0dfe9;
+	--sl-color-gray-7: #eae9f1;
+	--sl-color-black: #edecf3;
 
-	--sl-color-accent-low: #d9dcee;
-	--sl-color-accent: #2f43a0;
-	--sl-color-accent-high: #1c2a6e;
-	--sl-color-text-accent: #2b3d9a;
+	--sl-color-accent-low: #dcd9f0;
+	--sl-color-accent: #3e35a0;
+	--sl-color-accent-high: #241e6e;
+	--sl-color-text-accent: #3a3198;
 
-	--sl-color-bg: #eeebe3;
-	--sl-color-bg-nav: rgb(238 235 227 / 0.94);
+	--sl-color-bg: #edecf3;
+	--sl-color-bg-nav: rgb(237 236 243 / 0.94);
 	--sl-color-bg-sidebar: transparent;
-	--sl-color-hairline: rgb(60 62 90 / 0.18);
-	--sl-color-hairline-light: rgb(60 62 90 / 0.24);
-	--sl-color-hairline-shade: rgb(60 62 90 / 0.3);
+	--sl-color-hairline: rgb(58 56 96 / 0.18);
+	--sl-color-hairline-light: rgb(58 56 96 / 0.24);
+	--sl-color-hairline-shade: rgb(58 56 96 / 0.3);
 }
 
 @media (min-width: 50em) {
@@ -371,24 +395,43 @@ starlight-toc a[aria-current='true'] {
 
 /* ---------- Ground: night haze (dark) or paper (light) ---------- */
 
+/* Dark: the near-black indigo of the character and Revelation screens, a violet haze high in
+   the corners, and the pale lavender fog that lies along the foot of the main menu. */
 body {
 	background:
-		radial-gradient(60rem 40rem at 12% 8%, rgb(70 60 170 / 0.22), transparent 70%),
-		radial-gradient(50rem 36rem at 92% 30%, rgb(110 70 190 / 0.16), transparent 70%),
-		radial-gradient(70rem 40rem at 50% 110%, rgb(160 170 230 / 0.1), transparent 70%),
+		radial-gradient(60rem 36rem at 10% 6%, rgb(76 62 170 / 0.18), transparent 70%),
+		radial-gradient(50rem 34rem at 94% 26%, rgb(112 76 196 / 0.13), transparent 70%),
+		radial-gradient(110rem 26rem at 50% 112%, rgb(190 180 240 / 0.13), transparent 72%),
 		var(--sl-color-bg);
 	background-attachment: fixed;
 }
+/* Light: the skill tree's white-lavender mist, deeper towards the foot of the window. */
 :root[data-theme='light'] body {
 	background:
-		radial-gradient(60rem 40rem at 10% 0%, rgb(120 130 200 / 0.12), transparent 70%),
-		radial-gradient(60rem 40rem at 95% 100%, rgb(190 170 120 / 0.12), transparent 70%),
+		radial-gradient(60rem 40rem at 8% 0%, rgb(140 130 210 / 0.14), transparent 70%),
+		radial-gradient(110rem 30rem at 50% 112%, rgb(150 140 210 / 0.16), transparent 72%),
+		radial-gradient(50rem 36rem at 96% 60%, rgb(190 170 120 / 0.08), transparent 70%),
 		var(--sl-color-bg);
 	background-attachment: fixed;
 }
 header.header {
-	border-bottom: 1px solid var(--sl-color-hairline);
+	border-bottom: 1px solid var(--sl-color-hairline-light);
 	backdrop-filter: blur(6px);
+}
+/* The silver filigree line across the top of the difficulty screen meets in a small diamond:
+   one on the header's lower edge, at the middle of the window. */
+header.header::after {
+	content: '';
+	position: absolute;
+	left: 50%;
+	bottom: -4px;
+	width: 7px;
+	height: 7px;
+	transform: translateX(-50%) rotate(45deg);
+	background: var(--sl-color-bg);
+	border: 1px solid var(--sp-gold);
+	box-shadow: 0 0 0.4rem rgb(216 184 120 / 0.5);
+	pointer-events: none;
 }
 @media (min-width: 50rem) {
 	sl-sidebar-pane.sidebar-pane {
@@ -408,15 +451,22 @@ body::after {
 	z-index: -1;
 	pointer-events: none;
 	--col: min(100vw, calc(var(--sl-content-width) + 4rem));
-	mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.6) 0, rgb(0 0 0 / 0.38) calc(50% - var(--col) / 2 - 6rem), transparent calc(50% - var(--col) / 2), transparent calc(50% + var(--col) / 2), rgb(0 0 0 / 0.55) calc(50% + var(--col) / 2 + 6rem), #000 100%);
+	mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.48) 0, rgb(0 0 0 / 0.32) calc(50% - var(--col) / 2 - 6rem), transparent calc(50% - var(--col) / 2), transparent calc(50% + var(--col) / 2), rgb(0 0 0 / 0.55) calc(50% + var(--col) / 2 + 6rem), #000 100%);
 }
 /* The eddies: glowing spirals with trailing tails, as behind the Revelation screen
    (public/art/eddies-*.svg, tapered strokes under a blur), over two soft pools of light. The
-   left side, behind the sidebar's links, stays dimmer than the right. */
+   left side, behind the sidebar's links, stays dimmer than the right. Under them the fine dust
+   of stars behind the character and team screens: still points, each layer a tile of its own
+   size so that no grid shows; this layer only breathes (opacity and a slight turn), which the
+   compositor draws without repainting it. */
 body::before {
 	background:
 		url('/art/eddies-left.svg') left -2rem bottom -3rem / auto min(96vh, 62rem) no-repeat,
 		url('/art/eddies-right.svg') right -3rem top 2rem / auto min(96vh, 62rem) no-repeat,
+		radial-gradient(1.2px 1.2px at 20% 30%, rgb(236 234 255 / 0.9), transparent) 0 0 / 7rem 11rem,
+		radial-gradient(1.1px 1.1px at 60% 70%, rgb(222 216 255 / 0.8), transparent) 0 0 / 13rem 5rem,
+		radial-gradient(1px 1px at 85% 15%, rgb(244 240 255 / 0.85), transparent) 0 0 / 9rem 17rem,
+		radial-gradient(1.3px 1.3px at 40% 90%, rgb(206 200 255 / 0.7), transparent) 0 0 / 19rem 13rem,
 		radial-gradient(22rem 22rem at 6% 76%, rgb(60 150 200 / 0.12), transparent 70%),
 		radial-gradient(20rem 20rem at 94% 28%, rgb(110 100 255 / 0.13), transparent 70%);
 	opacity: 0.85;
@@ -424,8 +474,8 @@ body::before {
 /* The motes: small points of light, each layer with a tile of its own size (STACK.md, rain). */
 body::after {
 	background-image:
-		radial-gradient(1.6px 1.6px at 30% 40%, rgb(220 228 255 / 0.85), transparent 70%),
-		radial-gradient(1.2px 1.2px at 70% 20%, rgb(200 190 255 / 0.75), transparent 70%),
+		radial-gradient(1.6px 1.6px at 30% 40%, rgb(226 226 255 / 0.85), transparent 70%),
+		radial-gradient(1.2px 1.2px at 70% 20%, rgb(206 194 255 / 0.75), transparent 70%),
 		radial-gradient(2px 2px at 50% 80%, rgb(232 214 160 / 0.7), transparent 70%);
 	background-size: 23rem 29rem, 31rem 19rem, 41rem 37rem;
 }
@@ -491,12 +541,22 @@ h1#_top {
 :root[lang='en'] .sl-markdown-content h2 { font-size: calc(var(--sl-text-h2) * 1.1); }
 :root[lang='en'] .sl-markdown-content h3 { font-size: calc(var(--sl-text-h3) * 1.08); }
 
-/* The rule under the title: a gold hairline that ends in a dot, as on the clue board panels. */
+/* The rule under the title: the filigree of the difficulty screen's top edge, a gold diamond
+   with a hairline running out of it and a fainter second line under the first. */
 .content-panel + .content-panel > .sl-container {
 	border-top: 0;
+	--sp-rule-diamond: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 .7 10.3 5.5 5.5 10.3 .7 5.5Z' fill='%23090b1a' stroke='%23d8b878'/%3E%3Cpath d='M5.5 3.4 7.6 5.5 5.5 7.6 3.4 5.5Z' fill='%23d8b878'/%3E%3C/svg%3E");
 	background:
-		radial-gradient(circle, var(--sp-gold) 0 2.5px, transparent 3px) left top / 7px 7px no-repeat,
-		linear-gradient(90deg, var(--sp-gold), var(--sp-gold-dim) 40%, transparent) 6px 3px / calc(100% - 6px) 1px no-repeat;
+		var(--sp-rule-diamond) left top / 11px 11px no-repeat,
+		linear-gradient(90deg, var(--sp-gold), var(--sp-gold-dim) 40%, transparent) 10px 5px / calc(100% - 10px) 1px no-repeat,
+		linear-gradient(90deg, rgb(216 184 120 / 0.45), transparent 45%) 14px 8px / calc(100% - 14px) 1px no-repeat;
+}
+:root[data-theme='light'] .content-panel + .content-panel > .sl-container {
+	--sp-rule-diamond: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 .7 10.3 5.5 5.5 10.3 .7 5.5Z' fill='%23edecf3' stroke='%238a6a2a'/%3E%3Cpath d='M5.5 3.4 7.6 5.5 5.5 7.6 3.4 5.5Z' fill='%238a6a2a'/%3E%3C/svg%3E");
+	background:
+		var(--sp-rule-diamond) left top / 11px 11px no-repeat,
+		linear-gradient(90deg, var(--sp-gold), var(--sp-gold-dim) 40%, transparent) 10px 5px / calc(100% - 10px) 1px no-repeat,
+		linear-gradient(90deg, rgb(138 106 42 / 0.4), transparent 45%) 14px 8px / calc(100% - 14px) 1px no-repeat;
 }
 
 /* h2: a gold-ringed medallion with a Roman numeral, on a bar that fades to the right
@@ -511,24 +571,35 @@ h1#_top {
 	gap: 0.7rem;
 	margin-top: 2.25rem;
 	padding: 0.3rem 0.6rem 0.3rem 0.3rem;
-	background: var(--sp-bar);
+	/* The band of the difficulty headers over a hairline that fades out, as under their labels. */
+	background:
+		linear-gradient(90deg, var(--sp-gold-dim), rgb(140 116 66 / 0.35) 45%, transparent 85%) left bottom / 100% 1px no-repeat,
+		var(--sp-bar);
 	border-radius: 999px 0 0 999px;
 }
+/* The medallion: one of the round buttons of the character screen's left rail (a thin ring
+   around a dark disc, a fainter ring outside it) holding the Revelation list's italic numeral. */
 .sl-markdown-content h2::before {
 	content: counter(sp-h2, upper-roman);
 	flex: none;
 	display: grid;
 	place-items: center;
-	width: 2.1rem;
-	height: 2.1rem;
+	width: 2.2rem;
+	height: 2.2rem;
+	padding-inline-end: 0.08em;
+	box-sizing: border-box;
 	border-radius: 50%;
-	border: 1.5px solid var(--sp-gold);
-	box-shadow: inset 0 0 0 2.5px var(--sl-color-bg), inset 0 0 0 3.5px var(--sp-gold-dim);
-	background: radial-gradient(circle at 40% 35%, rgb(60 70 130), var(--sp-ink) 75%);
-	color: var(--sp-gold);
+	border: 1px solid rgb(236 226 200 / 0.75);
+	box-shadow:
+		0 0 0 3px rgb(9 11 26 / 0.6),
+		0 0 0 4px rgb(216 184 120 / 0.45),
+		0 0 0.8rem rgb(150 138 240 / 0.35);
+	background: radial-gradient(circle at 42% 34%, rgb(64 62 118), var(--sp-ink) 78%);
+	color: #ecd9a8;
 	font-family: 'Cormorant Garamond', serif;
-	font-size: 0.95rem;
-	font-weight: 700;
+	font-size: 1.12rem;
+	font-style: italic;
+	font-weight: 600;
 	line-height: 1;
 }
 /* The h2 is a flex bar, so Starlight's anchor link would wrap onto a line of its own below it;
@@ -546,13 +617,31 @@ h1#_top {
 	align-self: center;
 	margin-inline-end: 0.8rem;
 }
+/* Light: the skill tree's nodes, a dark disc in a pale ring on the mist. */
 :root[data-theme='light'] .sl-markdown-content h2::before {
-	background: radial-gradient(circle at 40% 35%, #fffdf6, #e6e0cf 80%);
-	box-shadow: inset 0 0 0 2.5px #fffdf6, inset 0 0 0 3.5px var(--sp-gold-dim);
+	background: radial-gradient(circle at 42% 34%, #4a4a7c, #1c1d3a 80%);
+	border-color: #f5f3fb;
+	box-shadow:
+		0 0 0 3px rgb(237 236 243 / 0.9),
+		0 0 0 4px rgb(138 106 42 / 0.6),
+		0 0 0.6rem rgb(90 80 180 / 0.25);
+	color: #f0dfb2;
 }
+/* h3: the small diamond that marks a tab in the trial screen's tab bar, before the title. */
 .sl-markdown-content h3 {
-	padding-inline-start: 0.7rem;
-	border-inline-start: 2px solid var(--sp-gold-dim);
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+.sl-markdown-content h3::before {
+	content: '';
+	flex: none;
+	width: 0.42em;
+	height: 0.42em;
+	transform: rotate(45deg);
+	border: 1px solid var(--sp-gold);
+	background: var(--sp-lavender);
+	box-shadow: 0 0 0.35rem rgb(185 176 240 / 0.45);
 }
 
 /* Links */
@@ -575,14 +664,18 @@ h1#_top {
 	border-inline-start: 2px solid var(--sp-gold);
 }
 
-/* ---------- Tables: panels with gold edges, header in spaced small capitals ---------- */
+/* ---------- Tables: the trial and difficulty screens' panels (near-black, square, a cream
+   hairline all round, a gold edge on top), the header row as their slate title strip ---------- */
 .sl-markdown-content table:not(:where(.not-content *)) {
 	border-collapse: separate;
 	border-spacing: 0;
 	background: var(--sp-panel);
-	border-top: 1px solid var(--sp-gold-dim);
-	border-bottom: 1px solid var(--sp-gold-dim);
-	box-shadow: 0 0 0 1px var(--sp-panel-edge);
+	border: 1px solid var(--sp-panel-edge);
+	border-top-color: var(--sp-gold-dim);
+	box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 0.5rem 1.5rem rgb(0 0 0 / 0.25);
+}
+:root[data-theme='light'] .sl-markdown-content table:not(:where(.not-content *)) {
+	box-shadow: 0 0.4rem 1.2rem rgb(40 36 90 / 0.08);
 }
 .sl-markdown-content :is(th, td):not(:where(.not-content *)) {
 	border-bottom: 1px solid var(--sl-color-hairline);
@@ -593,11 +686,14 @@ h1#_top {
 }
 /* The header bar is one gradient across the whole row, not one per cell. */
 .sl-markdown-content thead tr:not(:where(.not-content *)) {
-	background: var(--sp-bar);
+	background: var(--sp-panel-head);
+}
+.sl-markdown-content thead th:not(:where(.not-content *)) {
+	border-bottom-color: var(--sp-panel-edge);
 }
 .sl-markdown-content th:not(:where(.not-content *)) {
 	background: transparent;
-	color: var(--sl-color-gray-2);
+	color: var(--sl-color-gray-1);
 	font-size: var(--sl-text-xs);
 	font-weight: 600;
 	letter-spacing: 0.05em;

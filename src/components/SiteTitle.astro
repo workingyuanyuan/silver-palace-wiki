@@ -90,20 +90,59 @@ const sections = sidebar
 			display: flex;
 		}
 	}
+	/* The section links as the trial screen's tab bar: slate tabs edged by a cream hairline,
+	   each with a small diamond before its label, a hairline running behind them, and the
+	   current tab pale silver with dark ink. */
+	.sections {
+		position: relative;
+		isolation: isolate;
+	}
+	.sections::before {
+		content: '';
+		position: absolute;
+		inset-inline: -1.2rem;
+		top: 50%;
+		height: 1px;
+		z-index: -1;
+		background: linear-gradient(90deg, transparent, var(--sp-panel-edge) 12%, var(--sp-panel-edge) 88%, transparent);
+	}
 	.sections a {
-		padding: 0.35rem 0.9rem 0.35rem 0.7rem;
-		color: var(--sl-color-gray-2);
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.22rem 0.85rem 0.22rem 0.7rem;
+		color: var(--sl-color-gray-1);
 		text-decoration: none;
-		border-radius: 999px 0 0 999px;
+		background: var(--sp-tab);
+		border: 1px solid var(--sp-panel-edge);
+		backdrop-filter: blur(4px);
+	}
+	.sections a::before {
+		content: '';
+		flex: none;
+		width: 0.36rem;
+		height: 0.36rem;
+		transform: rotate(45deg);
+		border: 1px solid var(--sp-gold-dim);
+		background: transparent;
 	}
 	.sections a:hover {
 		color: var(--sl-color-white);
-		background: var(--sp-bar);
+		border-color: var(--sl-color-gray-3);
 	}
-	/* The current section: the lighter sweep and a gold edge, as the selected Revelation item. */
 	.sections a[aria-current='true'] {
-		color: var(--sl-color-white);
-		background: var(--sp-bar-current);
-		box-shadow: inset 2px 0 0 var(--sp-gold);
+		color: var(--sp-tab-current-ink);
+		background: var(--sp-tab-current);
+		border-color: var(--sp-tab-current);
+		box-shadow: 0 0 0.9rem rgb(200 196 240 / 0.22);
+	}
+	.sections a[aria-current='true']::before {
+		border-color: var(--sp-tab-current-ink);
+		background: var(--sp-tab-current-ink);
+	}
+	@media (forced-colors: active) {
+		.sections a[aria-current='true'] {
+			border-color: Highlight;
+		}
 	}
 </style>
