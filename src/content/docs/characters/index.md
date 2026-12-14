@@ -1,6 +1,6 @@
 ---
 title: "Characters"
-description: "The 20 playable characters of Silver Palace at version 1.0, with rarity and element."
+description: "The 20 playable characters of Silver Palace at version 1.0, 8 of them 5-star."
 appliesTo: "Version 1.0"
 caveat: "The Detective is the protagonist; the official roster shows it twice, with two epithets and two figures."
 lastVerified: 2026-12-14

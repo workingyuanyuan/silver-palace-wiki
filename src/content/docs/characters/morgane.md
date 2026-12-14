@@ -2,7 +2,7 @@
 title: "Morgane"
 description: "Morgane is a 5-star Ferrugo character whose occupation is Gravekeeper."
 appliesTo: "Version 1.0"
-caveat: "Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site's own text."
+caveat: "Ferrugo is 腐化 in Traditional Chinese, 腐化 in Simplified Chinese, 腐食 in Japanese and 부식 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

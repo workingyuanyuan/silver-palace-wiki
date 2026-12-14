@@ -2,7 +2,7 @@
 title: "Alf"
 description: "Alf is a 4-star Ignis character whose occupation is Maid."
 appliesTo: "Version 1.0"
-caveat: "Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site's own text."
+caveat: "Ignis is 燃燒 in Traditional Chinese, 燃烧 in Simplified Chinese, 燃焼 in Japanese and 연소 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

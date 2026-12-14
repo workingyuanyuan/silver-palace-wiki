@@ -2,7 +2,7 @@
 title: "Detective"
 description: "Detective is a 5-star Gravitas character."
 appliesTo: "Version 1.0"
-caveat: "Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site's own text."
+caveat: "Gravitas is 重力 in Traditional Chinese, 重力 in Simplified Chinese, 重力 in Japanese and 중력 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

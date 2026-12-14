@@ -2,7 +2,7 @@
 title: "菲斯"
 description: "「菲斯」是四星重力属性角色，职业为招待。"
 appliesTo: "1.0 版本"
-caveat: "稀有度与属性取自 1.0.0.25 版游戏数据；介绍文字为官方网站原文。"
+caveat: "重力属性在英文版称 Gravitas，繁体中文版称「重力」，日文版称「重力」，韩文版称「중력」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方网站：角色介绍（文字表）"

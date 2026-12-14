@@ -2,7 +2,7 @@
 title: "Gratia"
 description: "Gratia is a 5-star Glacies character whose occupation is Knight."
 appliesTo: "Version 1.0"
-caveat: "Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site's own text."
+caveat: "Glacies is 凝結 in Traditional Chinese, 凝结 in Simplified Chinese, 凍結 in Japanese and 응결 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

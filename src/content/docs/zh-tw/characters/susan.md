@@ -2,7 +2,7 @@
 title: "梭閃"
 description: "「梭閃」是四星重力屬性角色，職業為信使。"
 appliesTo: "1.0 版本"
-caveat: "稀有度與屬性取自 1.0.0.25 版遊戲資料；介紹文字為官方網站原文。"
+caveat: "重力屬性在英文版稱 Gravitas，簡體中文版稱「重力」，日文版稱「重力」，韓文版稱「중력」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

@@ -24,11 +24,11 @@ VERIFIED = '2026-12-14'
 
 T = {
     'en': {
-        'list_title': 'Characters', 'list_desc': 'The {n} playable characters of Silver Palace at version 1.0, with rarity and element.',
+        'list_title': 'Characters', 'list_desc': 'The {n} playable characters of Silver Palace at version 1.0, {f} of them 5-star.',
         'list_caveat': 'The Detective is the protagonist; the official roster shows it twice, with two epithets and two figures.',
         'cols': ['Character', 'Occupation', 'Rarity', 'Element'], 'stars': '{r}★',
         'desc': '{name} is a {r}-star {el} character.', 'desc_t': '{name} is a {r}-star {el} character whose occupation is {title}.',
-        'caveat': 'Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site\'s own text.',
+        'caveat': '{el} is {zt} in Traditional Chinese, {zc} in Simplified Chinese, {ja} in Japanese and {ko} in Korean.',
         'caveat_lim': 'A limited character: the banner that features it does not add it to the permanent Standard Repertoire.',
         'profile': 'Profile', 'rows': ['Name', 'Occupation', 'Epithet', 'Rarity', 'Element'], 'forms': 'Epithets',
         'obtain': 'How to obtain', 'intro': 'Introduction',
@@ -39,11 +39,11 @@ T = {
         'applies': 'Version 1.0',
     },
     'zh-TW': {
-        'list_title': '角色列表', 'list_desc': '《白銀之城》1.0 版本的 {n} 名可操作角色，附稀有度與屬性。',
+        'list_title': '角色列表', 'list_desc': '《白銀之城》1.0 版本的 {n} 名可操作角色，其中 {f} 名為五星。',
         'list_caveat': '偵探是主角，官方角色名單列出兩次，各有稱號與立繪。',
         'cols': ['角色', '職業', '稀有度', '屬性'], 'stars': '{r}★',
         'desc': '「{name}」是{rz}星{el}屬性角色。', 'desc_t': '「{name}」是{rz}星{el}屬性角色，職業為{title}。',
-        'caveat': '稀有度與屬性取自 1.0.0.25 版遊戲資料；介紹文字為官方網站原文。',
+        'caveat': '{el}屬性在英文版稱 {en}，簡體中文版稱「{zc}」，日文版稱「{ja}」，韓文版稱「{ko}」。',
         'caveat_lim': '限定角色：其限定卡池結束後，不會加入常駐「固定劇目」。',
         'profile': '基本資料', 'rows': ['名稱', '職業', '稱號', '稀有度', '屬性'], 'forms': '稱號',
         'obtain': '取得方式', 'intro': '介紹',
@@ -54,11 +54,11 @@ T = {
         'applies': '1.0 版本',
     },
     'zh-CN': {
-        'list_title': '角色列表', 'list_desc': '《白银之城》1.0 版本的 {n} 名可操作角色，附稀有度与属性。',
+        'list_title': '角色列表', 'list_desc': '《白银之城》1.0 版本的 {n} 名可操作角色，其中 {f} 名为五星。',
         'list_caveat': '侦探是主角，官方角色名单列出两次，各有称号与立绘。',
         'cols': ['角色', '职业', '稀有度', '属性'], 'stars': '{r}★',
         'desc': '「{name}」是{rz}星{el}属性角色。', 'desc_t': '「{name}」是{rz}星{el}属性角色，职业为{title}。',
-        'caveat': '稀有度与属性取自 1.0.0.25 版游戏数据；介绍文字为官方网站原文。',
+        'caveat': '{el}属性在英文版称 {en}，繁体中文版称「{zt}」，日文版称「{ja}」，韩文版称「{ko}」。',
         'caveat_lim': '限定角色：其限定卡池结束后，不会加入常驻「固定剧目」。',
         'profile': '基本资料', 'rows': ['名称', '职业', '称号', '稀有度', '属性'], 'forms': '称号',
         'obtain': '获取方式', 'intro': '介绍',
@@ -69,11 +69,11 @@ T = {
         'applies': '1.0 版本',
     },
     'ja': {
-        'list_title': 'キャラクター一覧', 'list_desc': '『白銀の城』バージョン1.0の操作キャラクター{n}人と、そのレアリティ・属性。',
+        'list_title': 'キャラクター一覧', 'list_desc': '『白銀の城』バージョン1.0の操作キャラクター{n}人。うち★5は{f}人。',
         'list_caveat': '探偵は主人公で、公式のキャラクター一覧には二つ名と立ち絵の異なる2項目として載っている。',
         'cols': ['キャラクター', '職業', 'レアリティ', '属性'], 'stars': '★{r}',
         'desc': '「{name}」は★{r}・{el}属性のキャラクター。', 'desc_t': '「{name}」は★{r}・{el}属性のキャラクターで、職業は{title}。',
-        'caveat': 'レアリティと属性はバージョン1.0.0.25のゲームデータによる。紹介文は公式サイトの原文。',
+        'caveat': '{el}属性は英語版で{en}、繁体字中国語版で「{zt}」、簡体字中国語版で「{zc}」、韓国語版で「{ko}」と呼ばれる。',
         'caveat_lim': '限定キャラクター：限定ガチャの終了後、常設の「常設演目」には追加されない。',
         'profile': 'プロフィール', 'rows': ['名前', '職業', '二つ名', 'レアリティ', '属性'], 'forms': '二つ名',
         'obtain': '入手方法', 'intro': '紹介',
@@ -84,11 +84,11 @@ T = {
         'applies': 'バージョン1.0',
     },
     'ko': {
-        'list_title': '캐릭터 목록', 'list_desc': '〈실버 팰리스〉 1.0 버전의 조작 가능 캐릭터 {n}명과 등급·속성.',
+        'list_title': '캐릭터 목록', 'list_desc': '〈실버 팰리스〉 1.0 버전의 조작 가능 캐릭터 {n}명. 그중 5성은 {f}명.',
         'list_caveat': '탐정은 주인공이며, 공식 캐릭터 목록에는 칭호와 일러스트가 다른 두 항목으로 실려 있다.',
         'cols': ['캐릭터', '직업', '등급', '속성'], 'stars': '{r}성',
         'desc': '「{name}」은(는) {r}성 {el} 속성 캐릭터다.', 'desc_t': '「{name}」은(는) {r}성 {el} 속성 캐릭터이며, 직업은 {title}이다.',
-        'caveat': '등급과 속성은 1.0.0.25 버전 게임 데이터에 따른다. 소개 문구는 공식 사이트의 원문이다.',
+        'caveat': '{el} 속성은 영어판에서 {en}, 번체 중국어판에서 「{zt}」, 간체 중국어판에서 「{zc}」, 일본어판에서 「{ja}」라고 부른다.',
         'caveat_lim': '한정 캐릭터: 한정 공연이 끝난 뒤 「상설 공연」에 추가되지 않는다.',
         'profile': '프로필', 'rows': ['이름', '직업', '칭호', '등급', '속성'], 'forms': '칭호',
         'obtain': '획득 방법', 'intro': '소개',
@@ -175,7 +175,7 @@ def main():
             name = bare(r['name'][lang])
             el = terms[r['element']][lang]
             rows.append(f"| [{name}]({link(lang, 'characters/' + r['slug'])}) | {r['title'][lang] or '—'} | {t['stars'].format(r=r['rarity'])} | {el} |")
-        body = (frontmatter(title=t['list_title'], description=t['list_desc'].format(n=len(recs)), appliesTo=t['applies'],
+        body = (frontmatter(title=t['list_title'], description=t['list_desc'].format(n=len(recs), f=sum(r['rarity'] == 5 for r in recs)), appliesTo=t['applies'],
                             caveat=t['list_caveat'], lastVerified=VERIFIED, sources=[ui_src, lab_src])
                 + f"\n| {' | '.join(t['cols'][:3])} | {t['cols'][3]}[^1] |\n| --- | --- | --- | --- |\n" + '\n'.join(rows)
                 + f"\n\n[^1]: {t['fn']}: [release-roster.json]({lab_url})\n")
@@ -221,7 +221,7 @@ def main():
                 lines.append(f'> {para}' if para.strip() else '>')
             lines.append(f"\n[^1]: {t['fn']}: [release-roster.json]({lab_url})")
             fm = frontmatter(title=name, description=desc, appliesTo=t['applies'],
-                             caveat=t['caveat_lim'] if limited else t['caveat'], lastVerified=VERIFIED,
+                             caveat=t['caveat_lim'] if limited else t['caveat'].format(el=el, **{k.replace('zh-TW', 'zt').replace('zh-CN', 'zc'): v for k, v in terms[r['element']].items()}), lastVerified=VERIFIED,
                              sources=sources)
             art_fm = (f'art:\n  - title: {yq(t["src_ui"])}\n    url: {SITE}/{LANGS[lang][1]}/roles\n'
                       + ''.join(f'  - title: {yq(n)}\n    url: {u}\n' for n, u in files))

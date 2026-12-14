@@ -17,7 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 T = {
     'en': {
-        'list_title': 'Versions', 'list_desc': 'The versions of Silver Palace, from 1.0 (2026-12-14), with their dates and banners.',
+        'list_title': 'Versions', 'list_desc': 'The versions of Silver Palace, from 1.0, released worldwide on 2026-12-14.',
         'list_caveat': 'Times are UTC+8 unless a banner gives server time, which differs between the four servers.',
         'list_cols': ['Version', 'Release'], 'title': 'Version {v}',
         'desc': 'Version {v} is the launch version, released worldwide on {date}.',
@@ -32,7 +32,7 @@ T = {
         'note': 'Each kind of limited banner keeps its own guarantee count, which carries over to the next banner of that kind. The limited 5★ of a banner is not added to {std}.',
     },
     'zh-TW': {
-        'list_title': '版本列表', 'list_desc': '《白銀之城》自 1.0（2026-12-14）起的各版本，附日期與卡池。',
+        'list_title': '版本列表', 'list_desc': '《白銀之城》的版本，自 2026-12-14 全球公測的 1.0 起。',
         'list_caveat': '時間為 UTC+8；卡池寫明伺服器時間者例外，四個伺服器各不相同。',
         'list_cols': ['版本', '上線日期'], 'title': '{v} 版本',
         'desc': '{v} 版本是上線時的版本，{date} 全球公測。',
@@ -47,7 +47,7 @@ T = {
         'note': '每種限定卡池各自累計保底，次數延續到同類型的下一個卡池。卡池的限定五星不會加入{std}。',
     },
     'zh-CN': {
-        'list_title': '版本列表', 'list_desc': '《白银之城》自 1.0（2026-12-14）起的各版本，附日期与卡池。',
+        'list_title': '版本列表', 'list_desc': '《白银之城》的版本，自 2026-12-14 全球公测的 1.0 起。',
         'list_caveat': '时间为 UTC+8；卡池写明服务器时间者例外，四个服务器各不相同。',
         'list_cols': ['版本', '上线日期'], 'title': '{v} 版本',
         'desc': '{v} 版本是上线时的版本，{date} 全球公测。',
@@ -62,8 +62,8 @@ T = {
         'note': '每种限定卡池各自累计保底，次数继承到同类型的下一个卡池。卡池的限定5星不会加入{std}。',
     },
     'ja': {
-        'list_title': 'バージョン一覧', 'list_desc': '『白銀の城』の各バージョン。1.0（2026-12-14）から、日付とガチャを掲載。',
-        'list_caveat': '時刻はUTC+8。サーバー時間と明記されたガチャは除き、4つのサーバーで異なる。',
+        'list_title': 'バージョン一覧', 'list_desc': '『白銀の城』のバージョン。2026-12-14に全世界で配信開始した1.0から。',
+        'list_caveat': '時刻はUTC+8。サーバー時間と明記されたガチャの時刻は例外で、4つのサーバーごとに異なる。',
         'list_cols': ['バージョン', 'リリース日'], 'title': 'バージョン{v}',
         'desc': 'バージョン{v}はリリース時のバージョンで、{date}に全世界で配信開始。',
         'caveat': 'ガチャの終了時刻はサーバー時間で、4つのサーバーで異なる。リリース時刻はUTC+8。',
@@ -77,7 +77,7 @@ T = {
         'note': '限定ガチャの確定獲得カウントは種類ごとに数えられ、同じ種類の次のガチャに引き継がれる。限定★5は{std}には追加されない。',
     },
     'ko': {
-        'list_title': '버전 목록', 'list_desc': '〈실버 팰리스〉의 버전. 1.0(2026-12-14)부터 날짜와 공연(뽑기)을 정리.',
+        'list_title': '버전 목록', 'list_desc': '〈실버 팰리스〉의 버전. 2026-12-14에 글로벌 정식 출시된 1.0부터.',
         'list_caveat': '시간은 UTC+8이다. 서버 시간으로 표기된 공연은 예외이며 네 서버마다 다르다.',
         'list_cols': ['버전', '출시일'], 'title': '{v} 버전',
         'desc': '{v} 버전은 출시 당시의 버전으로, {date}에 글로벌 정식 출시되었다.',

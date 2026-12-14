@@ -20,14 +20,10 @@ sources:
 
 ## Game
 
-| Genre | Open-world detective adventure ARPG |
-| --- | --- |
 | Publisher | Elementa |
+| --- | --- |
 | Engine | Unreal Engine 5 |
 | Global launch | 2026-12-14 11:00 (UTC+8) |
 | Platforms | PC (official launcher, Epic Games Store), iOS, Android, PlayStation 5 |
-
-## Sections
-
-- [Characters](/characters/): The 20 playable characters at version 1.0: rarity, element, introduction
-- [Versions](/versions/): Version 1.0 and its banners
+| [Playable characters](/characters/) | 20 at version 1.0, 8 of them 5-star |
+| [Versions](/versions/) | 1.0, with one character banner and one Motive banner |

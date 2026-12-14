@@ -1,6 +1,6 @@
 ---
 title: "Versions"
-description: "The versions of Silver Palace, from 1.0 (2026-12-14), with their dates and banners."
+description: "The versions of Silver Palace, from 1.0, released worldwide on 2026-12-14."
 appliesTo: "Version 1.0"
 caveat: "Times are UTC+8 unless a banner gives server time, which differs between the four servers."
 lastVerified: 2026-12-14

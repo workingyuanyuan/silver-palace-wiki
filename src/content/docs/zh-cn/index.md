@@ -20,14 +20,10 @@ sources:
 
 ## 游戏
 
-| 类型 | 开放世界侦探冒险 ARPG |
-| --- | --- |
 | 发行 | Elementa |
+| --- | --- |
 | 引擎 | 虚幻引擎 5 |
 | 全球公测 | 2026-12-14 11:00（UTC+8） |
 | 平台 | PC（官方启动器、Epic Games Store）、iOS、Android、PlayStation 5 |
-
-## 分区
-
-- [角色列表](/zh-cn/characters/): 1.0 版本的 20 名可操作角色：稀有度、属性、介绍
-- [版本列表](/zh-cn/versions/): 1.0 版本与其卡池
+| [可操作角色](/zh-cn/characters/) | 1.0 版本共 20 名，其中 8 名为五星 |
+| [版本](/zh-cn/versions/) | 1.0，角色卡池与动机卡池各一 |

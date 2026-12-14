@@ -2,7 +2,7 @@
 title: "藍舌"
 description: "「藍舌」是四星輻射屬性角色，職業為軍師。"
 appliesTo: "1.0 版本"
-caveat: "稀有度與屬性取自 1.0.0.25 版遊戲資料；介紹文字為官方網站原文。"
+caveat: "輻射屬性在英文版稱 Radiatio，簡體中文版稱「辐射」，日文版稱「輝核」，韓文版稱「방사」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

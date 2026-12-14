@@ -2,7 +2,7 @@
 title: "Grimm"
 description: "Grimm is a 4-star Fulmen character whose occupation is Journalist."
 appliesTo: "Version 1.0"
-caveat: "Rarity and element come from the game data of version 1.0.0.25; the introduction is the official site's own text."
+caveat: "Fulmen is 電激 in Traditional Chinese, 电激 in Simplified Chinese, 電撃 in Japanese and 전격 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"
