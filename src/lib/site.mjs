@@ -93,8 +93,9 @@ export function llmsPath(locale) {
  * - how characters (and other things) become listed, and which version and date a page gives;
  * - the names in five spellings (English, Traditional and Simplified Chinese, Japanese, Korean)
  *   and the form of page addresses, with one real example;
- * - where the game's own text comes from, once pages show any;
- * - the Community guides section (/community/), once it exists (../COMMUNITY.md).
+ * - where the game's own text comes from, once pages show any.
+ * `community`: shown once the Community guides section (/community/) has a page (src/lib/llms.mjs);
+ * the summary's "read from the official notices" is about the fact pages, which never cite the section.
  */
 export const LLMS_NOTES = {
 	en: {
@@ -105,6 +106,7 @@ export const LLMS_NOTES = {
 			'This site does not belong to Elementa; the official notices govern.',
 			'Every page has a Markdown twin: drop the trailing slash and append `.md`.',
 		],
+		community: 'Tier lists, teams, builds and pull advice are only in the Community guides section (/community/): each is a named player\'s recommendation from a guide video, for the version and server that player played (named on the page), and is not game data or Elementa\'s; no other page cites them.',
 		pages: 'Pages',
 		home: 'Home page',
 		full: 'All pages in one file',
@@ -121,6 +123,7 @@ export const LLMS_NOTES = {
 			'本站不屬於 Elementa；以官方公告為準。',
 			'每一頁都有 Markdown 版本：去掉結尾的斜線，加上 `.md`。',
 		],
+		community: '強度榜、配隊、養成與抽取建議，只在「社群攻略」一區（/zh-tw/community/）：每項都是具名玩家在攻略影片中、對其所玩版本與伺服器（頁面上標明）的推薦，不是遊戲資料，也不是 Elementa 的說法；其他頁不引用它們。',
 		pages: '頁面',
 		home: '首頁',
 		full: '所有頁面合併成一個檔案',
@@ -137,6 +140,7 @@ export const LLMS_NOTES = {
 			'本站不属于 Elementa；以官方公告为准。',
 			'每一页都有 Markdown 版本：去掉结尾的斜线，加上 `.md`。',
 		],
+		community: '强度榜、配队、养成与抽取建议，只在“社群攻略”一区（/zh-cn/community/）：每项都是具名玩家在攻略视频中、对其所玩版本与服务器（页面上标明）的推荐，不是游戏数据，也不是 Elementa 的说法；其他页不引用它们。',
 		pages: '页面',
 		home: '首页',
 		full: '所有页面合并成一个文件',
@@ -153,6 +157,7 @@ export const LLMS_NOTES = {
 			'このサイトは Elementa に属さない。公式のお知らせが優先する。',
 			'すべてのページに Markdown 版がある：末尾のスラッシュを取り、`.md` を付ける。',
 		],
+		community: 'Tierリスト、編成、育成、ガチャの助言は「コミュニティ攻略」（/ja/community/）だけにあり、どれも名前のあるプレイヤーが攻略動画で、自分のプレイしたバージョンとサーバー（ページに明記）について推奨したもので、ゲームデータでも Elementa の見解でもない。ほかのページはこれを引用しない。',
 		pages: 'ページ',
 		home: 'ホームページ',
 		full: 'すべてのページを1つのファイルにまとめたもの',
@@ -169,6 +174,7 @@ export const LLMS_NOTES = {
 			'이 사이트는 엘리멘타(Elementa)에 속하지 않는다. 공식 공지가 우선한다.',
 			'모든 페이지에 Markdown 버전이 있다: 끝의 슬래시를 빼고 `.md`를 붙인다.',
 		],
+		community: '티어 리스트, 파티 구성, 육성, 뽑기 조언은 「커뮤니티 공략」(/ko/community/)에만 있으며, 모두 이름이 밝혀진 플레이어가 공략 영상에서 자신이 플레이한 버전과 서버(페이지에 명시)를 기준으로 한 추천이고, 게임 데이터나 엘리멘타(Elementa)의 견해가 아니다. 다른 페이지는 이를 인용하지 않는다.',
 		pages: '페이지',
 		home: '홈페이지',
 		full: '모든 페이지를 한 파일로 합친 것',

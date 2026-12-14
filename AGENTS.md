@@ -12,6 +12,7 @@ An unofficial wiki for the game Silver Palace (白銀之城 / 白银之城 / 白
 - Primary source: the official notices on `https://silverpalace.elementagames.com/`; a notice has another id in each language (`records/notices.json`). Rarity and element come from the game data in `AmicBeam/silver_palace_lab` at the pinned commit, cited by a footnote on every page that shows them. `SOURCES.md` holds what each source allows and what was taken.
 - Banner periods are server time (four servers, each its own); a page gives them as the notice does, with "server time". The launch time keeps the zone of each language's edition: UTC+8 in English and Chinese, JST in Japanese, KST in Korean.
 - Look: drawn from the game's 1.0 screens so that a player knows the game at a glance (owner, 2026-12-14): midnight navy with glowing spirals in the margins (ink lines on the light theme; `scripts/draw-eddies.py` draws them), gold hairlines, h2 medallions with a CSS Roman numeral, tables as panels, page notes as a paper document (`src/styles/silver.css`, its head comment).
+- Community guides (`../COMMUNITY.md`; owner, 2026-12-14): the sources are every 2026-12-12 guide of the launch partner creators and the launch-day guides; pages are the tier list, the beginner page and one page per character with advice beyond a tier, and no teams page (a main damage dealer's teams go on its page, early teams on the beginner page). A Motive, gear set or catalyst name with no official string in a language shows the Simplified name. zh-cn sentences are converted from zh-tw by OpenCC (agent). Commands: `pipeline/README.md`, Community section.
 - A character or banner that a notice announces goes on a fact page once it is in the game, not before (owner, 2026-12-14); its notice waits in `upstream/held.json` until then.
 
 ## Open
@@ -28,6 +29,8 @@ An unofficial wiki for the game Silver Palace (白銀之城 / 白银之城 / 白
 pnpm build
 pnpm verify
 pnpm preview
+pnpm scout watch
+python3 -I pipeline/build_community.py --check <claims.json or folder>
 ```
 
 `pnpm verify` runs `scripts/check-agents.mjs`, `pipeline/check_prose.py`, the build and `scripts/check-dist.mjs`. After a build, `node scripts/prose-review.mjs run` reads the prose the ledger lacks (`../AGENTS.md`, Acceptance).

@@ -56,9 +56,9 @@ const LIMIT = 5000;
 const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
 const SECTIONS = ['characters', 'versions', 'systems', 'community'].filter(hasPage);
 // Section index pages that the home page links within its first 5,000 extracted characters, in
-// every language where they exist; each lists the pages of its section. None yet: add each
-// index page as its section is written.
-const INDEX_PAGES = ['characters', 'versions'];
+// every language where they exist; each lists the pages of its section. Add each index page as
+// its section is written.
+const INDEX_PAGES = ['characters', 'versions', 'community'];
 
 // Each language's page cites its own language's edition of an official notice or page
 // (`/<lang>/newsDetail?id=<n>`, `/<lang>/roles`): the notice has another id in each language,
@@ -431,13 +431,14 @@ async function main() {
 		// The answer under the title is one short sentence: LOCALES gives each language's limit
 		// (English 110, Chinese 70, Japanese 70, Korean 90 characters).
 		const maxAnswer = localeOf(id).maxDescription;
-		// On a page about one thing (a character, a chapter), the answer line does not repeat the game's
-		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
+		// On a page about one thing (a character, a chapter, one character's community guide), the answer
+		// line does not repeat the game's name: the reader is on that game's wiki (root AGENTS.md, Content
+		// contract). The community index, tier list and beginner page are about a set and keep it.
 		{
 			const loc = localeOf(id);
 			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && /^(characters|versions)\/./.test(bare)) {
+			if (home && (/^(characters|versions)\/./.test(bare) || /^community\/(?!tier-list$|beginner$)./.test(bare))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -518,7 +519,9 @@ async function main() {
 	for (const locale of LOCALES) {
 		const name = llmsPath(locale);
 		const head = llmsTxt.get(locale).slice(0, LIMIT);
-		for (const note of LLMS_NOTES[locale.lang].notes) {
+		// The community note (src/lib/llms.mjs) once the section has a page.
+		const notes = [...LLMS_NOTES[locale.lang].notes, ...(SECTIONS.includes('community') ? [LLMS_NOTES[locale.lang].community] : [])];
+		for (const note of notes) {
 			if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
 		}
 		const links = [

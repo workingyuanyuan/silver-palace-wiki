@@ -1,0 +1,40 @@
+{
+ "_about": "Hand-kept names for the community claims (pipeline/build_community.py). `detective_forms`: the lab id of each Detective form -> the index of that form in records/characters.json `forms`. `motives`: official names of a Motive (key: its id in release-motives.json) in the languages a notice of the launch gives, with the notice (records/notices.json key); a Motive not listed here shows its Simplified data name in en, ja and ko and the OpenCC s2tw conversion of it in zh-tw (owner, 2026-12-14). `words`: the words a claim's table or rotation uses, each with the notice that gives it or `plain` where no notice names it (the site's own words). `dupe`: how {dupe:n} is shown.",
+ "detective_forms": {
+  "_why": "Lab 1001 (雾宁, code Munin) is the female form and 1002 (海基, code Hugin) the male form (community spec); form 0 of the record (epithet 乌鸦的利爪, art char_2d_img_0) shows the female figure and form 1 (乌鸦的白喙, char_2d_img_1) the male figure.",
+  "1001": 0,
+  "1002": 1
+ },
+ "motives": {
+  "12053001": {"en": "The Burning Stone Mystery", "zh-TW": "石中流火之謎", "ja": "石中を流れる炎の謎", "ko": "돌 속의 흐르는 불 수수께끼", "notice": "banner-her-heart"},
+  "12043001": {"en": "The Office Mystery", "zh-TW": "辦公室之謎", "ja": "オフィスの謎", "ko": "사무실 수수께끼", "notice": "banner-her-heart"},
+  "12046001": {"en": "The Duplicity Mystery", "zh-TW": "假真心之謎", "ja": "偽心の謎", "ko": "거짓된 진심의 수수께끼", "notice": "banner-her-heart"},
+  "12042001": {"en": "The Heart Rate Mystery", "zh-TW": "心跳率之謎", "ja": "心拍数の謎", "ko": "심박수의 수수께끼", "notice": "banner-her-heart"},
+  "12051001": {"en": "The Doppelganger Mystery", "zh-TW": "鏡中你我之謎", "ja": "鏡に映る二人の謎", "ko": "거울 속 너와 나의 수수께끼", "notice": "packs-launch"}
+ },
+ "words": {
+  "motive": {"en": "Motive", "zh-TW": "動機", "zh-CN": "动机", "ja": "モーティヴ", "ko": "동기", "notice": "banner-her-heart"},
+  "catalyst": {"en": "Catalyst", "zh-TW": "催化劑", "zh-CN": "催化剂", "ja": "触媒", "ko": "촉매제", "notice": "feedback-dichotomy"},
+  "suit": {"en": "Gear set", "zh-TW": "套裝", "zh-CN": "套装", "ja": "セット", "ko": "세트", "notice": "plain"},
+  "stats_main": {"en": "Main stats", "zh-TW": "主屬性", "zh-CN": "主属性", "ja": "メインステータス", "ko": "주 능력치", "notice": "plain"},
+  "stats_sub": {"en": "Substats", "zh-TW": "副屬性", "zh-CN": "副属性", "ja": "サブステータス", "ko": "부 능력치", "notice": "plain"}
+ },
+ "actions": {
+  "_about": "A rotation step's `do`: the creator's words joined by \" > \", each optionally followed by *n (times). Key: the creator's Simplified word.",
+  "普攻": {"en": "basic attack", "zh-TW": "普攻", "zh-CN": "普攻", "ja": "通常攻撃", "ko": "일반 공격", "notice": "plain"},
+  "蓄力攻击": {"en": "Charged Attack", "zh-TW": "蓄力攻擊", "zh-CN": "蓄力攻击", "ja": "チャージ攻撃", "ko": "차지 공격", "notice": "combat-edition"},
+  "重击": {"en": "Charged Attack", "zh-TW": "蓄力攻擊", "zh-CN": "蓄力攻击", "ja": "チャージ攻撃", "ko": "차지 공격", "notice": "combat-edition", "_why": "the creators' word for the long-press basic attack, which the game data calls 蓄力攻击"},
+  "蓄力技能": {"en": "Charged Skill", "zh-TW": "蓄力技能", "zh-CN": "蓄力技能", "ja": "チャージスキル", "ko": "차지 스킬", "notice": "combat-edition"},
+  "战技": {"en": "Skill", "zh-TW": "技能", "zh-CN": "技能", "ja": "スキル", "ko": "스킬", "notice": "field-manual-1", "_why": "the combat style 战技输出 is Skill Striker, スキル火力, 스킬 딜러 (field-manual-2); the slot is 技能 in Field Manual I"},
+  "技能": {"en": "Skill", "zh-TW": "技能", "zh-CN": "技能", "ja": "スキル", "ko": "스킬", "notice": "field-manual-1"},
+  "奇袭技": {"en": "Tactical Assault", "zh-TW": "奇襲技", "zh-CN": "奇袭技", "ja": "奇襲", "ko": "기습기", "notice": "field-manual-1"},
+  "绝技": {"en": "Ultimate", "zh-TW": "絕技", "zh-CN": "绝技", "ja": "必殺技", "ko": "필살기", "notice": "field-manual-1"},
+  "处决": {"en": "Execution", "zh-TW": "處決", "zh-CN": "处决", "ja": "致命攻撃", "ko": "처형", "notice": "field-manual-1"},
+  "闪避": {"en": "Dodge", "zh-TW": "閃避", "zh-CN": "闪避", "ja": "回避", "ko": "회피", "notice": "field-manual-2"},
+  "化解": {"en": "Parry", "zh-TW": "化解", "zh-CN": "化解", "ja": "パリィ", "ko": "패링", "notice": "field-manual-2"},
+  "闪避反击": {"en": "Dodge Counter", "zh-TW": "閃避反擊", "zh-CN": "闪避反击", "ja": "回避反撃", "ko": "회피 반격", "notice": "field-manual-2"},
+  "化解反击": {"en": "Parry Counter", "zh-TW": "化解反擊", "zh-CN": "化解反击", "ja": "パリィ反撃", "ko": "패링 반격", "notice": "field-manual-2"},
+  "切人": {"en": "switch", "zh-TW": "切人", "zh-CN": "切人", "ja": "交代", "ko": "교체", "notice": "plain"}
+ },
+ "dupe": {"_why": "本性 (the game data's term for copies) has no edition in any cached notice or text table; the Simplified term is shown in every language.", "en": "本性 {n}", "zh-TW": "本性 {n}", "zh-CN": "本性 {n}", "ja": "本性{n}", "ko": "本性 {n}"}
+}
