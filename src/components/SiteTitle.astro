@@ -1,0 +1,104 @@
+---
+// Override of Starlight's SiteTitle: the site name, a mark that the site is not the
+// publisher's, and a link to the first page of each top-level sidebar group, in the sidebar's
+// order and labels. The Markdown twin, llms.txt and index.json are linked from the page notes
+// (MarkdownContent.astro).
+//
+// Placeholder look: the mark before the name is a plain square drawn in CSS. The real header
+// is designed with the skin (../../LOOK.md, Header and frame).
+import { LABELS, pageId, localeOf } from '../lib/site.mjs';
+
+const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
+// The header follows the address: on Starlight's English fallback at another language's
+// address it stays in that language.
+const t = LABELS[localeOf(pageId(routeId)).lang];
+const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
+const sections = sidebar
+	.filter((entry) => entry.type === 'group')
+	.map((group) => {
+		const inner = links(group.entries);
+		return { label: group.label, href: inner[0]?.href, current: inner.some((e) => e.isCurrent) };
+	})
+	.filter((s) => s.href);
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+	<span class="name">{siteTitle}</span>
+	<span class="unofficial">{t.unofficial}</span>
+</a>
+<nav class="sections" aria-label={t.sections}>
+	{sections.map((s) => <a href={s.href} aria-current={s.current ? 'true' : undefined}>{s.label}</a>)}
+</nav>
+
+<style>
+	.site-title {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.65rem;
+		font-size: 1.2rem;
+		font-weight: 600;
+		line-height: 1;
+		color: var(--sl-color-white);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	/* The mark: a plain silver square, drawn with no text so that it adds nothing to the page text. */
+	.site-title::before {
+		content: '';
+		flex: none;
+		width: 0.85rem;
+		height: 0.85rem;
+		background: var(--sp-silver);
+	}
+	.unofficial {
+		padding: 0.25em 0.55em;
+		border: 1px solid var(--sl-color-gray-4);
+		color: var(--sl-color-gray-2);
+		font-size: 0.66rem;
+		font-weight: 600;
+		letter-spacing: 0.04em;
+	}
+	@media (max-width: 50rem) {
+		.site-title {
+			gap: 0.45rem;
+			font-size: 1rem;
+		}
+		.unofficial {
+			padding: 0.2em 0.4em;
+			font-size: 0.6rem;
+		}
+	}
+	.sections {
+		display: none;
+		align-items: center;
+		gap: 0.25rem;
+		margin-inline-start: 1.5rem;
+		font-size: 0.95rem;
+		white-space: nowrap;
+	}
+	@media (min-width: 72rem) {
+		.sections {
+			display: flex;
+		}
+	}
+	@media (min-width: 72rem) and (max-width: 80rem) {
+		.sections {
+			gap: 0.1rem;
+			margin-inline-start: 1rem;
+		}
+	}
+	.sections a {
+		padding: 0.35em 0.9em;
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.sections a[aria-current] {
+		box-shadow: inset 0 -2px 0 var(--sp-silver);
+		color: var(--sl-color-white);
+		font-weight: 600;
+	}
+	.sections a:not([aria-current]):hover,
+	.sections a:not([aria-current]):focus-visible {
+		color: var(--sl-color-white);
+	}
+</style>

@@ -1,0 +1,372 @@
+/*
+ * Placeholder skin for the Silver Palace wiki: neutral colours (a dark navy ground, silver-grey
+ * text) on Starlight's standard HTML, so that the build and the checks run. The real look is
+ * designed later from a study of the game's own interface (../../../LOOK.md, Design).
+ * Rule: every decorative character is drawn with CSS `content`, never written into the page
+ * text, and scripts/check-dist.mjs has a pattern for each (check 5).
+ */
+
+:root,
+::backdrop {
+	--sp-silver: #b9c2cf;
+
+	--sl-color-white: #eef1f6;
+	--sl-color-gray-1: #d9dee7;
+	--sl-color-gray-2: #b9c0cc;
+	--sl-color-gray-3: #8a93a3;
+	--sl-color-gray-4: #4d566a;
+	--sl-color-gray-5: #2b3348;
+	--sl-color-gray-6: #172036;
+	--sl-color-black: #0e1526;
+
+	--sl-color-accent-low: #1f2c4a;
+	--sl-color-accent: #9fb0cc;
+	--sl-color-accent-high: #dbe3f0;
+
+	--sl-color-bg-nav: var(--sl-color-black);
+	--sl-color-bg-sidebar: var(--sl-color-black);
+	--sl-color-hairline: var(--sl-color-gray-5);
+	--sl-color-hairline-shade: var(--sl-color-gray-5);
+
+	--sl-text-h1: 1.75rem;
+	--sl-text-h2: 1.375rem;
+	--sl-text-h3: 1.15rem;
+	--sl-text-h4: 1.025rem;
+	--sl-content-width: 50rem;
+}
+
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--sp-silver: #6b7585;
+
+	--sl-color-white: #121a2b;
+	--sl-color-gray-1: #1f2838;
+	--sl-color-gray-2: #343e50;
+	--sl-color-gray-3: #576174;
+	--sl-color-gray-4: #8a93a3;
+	--sl-color-gray-5: #c6ccd6;
+	--sl-color-gray-6: #e3e7ee;
+	--sl-color-gray-7: #eef1f5;
+	--sl-color-black: #f7f8fb;
+
+	--sl-color-accent-low: #d6deec;
+	--sl-color-accent: #34507f;
+	--sl-color-accent-high: #1b2c4d;
+
+	--sl-color-bg-nav: var(--sl-color-black);
+	--sl-color-bg-sidebar: var(--sl-color-black);
+	--sl-color-hairline: var(--sl-color-gray-5);
+	--sl-color-hairline-shade: var(--sl-color-gray-5);
+}
+
+@media (min-width: 50em) {
+	:root {
+		--sl-text-h1: 2rem;
+		--sl-text-h2: 1.5rem;
+		--sl-text-h3: 1.2rem;
+		--sl-text-h4: 1.05rem;
+	}
+}
+
+/* Korean breaks between words, not inside them. */
+:root[lang='ko'] {
+	word-break: keep-all;
+}
+
+/* Wide windows: the table of contents keeps the width of the left sidebar and the text
+   column sits in the middle of the space between the two. Starlight's default gives the
+   table of contents all the spare width and pushes the text column against it. */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: auto;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+/* The text column: 50rem, 60rem from 110rem, as on every site. */
+@media (min-width: 110rem) {
+	:root {
+		--sl-content-width: 60rem;
+	}
+}
+
+/* Frame (root AGENTS.md, Visible page): no line between the text and either sidebar or
+   beside nested sidebar items, no visible heading over the table of contents, sidebar
+   scrollbars only under the pointer, a fade on the edge that has more to scroll, one
+   header row, and one centred frame on very wide windows. Shared by every skin; see the
+   "Frame" row in STACK.md. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		border-inline-end: 0;
+		scroll-padding-block: 1rem;
+	}
+}
+.sidebar-content ul ul li {
+	border-inline-start: 0;
+}
+/* The heading names the nav for screen readers (aria-labelledby), so it is hidden, not removed.
+   The phone's "On this page" toggle is its only control and stays. */
+starlight-toc h2 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+/* The current heading: a static bar at the list edge, drawn as a border so that it survives
+   forced colours. Indentation is padding, so the bar sits at the same edge at every depth. */
+starlight-toc a {
+	border-inline-start: 2px solid transparent;
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--sl-color-accent);
+}
+@media (forced-colors: active) {
+	starlight-toc a:not([aria-current='true']) {
+		border-inline-start-color: Canvas;
+	}
+}
+@media (min-width: 72rem) {
+	.right-sidebar {
+		border-inline-start: 0;
+		width: var(--sl-sidebar-width);
+		scroll-padding-block: calc(var(--sl-nav-height) + 1rem) 1rem;
+	}
+}
+/* Scrollbar only while the pointer is over a sidebar or focus is in it. Below 50rem the
+   pane is the phone menu and keeps the system scrollbar; the table of contents is a
+   sidebar from 72rem (Starlight hides its scrollbar altogether). Forced colours reset
+   scrollbar-color to the system scrollbar. */
+@media (min-width: 50rem) and (hover: hover) {
+	.sidebar-pane {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+	}
+	.sidebar-pane:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+@media (min-width: 72rem) and (hover: hover) {
+	.right-sidebar {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+		scrollbar-gutter: stable;
+	}
+	.right-sidebar:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+/* Edge fade, only where the browser drives it by scroll position: the top edge fades once
+   the list has moved, the bottom edge until its end. A list that does not scroll has no
+   timeline, keeps 0px and shows no fade. No static fallback: it would dim the last item. */
+@property --fade-top {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@property --fade-bottom {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@keyframes edge-fade {
+	0% {
+		--fade-top: 0px;
+		--fade-bottom: 1rem;
+	}
+	8% {
+		--fade-top: 1rem;
+	}
+	92% {
+		--fade-bottom: 1rem;
+	}
+	100% {
+		--fade-top: 1rem;
+		--fade-bottom: 0px;
+	}
+}
+/* The right sidebar only from 72rem: below that it holds the phone's fixed "On this page" bar
+   in a box of no height, and a mask on it hides the bar. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			--fade-start: 0px;
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			/* Longhands only: with the `animation` shorthand the build folds the timeline into it,
+			   which Chromium rejects, and the fade never runs. */
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	@media (min-width: 72rem) {
+		/* The table of contents starts behind the fixed header; its visible top edge is below it. */
+		.right-sidebar {
+			--fade-start: var(--sl-nav-height);
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	/* Keyboard focus is never dimmed, and forced colours show the lists plain. */
+	.sidebar-pane:has(:focus-visible),
+	.right-sidebar:has(:focus-visible) {
+		mask-image: none;
+	}
+	@media (forced-colors: active) {
+		.sidebar-pane,
+		.right-sidebar {
+			mask-image: none;
+		}
+	}
+}
+/* Header: the site name on the left, the section links in the middle, the buttons on the right,
+   and search at the top of the left sidebar. The side tracks never shrink below their content,
+   so where the left side is wide the links move right instead of being cut. Search stays the
+   one instance Starlight renders (one dialog, one Ctrl+K), moved by position only: in the tab
+   order it follows the section links. The sidebar's ground is the page's (see above), so the
+   band under it needs none. Pages without a sidebar (404) keep search in the header's middle. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] {
+		--search-band: 3.5rem;
+	}
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		position: absolute;
+		inset-block-start: var(--sl-nav-height);
+		inset-inline-start: var(--frame-gap, 0px);
+		box-sizing: border-box;
+		width: var(--sl-sidebar-width);
+		height: var(--search-band);
+		align-items: flex-end;
+		padding-inline: var(--sl-sidebar-pad-x);
+	}
+	:root[data-has-sidebar] header.header > .header > .right-group {
+		grid-column: 3;
+		justify-self: end;
+	}
+	:root[data-has-sidebar] .sidebar-pane {
+		inset-block-start: calc(var(--sl-nav-height) + var(--search-band));
+	}
+}
+@media (min-width: 72rem) {
+	header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) minmax(10rem, 22rem) minmax(max-content, 1fr);
+	}
+	header.header > .header > .right-group {
+		justify-self: end;
+	}
+}
+@media screen and (min-width: 72rem) {
+	:root[data-has-sidebar] header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper {
+		display: contents;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > .site-title {
+		grid-column: 1;
+		justify-self: start;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > nav {
+		grid-column: 2;
+		margin-inline: 0;
+	}
+}
+/* Very wide windows: header, sidebar, text and table of contents in one centred frame.
+   --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
+@media (min-width: 72rem) {
+	:root {
+		--frame-gap: max(0px, (100% - 120rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--frame-gap));
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--frame-gap);
+	}
+	.main-frame {
+		padding-inline: calc(var(--sl-content-inline-start, 0rem) + var(--frame-gap)) var(--frame-gap);
+	}
+}
+
+/* The rule under the title spans the text column only (../../../LOOK.md, Header and frame). */
+.content-panel + .content-panel {
+	border-top: 0;
+	padding-top: 0;
+}
+.content-panel + .content-panel > .sl-container {
+	border-top: 1px solid var(--sl-color-hairline);
+	padding-top: 1.5rem;
+}
+
+/* The key visual spans the text column on the home page. */
+.sl-markdown-content img[src*='/art/'] {
+	display: block;
+}
+.sl-markdown-content img[src*='/art/key-visual.'] {
+	width: 100%;
+	height: auto;
+}
+
+/* Tables: on a phone a wide table scrolls inside itself, and no column folds to one character. */
+@media (max-width: 50rem) {
+	.sl-markdown-content table:not(:where(.not-content *)) {
+		display: block;
+		overflow-x: auto;
+	}
+	.sl-markdown-content :is(td, th):not(:where(.not-content *)) {
+		min-width: 5rem;
+	}
+	.sl-markdown-content td code {
+		overflow-wrap: anywhere;
+	}
+}
+
+/* The page notes. */
+.sl-markdown-content .facts.facts {
+	clear: both;
+	border: 1px solid var(--sl-color-hairline);
+	background: var(--sl-color-gray-6);
+}
+.sl-markdown-content .facts dt {
+	color: var(--sl-color-gray-3);
+	font-weight: 600;
+}
+
+/* The one-sentence answer: a silver bar at its start. */
+.sl-markdown-content .answer {
+	border-inline-start: 3px solid var(--sp-silver);
+}
+
+/* Footnotes (a fact from one secondary source): the brackets around the mark and the glyph of
+   the back link are drawn here, since the plugin in src/lib/hast-base.mjs leaves the link without text. */
+.sl-markdown-content section.footnotes {
+	margin-top: 2rem;
+	border-top: 1px solid var(--sl-color-hairline);
+	padding-top: 0.75rem;
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content sup > a[data-footnote-ref] { text-decoration: none; padding-inline: 0.1em; }
+.sl-markdown-content sup > a[data-footnote-ref]::before { content: '['; }
+.sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
+.sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
+.sl-markdown-content .data-footnote-backref::after { content: '↩'; }
