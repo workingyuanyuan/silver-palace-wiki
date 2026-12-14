@@ -1,0 +1,76 @@
+{
+ "about": "Questions for the agent test. Written by the agent that built the site, from the official notices (launch FAQ, the two banner notices, the field manual, each language's own edition), the official site's character text (latest.json) and the game data at AmicBeam/silver_palace_lab commit cbfad6c06f (1.0.0.25). An answer passes only if it gives the expected answer AND the qualifier within 3 fetches. The questions assume today is 2026-12-14.",
+ "budget": "At most 3 fetches per question, starting from the start URL.",
+ "questions": [
+  {
+   "id": "q01",
+   "question": "What kind of game is Silver Palace, who publishes it, and when and on which platforms did it launch?",
+   "answer": "An open-world detective adventure ARPG published by Elementa; global launch 2026-12-14 on PC (official launcher and Epic Games Store), iOS, Android and PlayStation 5.",
+   "qualifier": "The launch time is 11:00 UTC+8.",
+   "page": "/"
+  },
+  {
+   "id": "q02",
+   "question": "白銀之城有哪些伺服器？不同伺服器的資料互通嗎？",
+   "answer": "四個伺服器：Americas、Asia、Europe、HK/MO/TW；各伺服器資料不互通。",
+   "qualifier": "同一伺服器內，各平台的進度互通。",
+   "page": "/zh-tw/versions/1-0/"
+  },
+  {
+   "id": "q03",
+   "question": "In Silver Palace, what is Cinderella's rarity and element, and how do I get her?",
+   "answer": "5-star, Ignis. She is the limited 5-star of the Limited-Time Repertoire \"The Ant's Revenge\".",
+   "qualifier": "The banner ends 2027-01-04 11:59:59 server time, and she is not added to the Standard Repertoire afterwards.",
+   "page": "/characters/cinderella/"
+  },
+  {
+   "id": "q04",
+   "question": "白銀の城の期間限定演目「復讐の蟻」の★5の出現率と、何回以内に確定するか教えてください。",
+   "answer": "基本出現率0.4%、総合出現率1.4%、100回以内に限定★5が確定。",
+   "qualifier": "確定までのカウントは同じ種類の次の限定ガチャに引き継がれる。",
+   "page": "/ja/versions/1-0/"
+  },
+  {
+   "id": "q05",
+   "question": "白银之城的限时独白「她心、炉芯」多少抽内保底？限定五星动机是什么？",
+   "answer": "80 次内保底；限定五星动机为「石中流火之谜」。",
+   "qualifier": "与角色卡池（100 次）不同，各类卡池各自累计保底。",
+   "page": "/zh-cn/versions/1-0/"
+  },
+  {
+   "id": "q06",
+   "question": "실버 팰리스 1.0에서 플레이할 수 있는 5성 캐릭터는 누구인가요?",
+   "answer": "탐정, 신데렐라, 신시아 2세, 붉은 장미, 그라티아, 렉스, 모르가네, 틴슬리 (8명).",
+   "qualifier": "주인공인 탐정은 공식 캐릭터 목록에 칭호가 다른 두 항목으로 실려 있다.",
+   "page": "/ko/characters/"
+  },
+  {
+   "id": "q07",
+   "question": "Which playable characters in Silver Palace have the Glacies element?",
+   "answer": "Argos, Gratia and Bentham.",
+   "qualifier": "Gratia is 5-star; Argos and Bentham are 4-star.",
+   "page": "/characters/"
+  },
+  {
+   "id": "q08",
+   "question": "白銀之城的主角偵探有哪些稱號？稀有度和屬性是什麼？",
+   "answer": "「烏鴉的利爪」與「烏鴉的白喙」；五星、重力屬性。",
+   "qualifier": "稀有度與屬性取自 1.0.0.25 版遊戲資料。",
+   "page": "/zh-tw/characters/detective/"
+  },
+  {
+   "id": "q09",
+   "question": "Silver Palace の Bentham（英語名）は日本語版では何という名前で、レアリティと属性は？",
+   "answer": "ベリンダ。★4、凍結属性。",
+   "qualifier": "日本語名は英語名・中国語名（邊沁）と異なる。",
+   "page": "/ja/characters/bentham/"
+  },
+  {
+   "id": "q10",
+   "question": "Which 4-star characters have a raised rate on Silver Palace's launch character banner, and when does it end?",
+   "answer": "Bentham, Argos and Firtho; it ends 2027-01-04 11:59:59.",
+   "qualifier": "The end time is server time, which differs on each of the four servers.",
+   "page": "/versions/1-0/"
+  }
+ ]
+}

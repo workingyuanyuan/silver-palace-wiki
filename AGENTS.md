@@ -1,20 +1,26 @@
 # Rules for agents maintaining this site
 
-An unofficial wiki for the game Silver Palace (白銀之城 / 白银之城 / 白銀の城 / 실버 팰리스; developer Happy Elements, global service by Elementa), at `https://yuanaruru.com/silver-palace-wiki/`. The rules in `../AGENTS.md` apply; this file holds what is specific to this site.
+An unofficial wiki for the game Silver Palace (白銀之城 / 白银之城 / 白銀の城 / 실버 팰리스; published by Elementa), at `https://yuanaruru.com/silver-palace-wiki/`. The rules in `../AGENTS.md` apply; this file holds what is specific to this site.
 
 ## Decisions
 
-The build skeleton only, set when it was made (agent, 2026-12-14); the decisions in `../START.md` (Decide per site) that are not below are still open.
-
-- Languages: English at the root, Traditional Chinese (`/zh-tw/`), Simplified Chinese (`/zh-cn/`), Japanese (`/ja/`) and Korean (`/ko/`). Every page exists in every language; `scripts/check-dist.mjs` has no partial languages.
-- Sections, in the sidebar's and the header's order: Characters (`characters`), Versions (`versions`), Systems (`systems`), Community guides (`community`). A group shows once its index page exists. The character and version slugs come from `src/sidebar.json`, written by a pipeline still to be built.
-- Primary source: the official notices on `https://silverpalace.elementagames.com/`, a Nuxt app whose pages render with JavaScript. A notice's address is `/<lang>/newsDetail?id=<n>` (`/zh-tw/news/<n>` answers 404); its text comes from `/server/index.php/home/news_detail?id=<n>` and the list from `/server/index.php/home/news_list`. `robots.txt` allows every path (read 2026-12-14).
-- Skin: a placeholder (`src/styles/silver.css`): the shared Frame block, neutral colours, a plain CSS square before the site name. The look is designed later (`../LOOK.md`).
+- Languages: English at the root, Traditional Chinese (`/zh-tw/`), Simplified Chinese (`/zh-cn/`), Japanese (`/ja/`) and Korean (`/ko/`) (owner, 2026-12-14). Every language is written from the official edition in that language, Simplified Chinese included, not converted from another (agent). Every page exists in every language.
+- Game text (a character's quote and introduction, later skill and item text) is shown as the official site gives it in each language, never rewritten (owner, 2026-12-14).
+- Official art is used whole and credited in `art`, and removed when Elementa asks (owner, 2026-12-14).
+- Pages come from records: `pipeline/` writes the character and version pages, `src/sidebar.json` and the art (`pipeline/README.md`). Never edit a generated page by hand; the home pages are hand-written.
+- Sections, in the sidebar's and the header's order: Characters (`characters`), Versions (`versions`), Systems (`systems`), Community guides (`community`). A group shows once its index page exists.
+- Primary source: the official notices on `https://silverpalace.elementagames.com/`; a notice has another id in each language (`records/notices.json`). Rarity and element come from the game data in `AmicBeam/silver_palace_lab` at the pinned commit, cited by a footnote on every page that shows them. `SOURCES.md` holds what each source allows and what was taken.
+- Banner end times are server time (four servers, each its own); a page gives them as the notice does, with "server time", and the launch time in UTC+8.
+- Look: drawn from the game's 1.0 screens (`src/styles/silver.css`, its head comment): midnight navy with nebula and slow eddies in the margins, gold hairlines, h2 medallions with a CSS Roman numeral, tables as panels, page notes as a paper document. Awaiting the owner's approval.
 
 ## Open
 
-- `SOURCES.md`: what each source allows a program to fetch and to reuse, before pages are written from it.
-- How pages are produced (hand-written or from records), the questions in `tests/agent-eval/questions.json`, and `pnpm upstream` with `upstream/README.md` (`.github/workflows/upstream.yml` stops with exit 2 until it exists).
+- Whether fact pages list characters and banners that a notice announces before they arrive (the version calendar, `upstream/held.json`).
+- The questions in `tests/agent-eval/questions.json` and the agent test (`../TESTS.md`) before the first publish.
+
+## Following the sources
+
+`pnpm upstream`; `upstream/README.md` says what is watched and what to do with each line.
 
 ## Commands
 

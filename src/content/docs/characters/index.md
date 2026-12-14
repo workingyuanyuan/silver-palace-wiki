@@ -2,7 +2,7 @@
 title: "Characters"
 description: "The 20 playable characters of Silver Palace at version 1.0, with rarity and element."
 appliesTo: "Version 1.0"
-caveat: "The Detective is the protagonist, played in one of two forms chosen at the start."
+caveat: "The Detective is the protagonist; the official roster shows it twice, with two epithets and two figures."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

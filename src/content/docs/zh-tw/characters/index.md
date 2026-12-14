@@ -2,7 +2,7 @@
 title: "角色列表"
 description: "《白銀之城》1.0 版本的 20 名可操作角色，附稀有度與屬性。"
 appliesTo: "1.0 版本"
-caveat: "偵探是主角，開局時從兩種形象擇一遊玩。"
+caveat: "偵探是主角，官方角色名單列出兩次，各有稱號與立繪。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

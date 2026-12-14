@@ -25,7 +25,7 @@ art:
 
 | Name | Detective |
 | --- | --- |
-| Epithets of the two forms | 「The Raven's Claws」 / 「The Raven's Beak」 |
+| Epithets | 「The Raven's Claws」 / 「The Raven's Beak」 |
 | Rarity | 5★ |
 | Element | Gravitas[^1] |
 
