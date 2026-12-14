@@ -4,8 +4,8 @@
  "questions": [
   {
    "id": "q01",
-   "question": "What kind of game is Silver Palace, who publishes it, and when and on which platforms did it launch?",
-   "answer": "An open-world detective adventure ARPG published by Elementa; global launch 2026-12-14 on PC (official launcher and Epic Games Store), iOS, Android and PlayStation 5.",
+   "question": "What kind of game is Silver Palace, which company makes it, and when and on which platforms did it launch?",
+   "answer": "A detective adventure ARPG by Elementa; global launch 2026-12-14 on PC (official launcher and Epic Games Store), iOS, Android and PlayStation 5.",
    "qualifier": "The launch time is 11:00 UTC+8.",
    "page": "/"
   },

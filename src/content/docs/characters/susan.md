@@ -2,7 +2,7 @@
 title: "Susan"
 description: "Susan is a 4-star Gravitas character whose occupation is Messenger."
 appliesTo: "Version 1.0"
-caveat: "Gravitas is 重力 in Traditional Chinese, 重力 in Simplified Chinese, 重力 in Japanese and 중력 in Korean."
+caveat: "Gravitas is 重力 in Traditional Chinese, 重力 in Japanese and 중력 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

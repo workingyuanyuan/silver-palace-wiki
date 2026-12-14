@@ -2,7 +2,7 @@
 title: "灰姑娘"
 description: "「灰姑娘」是五星燃烧属性角色。"
 appliesTo: "1.0 版本"
-caveat: "限定角色：其限定卡池结束后，不会加入常驻「固定剧目」。"
+caveat: "限定角色：不会加入常驻的「固定剧目」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方网站：角色介绍（文字表）"

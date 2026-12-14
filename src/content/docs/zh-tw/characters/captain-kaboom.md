@@ -2,7 +2,7 @@
 title: "咯噔隊長"
 description: "「咯噔隊長」是四星輻射屬性角色，職業為維修工。"
 appliesTo: "1.0 版本"
-caveat: "輻射屬性在英文版稱 Radiatio，簡體中文版稱「辐射」，日文版稱「輝核」，韓文版稱「방사」。"
+caveat: "輻射屬性在英文版稱 Radiatio，日文版稱「輝核」，韓文版稱「방사」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

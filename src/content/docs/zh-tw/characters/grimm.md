@@ -2,7 +2,7 @@
 title: "格林"
 description: "「格林」是四星電激屬性角色，職業為記者。"
 appliesTo: "1.0 版本"
-caveat: "電激屬性在英文版稱 Fulmen，簡體中文版稱「电激」，日文版稱「電撃」，韓文版稱「전격」。"
+caveat: "電激屬性在英文版稱 Fulmen，日文版稱「電撃」，韓文版稱「전격」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

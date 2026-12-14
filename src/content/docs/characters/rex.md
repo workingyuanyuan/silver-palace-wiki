@@ -2,7 +2,7 @@
 title: "Rex"
 description: "Rex is a 5-star Fulmen character whose occupation is Superintendent."
 appliesTo: "Version 1.0"
-caveat: "Fulmen is 電激 in Traditional Chinese, 电激 in Simplified Chinese, 電撃 in Japanese and 전격 in Korean."
+caveat: "Fulmen is 電激 in Traditional Chinese, 電撃 in Japanese and 전격 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

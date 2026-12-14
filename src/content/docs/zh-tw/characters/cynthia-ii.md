@@ -2,7 +2,7 @@
 title: "馨西亞二世"
 description: "「馨西亞二世」是五星純化屬性角色，職業為千金。"
 appliesTo: "1.0 版本"
-caveat: "純化屬性在英文版稱 Alba，簡體中文版稱「纯化」，日文版稱「純化」，韓文版稱「정화」。"
+caveat: "純化屬性在英文版稱 Alba，日文版稱「純化」，韓文版稱「정화」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

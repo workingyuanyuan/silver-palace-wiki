@@ -1,6 +1,6 @@
 ---
 title: "Silver Palace Wiki"
-description: "Silver Palace (白銀之城) is an open-world detective adventure ARPG by Elementa, launched worldwide on 2026-12-14."
+description: "Silver Palace (白銀之城) is a detective adventure ARPG by Elementa, launched worldwide on 2026-12-14."
 appliesTo: "Version 1.0"
 caveat: "The global service has four servers whose data is not shared; banner end times are each server's own time."
 lastVerified: 2026-12-14
@@ -20,10 +20,10 @@ sources:
 
 ## Game
 
-| Publisher | Elementa |
+| Company | Elementa |
 | --- | --- |
 | Engine | Unreal Engine 5 |
 | Global launch | 2026-12-14 11:00 (UTC+8) |
 | Platforms | PC (official launcher, Epic Games Store), iOS, Android, PlayStation 5 |
 | [Playable characters](/characters/) | 20 at version 1.0, 8 of them 5-star |
-| [Versions](/versions/) | 1.0, with one character banner and one Motive banner |
+| [Versions](/versions/) | 1.0, with one limited character banner and one limited Motive banner |

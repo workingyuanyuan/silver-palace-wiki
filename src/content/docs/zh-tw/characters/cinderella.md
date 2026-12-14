@@ -2,7 +2,7 @@
 title: "灰姑娘"
 description: "「灰姑娘」是五星燃燒屬性角色。"
 appliesTo: "1.0 版本"
-caveat: "限定角色：其限定卡池結束後，不會加入常駐「固定劇目」。"
+caveat: "限定角色：不會加入常駐的「固定劇目」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

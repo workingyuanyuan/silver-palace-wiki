@@ -28,7 +28,7 @@ T = {
         'list_caveat': 'The Detective is the protagonist; the official roster shows it twice, with two epithets and two figures.',
         'cols': ['Character', 'Occupation', 'Rarity', 'Element'], 'stars': '{r}★',
         'desc': '{name} is a {r}-star {el} character.', 'desc_t': '{name} is a {r}-star {el} character whose occupation is {title}.',
-        'caveat': '{el} is {zt} in Traditional Chinese, {zc} in Simplified Chinese, {ja} in Japanese and {ko} in Korean.',
+        'caveat': '{el} is {zt} in Traditional Chinese, {ja} in Japanese and {ko} in Korean.',
         'caveat_lim': 'A limited character: the banner that features it does not add it to the permanent Standard Repertoire.',
         'profile': 'Profile', 'rows': ['Name', 'Occupation', 'Epithet', 'Rarity', 'Element'], 'forms': 'Epithets',
         'obtain': 'How to obtain', 'intro': 'Introduction',
@@ -43,8 +43,8 @@ T = {
         'list_caveat': '偵探是主角，官方角色名單列出兩次，各有稱號與立繪。',
         'cols': ['角色', '職業', '稀有度', '屬性'], 'stars': '{r}★',
         'desc': '「{name}」是{rz}星{el}屬性角色。', 'desc_t': '「{name}」是{rz}星{el}屬性角色，職業為{title}。',
-        'caveat': '{el}屬性在英文版稱 {en}，簡體中文版稱「{zc}」，日文版稱「{ja}」，韓文版稱「{ko}」。',
-        'caveat_lim': '限定角色：其限定卡池結束後，不會加入常駐「固定劇目」。',
+        'caveat': '{el}屬性在英文版稱 {en}，日文版稱「{ja}」，韓文版稱「{ko}」。',
+        'caveat_lim': '限定角色：不會加入常駐的「固定劇目」。',
         'profile': '基本資料', 'rows': ['名稱', '職業', '稱號', '稀有度', '屬性'], 'forms': '稱號',
         'obtain': '取得方式', 'intro': '介紹',
         'lim': '卡池{b}的限定五星角色，伺服器開放後至 {end}（伺服器時間）；不會加入{std}。',
@@ -59,7 +59,7 @@ T = {
         'cols': ['角色', '职业', '稀有度', '属性'], 'stars': '{r}★',
         'desc': '「{name}」是{rz}星{el}属性角色。', 'desc_t': '「{name}」是{rz}星{el}属性角色，职业为{title}。',
         'caveat': '{el}属性在英文版称 {en}，繁体中文版称「{zt}」，日文版称「{ja}」，韩文版称「{ko}」。',
-        'caveat_lim': '限定角色：其限定卡池结束后，不会加入常驻「固定剧目」。',
+        'caveat_lim': '限定角色：不会加入常驻的「固定剧目」。',
         'profile': '基本资料', 'rows': ['名称', '职业', '称号', '稀有度', '属性'], 'forms': '称号',
         'obtain': '获取方式', 'intro': '介绍',
         'lim': '卡池{b}的限定5星角色，服务器开放后至 {end}（服务器时间）；不会加入{std}。',
@@ -73,8 +73,8 @@ T = {
         'list_caveat': '探偵は主人公で、公式のキャラクター一覧には二つ名と立ち絵の異なる2項目として載っている。',
         'cols': ['キャラクター', '職業', 'レアリティ', '属性'], 'stars': '★{r}',
         'desc': '「{name}」は★{r}・{el}属性のキャラクター。', 'desc_t': '「{name}」は★{r}・{el}属性のキャラクターで、職業は{title}。',
-        'caveat': '{el}属性は英語版で{en}、繁体字中国語版で「{zt}」、簡体字中国語版で「{zc}」、韓国語版で「{ko}」と呼ばれる。',
-        'caveat_lim': '限定キャラクター：限定ガチャの終了後、常設の「常設演目」には追加されない。',
+        'caveat': '{el}属性は英語版で{en}、繁体字中国語版で「{zt}」、韓国語版で「{ko}」と呼ばれる。',
+        'caveat_lim': '限定キャラクター：「常設演目」には追加されない。',
         'profile': 'プロフィール', 'rows': ['名前', '職業', '二つ名', 'レアリティ', '属性'], 'forms': '二つ名',
         'obtain': '入手方法', 'intro': '紹介',
         'lim': 'ガチャ{b}の限定★5キャラクター。サーバーオープン後から {end}（サーバー時間）まで。{std}には追加されない。',
@@ -88,8 +88,8 @@ T = {
         'list_caveat': '탐정은 주인공이며, 공식 캐릭터 목록에는 칭호와 일러스트가 다른 두 항목으로 실려 있다.',
         'cols': ['캐릭터', '직업', '등급', '속성'], 'stars': '{r}성',
         'desc': '「{name}」은(는) {r}성 {el} 속성 캐릭터다.', 'desc_t': '「{name}」은(는) {r}성 {el} 속성 캐릭터이며, 직업은 {title}이다.',
-        'caveat': '{el} 속성은 영어판에서 {en}, 번체 중국어판에서 「{zt}」, 간체 중국어판에서 「{zc}」, 일본어판에서 「{ja}」라고 부른다.',
-        'caveat_lim': '한정 캐릭터: 한정 공연이 끝난 뒤 「상설 공연」에 추가되지 않는다.',
+        'caveat': '{el} 속성은 영어판에서 {en}, 번체 중국어판에서 「{zt}」, 일본어판에서 「{ja}」라고 부른다.',
+        'caveat_lim': '한정 캐릭터: 「상설 공연」에 추가되지 않는다.',
         'profile': '프로필', 'rows': ['이름', '직업', '칭호', '등급', '속성'], 'forms': '칭호',
         'obtain': '획득 방법', 'intro': '소개',
         'lim': '공연 {b}의 한정 5성 캐릭터. 서버 오픈 후부터 {end}(서버 시간)까지. {std}에는 추가되지 않는다.',
@@ -216,7 +216,7 @@ def main():
                 lines.append(f"\n## {t['obtain']}\n")
                 lines += [f'- {o}' for o in obtain]
             lines.append(f"\n## {t['intro']}\n")
-            lines.append(f"> {r['quote'][lang]}\n>")
+            lines += [f'> {q}' for q in r['quote'][lang].split('\n') if q.strip()] + ['>']
             for para in r['intro'][lang].split('\n'):
                 lines.append(f'> {para}' if para.strip() else '>')
             lines.append(f"\n[^1]: {t['fn']}: [release-roster.json]({lab_url})")

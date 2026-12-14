@@ -2,7 +2,7 @@
 title: "Argos"
 description: "Argos is a 4-star Glacies character whose occupation is Bartender."
 appliesTo: "Version 1.0"
-caveat: "Glacies is 凝結 in Traditional Chinese, 凝结 in Simplified Chinese, 凍結 in Japanese and 응결 in Korean."
+caveat: "Glacies is 凝結 in Traditional Chinese, 凍結 in Japanese and 응결 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"

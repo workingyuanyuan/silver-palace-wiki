@@ -2,7 +2,7 @@
 title: "庫拉蒂"
 description: "「庫拉蒂」是五星凝結屬性角色，職業為騎士。"
 appliesTo: "1.0 版本"
-caveat: "凝結屬性在英文版稱 Glacies，簡體中文版稱「凝结」，日文版稱「凍結」，韓文版稱「응결」。"
+caveat: "凝結屬性在英文版稱 Glacies，日文版稱「凍結」，韓文版稱「응결」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

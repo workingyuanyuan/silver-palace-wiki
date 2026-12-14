@@ -1,6 +1,6 @@
 ---
 title: "白银之城 Wiki"
-description: "《白银之城》是 Elementa 发行的开放世界侦探冒险 ARPG，2026-12-14 全球公测。"
+description: "《白银之城》是 Elementa 的开放世界侦探冒险 ARPG，2026-12-14 全球公测。"
 appliesTo: "1.0 版本"
 caveat: "全球服务分四个服务器，数据不互通；卡池结束时间以各服务器的时间为准。"
 lastVerified: 2026-12-14
@@ -20,10 +20,10 @@ sources:
 
 ## 游戏
 
-| 发行 | Elementa |
+| 厂商 | Elementa |
 | --- | --- |
 | 引擎 | 虚幻引擎 5 |
 | 全球公测 | 2026-12-14 11:00（UTC+8） |
 | 平台 | PC（官方启动器、Epic Games Store）、iOS、Android、PlayStation 5 |
 | [可操作角色](/zh-cn/characters/) | 1.0 版本共 20 名，其中 8 名为五星 |
-| [版本](/zh-cn/versions/) | 1.0，角色卡池与动机卡池各一 |
+| [版本](/zh-cn/versions/) | 1.0，限定角色卡池与限定动机卡池各一 |

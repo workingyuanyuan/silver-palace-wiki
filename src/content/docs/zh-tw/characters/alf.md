@@ -2,7 +2,7 @@
 title: "阿芙"
 description: "「阿芙」是四星燃燒屬性角色，職業為女僕。"
 appliesTo: "1.0 版本"
-caveat: "燃燒屬性在英文版稱 Ignis，簡體中文版稱「燃烧」，日文版稱「燃焼」，韓文版稱「연소」。"
+caveat: "燃燒屬性在英文版稱 Ignis，日文版稱「燃焼」，韓文版稱「연소」。"
 lastVerified: 2026-12-14
 sources:
   - title: "官方網站：角色介紹（文字表）"

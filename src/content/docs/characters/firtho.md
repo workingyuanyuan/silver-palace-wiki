@@ -2,7 +2,7 @@
 title: "Firtho"
 description: "Firtho is a 4-star Radiatio character whose occupation is Doctor."
 appliesTo: "Version 1.0"
-caveat: "Radiatio is 輻射 in Traditional Chinese, 辐射 in Simplified Chinese, 輝核 in Japanese and 방사 in Korean."
+caveat: "Radiatio is 輻射 in Traditional Chinese, 輝核 in Japanese and 방사 in Korean."
 lastVerified: 2026-12-14
 sources:
   - title: "Official site, Characters (text table)"
