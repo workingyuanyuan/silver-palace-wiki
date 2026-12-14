@@ -408,15 +408,18 @@ body::after {
 	z-index: -1;
 	pointer-events: none;
 	--col: min(100vw, calc(var(--sl-content-width) + 4rem));
-	mask-image: linear-gradient(90deg, #000 0, rgb(0 0 0 / 0.55) calc(50% - var(--col) / 2 - 6rem), transparent calc(50% - var(--col) / 2), transparent calc(50% + var(--col) / 2), rgb(0 0 0 / 0.55) calc(50% + var(--col) / 2 + 6rem), #000 100%);
+	mask-image: linear-gradient(90deg, rgb(0 0 0 / 0.6) 0, rgb(0 0 0 / 0.38) calc(50% - var(--col) / 2 - 6rem), transparent calc(50% - var(--col) / 2), transparent calc(50% + var(--col) / 2), rgb(0 0 0 / 0.55) calc(50% + var(--col) / 2 + 6rem), #000 100%);
 }
-/* The eddies: rings of blue and violet light, as behind the Revelation screen. */
+/* The eddies: glowing spirals with trailing tails, as behind the Revelation screen
+   (public/art/eddies-*.svg, tapered strokes under a blur), over two soft pools of light. The
+   left side, behind the sidebar's links, stays dimmer than the right. */
 body::before {
 	background:
-		repeating-radial-gradient(circle at 8% 78%, transparent 0 2.2rem, rgb(110 130 255 / 0.11) 2.35rem, transparent 2.6rem 4.4rem),
-		repeating-radial-gradient(circle at 93% 22%, transparent 0 1.8rem, rgb(160 120 255 / 0.1) 1.95rem, transparent 2.2rem 3.6rem),
-		radial-gradient(18rem 18rem at 8% 78%, rgb(90 110 255 / 0.16), transparent 70%),
-		radial-gradient(16rem 16rem at 93% 22%, rgb(150 100 255 / 0.14), transparent 70%);
+		url('/art/eddies-left.svg') left -2rem bottom -3rem / auto min(96vh, 62rem) no-repeat,
+		url('/art/eddies-right.svg') right -3rem top 2rem / auto min(96vh, 62rem) no-repeat,
+		radial-gradient(22rem 22rem at 6% 76%, rgb(60 150 200 / 0.12), transparent 70%),
+		radial-gradient(20rem 20rem at 94% 28%, rgb(110 100 255 / 0.13), transparent 70%);
+	opacity: 0.85;
 }
 /* The motes: small points of light, each layer with a tile of its own size (STACK.md, rain). */
 body::after {
@@ -427,7 +430,10 @@ body::after {
 	background-size: 23rem 29rem, 31rem 19rem, 41rem 37rem;
 }
 :root[data-theme='light'] body::before {
-	opacity: 0.55;
+	background:
+		url('/art/eddies-left-light.svg') left -2rem bottom -3rem / auto min(96vh, 62rem) no-repeat,
+		url('/art/eddies-right-light.svg') right -3rem top 2rem / auto min(96vh, 62rem) no-repeat;
+	opacity: 0.7;
 }
 :root[data-theme='light'] body::after {
 	opacity: 0.35;
@@ -441,8 +447,8 @@ body::after {
 		animation: sp-motes 90s linear infinite;
 	}
 	@keyframes sp-eddy {
-		from { opacity: 0.7; transform: scale(1) rotate(0deg); }
-		to { opacity: 1; transform: scale(1.06) rotate(2deg); }
+		from { opacity: 0.65; transform: scale(1) rotate(0deg); }
+		to { opacity: 0.95; transform: scale(1.04) rotate(1.2deg); }
 	}
 	/* Each layer moves a whole number of its own tiles per loop: no jump at the seam. */
 	@keyframes sp-motes {
@@ -598,6 +604,10 @@ h1#_top {
 	text-transform: uppercase;
 	text-align: start;
 	vertical-align: bottom;
+}
+/* A header word in Chinese or Japanese breaks at punctuation, not inside the word. */
+:root:is([lang='zh-TW'], [lang='zh-CN'], [lang='ja'], [lang='ko']) .sl-markdown-content th {
+	word-break: keep-all;
 }
 /* A two-column table of facts: its first row is a fact, not a header, so it reads like the
    rows under it; the label column reads as labels. */

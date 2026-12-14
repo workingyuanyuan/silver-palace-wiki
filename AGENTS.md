@@ -11,7 +11,7 @@ An unofficial wiki for the game Silver Palace (白銀之城 / 白银之城 / 白
 - Sections, in the sidebar's and the header's order: Characters (`characters`), Versions (`versions`), Systems (`systems`), Community guides (`community`). A group shows once its index page exists.
 - Primary source: the official notices on `https://silverpalace.elementagames.com/`; a notice has another id in each language (`records/notices.json`). Rarity and element come from the game data in `AmicBeam/silver_palace_lab` at the pinned commit, cited by a footnote on every page that shows them. `SOURCES.md` holds what each source allows and what was taken.
 - Banner periods are server time (four servers, each its own); a page gives them as the notice does, with "server time". The launch time keeps the zone of each language's edition: UTC+8 in English and Chinese, JST in Japanese, KST in Korean.
-- Look: drawn from the game's 1.0 screens so that a player knows the game at a glance (owner, 2026-12-14): midnight navy with nebula and slow eddies in the margins, gold hairlines, h2 medallions with a CSS Roman numeral, tables as panels, page notes as a paper document (`src/styles/silver.css`, its head comment).
+- Look: drawn from the game's 1.0 screens so that a player knows the game at a glance (owner, 2026-12-14): midnight navy with glowing spirals in the margins (ink lines on the light theme; `scripts/draw-eddies.py` draws them), gold hairlines, h2 medallions with a CSS Roman numeral, tables as panels, page notes as a paper document (`src/styles/silver.css`, its head comment).
 - A character or banner that a notice announces goes on a fact page once it is in the game, not before (owner, 2026-12-14); its notice waits in `upstream/held.json` until then.
 
 ## Open
