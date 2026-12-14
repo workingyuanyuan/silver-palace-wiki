@@ -30,3 +30,6 @@ cache/
 # python cache
 __pycache__/
 .look/
+
+# agent worktrees
+.claude/
