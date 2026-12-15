@@ -1,29 +1,94 @@
 ---
 title: "그림 공략"
-description: "Bilibili 플레이어 공략 1건의 그림 조언: 평가, 육성, 동기와 장비, 파티."
+description: "Bilibili 플레이어 공략 11건의 그림 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Grimm guide"
   - "格林攻略"
   - "グリム攻略"
-appliesTo: "1.0 버전; 叫我棉被의 공략 1건(Bilibili, 2026-12-14 게시, 2026-12-14 확인)"
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了의 공략 11건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
 lastVerified: 2026-12-14
-caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다."
+caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 역할과 평가
 
 | [그림](/ko/characters/grimm/) | 티어 | 티어(높은 순) |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 팁 | 제작자의 역할 분류표에서 [그림](/ko/characters/grimm/)은 특화형 서포터로 전격 공명 파티용(专项型辅助·电谐振辅助)로 분류된다. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 이유 | 제작자는 전격 파티 최고의 서포터라고 부르며 최고의 동료는 [렉스](/ko/characters/rex/)와 [로른](/ko/characters/lorin/)이다. 받는 피해 증가·피해·공격력·치명타 피해까지 버프가 폭넓고 본체만으로도 쓸 수 있다. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 이유 | 제작자는 그를 전격 파티의 필수 캐릭터로 본다. 표식을 건 뒤 차지 촬영으로 적의 전격 저항을 낮추고, 필살기 사용 시 저항 감소가 이어진다. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 이유 | 제작자는 그를 전격 팀 전용 서포터라 부른다. |
+| 이유 | 고정 댓글: 받쳐 줄 딜러가 있어 T2다. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 그를 전격 팀 전용 서포터로 꼽으며, [렉스](/ko/characters/rex/)와 함께 쓸 때 가장 좋다고 한다. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 [그림](/ko/characters/grimm/)을 [렉스](/ko/characters/rex/) 중심 전기 파티의 전격 서포터로 두고, 그 파티에서 매우 좋다고 평가한다. 제작자의 정리로는 팀 피해 심화 8%, 적의 전격 받는 피해 증가 10%, 전격 피해 증가 5%를 준다. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 이유 | 제작자는 전격 전용 서포터로 평가한다. 조작이 쉽고 시동이 빠르며, [렉스](/ko/characters/rex/)와 가장 잘 맞는다. |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자에 따르면 그도 [수잔](/ko/characters/susan/)처럼 받쳐 주는 딜러의 피해가 조금 모자라서 人上人에 있을 뿐이며, [틴슬리](/ko/characters/tinsley/)나 [신데렐라](/ko/characters/cinderella/) 같은 딜러가 오면 바로 顶级에 오른다. |
+
 ## 레벨, 스킬, 本性
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 이유 | 다른 서포터처럼 本性 단계가 높을수록 버프가 강해진다. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 팁 | 카드에서는 스킬 레벨을 마지막에 올려도 된다고 한다. 버프 수치가 스킬 레벨에 따라 변하지 않기 때문이다. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 스킬 레벨 우선순위 | 필살기 > 스킬 > 일반 공격 > 기습기 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +96,37 @@ sources:
 | 本性 | 本性 1, 本性 2, 本性 5 |
 
 ## 동기와 장비
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 동기 | 闪光灯之谜, 睡美人之谜 |
+| 세트 | 降灵的私语 |
+| 계시 | 小办事员之死 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 세트 | 降灵的私语 |
+| 계시 | 小办事员之死 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 동기 | 闪光灯之谜 |
+| 세트 | 降灵的私语, 天生银汤匙 |
+| 계시 | 小办事员之死 |
+| 부 능력치 | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 동기 | 午间梦之谜, 睡美人之谜, 闪光灯之谜 |
+| 세트 | 降灵的私语 |
+| 계시 | 小办事员之死 |
+| 비고 | 睡美人之谜, 闪光灯之谜 동급 차선. 카드의 스킬 강화 순서: 필살기 > 스킬 > 일반 공격 = 기습기. 카드의 계시 칸에는 네 가지 능력치도 적혀 있다: 绝技准备、攻击力%、电激伤害、生命值%. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 동기 | 闪光灯之谜 |
+| 세트 | 天生银汤匙, 降灵的私语 |
+| 계시 | 小办事员之死 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,10 +138,76 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| 팁 | 동기는 효과가 팀 전체 버프인지로 고른다. 5성 睡美人之谜과(와) 午间梦之谜이(가) 가장 좋고 4성 동기는 狩猎眼之谜 말고는 다 된다. 장비는 降灵的私语만, 주로 [렉스](/ko/characters/rex/) 지원용. |
+| 팁 | 제작자는 동기를 효과가 팀 전체 버프인지로 고른다. 가장 추천하는 것은 5성 睡美人之谜과(와) 午间梦之谜이고 4성 동기는 狩猎眼之谜 말고는 다 된다. 장비는 1.0에서 降灵的私语만 추천하며, 주로 [렉스](/ko/characters/rex/) 지원용. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| 동기 | 闪光灯之谜, 거짓된 진심의 수수께끼, 庆典冷饮之谜 |
+| 세트 | 降灵的私语 |
+| 계시 | 小办事员之死 |
+| 비고 | 렉스 팀에서의 장비. |
 
 ## 파티와 스킬 순서
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 참고 콤보 | 스킬 ×2 → 필살기 → 교체(등장 시 에너지 바가 가득하다. 스킬 두 번으로 배터리 3칸을 켜고 필살기 후 퇴장한다. E E Q 후 리액터가 가득 차지 않으면 스킬 전에 일반 공격을 몇 번 넣는다) |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 스킬 순서 | 기습기로 등장 → 필살기 → 스킬 ×2 → 일반 공격 길게 누르기 |
+
+### 그림 편성
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 멤버 | [그림](/ko/characters/grimm/) + [렉스](/ko/characters/rex/) + [구시아](/ko/characters/gucia/) + [로른](/ko/characters/lorin/) |
+| 비고 | 카드상의 장비: 렉스: 秩序与罚之谜, 服务与保护; 구시아: 象牙塔之谜, 降灵的私语; 로른: 形式主义之谜, 精英主义. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 스킬 순서 | 기습기 → 필살기 → 스킬(스킬을 짧게 누른 뒤 스킬 파생) |
+
+### 그림 편성
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 멤버 | [그림](/ko/characters/grimm/) + [렉스](/ko/characters/rex/) + [틴슬리](/ko/characters/tinsley/) 또는 [로른](/ko/characters/lorin/) + [그라티아](/ko/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 스킬 순서 | 필살기 → 스킬 ×2 → 차지 공격 → 교체(필살기 후 스킬을 두 번 누르고, 차지 A를 판정 칸에 맞춰야 교체할 수 있다. 제작자는 복잡한 전투에서는 전황 판단력(时局判断)이 더 필요하다고 말한다) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자에 따르면 [렉스](/ko/characters/rex/)를 뽑기 전에는 [그림](/ko/characters/grimm/)을 파티에 넣지 않아도 되고, 뽑은 뒤에는 [렉스](/ko/characters/rex/), [그림](/ko/characters/grimm/), [로른](/ko/characters/lorin/)으로 전기 파티를 꾸릴 수 있다. |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| 스킬 순서 | 기습기로 등장(에너지 게이지를 채운다); 스킬 ×2; 필살기(준비됐으면 쓰며, 패시브와 함께 작동한다); 교체 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 [그림](/ko/characters/grimm/)의 스킬에 전격 버프가 있어 전격 캐릭터, 즉 [렉스](/ko/characters/rex/)와 팀을 짜는 편이 맞으며, 리액터는 [렉스](/ko/characters/rex/) 팀에서 말한 것과 같다고 한다. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 콜드 스타트(약 4초) 또는 핫 스타트(약 2.5초) | 스킬 ×2 → 필살기 → 스킬 → 일반 공격(일반 공격으로 에너지를 채운다. 핫 스타트도 같다). 그의 계시는 기습기로 발동하니 2번 자리를 권한다. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 [그림](/ko/characters/grimm/)을 전격 속성 메인 딜러, 즉 [렉스](/ko/characters/rex/)와 조합한다. |
+
+## 조작
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 팁 | 배터리를 써서 직접 필드에 설 수도 있지만 제작자는 권하지 않는다. 기습기로 등장해 스킬을 두 번 눌러 적에게 추적을 걸고 배터리 3개를 얻은 뒤 대기열에 둔다. 아군이 기습기로 등장할 때마다 배터리 1개를 써서 그 캐릭터의 전격 피해를 올린다. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 이유 | [그림](/ko/characters/grimm/)을 서포터로 쓸 때는 차지 공격 길게 누르기를 쓰지 않는다. 제작자에 따르면 카메라 배터리 3개를 모두 써서 [그림](/ko/characters/grimm/) 자신에게만 전격 피해 심화(伤害加深) 40%를 주는 것으로 팀 버프가 아니며, 배터리가 떨어지면 메인 딜러의 피해가 줄어든다. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 그를 전격 전용 서포터라 부르며 루프가 [수잔](/ko/characters/susan/)보다 간단하다고 한다. 기습기 등장에 리액터 에너지가 필요 없어 언제든 교체해 들어올 수 있고, 스킬 2단과 필살기로 버프를 채운 뒤 메인 딜러로 돌아가 폭딜한다. |

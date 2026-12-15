@@ -1,30 +1,117 @@
 ---
 title: "Gratia guide"
-description: "Player advice on Gratia from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Gratia from 13 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 春风满马, 卡特亚, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】新手入坑攻略 (Bilibili, 打游戏的老二, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1j9CszxEL7/
+  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## Role and rating
 
 | [Gratia](/characters/gratia/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Gratia](/characters/gratia/) is a shield character (护盾). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The only 5-star survival character: shields and heals, with buffs of her own; the creator calls her the T0 survival pick for every team in the launch version. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | She resists interruption to a degree against bosses, her team-wide shield keeps the team alive, and triggering Glacies Resonance also raises her teammates' ATK. |
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1j9CszxEL7/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator's first pick for the Healer slot is the standard [Gratia](/characters/gratia/), because she shields the team and also buffs it somewhat. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's demonstration team she holds the survival slot: her Ultimate raises the team's damage and her Skill shields the team. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator says her standing swung in the second test, but in the public test survival characters gained Ultimate-preparation efficiency in their passives, which greatly improves the team's Ultimate cycle so that every four-character rotation has an Ultimate ready. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | Rated T0: her Skill raises a shield, her Ultimate boosts damage, and her Passive energy gain is the highest among survival characters, maxing out both protection and support. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her another fairly versatile character who raises a team's survivability with a very long-lasting shield and a little buffing, so she counts as an all-rounder too. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her a widely used survival character with high shields and Ultimate charge efficiency; early on, before everyone's charge efficiency is built up, she alone solves most energy problems. |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | For the survival slot the creator's first pick is [Gratia](/characters/gratia/). |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator says she is not really a general survival support: the 4-star [Firtho](/characters/firtho/) in the same role pushes her out of almost every team, leaving her only a place in a second team. |
+| Reason | The creator would likely put her in 拉完了 were it not that she enters, uses her Ultimate and Skill and switches out, on a loop even shorter than [Feys](/characters/feys/)'s. |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator presents [Gratia](/characters/gratia/) as a survival support: she shields teammates while giving them a damage-amplification buff, and her Passive raises the whole team's 绝技准备效率. |
+
+## Pulls
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Advice | The creator ranks her here on strength alone but, for value, advises no one to pull her; if you do get her, she is usable. |
+
 ## Level, skills and copies
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts her skill levels last: her buff values do not change with skill level. Raising Skill gives a bigger shield. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Ultimate > Skill > basic attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -36,6 +123,41 @@ sources:
 | Tip | Of her dupes only 本性 5's team ATK bonus is useful; the rest raise her own damage, which matters little. |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 骑士精神之谜, 野家族之谜 |
+| Gear set | 街头泥土联盟 |
+| Epiphany | 再见，骑士时代 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 街头泥土联盟 |
+| Epiphany | 再见，骑士时代 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 骑士精神之谜, 野家族之谜 |
+| Gear set | 侍从的准则, 降灵的私语 |
+| Epiphany | 再见，骑士时代, 钻石项链 |
+| Substats | 绝技充能效率,生命值百分比,生命值,战技等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
+| Gear set | 街头泥土联盟 |
+| Epiphany | 再见骑士时代 |
+| Note | 小聪明之谜 and 野家族之谜 are equal second choices. Skill priority on the card: Ultimate > Skill > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、防御力%、生命值%、治疗加成. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
+| Gear set | 街头泥土联盟 |
+| Epiphany | 再见，骑士时代, 钻石项链 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| Tip | The creator says the Reactor catalysts in her team follow the team type: 方铅矿, 压缩钨 and 荧光铀 in a Resonance team; 重黑铅, 压缩钨 and 红莲玉 in a direct-damage team. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -50,6 +172,37 @@ sources:
 
 ## Teams and rotations
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | A damage dealer like [Cinderella](/characters/cinderella/), who leans heavily on her Ultimate and can hardly farm energy-recharge stats, needs her to play comfortably, since she raises the team's Ultimate charge. |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Rotation | Ultimate → Skill (The Skill puts up a shield); basic attack → switch (Basic attacks until the Reactor is full, then switch) |
+
+### Teammates for Gratia
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Gratia](/characters/gratia/) + [Bentham](/characters/bentham/) + [Argos](/characters/argos/) + [Tinsley](/characters/tinsley/) |
+| Note | On the card: Bentham: 不朽皮囊之谜, 生命伪像; Argos: The Duplicity Mystery, 降灵的私语; Tinsley: 隐秘齿轮之谜, 百年学术积累. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → Skill; Charged Attack → basic attack ×2 (A second-level charge, then the 4th and 5th basic hits) |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Tip | Her team card names no particular teammates: any main DPS, any breaker and any support. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | If you pulled this 5-star survival character, she is worth a try in [Cinderella](/characters/cinderella/)'s team, in [Firtho](/characters/firtho/)'s slot on the creator's chart. |
+
+|  | 卡特亚 (2026-12-14) |
+| --- | --- |
+| Rotation | Ultimate → Skill → Charged Attack → basic attack ×2 (Then the Reactor energy is full and she can switch out) |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | Early on she goes in any team; in the mid-to-late 假想实验 mode, whether to bring her depends on whether the team lacks energy. |
@@ -57,3 +210,14 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Cold start (about 5.5 s) or hot start (5 s) | Ultimate → Skill → basic attack (Ultimate, Skill for the shield, then basic attacks until Reactor Energy is full; the same for a hot start). Advanced: after her Ultimate throws the gun there is a pause before it returns; switch out there and slot in teammates' Skills. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator says that entering by Tactical Assault at full energy, [Gratia](/characters/gratia/) can shield at once with E; entering with less energy, she can first play a combo to build it, and she releases her Ultimate before leaving. |
+| Tip | The creator says [Gratia](/characters/gratia/) and [Feys](/characters/feys/) play alike: in the first round basic attacks fill the Reactor; with the special energy full, shield with E and finish with the Ultimate; switch at the gold light; later rounds can skip the basic attacks, depending on the Reactor. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Her Ultimate deepens the whole team's damage; once her 4th and 5th basic hits fill her muscle memory (肌肉记忆), Skill shields the team. Her special parry and second charge speed up the string: fill it, shield, switch out. |

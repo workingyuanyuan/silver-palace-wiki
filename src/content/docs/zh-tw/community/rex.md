@@ -1,29 +1,125 @@
 ---
 title: "雷可司攻略"
-description: "1 份 Bilibili 玩家攻略對雷可司的建議：評價、養成、動機與裝備、配隊。"
+description: "15 份 Bilibili 玩家攻略對雷可司的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Rex guide"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume的 15 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "【白银之城】入坑必看！不走弯路！这个角色一定要练！开服直接保送养老！平民零氪必看！你也能成为白银大佬！厄什栗/灰姑娘/红蔷薇/馨西亚二世/库拉蒂/汀思黎/雷可司（Bilibili，冰糖小堃，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1YwCtzoEWC/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】新手入坑攻略（Bilibili，打游戏的老二，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1j9CszxEL7/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴（Bilibili，在下油甘，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】包教会打出最大伤害！带你梳理全战斗流程！名词解析 养成系统介绍（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1wKCQzVEXh/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## 定位與評價
 
 | [雷可司](/zh-tw/characters/rex/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[雷可司](/zh-tw/characters/rex/)列為諧振型主C（谐振型主C）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者認為他公測整體強度僅次於[灰姑娘](/zh-tw/characters/cinderella/)，是開服第二隊主C人選；公測版本電隊也比較完整。 |
+| 理由 | 他靠頻繁觸發電激打輸出；創作者認為他攻擊段數多，非常契合超導（敵人被命中後額外受到一次電擊傷害）。 |
+
+|  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者稱他是常駐五星裡唯一的主C角色。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 玩電激隊的話可以練，他是核心；創作者認為他輸出給力，操作也很帥。 |
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1j9CszxEL7/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說[雷可司](/zh-tw/characters/rex/)屬於諧振輸出，比較適合電異常隊。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者稱他是開服版本諧振體系的代表人物：超高速的戰鬥風格華麗，段數極多，能快速積攢諧振，自身大部分技能還有無敵和霸體。 |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者認為他在材料本流程太長，表現一般。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 評為T0，因為公測上線了諧振壓制[汀思黎](/zh-tw/characters/tinsley/)，再配合[摩戈](/zh-tw/characters/morgane/)或[格林](/zh-tw/characters/grimm/)，整體諧振隊的強度都有所提升。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把他同樣歸為輸出模板。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者稱他是唯一的5星諧振輸出：總輸出裡諧振效應傷害佔八成，創作者說效應不受敵人防禦力影響、倍率固定，開荒體驗較好；隊伍造價低，帶3個4星就已成形，但後期成長上限不如T0輸出角色。 |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者稱他是電激諧振C，並說這遊戲的諧振理解成《絕區零》裡的異常就行。 |
+| 理由 | 創作者認為他輸出平心而論不高，相對其他爆炸型5星C給的數值太低；創作者做全陣容測試時，滿配[雷可司](/zh-tw/characters/rex/)強度相當於3/5個[汀思黎](/zh-tw/characters/tinsley/)。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說[雷可司](/zh-tw/characters/rex/)是常駐角色中唯一的純輸出角色：普攻手感非常好、攻擊頻率高、上手很簡單。 |
+
+## 抽取
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 建議 | 創作者說這角色最好抽把專武，不過抽了專武也不是特別能用。 |
+
 ## 等級、技能與本性
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技能加點順序 | 普攻 > 技能 > 絕技 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 技能 > 普攻 > 絕技 > 奇襲技 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 諧振隊整體培養成本不低，但創作者認為陣容的後期上限更重要，是值得投入的中後期陣容。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -44,7 +140,50 @@ sources:
 | 理由 | 創作者推薦全技能等級詞條、後期資源充足時提升絕技等級的理由：技能等級不會提升效應倍率，但會提高效應積累速率；只看傷害的話點滿普攻和技能就行。 |
 | 技巧 | 本性推薦本性 1，能優化循環流程；本性 2的穿抗收益較小；本性 6提升雖然最高，但性價比偏低，不必強求。 |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者比較建議本性 2和本性 6，因為本性 1、本性 2加快循環，合起來類似機制本性了。 |
+| 技巧 | 創作者說本性 3到本性 5全是數值本性，而且這角色普池不好撈；真重氪玩的話直接本性 6數值拉滿最好。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者表示，如果在新手池抽到[雷可司](/zh-tw/characters/rex/)，可以無腦培養。 |
+
 ## 動機與裝備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、圍獵者之謎 |
+| 套裝 | 服務與保護 |
+| 啟示 | 魔犬的詛咒 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 服務與保護 |
+| 啟示 | 魔犬的詛咒 |
+| 副屬性 | 諧振雙暴（不是常規雙暴） |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、白銀失竊之謎 |
+| 套裝 | 服務與保護 |
+| 啟示 | 魔犬的詛咒 |
+| 副屬性 | 諧振暴擊、諧振暴擊倍率、全技能等級、攻擊力% |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、雛鳥破殼之謎、白銀失竊之謎 |
+| 套裝 | 服務與保護 |
+| 啟示 | 魔犬的詛咒 |
+| 備註 | 雛鳥破殼之謎與白銀失竊之謎並列次選。卡上的加點順序：技能 > 普攻 > 絕技 = 奇襲技。卡片的啟示欄另列四項屬性：諧振暴傷、諧振暴擊、攻擊力%、電激傷害。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、圍獵者之謎 |
+| 套裝 | 服務與保護 |
+| 催化劑 | 夜明方、電氣石、電錫石 |
+| 啟示 | 雷霆之擊 |
+| 備註 | 隊內壓制或治療角色帶方鉛礦、壓縮鎢、紅蓮玉。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -68,7 +207,82 @@ sources:
 | --- | --- |
 | 技巧 | 優先推薦專屬動機秩序與罰之謎，提供大量諧振雙暴、提高傷害穩定性（後期完全養成後諧振暴擊能到100%）；但秩序與罰之謎到5階時會溢出大量諧振暴擊，此時要把行裝換成生命偽像。次選鏡中你我之謎，再往下只剩小飛俠之謎和白銀失竊之謎值得推薦。 |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、雛鳥破殼之謎、圍獵者之謎、白銀失竊之謎 |
+| 套裝 | 服務與保護 |
+| 啟示 | 魔犬的詛咒、雷霆之擊 |
+| 備註 | 創作者說兩種啟示都可以：創作者測試的通關時間，魔犬的詛咒是2分41秒，雷霆之擊是2分42秒，差距很小。套裝基本都是加諧振暴擊倍率的，帶就完了。 |
+
 ## 配隊與出招順序
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 理由 | [雷可司](/zh-tw/characters/rex/)的二號位，創作者認為[勞倫](/zh-tw/characters/lorin/)比[汀思黎](/zh-tw/characters/tinsley/)更適合：相同練度下實測破韌更快。 |
+
+### 雷可司電諧振隊
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [勞倫](/zh-tw/characters/lorin/) + [格林](/zh-tw/characters/grimm/)或[摩戈](/zh-tw/characters/morgane/) + [庫拉蒂](/zh-tw/characters/gratia/)或[菲斯](/zh-tw/characters/feys/) |
+| 出招順序 | 菲斯：普攻 ×4 → 技能 → 蓄力攻擊 → 絕技；格林：技能 ×2 → 絕技 → 普攻 ×2 → 技能；勞倫：絕技 → 技能 → 長按技能 → 普攻 → 閃避 → 普攻 → 閃避 → 普攻 → 技能 → 普攻 → 閃避 → 普攻 → 閃避 → 普攻 → 技能 → 長按技能；技能 → 普攻 ×2 → 技能 → 普攻 ×2 → 技能 → 絕技 → 處決 → 技能 → 普攻 ×2 → 技能 → 普攻 ×2 → 技能。依此順序上場，各角色反應釜打滿再切人；創作者的連招以熱啟動為前提。 |
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| 連招參考 | 技能 → 普攻 ×2 → 技能 → 普攻 ×2（奇襲技入場有1顆星，搭配兩次E A A的連招即可滿三星）；技能（滿三星打出強化技能（強化E））；絕技（創作者說絕技傷害高且能恢復滿能量條）；技能 → 普攻 ×2 → 技能 → 普攻 ×2 → 技能（又可快速滿三星打出強化技能） |
+
+### 雷可司的電激隊
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [勞倫](/zh-tw/characters/lorin/) + [摩戈](/zh-tw/characters/morgane/)或[格林](/zh-tw/characters/grimm/) + [法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 走諧振體系：壓制勞倫，支援摩戈或同為電激的四星格林。編隊畫面為雷可司、摩戈、勞倫、菲斯（08:18）與雷可司、勞倫、格林、法索（13:31）。 |
+| 出招順序 | 奇襲技入場 → 技能 ×2；技能（強化技能）；絕技 → 技能 ×2 → 普攻（普攻攢技能能量）；技能（再次強化技能） |
+
+|  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說如果出的是他就直接練：一隊主角[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)、二隊[雷可司](/zh-tw/characters/rex/)，假想實驗（假想实验）滿星完全沒問題。 |
+
+### 電異常隊
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1j9CszxEL7/) (2026-12-12) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/) + [摩戈](/zh-tw/characters/morgane/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 全常駐隊伍；汀思黎可換成四星的勞倫，兩者都是諧振壓制；摩戈可換成開服送的馨西亞二世；治療位在庫拉蒂、法索、菲斯裡三選一。 |
+
+### 雷可司的隊友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [古科](/zh-tw/characters/gucia/) + [格林](/zh-tw/characters/grimm/) + [勞倫](/zh-tw/characters/lorin/) |
+| 備註 | 卡上隊友配置：古科：象牙塔之謎、天生銀湯匙；格林：閃光燈之謎、降靈的私語；勞倫：形式主義之謎、精英主義。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技 → 技能 ×3 → 絕技 → 技能 → 處決 → 技能（技能依序為雙棍、長棍、雙節棍；絕技後雙棍，處決後再雙棍）；疾衝重劈；普攻 ×2 → 技能（普攻第3、4段後接雙棍技能）；疾衝重劈後接雙節棍技能 |
+
+### 雷可司的配隊
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/) + [摩戈](/zh-tw/characters/morgane/)或[格林](/zh-tw/characters/grimm/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 技能 → 普攻（以E接A的技能與普攻銜接為主；普攻累積怒意）；長按技能（怒意滿後長按技能） |
+
+### 抽到雷可司後
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [勞倫](/zh-tw/characters/lorin/) + [格林](/zh-tw/characters/grimm/) + [法索](/zh-tw/characters/firtho/) |
+
+### 雷可司的推薦配隊
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [汀思黎](/zh-tw/characters/tinsley/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/) + [摩戈](/zh-tw/characters/morgane/)或[格林](/zh-tw/characters/grimm/)或[古科](/zh-tw/characters/gucia/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 卡上欄位：副C四選一；輔助四人任意一位；生存位三選一。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -85,3 +299,36 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 出招順序 | 奇襲技入場 → 處決 → 技能 ×3 → 絕技 → 技能 ×2 → 一套普攻 → 技能 ×2。沒有達到本性 2前，第二輪進場需要先普攻攢滿能量才能接後續操作。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者認為開服沒幾個能用的主C，用他來當二隊勉強夠用。 |
+| 技巧 | 創作者回覆說[雷可司](/zh-tw/characters/rex/)是異常C，[汀思黎](/zh-tw/characters/tinsley/)是削韌的，兩人不太匹配。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者補充，這些角色即使沒有也不必特別在意，因為開荒時的強度壓力其實不大。 |
+
+### 雷可司配隊
+
+|  | 钻石蘑菇Yume (2026-12-14) |
+| --- | --- |
+| 成員 | [雷可司](/zh-tw/characters/rex/) + [勞倫](/zh-tw/characters/lorin/) + [格林](/zh-tw/characters/grimm/) + [菲斯](/zh-tw/characters/feys/)或[法索](/zh-tw/characters/firtho/)或[摩戈](/zh-tw/characters/morgane/) |
+| 備註 | 壓制位優先考慮勞倫，輔助位格林，最後一個位置補上菲斯、法索、摩戈等萬金油輔助即可。 |
+
+## 操作
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說不熟悉連招也可以交給簡化戰鬥模式。 |
+| 技巧 | 他的技能需要消耗怒意，會隨時間自然回復，也可在雙棍和長棍動作結束後接不同普攻派生加快回復；創作者總結為有怒意就按技能接普攻派生，沒怒意用普攻連段，交替循環即可。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說[雷可司](/zh-tw/characters/rex/)的化解有不錯的傷害和諧振積累能力，實戰中可以積極利用。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說他的絕技其實就是拿來銜接技能、普攻再循環的：一套連招打完開個大，資源充滿再來一套。 |
+| 技巧 | 創作者說他的奇襲技最主要的功能是觸發專武的增傷效果。 |
+| 技巧 | 創作者說[雷可司](/zh-tw/characters/rex/)的核心資源是怒意值，攢滿後用技能銜接普攻打多段傷害，同時轉異常條打多段爆發。 |

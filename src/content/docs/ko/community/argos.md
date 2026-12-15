@@ -1,24 +1,58 @@
 ---
 title: "아르고스 공략"
-description: "Bilibili 플레이어 공략 1건의 아르고스 조언: 평가, 육성, 동기와 장비, 파티."
+description: "Bilibili 플레이어 공략 8건의 아르고스 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
-appliesTo: "1.0 버전; 叫我棉被의 공략 1건(Bilibili, 2026-12-14 게시, 2026-12-14 확인)"
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥의 공략 8건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
 lastVerified: 2026-12-14
-caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다."
+caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
 ---
 
 ## 역할과 평가
 
 | [아르고스](/ko/characters/argos/) | 티어 | 티어(높은 순) |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T3 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 팁 | 제작자의 역할 분류표에서 [아르고스](/ko/characters/argos/)는 특화형 서포터: 빙결 공명 서포터(专项型辅助·冰谐振辅助)로 분류된다. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 이유 | 제작자는 [벤담](/ko/characters/bentham/)과 함께하는 응결 파티 최고의 서포터라고 부르며, 버프의 핵심은 적에게 얼음 받는 피해 증가를 거는 것이고 본체만으로도 쓸 수 있다. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 이유 | 출시 버전에서 응결 서포터로서 [벤담](/ko/characters/bentham/)만 보조할 수 있고, [벤담](/ko/characters/bentham/)의 성능을 생각하면 새 응결 딜러를 기다리자는 것이 제작자의 말이다. |
+| 이유 | 고정 댓글: [벤담](/ko/characters/bentham/)이 약해서 [아르고스](/ko/characters/argos/)도 T3다. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 그를 응결 서포터이자 [벤담](/ko/characters/bentham/)의 응결 팀 전용 서포터로 꼽으며, 그 팀과 함께 쓰라고 한다. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -26,12 +60,51 @@ sources:
 
 ## 레벨, 스킬, 本性
 
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 팁 | 카드에서는 스킬 레벨을 마지막에 올려도 된다고 한다. 버프 수치가 스킬 레벨에 따라 변하지 않기 때문이다. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 스킬 레벨 우선순위 | 스킬 > 필살기 > 일반 공격 > 기습기 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 스킬 레벨 우선순위 | 패시브 > 绝技准备效率 |
 | 本性 | 本性 1, 本性 3, 本性 5 |
 
 ## 동기와 장비
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 동기 | 거짓된 진심의 수수께끼, 睡美人之谜 |
+| 세트 | 比银河更早的光 |
+| 계시 | 丰草区的理发师 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 세트 | 比银河更早的光 |
+| 계시 | 丰草区的理发师 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 동기 | 거짓된 진심의 수수께끼, 睡美人之谜 |
+| 세트 | 降灵的私语, 天生银汤匙 |
+| 계시 | 丰草区的理发师 |
+| 부 능력치 | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 동기 | 午间梦之谜, 睡美人之谜, 거짓된 진심의 수수께끼 |
+| 세트 | 比银河更早的光 |
+| 계시 | 风草区的理发师 |
+| 비고 | 睡美人之谜, 거짓된 진심의 수수께끼 동급 차선. 카드의 스킬 강화 순서: 스킬 > 필살기 > 일반 공격 = 기습기. 카드의 계시 칸에는 네 가지 능력치도 적혀 있다: 绝技准备、攻击力%、凝结伤害、防御力%. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 동기 | 거짓된 진심의 수수께끼 |
+| 세트 | 天生银汤匙, 降灵的私语 |
+| 계시 | 人间悲剧, 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,11 +115,58 @@ sources:
 
 ## 파티와 스킬 순서
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 스킬 순서 | 기습기로 등장 → 스킬 → 필살기 → 스킬(마지막은 강화 스킬) |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 이유 | [벤담](/ko/characters/bentham/)과 함께하는 응결 파티라면 키울 만하다. 필살기 사용 시 팀 전체 공격력이 오르고, 강화 2단 차지 공격에 피해 증가가 더해지고 [벤담](/ko/characters/bentham/)에게 필드를 넘긴다. |
+
+### 아르고스 편성
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 멤버 | [아르고스](/ko/characters/argos/) + [벤담](/ko/characters/bentham/) + [신시아 2세](/ko/characters/cynthia-ii/) + [틴슬리](/ko/characters/tinsley/) |
+| 비고 | 카드상의 장비: 벤담: 不朽皮囊之谜, 生命伪像; 신시아 2세: 午间梦之谜, 降灵的私语; 틴슬리: 隐秘齿轮之谜, 百年学术积累. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 스킬 순서 | 기습기 → 일반 공격 → 스킬(일반 공격 3타, 스킬 짧게: 波澜香槟); 필살기 → 스킬(스킬 짧게: 满沫香槟) |
+
+### 아르고스 편성
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 멤버 | [아르고스](/ko/characters/argos/) + [벤담](/ko/characters/bentham/) + [틴슬리](/ko/characters/tinsley/) + [그라티아](/ko/characters/gratia/) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 그가 응결 버프를 주므로 응결 캐릭터, 즉 [벤담](/ko/characters/bentham/)과 팀을 짜는 편이 맞는다고 한다. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| 팁 | 카드에는 [벤담](/ko/characters/bentham/)과 아무 제압. 장비 降灵的私语도 주로 [벤담](/ko/characters/bentham/) 지원용이다. |
+| 팁 | 카드에는 [벤담](/ko/characters/bentham/)과 아무 제압. 장비는 降灵的私语만 추천하며, 주로 [벤담](/ko/characters/bentham/) 지원용이다. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 콜드 스타트(약 3.9초) | 스킬 → 일반 공격 ×3 → 스킬 → 필살기 → 스킬 길게 누르기(마지막엔 스킬을 누르며 퇴장) |
 | 핫 스타트(3초) | 기습기로 등장 → 일반 공격 → 스킬 → 필살기 → 스킬 길게 누르기(일반 공격은 빗나가도 코어 게이지가 오르고 리액터 에너지도 반드시 찬다) |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 [아르고스](/ko/characters/argos/)를 응결 속성 메인 딜러, 즉 [벤담](/ko/characters/bentham/)과 조합한다. |
+
+## 조작
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 팁 | 제작자는 [아르고스](/ko/characters/argos/)가 간단하다고 말한다: 기습기로 등장하면 에너지가 절반, 등장 동작이 끝날 때 일반 공격을 누르면 3타가 나가 바가 가득 차고, 이때 E Q E를 연속으로 써 적이 받는 빙결 피해를 늘린다. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 팁 | 스킬 디버프에는 샴페인 거품 6점이 필요하다. 기습기 등장으로 3점, 바로 일반 공격 3타로 이어 3점을 더 얻으면 스킬 「波澜香槟」에 딱 맞는 6점이 된다. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 일반 E와 강화 E의 타이밍이 중요하다고 한다. 적의 노란빛 공격에 맞춰 스킬을 정확히 쓰면 반격하고 샴페인 거품(香槟泡沫)도 더 얻는다. 전투 중 강화 E로 공격을 자주 막아야 그의 메커니즘을 최대한 활용할 수 있다. |

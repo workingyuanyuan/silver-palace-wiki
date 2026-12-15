@@ -1,29 +1,94 @@
 ---
 title: "Grimm guide"
-description: "Player advice on Grimm from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Grimm from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "格林攻略"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Grimm](/characters/grimm/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Grimm](/characters/grimm/) is a specialised support for electric Resonance teams (专项型辅助·电谐振辅助). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls him the best support for the Fulmen team, with [Rex](/characters/rex/) and [Lorin](/characters/lorin/) as his best teammates; his buffs are broad (vulnerability, damage, ATK, crit damage), and one copy is enough. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls him a must-have in Fulmen teams: he applies a mark, then his charged photo lowers enemy Fulmen resistance, and his Ultimate keeps the reduction going. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls him the Electric team's dedicated support. |
+| Reason | Pinned comment: [Grimm](/characters/grimm/) is T2 because he has a damage dealer to support. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls him the Fulmen team's dedicated support, at his best in a team with [Rex](/characters/rex/). |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Grimm](/characters/grimm/) as an Fulmen support in electric teams led by [Rex](/characters/rex/) and rates him very good there, counting from him 8% damage deepening for the team, 10% Fulmen vulnerability on the enemy and 5% Fulmen damage. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls him the dedicated Fulmen support: simple to play, quick to start, and best with [Rex](/characters/rex/). |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | Like [Susan](/characters/susan/), the creator says he sits in 人上人 only because the damage dealer he supports deals a little less; with a damage dealer like [Tinsley](/characters/tinsley/) or [Cinderella](/characters/cinderella/) he would reach 顶级 at once. |
+
 ## Level, skills and copies
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | As with the other supports, higher 本性 levels make his buffs stronger. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts his skill levels last: his buff values do not change with skill level. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Ultimate > Skill > basic attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +96,37 @@ sources:
 | 本性 | 本性 1, 本性 2, 本性 5 |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 闪光灯之谜, 睡美人之谜 |
+| Gear set | 降灵的私语 |
+| Epiphany | 小办事员之死 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 降灵的私语 |
+| Epiphany | 小办事员之死 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 闪光灯之谜 |
+| Gear set | 降灵的私语, 天生银汤匙 |
+| Epiphany | 小办事员之死 |
+| Substats | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 午间梦之谜, 睡美人之谜, 闪光灯之谜 |
+| Gear set | 降灵的私语 |
+| Epiphany | 小办事员之死 |
+| Note | 睡美人之谜 and 闪光灯之谜 are equal second choices. Skill priority on the card: Ultimate > Skill > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、电激伤害、生命值%. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 闪光灯之谜 |
+| Gear set | 天生银汤匙, 降灵的私语 |
+| Epiphany | 小办事员之死 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,10 +138,76 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Pick Motives by whether their effect buffs the whole team: 5-star 睡美人之谜 and 午间梦之谜 are best, and any 4-star Motive except 狩猎眼之谜 works; Gear: only 降灵的私语, mainly to support [Rex](/characters/rex/). |
+| Tip | The creator picks Motives by whether their effect buffs the whole team: the 5-star 睡美人之谜 and 午间梦之谜 are the top picks, and any 4-star Motive except 狩猎眼之谜 works; for Gear the creator recommends only 降灵的私语 in 1.0, mainly to support [Rex](/characters/rex/). |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| Motive | 闪光灯之谜, The Duplicity Mystery, 庆典冷饮之谜 |
+| Gear set | 降灵的私语 |
+| Epiphany | 小办事员之死 |
+| Note | In Rex's team. |
 
 ## Teams and rotations
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| reference combo | Skill ×2 → Ultimate → switch (He enters with a full energy bar; two Skills light all three batteries, and he can leave after the Ultimate. If the Reactor is not full after E E Q, add a few basic attacks before the Skills) |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Ultimate → Skill ×2 → hold basic attack |
+
+### Teammates for Grimm
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Grimm](/characters/grimm/) + [Rex](/characters/rex/) + [Gucia](/characters/gucia/) + [Lorin](/characters/lorin/) |
+| Note | On the card: Rex: 秩序与罚之谜, 服务与保护; Gucia: 象牙塔之谜, 降灵的私语; Lorin: 形式主义之谜, 精英主义. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → Skill (Short-press Skill, then the Skill follow-up) |
+
+### Team for Grimm
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Grimm](/characters/grimm/) + [Rex](/characters/rex/) + [Tinsley](/characters/tinsley/) or [Lorin](/characters/lorin/) + [Gratia](/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Ultimate → Skill ×2 → Charged Attack → switch (After the Ultimate, press the Skill twice, then aim the charged attack at the judgment bar before you can switch; the creator says complex fights call for a stronger reading of the battle (时局判断)) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says that until you pull [Rex](/characters/rex/), [Grimm](/characters/grimm/) can stay out of the team; once you have him, you can build an electric team of [Rex](/characters/rex/), [Grimm](/characters/grimm/) and [Lorin](/characters/lorin/). |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry (Fills his energy bar); Skill ×2; Ultimate (If it is ready; it goes with his passive); switch |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says that because [Grimm](/characters/grimm/)'s kit buffs Fulmen, he suits Fulmen characters, that is, a team with [Rex](/characters/rex/); for the Reactor catalysts, see [Rex](/characters/rex/)'s team. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Cold start (about 4 s) or hot start (about 2.5 s) | Skill ×2 → Ultimate → Skill → basic attack (Basic attacks until energy is full; the same for a hot start). His Epiphany triggers on a Tactical Assault, so the creator suggests slot 2. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator pairs [Grimm](/characters/grimm/) with Fulmen main DPS, that is [Rex](/characters/rex/). |
+
+## How to play
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | He can field himself by spending his camera batteries, but the creator does not recommend it; instead enter with Tactical Assault and press Skill twice to mark the enemy and gain three batteries, then leave him in the background, where he spends a battery to boost the Electric damage of each ally who enters by Tactical Assault. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Reason | When playing [Grimm](/characters/grimm/) as support, do not use his held Charged Attack: the creator says it spends all three camera batteries for a 40% Fulmen damage amplification (伤害加深) on [Grimm](/characters/grimm/) alone, not the team, and with the batteries gone the team's main damage dealer loses damage. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls him a dedicated Fulmen support with a simpler loop than [Susan](/characters/susan/): he needs no Reactor energy for a Tactical Assault entry and can switch in at any time; two Skill hits and his Ultimate fill his buffs, then switch back to the main damage dealer to burst. |

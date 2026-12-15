@@ -1,30 +1,96 @@
 ---
 title: "劳伦攻略"
-description: "1 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队。"
+description: "10 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Lorin guide"
   - "勞倫攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 发布，2026-12-14 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
 lastVerified: 2026-12-14
-caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。"
+caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位与评价
 
 | [劳伦](/zh-cn/characters/lorin/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T2 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者的角色分类图把[劳伦](/zh-cn/characters/lorin/)列为破韧型副C（破韧型副C·电谐振副C）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者称他是电队最佳破防手，攻击段数多契合电激异常，本体就能用。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 贴脸打条挺快，但怪一跑就容易断节奏。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 剧情赠送的压制角色；创作者说只要看懂[劳伦](/zh-cn/characters/lorin/)怎么玩，基本就看懂了压制角色的生态位。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 想玩电激队时创作者选择的压制角色，属电激谐振压制；创作者称他手感极好，上勾拳打击感十足，技能与动作衔接流畅。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者觉得有绝技时，[劳伦](/zh-cn/characters/lorin/)作为破盾位打眩晕的速度体感上其实还行。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 创作者认为他在实战性能上的问题比较突出：输出范围较小、追击能力较差，比较容易丢伤害；打满反应釜能量耗时也比较长，面对多动敌人时表现不太理想；开荒期没有其他压制角色可以先带他，之后还是更推荐换上其他压制角色。 |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者把[劳伦](/zh-cn/characters/lorin/)列为另一个压制位：优点是不依赖大招就能随时输出，但输出范围比较小，遇到机动性强的敌人很容易溜，功能性和前面的压制角色有点差距。 |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称他是电激系击破C，唯一能用的4星C：技能前摇极短，平A和技能有追击，整个手法循环十分舒服。 |
+
 ## 等级、技能与本性
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 等[雷可司](/zh-cn/characters/rex/)队缺破势角色时再练他。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 普攻 > 绝技 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 绝技 > 普攻 > 奇袭技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -36,6 +102,38 @@ sources:
 
 ## 动机与装备
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 动机 | 形式主义之谜、生死相依之谜 |
+| 套装 | 精英主义 |
+| 启示 | 雷霆之击 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套装 | 精英主义 |
+| 启示 | 雷霆之击 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 动机 | 形式主义之谜、生死相依之谜 |
+| 套装 | 精英主义、嗨，方块杰克 |
+| 启示 | 雷霆之击 |
+| 副属性 | 破势伤害、攻击力%、全技能等级、战技等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 动机 | 形式主义之谜、昔日身影之谜 |
+| 套装 | 精英主义 |
+| 启示 | 雷霆之击 |
+| 备注 | 卡上的加点顺序：技能 > 绝技 > 普攻 = 奇袭技。卡片的启示栏另列四项属性：破势伤害、击破增势、绝技准备、攻击力%。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 动机 | 形式主义之谜 |
+| 套装 | 嗨，方块杰克 |
+| 启示 | 人间悲剧、雷霆之击 |
+| 备注 | 反应釜：雷可司队带方铅矿、压缩钨、荧光铀；直伤队带重黑铅、压缩钨、红莲玉。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 动机 | 形式主义之谜 |
@@ -45,6 +143,65 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 连招参考 | 技能（奇袭技入场就是满能量条，所以进场短按技能就可攒一个球）；绝技（绝技再给一个球）；长按技能（两个球后长按技能打出强化技能快速破韧）；普攻 → 闪避 → 普攻 → 闪避 → 普攻 → 技能 → 普攻 → 闪避 → 普攻 → 闪避 → 普攻 → 技能 → 长按技能（之后普攻与闪避交替） |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者认为他可以作为[雷可司](/zh-cn/characters/rex/)的最佳二号位，抽到[雷可司](/zh-cn/characters/rex/)就可以培养。 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场 → 绝技 → 技能（技能攒球）；长按技能 → 普攻 → 技能（长按技能→连续普攻→继续技能攒球） |
+
+### 劳伦的队友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成员 | [劳伦](/zh-cn/characters/lorin/) + [雷可司](/zh-cn/characters/rex/) + [古科](/zh-cn/characters/gucia/) + [格林](/zh-cn/characters/grimm/) |
+| 备注 | 卡上队友配置：雷可司：秩序与罚之谜、服务与保护；古科：象牙塔之谜、天生银汤匙；格林：闪光灯之谜、降灵的私语。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技 → 技能 → 绝技 → 长按技能；普攻 → 技能 → 长按技能（普攻为第5段） |
+
+### 劳伦的配队
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成员 | [劳伦](/zh-cn/characters/lorin/) + [雷可司](/zh-cn/characters/rex/) + [格林](/zh-cn/characters/grimm/)或[摩戈](/zh-cn/characters/morgane/) + [库拉蒂](/zh-cn/characters/gratia/)或[法索](/zh-cn/characters/firtho/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 绝技 → 技能 → 长按技能（靠绝技和技能累积战斗本能，最后长按技能爆发） |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场；技能（打出升龙拳）；普攻（接普攻落地）；绝技；长按技能（绝技加技能填满被动槽的豆子，解锁强化技能；长按打出脱手的连续挥拳破盾）；切人（打出的那一刻就可以切队友） |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说他在本性 5之前进[灰姑娘](/zh-cn/characters/cinderella/)、[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)、[雷可司](/zh-cn/characters/rex/)各队的表现都差不多，本性 5之后更适合跟[雷可司](/zh-cn/characters/rex/)组队。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 出招顺序 | 奇袭技入场 → 绝技 → 技能 → 普攻；长按技能（落地后再长按技能打出连续拳击）；普攻 → 闪避 → 普攻 → 闪避 → 普攻（创作者说这样攒能量最快）；技能 → 普攻 → 长按技能（落地后再重复一次，最后长按技能离场） |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者认为他是[雷可司](/zh-cn/characters/rex/)来之前的最佳下位；缺点是手比较短，连击过程中BOSS跳开就会打空。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 强化技能之后，创作者让[劳伦](/zh-cn/characters/lorin/)A一下闪一下，颇有拳击手近身游走的感觉，熟练后躲避伤害的同时不耽误输出。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 用普攻积攒【街头经验】，满了就直接放技能获取【战斗本能】，累计使用两点即可强化技能大幅增加敌人的晕眩值；普攻和技能后摇期间使用闪避可以跳段打出更高段数的普攻，操作够好甚至能做到每次技能和绝技后都衔接普攻第五段。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说的缺点：很多怪会后撤步加瞬移，[劳伦](/zh-cn/characters/lorin/)很容易长按强化技能在原地挥空拳、锁不住怪，技能落空容易拖慢队伍循环；创作者说毕竟是4星角色，不能要求太多。 |

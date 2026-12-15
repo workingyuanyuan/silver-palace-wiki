@@ -1,29 +1,103 @@
 ---
 title: "菲斯攻略"
-description: "1 份 Bilibili 玩家攻略對菲斯的建議：評價、養成、動機與裝備、配隊。"
+description: "12 份 Bilibili 玩家攻略對菲斯的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Feys guide"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 12 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？（Bilibili，钓钩钧XJ，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！（Bilibili，卡特亚，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？（Bilibili，老懂是我了_DongGaming，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位與評價
 
 | [菲斯](/zh-tw/characters/feys/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T2 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[菲斯](/zh-tw/characters/feys/)列為護盾角色（护盾）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 同樣是盾生存，創作者稱她是[庫拉蒂](/zh-tw/characters/gratia/)的全方位下位替代，也能提供護盾、絕技充能和全隊攻擊。 |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說[菲斯](/zh-tw/characters/feys/)絕對稱得上是讓人安心的保姆定位，能為隊伍提供護盾。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 有一定治療量，也有護盾，但創作者認為保人能力中規中矩，有更好用的選擇。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 評為T0.5：創作者說T0.5的兩名生存角色都各有其缺點，但戰鬥中可以更多透過格擋閃避來避免傷害，生存治療角色登場可以說是「飽和式救援」了。 |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| 理由 | 四號位生存位，創作者選[菲斯](/zh-tw/characters/feys/)：能套盾，提高全隊大招回能，還能加一波全隊攻擊力，是相當不錯的全面手。 |
+| 理由 | 創作者的卡片把她的增益加總為全隊28%攻擊力與54.5%大招回能，持續時間都是50秒。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者稱她是4星生存位，也能為全隊提供護盾和充能效率提升，開荒期如果沒有[庫拉蒂](/zh-tw/characters/gratia/)，她也是個不錯的選擇。 |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者提到另外兩名4星生存角色[法索](/zh-tw/characters/firtho/)和[菲斯](/zh-tw/characters/feys/)：她們提供的增益和充能效率比[庫拉蒂](/zh-tw/characters/gratia/)低一點，但獲取難度也更低。 |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把她放在NPC，是因為這遊戲有很多無敵幀，導致生存位需求不大；後面出了高壓生存本，她的地位就能上升。 |
+
+## 抽取
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 建議 | 她在1.0版本與[灰姑娘](/zh-tw/characters/cinderella/)同池UP，創作者認為抽[灰姑娘](/zh-tw/characters/cinderella/)大機率能抽出她。 |
+
 ## 等級、技能與本性
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 卡上建議技能等級最後再練：她的增益數值不隨技能等級變化。可點技能提高護盾量。 |
+| 技巧 | 激活本性 1後還會新增回血功能，創作者說就業空間更多。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 普攻 > 絕技 > 技能 > 奇襲技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +105,51 @@ sources:
 | 本性 | 本性 2、本性 5 |
 
 ## 動機與裝備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 小聰明之謎、騎士精神之謎 |
+| 套裝 | 侍從的準則 |
+| 啟示 | 鑽石項鍊 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 侍從的準則 |
+| 啟示 | 鑽石項鍊 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 小聰明之謎 |
+| 套裝 | 比銀河更早的光、侍從的準則 |
+| 啟示 | 少年的煩惱、再見，騎士時代 |
+| 副屬性 | 絕技充能效率,防禦力%,防禦力,戰技等級 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 技巧 | 被問到菲斯能否帶天生銀湯匙，創作者回覆可以，但要注意同名行裝效果不疊加。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 騎士精神之謎、小聰明之謎 |
+| 套裝 | 侍從的準則 |
+| 啟示 | 鑽石項鍊 |
+| 備註 | 卡上的加點順序：普攻 > 絕技 = 技能 > 奇襲技。卡片的啟示欄另列四項屬性：絕技準備、生命值%、防禦力%、護盾強效。 |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| 套裝 | 侍從的準則 |
+| 啟示 | 鑽石項鍊 |
+| 備註 | 取自創作者的增益卡，搭配專武：奇襲技給回能，套盾給攻擊力。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 動機 | 騎士精神之謎、小聰明之謎、野家族之謎 |
+| 套裝 | 侍從的準則 |
+| 啟示 | 再見，騎士時代、鑽石項鍊 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說隊內反應釜一般給主C和壓制角色帶，不考慮給她帶反應釜。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -41,7 +160,68 @@ sources:
 
 ## 配隊與出招順序
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 出招順序 | 絕技 → 技能（技能開鏡）；長按普攻（打空子彈，最後一擊上盾）；切人（反應釜滿後切人） |
+
+### 菲斯的隊友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成員 | [菲斯](/zh-tw/characters/feys/) + [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [梭閃](/zh-tw/characters/susan/) + [考狄萊](/zh-tw/characters/cordelia/) |
+| 備註 | 卡上隊友配置：偵探（烏鴉的利爪）：鏡中你我之謎、天授君權；梭閃：無聲雨之謎、比銀河更早的光；考狄萊：青春期之謎、城市的螺絲。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技 → 技能（短按技能進入射擊狀態）；長按普攻（持續射擊）；釋放壓力；絕技 |
+
+### 菲斯的配隊
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成員 | [菲斯](/zh-tw/characters/feys/) + [灰姑娘](/zh-tw/characters/cinderella/)或[偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [考狄萊](/zh-tw/characters/cordelia/)或[汀思黎](/zh-tw/characters/tinsley/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/)或[梭閃](/zh-tw/characters/susan/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 蓄力攻擊 → 普攻 → 切人（以蓄力攻擊消耗完所有子彈後給全隊上盾，之後一直站場普攻，直到反應釜能量充滿再切人） |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 如果抽到了生存位[菲斯](/zh-tw/characters/feys/)，可以替換[灰姑娘](/zh-tw/characters/cinderella/)隊伍中的[法索](/zh-tw/characters/firtho/)：她也可以拐全隊的攻擊力和全隊的大招充能效率。 |
+
+|  | 卡特亚 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 絕技 → 技能 → 長按普攻 → 普攻 ×3 → 化解（長按普攻打空能量；最後點一下右鍵化解就可以結束） |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說她作為生存位還算泛用，任何隊伍需要生存都可以用，但由於本性 5有全隊重力屬性傷害增加，更適合跟[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)組隊。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 冷啟動（約 5.5 秒） | 普攻 → 絕技 → 技能 → 長按普攻 → 普攻（接技能進入瞄準，長按普攻不鬆手打完子彈，最後接普攻一下就可以切走了） |
 | 熱啟動（4.5 秒） | 奇襲技入場 → 絕技 → 技能 → 長按普攻 → 普攻 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者認為她是一隊最適合的過渡生存位，畢竟[法索](/zh-tw/characters/firtho/)要去二隊支援。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說明[菲斯](/zh-tw/characters/feys/)的護盾是能量條滿之後按E＋蓄力；通常奇襲技入場就能滿能量，沒滿的話需普攻或反擊攢能。 |
+| 技巧 | 創作者說[菲斯](/zh-tw/characters/feys/)和[庫拉蒂](/zh-tw/characters/gratia/)流程類似：特殊能量滿用E掛盾、絕技收尾，亮金光即可切人。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 透過奇襲技和普攻攢條，然後使用技能接長按普攻持續射擊，會將這個條轉化為【小憩時間】；攢滿後可使用釋放壓力給全隊上盾（基於菲斯防禦）。她的普攻第二段可以停止攻擊，在怪堆裡躺下並持續回復慵懶感，這期間可以切人，她會自己留在場上充能。 |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 觸發奇襲技後點按技能，再長按普攻套盾，套完就切人；在這個陣容裡她不用開絕技，創作者說大招沒什麼收益，傷害也不高。 |
+| 技巧 | 要把反應釜留給[菲斯](/zh-tw/characters/feys/)打出奇襲技：創作者說她裝備的觸發條件就是奇襲技，侍從的準則還要求奇襲技之後套上護盾。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者稱她是泛用性生存輔，需要反應釜能量入場，技能射擊後開絕技再切走。 |

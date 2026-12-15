@@ -1,24 +1,58 @@
 ---
 title: "Argos guide"
-description: "Player advice on Argos from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Argos from 8 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 8 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
 ---
 
 ## Role and rating
 
 | [Argos](/characters/argos/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T3 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Argos](/characters/argos/) is a specialised support for ice Resonance teams (专项型辅助·冰谐振辅助). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls him the best support for the Glacies team with [Bentham](/characters/bentham/); his buffs center on applying ice vulnerability to enemies, and one copy is enough. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | At launch, as an Ice support he can only support [Bentham](/characters/bentham/), and for [Bentham](/characters/bentham/)'s strength the creator says to wait for a new Ice damage dealer. |
+| Reason | Pinned comment: [Argos](/characters/argos/) is T3 because [Bentham](/characters/bentham/) is weak. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls him a Glacies support, the dedicated support of [Bentham](/characters/bentham/)'s Glacies team, to be used with that team. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -26,12 +60,51 @@ sources:
 
 ## Level, skills and copies
 
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts his skill levels last: his buff values do not change with skill level. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Skill priority | Passive > 绝技准备效率 |
 | 本性 | 本性 1, 本性 3, 本性 5 |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | The Duplicity Mystery, 睡美人之谜 |
+| Gear set | 比银河更早的光 |
+| Epiphany | 丰草区的理发师 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 比银河更早的光 |
+| Epiphany | 丰草区的理发师 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | The Duplicity Mystery, 睡美人之谜 |
+| Gear set | 降灵的私语, 天生银汤匙 |
+| Epiphany | 丰草区的理发师 |
+| Substats | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 午间梦之谜, 睡美人之谜, The Duplicity Mystery |
+| Gear set | 比银河更早的光 |
+| Epiphany | 风草区的理发师 |
+| Note | 睡美人之谜 and The Duplicity Mystery are equal second choices. Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、凝结伤害、防御力%. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | The Duplicity Mystery |
+| Gear set | 天生银汤匙, 降灵的私语 |
+| Epiphany | 人间悲剧, 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,11 +115,58 @@ sources:
 
 ## Teams and rotations
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → Ultimate → Skill (The last Skill is the enhanced one) |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Reason | Worth raising for an Glacies team with [Bentham](/characters/bentham/): his Ultimate raises the whole team's ATK, his enhanced second-stage Charged Attack adds a damage buff, and then he hands the field to [Bentham](/characters/bentham/). |
+
+### Teammates for Argos
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Argos](/characters/argos/) + [Bentham](/characters/bentham/) + [Cynthia II](/characters/cynthia-ii/) + [Tinsley](/characters/tinsley/) |
+| Note | On the card: Bentham: 不朽皮囊之谜, 生命伪像; Cynthia II: 午间梦之谜, 降灵的私语; Tinsley: 隐秘齿轮之谜, 百年学术积累. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → basic attack → Skill (The 3rd basic hit, then Skill: wave champagne (波澜香槟)); Ultimate → Skill (Skill: full-foam champagne (满沫香槟)) |
+
+### Team for Argos
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Argos](/characters/argos/) + [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) + [Gratia](/characters/gratia/) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says that because he buffs Glacies, he suits Glacies teammates, that is, [Bentham](/characters/bentham/). |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Tip | The card pairs him with [Bentham](/characters/bentham/) and any suppressor; his Gear, 降灵的私语, is mainly to support [Bentham](/characters/bentham/). |
+| Tip | The card pairs him with [Bentham](/characters/bentham/) and any suppressor; for his Gear the creator recommends only 降灵的私语, mainly to support [Bentham](/characters/bentham/). |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Cold start (about 3.9 s) | Skill → basic attack ×3 → Skill → Ultimate → hold Skill (Leave on a held Skill) |
 | Hot start (3 s) | Tactical Assault entry → basic attack → Skill → Ultimate → hold Skill (Basic attacks add to the core bar even when they miss, and Reactor Energy is sure to fill) |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator pairs [Argos](/characters/argos/) with Glacies main DPS, that is [Bentham](/characters/bentham/). |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator calls [Argos](/characters/argos/) simple: entering by Tactical Assault gives half his energy, a basic attack as the entry animation ends triggers the third hit and fills the bar, then E Q E in a row raises the ice damage the target takes. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | His Skill debuff needs 6 champagne foam; a Tactical Assault entry gives 3 and chaining into the 3rd basic hit gives 3 more, exactly enough for the Skill wave champagne (波澜香槟). |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says timing the normal and the enhanced Skill (E) matters: cast it precisely on an enemy's yellow-light attack to counter it and gain more Champagne Foam (香槟泡沫), and block attacks often with the enhanced Skill to get the most out of his kit. |

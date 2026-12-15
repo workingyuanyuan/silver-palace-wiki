@@ -1,28 +1,83 @@
 ---
 title: "阿芙攻略"
-description: "1 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊。"
+description: "10 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Alf guide"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴（Bilibili，在下油甘，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位與評價
 
 | [阿芙](/zh-tw/characters/alf/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2、T1（本性 6） | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[阿芙](/zh-tw/characters/alf/)列為諧振型主C（谐振型主C）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 本體就能用，但和[灰姑娘](/zh-tw/characters/cinderella/)用同一批隊友，創作者稱她是下位版的燃燒主C。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 她是諧振隊的輸出角色，創作者認為搭配諧振體系輔助，也是開荒的強力體系。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者說她的定位不再是壓制，而是變成了諧振輸出，是萌新體驗諧振C的入門款。 |
+| 理由 | 置頂留言：純數值上[邊沁](/zh-tw/characters/bentham/)[阿芙](/zh-tw/characters/alf/)數值差不多，都比不過[雷可司](/zh-tw/characters/rex/)，所以只能在T2。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 給不想抽[灰姑娘](/zh-tw/characters/cinderella/)、又想體驗燃燒隊的玩家一種配隊方式；創作者認為她雖是四星輸出，體驗不算差，配合[考狄萊](/zh-tw/characters/cordelia/)也能打出相當可觀的傷害。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者抱著試試看的心態實測：70級、裝備0強化的[阿芙](/zh-tw/characters/alf/)兩分半就打穿了關底的110級Boss。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說她很明顯是四星輸出模板，所以隊友選擇也很直接。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者評她為4星諧振主C，有不錯的成長上限，而且很會「喝湯」：與[雷可司](/zh-tw/characters/rex/)同為英雄職業，可以直接用他的專屬動機秩序與罰之謎享受諧振雙暴；又是燃燒系角色，[紅薔薇](/zh-tw/characters/red-rose/)能提供大量燃燒增傷。 |
 | 技巧 | 她的本性（同卡突破）有高額的終傷加成，也能強化效應的結算傷害；從拉表來說，完全拉滿練度的她輸出上限比[雷可司](/zh-tw/characters/rex/)還高一點，輸出軸也更短；不過她加兩個5星隊友，造價還是比[雷可司](/zh-tw/characters/rex/)加3個4星貴。 |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者稱她是燃燒直傷C，既可以當[灰姑娘](/zh-tw/characters/cinderella/)的削韌輔，也能自己做主C輸出，相應的有兩套裝備。 |
 
 ## 抽取
 
@@ -31,6 +86,18 @@ sources:
 | 技巧 | 作為4星，她的本性提升有限，不過4星獲取難度也低，只要玩得夠久總能點滿本性 6。 |
 
 ## 等級、技能與本性
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 她和[邊沁](/zh-tw/characters/bentham/)這兩位四星整體強度不如五星，她和[灰姑娘](/zh-tw/characters/cinderella/)又同是燃燒、用同一批隊友；公測資源緊張，創作者建議除了真愛黨不要投入過多資源。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技能加點順序 | 普攻 > 技能 > 絕技 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 普攻 > 技能 > 絕技 > 奇襲技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -52,6 +119,38 @@ sources:
 
 ## 動機與裝備
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 求知慾之謎、白銀失竊之謎 |
+| 套裝 | 生命偽像 |
+| 啟示 | 直到死亡分離我們 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 生命偽像 |
+| 啟示 | 直到死亡分離我們 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、求知慾之謎 |
+| 套裝 | 生命偽像 |
+| 啟示 | 直到死亡分離我們 |
+| 副屬性 | 諧振暴擊、諧振暴擊倍率、全技能等級、普攻等級 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 秩序與罰之謎、求知慾之謎、雛鳥破殼之謎 |
+| 套裝 | 生命偽像 |
+| 啟示 | 直到死亡分離我們 |
+| 備註 | 求知慾之謎與雛鳥破殼之謎並列次選。卡上的加點順序：普攻 > 技能 > 絕技 = 奇襲技。卡片的啟示欄另列四項屬性：諧振暴傷、諧振暴擊、攻擊力%、燃燒傷害。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 套裝 | 群花與命運 |
+| 催化劑 | 異火鹽、異火礦 |
+| 啟示 | 直到死亡分離我們 |
+| 備註 | 卡上她的第三個反應釜寫作濃硫酸。行裝欄還列出復返的時序；隊內壓制或治療角色帶方鉛礦、壓縮鎢、紅蓮玉。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 動機 | 秩序與罰之謎、鏡中你我之謎、小飛俠之謎、求知慾之謎、白銀失竊之謎 |
@@ -66,13 +165,63 @@ sources:
 | 小飛俠之謎 | 1階 73.7% |
 | 求知慾之謎 | 1階 72.1% |
 | 白銀失竊之謎 | 1階 71.39% |
-| 比較基準 | 以專屬動機1階為100%的相對輸出，按創作者的完整配隊基礎軸流程計算。 |
+| 比較基準 | 以秩序與罰之謎1階為100%的相對輸出，按創作者的完整配隊基礎軸流程計算。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 技巧 | 動機推薦秩序與罰之謎，次選鏡中你我之謎，其他動機只有70%左右的水平；開荒期有能用的先用著，想培養好她還是建議搞一個秩序與罰之謎。 |
 
 ## 配隊與出招順序
+
+### 阿芙火諧振隊
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [考狄萊](/zh-tw/characters/cordelia/)或[汀思黎](/zh-tw/characters/tinsley/) + [古科](/zh-tw/characters/gucia/)或[摩戈](/zh-tw/characters/morgane/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/) |
+| 出招順序 | 法索：普攻 ×3 → 長按技能 → 絕技；摩戈：長按技能 → 蓄力攻擊 → 絕技；考狄萊：絕技 → 蓄力攻擊 → 技能 ×2 → 普攻 ×3 → 化解 → 普攻 → 蓄力攻擊；技能 → 蓄力攻擊 ×2 → 處決 → 絕技 → 蓄力攻擊 → 普攻 ×5 → 蓄力攻擊 ×2。依此順序上場，各角色反應釜打滿再切人；創作者的連招以熱啟動為前提。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技入場 → 絕技 → 蓄力攻擊；技能 → 普攻（技能加普攻打空子彈，之後持續普攻） |
+
+### 阿芙的隊友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [摩戈](/zh-tw/characters/morgane/) + [古科](/zh-tw/characters/gucia/) + [考狄萊](/zh-tw/characters/cordelia/) |
+| 備註 | 卡上隊友配置：摩戈：愛與死之謎、降靈的私語；古科：象牙塔之謎、天生銀湯匙；考狄萊：青春期之謎、城市的螺絲。卡上摩戈和古科的附記詞條無要求。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技 → 技能（短按技能：滑鏟射擊，接連續射擊×5）；拙稚的一擊；處決 → 絕技（再接拙稚的一擊）；普攻 ×3 → 技能（普攻1-3段，短按技能滑鏟射擊，連續射擊×5，拙稚的一擊） |
+
+### 週本配隊
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [考狄萊](/zh-tw/characters/cordelia/) + [菲斯](/zh-tw/characters/feys/)或[法索](/zh-tw/characters/firtho/)或[庫拉蒂](/zh-tw/characters/gratia/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/)或[偵探（烏鴉的利爪）](/zh-tw/characters/detective/) |
+| 備註 | 給沒有灰姑娘的玩家。第三位是任意生存位；沒有馨西亞二世可以換成偵探（烏鴉的利爪）。流程相同：輔助先上buff，考狄萊把Boss打暈，最後切阿芙輸出。 |
+
+### 阿芙的配隊
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [考狄萊](/zh-tw/characters/cordelia/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[菲斯](/zh-tw/characters/feys/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 長按普攻 → 技能 → 絕技（長按普攻打出六發霰彈，再點按技能（E）爆發，最後開啟絕技） |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 出招順序 | 奇襲技入場；技能（短按進入射擊狀態）；普攻（連點打空子彈）；蓄力攻擊（子彈打完後用蓄力攻擊打出強化射擊）；絕技；長按普攻（絕技結束後再打出一次強化射擊，完成爆發） |
+
+### 阿芙的推薦配隊
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [汀思黎](/zh-tw/characters/tinsley/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/) + [摩戈](/zh-tw/characters/morgane/)或[古科](/zh-tw/characters/gucia/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 卡上欄位：副C四選一；輔助三人任選一位；生存位三選一。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -88,3 +237,35 @@ sources:
 | --- | --- |
 | 基礎 | 奇襲技入場 → 處決 → 長按技能（一直長按技能，等子彈發射完）；長按普攻 → 絕技 → 長按普攻（如果離場前發現還差一點就能引爆效應，可以再站場打兩下） |
 | 有本性 5時 | 奇襲技入場 → 絕技 → 長按普攻 → 長按技能 → 長按普攻（點出本性 5後可改成入場先開大，先把增傷拿到手） |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 對抽到[灰姑娘](/zh-tw/characters/cinderella/)又想養[阿芙](/zh-tw/characters/alf/)的觀眾，創作者建議[灰姑娘](/zh-tw/characters/cinderella/)和[阿芙](/zh-tw/characters/alf/)一隊，[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)帶[梭閃](/zh-tw/characters/susan/)一隊。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說明[阿芙](/zh-tw/characters/alf/)的6格能量條以普攻積攢、蓄力消耗，每消耗一格加一朵花，花滿後蓄力消耗；絕技直接給6朵花，釋放後又能打一次蓄力傷害；奇襲技入場時滿6格能量條，可直接蓄力開場。 |
+| 技巧 | 創作者把[阿芙](/zh-tw/characters/alf/)的技能（E）當作位移功能性的招式，可快速接近敵人。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者認為她的輸出手感相對絲滑，技能循環比[邊沁](/zh-tw/characters/bentham/)容易，沒怎麼接觸過這類遊戲的玩家也能輕鬆上手。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 把備用彈藥轉化為專屬彈藥，攢滿後即可打出蓄力攻擊；奇襲技會直接給6顆備用彈藥，絕技會給6顆專屬彈藥，快速將其轉化為傷害倍率，從而累計諧振值觸發爆燃。 |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 大世界戰鬥中她開局自帶6格能量：按住技能不放，就能用散彈槍轟擊大範圍的敵人，對群效果也不錯。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說這套循環剛好能在Boss倒地期間打滿，所以[阿芙](/zh-tw/characters/alf/)當主C打完一套就進下一輪循環，或當副C進主C隊伍打爆發都可以。 |
+| 技巧 | 沒子彈時可以用[阿芙](/zh-tw/characters/alf/)的普攻站場輸出，直接回復子彈；創作者說站場的邏輯也自洽，只是DPS肯定沒有上來打一套高。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說她的技能循環一輪略長，適合輪切角色；一輪循環完[灰姑娘](/zh-tw/characters/cinderella/)又有絕技，再切回去爆發。 |

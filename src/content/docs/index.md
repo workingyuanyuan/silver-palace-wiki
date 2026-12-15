@@ -27,4 +27,4 @@ sources:
 | Platforms | PC (official launcher, Epic Games Store), iOS, Android, PlayStation 5 |
 | [Playable characters](/characters/) | 20 at version 1.0, 8 of them 5-star |
 | [Versions](/versions/) | 1.0, with one limited character banner and one limited Motive banner |
-| [Community guides](/community/) | Players' tier lists, beginner advice and 19 character guides, from 1 Bilibili video |
+| [Community guides](/community/) | Players' tier lists, beginner advice and 20 character guides, from 31 Bilibili videos |

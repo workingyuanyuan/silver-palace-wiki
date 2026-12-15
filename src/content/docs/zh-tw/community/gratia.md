@@ -1,30 +1,117 @@
 ---
 title: "庫拉蒂攻略"
-description: "1 份 Bilibili 玩家攻略對庫拉蒂的建議：評價、養成、動機與裝備、配隊。"
+description: "13 份 Bilibili 玩家攻略對庫拉蒂的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Gratia guide"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、凉夏喵、丸子、春风满马、卡特亚、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume的 13 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（創作者體驗服）、凉夏喵 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】新手入坑攻略（Bilibili，打游戏的老二，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1j9CszxEL7/
+  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！（Bilibili，凉夏喵，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！（Bilibili，卡特亚，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## 定位與評價
 
 | [庫拉蒂](/zh-tw/characters/gratia/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[庫拉蒂](/zh-tw/characters/gratia/)列為護盾角色（护盾）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 唯一五星生存，盾奶，本體還有拐力，創作者稱她是公測版本所有隊伍的T0生存。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 對戰BOSS時有一定的抗打斷能力，全隊護盾能保人，觸發凝結諧振還能給隊友加攻擊。 |
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1j9CszxEL7/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者的治療位首選常駐的[庫拉蒂](/zh-tw/characters/gratia/)，理由是她能套盾，還有一定的拐力。 |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
+| --- | --- |
+| 理由 | 在創作者的示範隊伍中，[庫拉蒂](/zh-tw/characters/gratia/)是生存位：絕技給全隊增傷，技能給全隊套盾。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者說她二測時一直在強弱之間反覆橫跳；公測生存角色的被動新增了關鍵的絕技準備效率，能大幅改善隊內絕技循環，做到四人輪切時次次都有絕技用。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 評為T0：技能開盾，絕技增傷，被動充能也是生存角色裡最高的，可謂將保護性和輔助性都拉滿了。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說她同樣是比較百搭的角色，用來提高隊伍生存能力，靠持續時間超長的盾量和少量拐力，也算比較萬金油。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者稱她是遊戲中比較泛用的生存角色：護盾量以及絕技充能效率都很高，開荒期各角色的絕技充能效率還沒拉起來前，帶一個她基本能解決大部分的充能循環問題。 |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 生存角色方面，創作者首推[庫拉蒂](/zh-tw/characters/gratia/)。 |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說她其實一點也不泛用：被同賽道的4星[法索](/zh-tw/characters/firtho/)幾乎全體系隊殺死，也只有二隊混混了。 |
+| 理由 | 創作者說，如果不是因為她進場絕技、技能就切走，循環軸比[菲斯](/zh-tw/characters/feys/)還短，大概率會去拉完了。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者把[庫拉蒂](/zh-tw/characters/gratia/)定位為生存型輔助：給隊友套盾的同時，也能給隊友上傷害加深的buff，被動還能增加全隊絕技準備效率。 |
+
+## 抽取
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 建議 | 創作者說只論強度她可以放在這，但講性價比的話不建議任何人抽；真要抽出來也能用用。 |
+
 ## 等級、技能與本性
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 卡上建議技能等級最後再練：她的增益數值不隨技能等級變化。可點技能提高護盾量。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 絕技 > 技能 > 普攻 > 奇襲技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -36,6 +123,41 @@ sources:
 | 技巧 | 本性方面只有本性 5的全隊加攻擊比較有用，其他都是提升她自己輸出的，沒太大用處。 |
 
 ## 動機與裝備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 騎士精神之謎、野家族之謎 |
+| 套裝 | 街頭泥土聯盟 |
+| 啟示 | 再見，騎士時代 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 街頭泥土聯盟 |
+| 啟示 | 再見，騎士時代 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 騎士精神之謎、野家族之謎 |
+| 套裝 | 侍從的準則、降靈的私語 |
+| 啟示 | 再見，騎士時代、鑽石項鍊 |
+| 副屬性 | 絕技充能效率,生命值百分比,生命值,戰技等級 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 騎士精神之謎、小聰明之謎、野家族之謎 |
+| 套裝 | 街頭泥土聯盟 |
+| 啟示 | 再見騎士時代 |
+| 備註 | 小聰明之謎與野家族之謎並列次選。卡上的加點順序：絕技 > 技能 > 普攻 = 奇襲技。卡片的啟示欄另列四項屬性：絕技準備、防禦力%、生命值%、治療加成。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 動機 | 騎士精神之謎、小聰明之謎、野家族之謎 |
+| 套裝 | 街頭泥土聯盟 |
+| 啟示 | 再見，騎士時代、鑽石項鍊 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說隊內反應釜看體系決定：諧振隊帶方鉛礦、壓縮鎢、熒光鈾；直傷隊帶重黑鉛、壓縮鎢、紅蓮玉。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -50,6 +172,37 @@ sources:
 
 ## 配隊與出招順序
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 像[灰姑娘](/zh-tw/characters/cinderella/)這種非常依賴絕技、又不太可能刷充能詞條的C位，就很需要她來提升全隊絕技充能、增加舒適度。 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 絕技 → 技能（技能上盾）；普攻 → 切人（普攻到反應釜滿後切人） |
+
+### 庫拉蒂的隊友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成員 | [庫拉蒂](/zh-tw/characters/gratia/) + [邊沁](/zh-tw/characters/bentham/) + [爾閣](/zh-tw/characters/argos/) + [汀思黎](/zh-tw/characters/tinsley/) |
+| 備註 | 卡上隊友配置：邊沁：不朽皮囊之謎、生命偽像；爾閣：假真心之謎、降靈的私語；汀思黎：隱秘齒輪之謎、百年學術積累。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技 → 絕技 → 技能；蓄力攻擊 → 普攻 ×2（二級蓄力後接普攻4、5段） |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 她的配隊卡不指定隊友：任意主C、任意壓制、任意輔助。 |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 如果抽到這位五星生存角色，也可以放進[灰姑娘](/zh-tw/characters/cinderella/)的隊伍裡試上一試，在創作者圖上是[法索](/zh-tw/characters/firtho/)的位置。 |
+
+|  | 卡特亚 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 絕技 → 技能 → 蓄力攻擊 → 普攻 ×2（之後反應釜能量就滿了，就可以退場） |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 開荒期可以無腦進任何配隊；玩到中後期要打「假想實驗」時，主要看隊伍是否缺充能。 |
@@ -57,3 +210,14 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 冷啟動（約 5.5 秒）或熱啟動（5 秒） | 絕技 → 技能 → 普攻（冷啟動時開大，接技能套盾，然後一直普攻打滿反應釜能量；熱啟動也是同樣的操作）。想要進階一點：她開大把槍丟出去後，等槍回收有一段時間，這時比較適合切走，塞入其他隊友的技能。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者說[庫拉蒂](/zh-tw/characters/gratia/)以奇襲技滿能量進場可用E直接掛盾；能量不滿進場也可先打一套連招攢能，離場前釋放絕技。 |
+| 技巧 | 創作者說[庫拉蒂](/zh-tw/characters/gratia/)和[菲斯](/zh-tw/characters/feys/)流程類似：首輪配合普攻打反應釜能量，角色特殊能量滿用E掛盾、絕技收尾，頭像中間亮金光即可切人；後續輪次看反應釜充能情況可省去普攻。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 她的大招給全隊傷害加深；普攻4、5段攢滿【肌肉記憶】後，開技能即可給全隊上盾。特殊化解和二段蓄力都可以加速普攻連段，快速攢滿肌肉記憶，加盾下場即可。 |

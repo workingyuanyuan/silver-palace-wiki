@@ -1,28 +1,83 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 1 Bilibili guide: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Alf from 10 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴 (Bilibili, 在下油甘, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Alf](/characters/alf/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2, T1 (本性 6) | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Alf](/characters/alf/) is a Resonance main DPS (谐振型主C). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | Usable with just one copy, but she shares her teammates with [Cinderella](/characters/cinderella/); the creator calls her a lesser version of the Ignis main damage dealer. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | She is a damage dealer for Resonance teams; with Resonance supports, the creator calls it a strong early-game team. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator says she is no longer a suppressor but a Resonance damage dealer, an easy way for new players to try a Resonance DPS. |
+| Reason | Pinned comment: in raw numbers she and [Bentham](/characters/bentham/) are close and both fall short of [Rex](/characters/rex/), so she can only be T2. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | A team option for players who do not want to pull [Cinderella](/characters/cinderella/) but want a Ignis team; a 4-star damage dealer that, in the creator's view, plays well and deals considerable damage with [Cordelia](/characters/cordelia/). |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Reason | In the creator's test, [Alf](/characters/alf/) at level 70 with unenhanced gear beat a level-110 final boss in two and a half minutes. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her plainly the damage-dealer template among the 4-stars, so her teammates are an easy choice. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates her a 4-star Resonance main DPS with a good ceiling who borrows well: like [Rex](/characters/rex/) she is a Hero (英雄) and can use his signature Motive 秩序与罚之谜 for its Resonance Crit, and as an Ignis character she gains from [Red Rose](/characters/red-rose/)'s large Ignis damage bonus. |
-| Tip | Her dupes carry a large final-damage bonus and strengthen her Resonance Effect damage; fully built, the creator's sheet puts her ceiling a little above [Rex](/characters/rex/) with a shorter rotation, though with two 5-star teammates she costs more than his team with three 4-stars. |
+| Tip | Her dupes carry a large final-damage bonus and strengthen her Resonance Effect damage; fully built, the creator's sheet puts her ceiling a little above [Rex](/characters/rex/) with a shorter rotation, though with two 5-star teammates she costs more than [Rex](/characters/rex/)'s team with three 4-stars. |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her an Ignis direct-damage dealer who can either break toughness for [Cinderella](/characters/cinderella/) (削韧辅) or carry as main damage dealer herself, with a different gear set for each. |
 
 ## Pulls
 
@@ -31,6 +86,18 @@ sources:
 | Tip | As a 4-star her dupes add a limited amount, but they are easier to get: play long enough and she reaches 本性 6. |
 
 ## Level, skills and copies
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | Both she and [Bentham](/characters/bentham/) are weaker than the 5-stars, and she uses the same Ignis teammates as [Cinderella](/characters/cinderella/); with launch resources tight, the creator advises against investing much in either unless you love the character. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Skill priority | basic attack > Skill > Ultimate |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | basic attack > Skill > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -52,6 +119,38 @@ sources:
 
 ## Motives and gear
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 求知欲之谜, 白银失窃之谜 |
+| Gear set | 生命伪像 |
+| Epiphany | 直到死亡分离我们 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 生命伪像 |
+| Epiphany | 直到死亡分离我们 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 秩序与罚之谜, 求知欲之谜 |
+| Gear set | 生命伪像 |
+| Epiphany | 直到死亡分离我们 |
+| Substats | 谐振暴击、谐振暴击倍率、全技能等级、普攻等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 秩序与罚之谜, 求知欲之谜, 雏鸟破壳之谜 |
+| Gear set | 生命伪像 |
+| Epiphany | 直到死亡分离我们 |
+| Note | 求知欲之谜 and 雏鸟破壳之谜 are equal second choices. Skill priority on the card: basic attack > Skill > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、燃烧伤害. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Gear set | 群花与命运 |
+| Catalyst | 异火盐, 异火矿 |
+| Epiphany | 直到死亡分离我们 |
+| Note | The card's third catalyst for her reads 浓硫酸. The Gear row also shows 复返的时序; for the suppression or healing character of her team the creator names 方铅矿, 压缩钨 and 红莲玉. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Motive | 秩序与罚之谜, The Doppelganger Mystery, 小飞侠之谜, 求知欲之谜, 白银失窃之谜 |
@@ -66,7 +165,7 @@ sources:
 | 小飞侠之谜 | 1阶 73.7% |
 | 求知欲之谜 | 1阶 72.1% |
 | 白银失窃之谜 | 1阶 71.39% |
-| Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
+| Measured against | Output relative to 秩序与罚之谜 at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -74,9 +173,59 @@ sources:
 
 ## Teams and rotations
 
+### Alf fire Resonance team
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Gucia](/characters/gucia/) or [Morgane](/characters/morgane/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) |
+| Rotation | Firtho: basic attack ×3 → hold Skill → Ultimate; Morgane: hold Skill → Charged Attack → Ultimate; Cordelia: Ultimate → Charged Attack → Skill ×2 → basic attack ×3 → Parry → basic attack → Charged Attack; Skill → Charged Attack ×2 → Execution → Ultimate → Charged Attack → basic attack ×5 → Charged Attack ×2. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Ultimate → Charged Attack; Skill → basic attack (Skill plus basic attacks to spend all bullets, then keep attacking) |
+
+### Teammates for Alf
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Cordelia](/characters/cordelia/) |
+| Note | On the card: Morgane: 爱与死之谜, 降灵的私语; Gucia: 象牙塔之谜, 天生银汤匙; Cordelia: 青春期之谜, 城市的螺丝. The card sets no sub-stat requirement for Morgane and Gucia. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Skill (Short-press Skill: sliding shot (滑铲射击), then continuous shots ×5 (连续射击)); Clumsy strike (拙稚的一击); Execution → Ultimate (Then clumsy strike (拙稚的一击) again); basic attack ×3 → Skill (Basic hits 1–3, sliding shot, continuous shots ×5, clumsy strike) |
+
+### Weekly boss team
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) + [Cynthia II](/characters/cynthia-ii/) or [Detective (The Raven's Claws)](/characters/detective/) |
+| Note | For players without Cinderella. The third slot is any survival character; without Cynthia II, take Detective (The Raven's Claws). Same order: supports buff first, Cordelia Stuns the boss, then Alf attacks. |
+
+### Team for Alf
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | hold basic attack → Skill → Ultimate (Hold basic attack to fire six shotgun shells, tap the Skill (E) to burst, then use the Ultimate) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry; Skill (A short press enters the shooting state); basic attack (Tap until the bullets are spent); Charged Attack (Once the bullets are spent, a Charged Attack fires an enhanced shot); Ultimate; hold basic attack (After the Ultimate ends, another enhanced shot completes the burst) |
+
+### Recommended team for Alf
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Morgane](/characters/morgane/) or [Gucia](/characters/gucia/) or [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | Slots on the card: sub-DPS one of four; support any one of three (任选一位); survival one of three. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Tip | Suppressor: whatever you have early, then [Cordelia](/characters/cordelia/), whose short field time suits her short rotation; support: [Morgane](/characters/morgane/) if pulled, else [Cynthia II](/characters/cynthia-ii/), with [Red Rose](/characters/red-rose/) later to raise her ceiling; the last slot stays a survival character since she and [Cordelia](/characters/cordelia/) depend on energy, and two supports only work if one burst kills the boss. |
+| Tip | Suppressor: whatever you have early, then [Cordelia](/characters/cordelia/), whose short field time suits her short rotation; support: [Morgane](/characters/morgane/) if pulled, else [Cynthia II](/characters/cynthia-ii/), with [Red Rose](/characters/red-rose/) later to raise her ceiling; the last slot stays a survival character since she and [Cordelia](/characters/cordelia/) depend on energy, and two supports only work if one burst kills the boss, otherwise the second rotation is badly short of energy. |
 
 ### Early-game team 04
 
@@ -88,3 +237,35 @@ sources:
 | --- | --- |
 | Basic | Tactical Assault entry → Execution → hold Skill (Hold Skill until her bullets are spent); hold basic attack → Ultimate → hold basic attack (If the Resonance Effect is just short of triggering before she leaves, stay for a couple more hits) |
 | With 本性 5 | Tactical Assault entry → Ultimate → hold basic attack → hold Skill → hold basic attack (With 本性 5, open with the Ultimate to take its damage buff first) |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | To a viewer with [Cinderella](/characters/cinderella/) who wanted to raise [Alf](/characters/alf/), the creator suggested [Cinderella](/characters/cinderella/) with [Alf](/characters/alf/) in one team and [Detective (The Raven's Claws)](/characters/detective/) with [Susan](/characters/susan/) in the other. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator explains that basic attacks fill [Alf](/characters/alf/)'s six energy bars and charging spends them, each adding a flower; full flowers are spent by charging; her Ultimate gives six flowers and one more charge; entering by Tactical Assault with six full bars she can open with a charge. |
+| Tip | The creator uses [Alf](/characters/alf/)'s E as a mobility skill to close in on enemies quickly. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator finds that she plays smoothly: her rotation is easier than [Bentham](/characters/bentham/)'s, and newcomers to this kind of game can pick her up easily. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Turn reserve ammo into special ammo and fire a Charged Attack when it is full; Tactical Assault gives 6 reserve rounds and her Ultimate 6 special rounds, which she quickly turns into damage multiplier to build Resonance and set off detonation (爆燃). |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Tip | In open-world fights she starts with 6 energy segments: hold Skill to blast a wide area with her shotgun; she clears groups well. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says this set fits within the boss's downed time, so as main damage dealer [Alf](/characters/alf/) starts the next loop after one set, or she can join another main damage dealer's team as sub damage dealer for the burst. |
+| Tip | Out of bullets, [Alf](/characters/alf/) can stay on the field with basic attack, which restores them; the creator says this works, though its DPS is lower than opening with the full set. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says her skill loop runs a little long, so she suits swap-rotation teams: once her loop ends, [Cinderella](/characters/cinderella/) has her Ultimate again and switches back in to burst. |

@@ -1,4 +1,45 @@
 {
- "_about": "Candidates `pnpm scout` listed that were declined or held, so `watch` stops listing them (pipeline/scout_guides.py).",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1MiCJzaEbh",
+   "published": "2026-12-10",
+   "decided": "2026-12-15 10:35",
+   "creator": "阿芙攻略团",
+   "title": "【白银之城】最关键机制！谐振C优先养谁？开服必看基础攻略",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
+   "id": "BV1WrC7znEfY",
+   "published": "2026-12-10",
+   "decided": "2026-12-15 10:35",
+   "creator": "洛水可鉴",
+   "title": "【白银之城】一条龙全收集攻略丨路线规划丨宝箱、邮筒、探索度、微型谜题全收集",
+   "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1S8C4zUEnE",
+   "published": "2026-12-12",
+   "decided": "2026-12-15 10:35",
+   "creator": "嘿-芝士",
+   "title": "会赢还是翻车？爆肝20小时，我可以锐评白银之城了...",
+   "reason": "a review of the game, no play advice"
+  },
+  {
+   "id": "BV1krCszYEc2",
+   "published": "2026-12-12",
+   "decided": "2026-12-15 10:35",
+   "creator": "泠代Lulu",
+   "title": "后天公测！犹豫入坑的你需要看这个视频！",
+   "reason": "first impressions of the game, no play advice"
+  },
+  {
+   "id": "BV1jiCtzeEjY",
+   "published": "2026-12-14",
+   "decided": "2026-12-15 10:35",
+   "creator": "最上川下山",
+   "title": "我算出了白银之城灰姑娘踩我有多痛？b站第一人",
+   "reason": "a joke video, no play advice"
+  }
+ ]
 }

@@ -1,24 +1,58 @@
 ---
 title: "尔阁攻略"
-description: "1 份 Bilibili 玩家攻略对尔阁的建议：评价、养成、动机与装备、配队。"
+description: "8 份 Bilibili 玩家攻略对尔阁的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 发布，2026-12-14 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
 lastVerified: 2026-12-14
-caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。"
+caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
 ---
 
 ## 定位与评价
 
 | [尔阁](/zh-cn/characters/argos/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T3 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者的角色分类图把[尔阁](/zh-cn/characters/argos/)列为专项型辅助：冰谐振辅助（专项型辅助·冰谐振辅助）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者称他是冰队最佳辅助，搭配[边沁](/zh-cn/characters/bentham/)组成较完整的冰队，拐力重点在给敌人上冰易伤，本体就能用。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 开服版本作为凝结队支援角色只能辅助[边沁](/zh-cn/characters/bentham/)，而[边沁](/zh-cn/characters/bentham/)的强度……创作者说还是等新凝结C出现吧。 |
+| 理由 | 置顶留言：[尔阁](/zh-cn/characters/argos/)因为[边沁](/zh-cn/characters/bentham/)拉了所以也在T3。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称他为凝结属性战场支援角色，[边沁](/zh-cn/characters/bentham/)的凝结队专辅，配合凝结队使用。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -26,12 +60,51 @@ sources:
 
 ## 等级、技能与本性
 
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 卡上建议技能等级最后再练：他的增益数值不随技能等级变化。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 绝技 > 普攻 > 奇袭技 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技能加点顺序 | 被动 > 绝技准备效率 |
 | 本性 | 本性 1、本性 3、本性 5 |
 
 ## 动机与装备
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 动机 | 假真心之谜、睡美人之谜 |
+| 套装 | 比银河更早的光 |
+| 启示 | 丰草区的理发师 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套装 | 比银河更早的光 |
+| 启示 | 丰草区的理发师 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 动机 | 假真心之谜、睡美人之谜 |
+| 套装 | 降灵的私语、天生银汤匙 |
+| 启示 | 丰草区的理发师 |
+| 副属性 | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 动机 | 午间梦之谜、睡美人之谜、假真心之谜 |
+| 套装 | 比银河更早的光 |
+| 启示 | 风草区的理发师 |
+| 备注 | 睡美人之谜与假真心之谜并列次选。卡上的加点顺序：技能 > 绝技 > 普攻 = 奇袭技。卡片的启示栏另列四项属性：绝技准备、攻击力%、凝结伤害、防御力%。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 动机 | 假真心之谜 |
+| 套装 | 天生银汤匙、降灵的私语 |
+| 启示 | 人间悲剧、神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,6 +115,35 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场 → 技能 → 绝技 → 技能（最后是强化技能） |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 理由 | 凝结队带[边沁](/zh-cn/characters/bentham/)的话可以练：开绝技给全队加攻击，强化二段蓄力攻击补增伤，放完就把前台交给[边沁](/zh-cn/characters/bentham/)。 |
+
+### 尔阁的队友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成员 | [尔阁](/zh-cn/characters/argos/) + [边沁](/zh-cn/characters/bentham/) + [馨西亚二世](/zh-cn/characters/cynthia-ii/) + [汀思黎](/zh-cn/characters/tinsley/) |
+| 备注 | 卡上队友配置：边沁：不朽皮囊之谜、生命伪像；馨西亚二世：午间梦之谜、降灵的私语；汀思黎：隐秘齿轮之谜、百年学术积累。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技 → 普攻 → 技能（普攻第3段后短按技能：波澜香槟）；绝技 → 技能（短按技能：满沫香槟） |
+
+### 尔阁的配队
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成员 | [尔阁](/zh-cn/characters/argos/) + [边沁](/zh-cn/characters/bentham/) + [汀思黎](/zh-cn/characters/tinsley/) + [库拉蒂](/zh-cn/characters/gratia/) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说因为他有凝结拐力，所以适合跟凝结属性角色组队，也就是[边沁](/zh-cn/characters/bentham/)。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 角色卡队友为[边沁](/zh-cn/characters/bentham/)加任意压制位；行装只推荐降灵的私语，主要辅助[边沁](/zh-cn/characters/bentham/)。 |
@@ -50,3 +152,21 @@ sources:
 | --- | --- |
 | 冷启动（约 3.9 秒） | 技能 → 普攻 ×3 → 技能 → 绝技 → 长按技能（最后长按技能离场） |
 | 热启动（3 秒） | 奇袭技入场 → 普攻 → 技能 → 绝技 → 长按技能（普攻即使打不到敌人也能增加核心条，而且反应釜能量也肯定会满） |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者认为[尔阁](/zh-cn/characters/argos/)适合搭配凝结属性主C，也就是[边沁](/zh-cn/characters/bentham/)。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者说[尔阁](/zh-cn/characters/argos/)的输出很简单：奇袭技入场有一半能量，动作结束时按普攻直接触发第3段、能量条就满了，此时连续释放EQE，使敌方目标受到的冰属性伤害增加。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 他的技能减益需要消耗6点【香槟泡沫】触发；奇袭技入场回复3点泡沫，还可以直接衔接普攻第三段再获得3点，正好够6点释放技能【波澜香槟】。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说普通E与强化E的时机比较重要：在敌人黄光攻击时精准释放技能进行弹反，并能获取更多【香槟泡沫】；战斗中需要频繁用强化E格挡敌人的攻击，才能最大效率触发他的机制。 |

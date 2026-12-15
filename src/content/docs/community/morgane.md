@@ -1,29 +1,101 @@
 ---
 title: "Morgane guide"
-description: "Player advice on Morgane from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Morgane from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "摩戈攻略"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？ (Bilibili, 钓钩钧XJ, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## Role and rating
 
 | [Morgane](/characters/morgane/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Morgane](/characters/morgane/) is a general support for Resonance teams (谐振通辅). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | A support for Resonance teams with ample buffs that go up fast; the creator calls her a true "wheelchair" (an easy carry). |
+| Reason | Any Resonance damage dealer of the launch version can take her; she raises the team's ATK, damage amplification (伤害加深) and Resonance crit. |
+| Reason | The creator rates her the best Resonance support of the launch version: the first pick for anyone raising a Resonance team. |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator introduces [Morgane](/characters/morgane/), one of the two new 5-stars at launch, as a support. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | Her Skill must stack layers before it detonates, she has few Ferrugo teammates, and the creator finds her practical value middling. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator rates her as a general Resonance support: higher rarity and stronger buffs than [Gucia](/characters/gucia/) in the same role; her passive Resonance crit gives [Alf](/characters/alf/) and [Bentham](/characters/bentham/) a large boost. |
+| Reason | Pinned comment: before 本性 5, [Gucia](/characters/gucia/) performs worse than her in practice; with [Gucia](/characters/gucia/) at T1 in the same role, she belongs in T1 too, and [Gucia](/characters/gucia/) marks the T1 line. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | Rated T0.5: the only 5-star Resonance support in 1.0, her amplification is used mostly in Resonance teams, often with [Rex](/characters/rex/) and [Bentham](/characters/bentham/), and she is harder to obtain and less versatile than [Cynthia II](/characters/cynthia-ii/). |
+| Reason | The creator notes her play is fairly complex, and that although a support she also carries part of the team's damage. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her the dedicated support of Resonance teams: every buff she gives is one Resonance characters need, her skills keep working after you switch out, so she is very easy to play, and she goes into any Resonance team. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates this 5-star Resonance support as low on buffs and seldom fielded: early on, when Resonance Crit is scarce, she fits any Resonance team, but late, once characters are built, she sees even less use; as the only Ferrugo character, whose 解离 effect has the highest multiplier, she may get more use once Ferrugo teammates arrive. |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a Ferrugo Resonance support whose buffs include a very rare Resonance crit; with [Rex](/characters/rex/)'s signature Motive, the Resonance crit rate reaches about 70, which makes her close to a must for Resonance teams. |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator presents [Morgane](/characters/morgane/) as a support who mainly puts debuffs on enemies, dealing damage while adding a very long-lasting damage amplification, and who also raises the team's Resonance damage crit rate. |
+
 ## Level, skills and copies
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts her skill levels last: her buff values do not change with skill level. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +103,38 @@ sources:
 | 本性 | 本性 1, 本性 2, 本性 5 |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 爱与死之谜, 小美人鱼之谜 |
+| Gear set | 降灵的私语 |
+| Epiphany | 枯朽之屋的倒塌 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 降灵的私语 |
+| Epiphany | 枯朽之屋的倒塌 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 爱与死之谜, 繁盛辉光之谜 |
+| Gear set | 降灵的私语, 天生银汤匙 |
+| Epiphany | 枯朽之屋的倒塌 |
+| Substats | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
+| Gear set | 降灵的私语 |
+| Epiphany | 枯朽之屋的倒塌 |
+| Note | 小美人鱼之谜 and 繁盛辉光之谜 are equal second choices. Skill priority on the card: Skill > basic attack > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、谐振暴伤、攻击力%、暴击率. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
+| Gear set | 降灵的私语, 天生银汤匙 |
+| Epiphany | 枯朽之屋的倒塌 |
+| Note | The card marks 爱与死之谜 as her signature Motive; without it, 小美人鱼之谜 or 繁盛辉光之谜. One of the two Gear sets. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -41,10 +145,63 @@ sources:
 
 ## Teams and rotations
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | In the formation, place her right before the breaker you want to switch to, because a switch goes to the next character by default. |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill (The Skill attacks automatically); basic attack → Charged Attack (Basic attacks bring the enemy's stacks to 10; the Charged Attack detonates them); Ultimate (The Ultimate switches out by itself) |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | After her Ultimate the game switches to the next character, who casts Tactical Assault if Reactor energy is enough, so the creator says to order the team around it. |
+| Tip | The card: she fits every Resonance DPS team, best in [Alf](/characters/alf/) and [Bentham](/characters/bentham/) teams. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Skill; hold basic attack (A Charged Attack, which triggers her passive Resonance crit buff once she has all buffs); Ultimate (Switches to the next character automatically) |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Tip | Mind the team order: because her Ultimate switches characters by itself, the creator places the breaker right after her so it comes on next. |
+
+### Team for Morgane
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Members | [Morgane](/characters/morgane/) + [Rex](/characters/rex/) or [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) or [Lorin](/characters/lorin/) + [Gratia](/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Skill → basic attack → Charged Attack → Ultimate (After the Skill, keep up basic attack to 10 stacks of Agony (苦痛), detonate them with the Charged Attack, then the Ultimate switches to a teammate by itself) |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Tip | Her recommended 本性 1, 本性 2 and 本性 5 are all Resonance buffs; she works with any Resonance Effect character, but late on [Rex](/characters/rex/) and [Alf](/characters/alf/) no longer lack Resonance Crit, so her Resonance Crit boost adds almost nothing, and until higher dupes she belongs only in [Bentham](/characters/bentham/)'s team. |
+| Tip | Her recommended 本性 1, 本性 2 and 本性 5 are all Resonance buffs; she works with any Resonance Effect character, but late on [Rex](/characters/rex/) and [Alf](/characters/alf/) no longer lack Resonance Crit, so her Resonance Crit boost adds almost nothing, and the creator says that until higher dupes she only suits [Bentham](/characters/bentham/)'s team. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Rotation | Skill (Her Skill must run for a while to put 10 special marks on the enemy); Gratia: Ultimate → basic attack ×5 (Switch to others to fill Reactor Energy); Tactical Assault entry → Ultimate (Her Ultimate switches out to the next character in formation, so the creator puts the suppressor right after her); Cordelia: the suppressor's actions; hold basic attack (Switch back during the suppressor's recovery and hold basic attack to consume the marks and trigger the team buff). Both cold and hot start take about 7 s in the creator's table. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls [Morgane](/characters/morgane/) an effect support suited to main DPS who deal Resonance effect damage: [Rex](/characters/rex/), [Bentham](/characters/bentham/) and [Alf](/characters/alf/). |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says her buff takes long to apply (hold Skill, enhanced basic attack, then Ultimate, and 5 seconds pass), so her actual clear time was close to that with [Cynthia II](/characters/cynthia-ii/) in the team, about 2 seconds apart, and [Cynthia II](/characters/cynthia-ii/) can replace her. |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| Tip | For teams, the creator says [Morgane](/characters/morgane/) is best paired with teammates who deal Resonance damage. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator holds E with [Morgane](/characters/morgane/) to stack 苦痛 quickly, then a Charged Attack clears it to raise the team's amplitude coefficient (振幅系数); her delayed Ultimate stays after she leaves and detonates for a team buff. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | Her Skill attacks automatically, so you can keep moving while it attacks. |

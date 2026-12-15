@@ -1,35 +1,126 @@
 ---
 title: "古科攻略"
-description: "1 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊。"
+description: "8 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Gucia guide"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、树池来了的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位與評價
 
 | [古科](/zh-tw/characters/gucia/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T2 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[古科](/zh-tw/characters/gucia/)列為諧振隊伍通用的輔助（谐振通辅）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 公測版本沒有最佳配隊，現有諧振隊都有更優的支援位；非常喜歡的話可以考慮進偵探隊。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 諧振隊很泛用的增傷位，[雷可司](/zh-tw/characters/rex/)和[邊沁](/zh-tw/characters/bentham/)都能吃到她的振幅增益。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者定位她為通用諧振支援角色：公測數值有所改動，不再是二測的古神，但依然適合進入大部分隊伍；她需要點出高本性來提高自己對隊友的增益，否則沒有競爭上崗的空間。 |
+| 理由 | 置頂留言：[古科](/zh-tw/characters/gucia/)由於優秀的通用拐所以在T1。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 純化屬性的諧振支援角色，因為1.0沒有純化主C輸出，只能屈居T1。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者認為她的處境比較尷尬：雖然是諧振輔助，但和諧振相關的加成需要本性 1才能解鎖；本體給的是純化屬性加成，沒有適配隊友，也許等之後版本出一個純化的諧振主C，她就有上場空間了。 |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者回覆說榜上漏了[古科](/zh-tw/characters/gucia/)，[古科](/zh-tw/characters/gucia/)是[汀思黎](/zh-tw/characters/tinsley/)的專輔。 |
+
 ## 等級、技能與本性
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者不建議在公測版本培養她；後續如果有純化諧振C，可能會有上場空間。 |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 如果開荒玩燃燒隊，她的培養優先度就不高。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | [古科](/zh-tw/characters/gucia/)在本性 1、本性 2時會略遜於[馨西亞二世](/zh-tw/characters/cynthia-ii/)，創作者更推薦她進諧振隊；高本性後再考慮進直傷隊即可。 |
+| 技巧 | 卡上建議技能等級最後再練：她的增益數值不隨技能等級變化。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 技能 > 絕技 > 普攻 > 奇襲技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技能加點順序 | 被動 > 絕技準備效率 |
 
 ## 動機與裝備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 象牙塔之謎、白雪公主之謎 |
+| 套裝 | 降靈的私語 |
+| 啟示 | 變蟲記 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 降靈的私語 |
+| 啟示 | 變蟲記 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 象牙塔之謎 |
+| 套裝 | 降靈的私語、天生銀湯匙 |
+| 啟示 | 變蟲記、銀中劍 |
+| 副屬性 | 絕技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 白雪公主之謎、象牙塔之謎 |
+| 套裝 | 降靈的私語 |
+| 啟示 | 變蟲記 |
+| 備註 | 卡上的加點順序：技能 > 絕技 = 普攻 > 奇襲技。卡片的啟示欄另列四項屬性：絕技準備、攻擊力%、純化傷害、生命值%。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 動機 | 象牙塔之謎、白雪公主之謎 |
+| 套裝 | 天生銀湯匙、降靈的私語 |
+| 啟示 | 變蟲記 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -41,6 +132,35 @@ sources:
 
 ## 配隊與出招順序
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技入場 → 蓄力攻擊 → 蓄力技能 → 絕技 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技；長按普攻（蓄力攻擊）；長按技能 → 絕技 |
+
+### 古科的配隊
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成員 | [古科](/zh-tw/characters/gucia/) + [汀思黎](/zh-tw/characters/tinsley/) + [庫拉蒂](/zh-tw/characters/gratia/) |
+| 備註 | 卡上第一格寫「未來純化C」（未来纯化C）。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 長按技能（透過各種行為累積【學術熱忱】，攢滿後長按技能，為敵方施加純化傷害易傷） |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說她作為諧振支援角色，各個諧振隊都可以進。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 熱啟動（約 6.3 秒） | 奇襲技入場 → 長按普攻 → 長按技能 → 絕技（長按普攻不鬆手等能量條打滿，然後長按技能，看到攻擊脫手了再接大招）。冷啟動速度太慢，創作者不作推薦。 |
+
+## 操作
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 用普攻積攢畫面上的小瓶子（空揮也會攢能量），短按技能讓其變成實色，攢滿後長按普攻釋放蓄力攻擊；UI條攢滿後長按技能，即可掛上10%純化傷害增加的DEBUFF。 |

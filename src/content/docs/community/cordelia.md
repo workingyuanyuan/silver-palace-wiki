@@ -1,30 +1,145 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Cordelia from 18 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？ (Bilibili, 钓钩钧XJ, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
+  - title: "【白银之城】入坑必看！超详细战斗机制讲解！如何成为白银高手？战斗系统从入门到精通攻略！谐振效果＋派生攻击＋反应釜催化剂一次讲清 (Bilibili, 梦轩dada, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1sryczgEmk/
+  - title: "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑 (Bilibili, 叫我棉被, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV19nyczXEyd/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴 (Bilibili, 在下油甘, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【轴心实验】配队攻略 侦探标准队实战打法教学，全免费角色（考狄莱，梭闪，法索） (Bilibili, 缥缈群星, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1THCRzfEGB/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Cordelia](/characters/cordelia/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0.5 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Cordelia](/characters/cordelia/) is a toughness-breaking sub-DPS (破韧型副C·火直伤副C). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls her the best breaker for the Ignis team: her continuous attacks break enemies quickly, and you get her free from the pre-registration event. |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator introduces [Cordelia](/characters/cordelia/) as a sub-DPS. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Tip | She can fill in if you did not pull [Cinderella](/characters/cinderella/); once you have an Ignis main DPS, she is no longer needed. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's demonstration team she is the sub-DPS, who stays on the field until the enemy's stun bar breaks. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's demonstration team she is a Skill suppressor (战技压制), a sub-DPS who deals damage while building the enemy's stun. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator notes that, unlike other suppressors, her passive lacks 250 points of break build-up, so she stacks her vulnerability multiplier more slowly. |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Reason | In material stages the creator rates this break character very well: her Ultimate deals very high damage and also gives a lot of core energy (核心能量). |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | The creator's breaker for a Ignis team: her toughness-breaking efficiency there is very high and she is very simple to play. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator would use [Cordelia](/characters/cordelia/) as an all-round breaker for the early game: she fits [Cinderella](/characters/cinderella/)'s direct-damage team and [Alf](/characters/alf/)'s Resonance team, where she helps build the ignition bar (点火条). |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator recommends her for the last slot as the direct-damage team's stun sub-DPS; she comes as a pre-registration reward, so apart from [Cinderella](/characters/cinderella/) the team is already provided. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Reason | For the second slot the creator calls [Cordelia](/characters/cordelia/) the obvious sub-DPS in 1.0: she breaks toughness fast and applies stun vulnerability. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates her, a pre-registration reward, as the suppressor with the shortest field time (about 7 seconds standing alone) and excellent swap timing, the best suppressor for Ignis teams; her high Ultimate charge needs make early open-world play less comfortable. |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls her very strong in the roguelike, a must-play character; she also spends less time on the field, and later she is the most useful suppressor for Ignis teams. |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her an Ignis break damage dealer who is slow to start her attacks, has no invincibility on her skills and is easily interrupted by bosses. |
+
 ## Level, skills and copies
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 本性 | 本性 1 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Tip | Unlock 本性 1 first if you can. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Skill priority | basic attack > Ultimate > Skill |
+| 本性 | 本性 1 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Tip | At 本性 1 her chainsaw speed no longer drops, which the creator says improves her handling. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Ultimate > basic attack > Skill > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -34,7 +149,52 @@ sources:
 | --- | --- |
 | Tip | Always take the passive and the 击破增势 node of the Skill branch, then raise Ultimate and basic attack; Skill and Tactical Assault can wait for spare resources, and her dupes mainly add her own damage, so get them only as they come. |
 
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator's [Cordelia](/characters/cordelia/) does not have 本性 1 unlocked, so players who have not got it need not worry. |
+
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 青春期之谜, 塔间振翅之谜 |
+| Gear set | 城市的螺丝 |
+| Epiphany | 奉承与真心 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 城市的螺丝 |
+| Epiphany | 奉承与真心 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 青春期之谜, 新生庆典之谜 |
+| Gear set | 城市的螺丝 |
+| Epiphany | 红舞鞋, 奉承与真心 |
+| Substats | 攻击力百分比、破势伤害、全技能等级、普攻等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 青春期之谜, 新生庆典之谜, 塔间振翅之谜 |
+| Gear set | 城市的螺丝 |
+| Epiphany | 奉承与真心 |
+| Note | 新生庆典之谜 and 塔间振翅之谜 are equal second choices. Skill priority on the card: Ultimate > basic attack > Skill = Tactical Assault. The card's Epiphany box also lists four stats: 破势伤害、击破增势、暴击率、攻击力%. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Gear set | 城市的螺丝 |
+| Epiphany | 奉承与真心 |
+
+|  | 卡特亚 (2026-12-14) |
+| --- | --- |
+| Reason | Why 城市的螺丝: the creator explains that 击破增势 does not speed up stunning but raises how fast the Execution vulnerability multiplier grows, so Executions after a stun hit harder; and 破势伤害 raises damage by the stun a character deals, which suits a stun-focused suppressor like her. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 青春期之谜 |
+| Gear set | 城市的螺丝 |
+| Catalyst | 重黑铅, 压缩钨, 红莲玉 |
+| Epiphany | 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -51,6 +211,53 @@ sources:
 
 ## Teams and rotations
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | Once her combo has broken the enemy, switch to [Cinderella](/characters/cinderella/) for the burst; the creator calls her [Cinderella](/characters/cinderella/)'s best second slot. |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → basic attack (Skill builds energy; basic attacks until the Charged Attack); Ultimate (Keep looping until the enemy breaks) |
+
+### Teammates for Cordelia
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) + [Detective (The Raven's Claws)](/characters/detective/) |
+| Note | On the card: Cynthia II: 午间梦之谜, 降灵的私语; Feys: 小聪明之谜, 比银河更早的光; Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → basic attack → hold basic attack (The basic attack is the 4th hit; the hold gives a second-stage charge); Skill → basic attack ×3 → Parry (Basic hits 1–3, then her special parry); basic attack → hold basic attack (The 4th basic hit, then a second-stage charge) |
+
+### Team for Cordelia
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Cordelia](/characters/cordelia/) + [Cinderella](/characters/cinderella/) or [Alf](/characters/alf/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Ultimate → hold basic attack (After entering with the Tactical Assault, use the Ultimate at once and hold basic attack) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| With the Ultimate ready | Tactical Assault entry; Ultimate (The creator says she relies on it: it fills her whole passive gauge); basic attack; hold basic attack (A special three-hit follow-up; once it starts it is fully hands-off, and the remaining hits land from the background); switch |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Without the Ultimate | Skill → basic attack → Parry → basic attack → Charged Attack |
+| With the Ultimate | Ultimate → basic attack → Charged Attack |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Combo 1 (连段手法一) | Skill → Skill → basic attack → Parry → basic attack → Charged Attack (From the card: the first Skill starts the saw for about three seconds, the second cancels it; hold basic attack at the end for the two-stage chainsaw) |
+| Combo 2 (连段手法二), against enemies that attack often | Parry → basic attack → basic attack → Parry → basic attack → Charged Attack (A successful right-click parry, a basic attack counter, basic attack, parry, basic attack; with two chainsaw bars hold for the two-stage chainsaw, otherwise start over). The card's note: the combo that opens with two Skill presses is easily interrupted by targets that attack often, so this one suits them better. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says she usually joins as the 4-star suppression slot and is fairly well suited to [Cinderella](/characters/cinderella/)'s team. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | Early on she is plug-and-play, filling whatever gap the team has; later the creator prefers pairing her with [Cinderella](/characters/cinderella/) (the card also lists [Alf](/characters/alf/)). |
@@ -58,3 +265,40 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Rotation | Tactical Assault entry → hold Skill (Hold Skill until the stamina bar empties); Ultimate → basic attack → hold basic attack (Once Reactor Energy is full, switch straight to the main DPS; her remaining damage finishes in the background). To shorten her field time further, slot her Skill into the warm-up phase as a swap. |
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Skill combo (技能连) | Skill (In a real fight she is left on the field to finish it on her own); switch; basic attack → Parry → basic attack → Charged Attack (Back on the field: basic attack, then a parry (化解) that cancels the third hit at once, then the fourth hit and the heavy attack; after the fourth hit you may switch out or not, as you choose) |
+| Ultimate combo (绝技连) | Ultimate → basic attack → Charged Attack (Ultimate, then the fourth hit of basic attack, then the heavy attack). When the Ultimate is ready, use it and follow up; there is no strict requirement. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator says [Cordelia](/characters/cordelia/) breaks toughness fast: her Ultimate gives most of the energy bar, spent with basic attacks and Charged Attacks; in the second round E, basic attacks and the Parry key rebuild it; after two rounds most bosses are near a break. |
+| Tip | Her right-click special Parry builds energy fast and also restores stamina, the creator notes. |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | Her chainsaw must first build up revs (转速) before she can use her enhanced moves. |
+
+|  | [叫我棉被](https://www.bilibili.com/video/BV19nyczXEyd/) (2026-12-12) |
+| --- | --- |
+| Tip | If the shop offers the memento 饮鸩之鞭, the creator says [Cordelia](/characters/cordelia/)'s damage explodes, because her QTE is multi-hit and every hit triggers the extra damage. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Her Skill has a small hit area and costs stamina (the dodge resource), so weave parry follow-ups into combos to refill it, or you lose your dodge; when her chainsaw speed drops below 80 in combat, add basic attacks to bring it back. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's pinned summary: after the Ultimate, tap basic attack once to go into the fourth hit, then hold it for the charged follow-up; new players can let it finish before switching. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | Her use: first build the chainsaw-speed bar, then hold basic attack after the fourth basic attack to cut. Pressing Parry (化解) during the third basic attack builds a large chunk at once. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Tip | To get the most out of her toughness damage, aim for her two-stage chainsaw Charged Attack: it needs two full chainsaw bars (the little gear left of the bar spins) and must follow her fourth basic attack hit; holding in place does not release it. |
+| Tip | The creator wants this in muscle memory: between her third and fourth basic attack hits, right-click for the special parry, which earns a whole chainsaw bar; never go straight from the third hit to the fourth. |

@@ -1,30 +1,106 @@
 ---
 title: "Bentham guide"
-description: "Player advice on Bentham from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Bentham from 9 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 9 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴 (Bilibili, 在下油甘, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Bentham](/characters/bentham/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2, T1 (本性 6) | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Bentham](/characters/bentham/) is a Resonance main DPS (谐振型主C). |
+| Reason | The creator says the [Bentham](/characters/bentham/) ice Resonance team depends on practice: her skills take some practice before they flow smoothly. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | A 4-star Resonance damage dealer with many derived moves and a lot of room for skilful play. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator says she was the best 4-star in the second test but after public-test nerfs is an average Resonance damage dealer; at launch her total damage is not far from [Alf](/characters/alf/)'s, she just plays more smoothly. |
+| Reason | Pinned comment: in raw numbers she and [Alf](/characters/alf/) are close and both fall short of [Rex](/characters/rex/), so both are T2. |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Reason | In material stages the creator finds her only average, because her rotation is too long. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | Easy to obtain, but the creator finds the other damage dealers simply better; as a Resonance damage dealer she is poor at long field time and leans to a quick-swap role. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her the same main damage dealer template. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates her a 4-star Resonance DPS whose Resonance Crit is low because she cannot borrow [Rex](/characters/rex/)'s signature Motive, yet who performs well at 本性 6 with the right team and gear, and could rise further with a better-fitting Motive in future. |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a Glacies anomaly damage dealer (异常C) whose basic attack can chain without end, but as a 4-star she is fragile throughout, has no super armor and is easily interrupted by enemy basic attacks. |
+| Tip | The creator replied that one could gamble on her as a sub damage dealer, though on the creator experience server she never earned a team slot. |
+
 ## Level, skills and copies
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 本性 | 本性 3 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Tip | Unlock at least 本性 3 before raising her as a main damage dealer, or her rotation may stall; the creator recommends her only to fans of the character. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Skill priority | basic attack > Ultimate > Skill |
+| 本性 | 本性 1, 本性 3 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Tip | If you raise her because you like her, the creator advises starting from 本性 1, which greatly improves her damage loop; 本性 3 is her complete form. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | basic attack > Skill > Ultimate > Tactical Assault |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls 本性 1 and 本性 3 a must for her, as they smooth her rotation. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -34,9 +110,42 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | Basic attack has top skill priority; with spare resources, max her other skills for faster Resonance build-up. |
-| Tip | The creator recommends 本性 3, which greatly smooths her rotation, and does not recommend using her before it, so the card gives no per-dupe figures. |
+| Tip | The creator recommends 本性 3, which greatly smooths her rotation, and does not recommend using her before it. |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | The Office Mystery, 不朽皮囊之谜 |
+| Gear set | 生命伪像 |
+| Epiphany | 杀死汝爱 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 生命伪像 |
+| Epiphany | 杀死汝爱 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 不朽皮囊之谜, The Office Mystery |
+| Gear set | 生命伪像 |
+| Epiphany | 杀死汝爱 |
+| Substats | 谐振暴击、谐振暴击倍率、全技能等级、普攻等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | The Office Mystery, 不朽皮囊之谜 |
+| Gear set | 生命伪像 |
+| Epiphany | 杀死汝爱 |
+| Note | Skill priority on the card: basic attack > Skill > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、凝结伤害. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | The Office Mystery |
+| Gear set | 生命伪像 |
+| Catalyst | 夜明方, 沥青铀 |
+| Epiphany | 杀死汝爱 |
+| Note | Between those two the card lists a catalyst it names 浓硫酸. Early on the card's Gear row holds 雷霆之击 to build up Resonance Crit Rate, later 生命伪像 to raise the ceiling; for the suppression or healing character of her team the creator names 方铅矿, 压缩钨 and 红莲玉. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -55,13 +164,64 @@ sources:
 | The Office Mystery | 1阶 87.6% · 5阶 103.5% |
 | 地下棺椁之谜 | 1阶 86.6% |
 | 劳作群蜂之谜 | 1阶 83.44% |
-| Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
+| Measured against | Output relative to 小红帽之谜 at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | Motive: 小红帽之谜 is recommended; among 4-stars, 不朽皮囊之谜 or The Office Mystery have lower stats but she uses their effects fully, so they do well; the Epiphany 杀死汝爱's energy recharge substat also lets her run two supports for more damage. |
 
 ## Teams and rotations
+
+### Bentham ice Resonance team
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Members | [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Argos](/characters/argos/) or [Morgane](/characters/morgane/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+| Rotation | Gratia: basic attack ×4 → Charged Attack → basic attack → Skill → Ultimate; Argos: basic attack → Skill → Ultimate → Skill; Captain Kaboom: Skill → basic attack ×2 → Charged Attack → Ultimate → basic attack ×2 → Skill → Charged Attack; Skill → basic attack → Skill → basic attack → Dodge → Parry ×3 → Charged Attack → Execution → Skill → basic attack → Ultimate (The Dodge here is held (长按S)). Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| bean-building and burst combos | Skill → basic attack (E A or E E A builds beans (豆子)); Dodge → Parry ×3 → Charged Attack → Ultimate (Burst: hold Dodge to enter the domain, press the Parry key three times to spend beans for damage, then a held basic attack (charge) spends the last three beans) |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | Among the 4-stars she has a same-element support in [Argos](/characters/argos/), so her team is fairly complete. |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill (Second-stage Skill until the orbs (豆) are full); Charged Attack (Spend all orbs); Ultimate → Charged Attack (The Ultimate refills the orbs; spend them again) |
+
+### Teammates for Bentham
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Bentham](/characters/bentham/) + [Cynthia II](/characters/cynthia-ii/) + [Argos](/characters/argos/) + [Tinsley](/characters/tinsley/) |
+| Note | On the card: Cynthia II: 午间梦之谜, 天生银汤匙; Argos: The Duplicity Mystery, 降灵的私语; Tinsley: 隐秘齿轮之谜, 百年学术积累. The card sets no sub-stat requirement for Cynthia II and Argos. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → Skill; basic attack ×2 → Execution → Dodge → Parry ×3 (Basic hits 3–4, Execution, hold Dodge, then parry follow-up hits 1–3); Skill → basic attack ×2 → Dodge → Parry ×3 (Skill, basic hits 3–4, hold Dodge, parry follow-up hits 1–3) |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator notes that a Resonance team costs more to build and that the Glacies team lacks teammates in 1.0. |
+
+### Team for Bentham
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Members | [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) + [Morgane](/characters/morgane/) or [Argos](/characters/argos/) + [Gratia](/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → basic attack → hold basic attack (After entering with the Tactical Assault, use the two-stage Skill (二段E), then basic attack into held basic attack); Ultimate → hold basic attack |
+
+### Recommended team for Bentham
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Members | [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Morgane](/characters/morgane/) or [Gucia](/characters/gucia/) or [Cynthia II](/characters/cynthia-ii/) or [Argos](/characters/argos/) |
+| Note | Slots on the card: sub-DPS one of four; support whichever of the four you have (有谁带谁). |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -77,3 +237,17 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 本性 3 and above | Tactical Assault entry → Skill ×2 → hold basic attack (Hold basic attack until core energy is spent); Ultimate → hold basic attack (Hold again until core energy is spent, then switch out). The creator gives this rotation for 本性 3 and above only. |
+
+## How to play
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | Build up her assets (资产) with her Skill, unleash a round of charged attacks once the enemy is Stunned, and switch out when her resources run dry. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Her funds recover by basic-attack hits, so follow each Skill with basic attacks; this chains straight into the 3rd and 4th hits and makes the combo smoother. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says playing her takes learning to slip in right-click parries of yellow-flash attacks (黄光弹反) and reading enemy moves to cancel basic attack with a dodge. |

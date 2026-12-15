@@ -910,7 +910,8 @@ def build(rec):
             pre = [s for s in srcs if s['published'] < LAUNCH_DATE]
             if not pre:
                 return base
-            items = t['sep'].join(t['pre_item' if s['server'] != 'unknown' else 'pre_item_bare'].format(creator=who(s), date=s['published'], server=server(s)) for s in pre)
+            items = t['sep'].join(dict.fromkeys(  # one creator's two guides of one day and server read as one item
+                t['pre_item' if s['server'] != 'unknown' else 'pre_item_bare'].format(creator=who(s), date=s['published'], server=server(s)) for s in pre))
             return base + t['prelaunch'].format(launch=LAUNCH[lang], items=items)
 
         def front(title, desc, appl, cav, srcs, aliases):
@@ -1071,7 +1072,15 @@ def build(rec):
         def topic_words(cs):
             ks = [k for k in TOPICS if any((part_of(c) == k) or (k == 'role' and c['kind'] == 'tier')
                                            or (k == 'build' and c['kind'] == 'build' and (c.get('skills') or c.get('dupes'))) for c in cs)]
-            return t['sep'].join(t['w_' + k] for k in ks)
+            return [t['w_' + k] for k in ks]
+
+        def fit(fmt, words, **kw):
+            """The description with as many topic words as fit in DESC_MAX, in topic order."""
+            for k in range(len(words), 0, -1):
+                d = fmt.format(topics=t['sep'].join(words[:k]), **kw)
+                if len(d) <= DESC_MAX[lang]:
+                    return d
+            return fmt.format(topics=words[0] if words else '', **kw)
 
         # ---- character pages
         for slug in chars:
@@ -1082,7 +1091,7 @@ def build(rec):
             body = parts(cs, corner)
             name = names.char_name(slug, lang)
             n = len(srcs)
-            desc = t['desc'].format(name=name, n=n, s='' if n == 1 else 's', platforms=plats(srcs), topics=topic_words(cs))
+            desc = fit(t['desc'], topic_words(cs), name=name, n=n, s='' if n == 1 else 's', platforms=plats(srcs))
             write(f'{slug}.md', front(page_title(slug, lang), desc, applies(srcs), caveat(t['caveat'], srcs), srcs, aliases(slug)), '\n'.join(body))
 
         # ---- beginner page
@@ -1092,7 +1101,7 @@ def build(rec):
             used['beginner'] = srcs
             body = parts(cs, [''])
             n = len(srcs)
-            desc = t['bdesc'].format(n=n, s='' if n == 1 else 's', platforms=plats(srcs), topics=topic_words(cs))
+            desc = fit(t['bdesc'], topic_words(cs), n=n, s='' if n == 1 else 's', platforms=plats(srcs))
             write('beginner.md', front(page_title('beginner', lang), desc, applies(srcs), caveat(t['caveat'], srcs), srcs, aliases('beginner')), '\n'.join(body))
 
         # ---- tier list: one column per list in its own scale, rows in the character list's order

@@ -1,29 +1,101 @@
 ---
 title: "摩戈攻略"
-description: "1 份 Bilibili 玩家攻略对摩戈的建议：评价、养成、动机与装备、配队。"
+description: "11 份 Bilibili 玩家攻略对摩戈的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Morgane guide"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 发布，2026-12-14 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume的 11 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
 lastVerified: 2026-12-14
-caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。"
+caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？（Bilibili，钓钩钧XJ，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## 定位与评价
 
 | [摩戈](/zh-cn/characters/morgane/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者的角色分类图把[摩戈](/zh-cn/characters/morgane/)列为谐振队伍通用的辅助（谐振通辅）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 谐振队伍的支援，拐力充分、上拐快，创作者称她是真「轮椅」角色。 |
+| 理由 | 公测版本里谐振C都可以带她，拐力能提升全队攻击力、伤害加深和谐振暴击。 |
+| 理由 | 创作者认为她是公测版本最强的谐振支援，打算培养谐振体系的话她就是最佳辅助人选。 |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者把公测新增的两位五星之一[摩戈](/zh-cn/characters/morgane/)介绍为辅助。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 技能得先叠层再引爆，腐化队友也少，创作者认为她的实用性一般。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者定位她为通用谐振辅：相比同定位的[古科](/zh-cn/characters/gucia/)星级更高、增益更强；被动提供的谐振暴击能给[阿芙](/zh-cn/characters/alf/)和[边沁](/zh-cn/characters/bentham/)带来较大提升。 |
+| 理由 | 置顶留言：[古科](/zh-cn/characters/gucia/)在本性 5前实战表现弱于[摩戈](/zh-cn/characters/morgane/)；同定位下[古科](/zh-cn/characters/gucia/)在T1，[摩戈](/zh-cn/characters/morgane/)就该在T1，甚至可以说[古科](/zh-cn/characters/gucia/)就是T1的分界线。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 评为T0.5：作为1.0唯一的五星谐振支援，她的增幅能力更多用在谐振队，多与[雷可司](/zh-cn/characters/rex/)和[边沁](/zh-cn/characters/bentham/)配队，不如[馨西亚二世](/zh-cn/characters/cynthia-ii/)容易获得和泛用。 |
+| 理由 | 创作者指出她操作较为复杂，虽为辅助定位，自己却能承担一部分阵容输出。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说她是谐振队专辅：给的增益全是谐振角色需要的，技能也都可以脱手，玩起来非常方便，任何谐振队都可以进。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 创作者评这位5星谐振辅助：本体拐力偏低、上场机会少；开荒期谐振暴击稀缺，可以和所有谐振角色组队，但到后期角色都练毕业了，出场机会更少；不过她是唯一的腐化属性角色，腐化对应的解离效应倍率排在第一，等以后腐化队友齐了也许会有更多上场机会。 |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称她是腐化谐振辅，增伤里有个极其稀有的谐振暴击；配上[雷可司](/zh-cn/characters/rex/)专武可以拉到70左右谐暴率，基本是谐振队必带角色。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者把[摩戈](/zh-cn/characters/morgane/)定位为辅助：主要给敌人上各种debuff，造成伤害的同时附加超长时间的伤害加深效果，还能同时提高全队谐振伤害暴击率。 |
+
 ## 等级、技能与本性
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 卡上建议技能等级最后再练：她的增益数值不随技能等级变化。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 普攻 > 绝技 > 奇袭技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +103,38 @@ sources:
 | 本性 | 本性 1、本性 2、本性 5 |
 
 ## 动机与装备
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 动机 | 爱与死之谜、小美人鱼之谜 |
+| 套装 | 降灵的私语 |
+| 启示 | 枯朽之屋的倒塌 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套装 | 降灵的私语 |
+| 启示 | 枯朽之屋的倒塌 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 动机 | 爱与死之谜、繁盛辉光之谜 |
+| 套装 | 降灵的私语、天生银汤匙 |
+| 启示 | 枯朽之屋的倒塌 |
+| 副属性 | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 动机 | 爱与死之谜、小美人鱼之谜、繁盛辉光之谜 |
+| 套装 | 降灵的私语 |
+| 启示 | 枯朽之屋的倒塌 |
+| 备注 | 小美人鱼之谜与繁盛辉光之谜并列次选。卡上的加点顺序：技能 > 普攻 > 绝技 = 奇袭技。卡片的启示栏另列四项属性：绝技准备、谐振暴伤、攻击力%、暴击率。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 动机 | 爱与死之谜、小美人鱼之谜、繁盛辉光之谜 |
+| 套装 | 降灵的私语、天生银汤匙 |
+| 启示 | 枯朽之屋的倒塌 |
+| 备注 | 卡上标明爱与死之谜是她的专属动机，没有的话可选小美人鱼之谜或繁盛辉光之谜；行装二选一。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -41,10 +145,63 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 编队时如果想下一位切到压制C，要把[摩戈](/zh-cn/characters/morgane/)放在他前面，因为预设是切到下一位。 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场 → 技能（技能自动攻击）；普攻 → 蓄力攻击（普攻补到10层后蓄力攻击引爆）；绝技（绝技后自动切人） |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 开大后会自动切换到下一位角色，反应釜能量够时会释放奇袭技，所以创作者说配队上需要根据位置进行调整。 |
+| 技巧 | 卡上提示：[摩戈](/zh-cn/characters/morgane/)为通用谐振辅助，能进所有谐振输出队伍，更推荐进[阿芙](/zh-cn/characters/alf/)和[边沁](/zh-cn/characters/bentham/)队。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技 → 技能；长按普攻（蓄力攻击；拿到全部buff后即可触发被动的谐振暴击增益）；绝技（自动切人） |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 配队需要注意站位：配合绝技的切人机制，创作者将压制位放在她之后，方便其切换出场。 |
+
+### 摩戈的配队
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 成员 | [摩戈](/zh-cn/characters/morgane/) + [雷可司](/zh-cn/characters/rex/)或[边沁](/zh-cn/characters/bentham/) + [汀思黎](/zh-cn/characters/tinsley/)或[劳伦](/zh-cn/characters/lorin/) + [库拉蒂](/zh-cn/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 技能 → 普攻 → 蓄力攻击 → 绝技（技能后持续普攻打出10层苦痛，再以蓄力攻击引爆苦痛，最后绝技自动切换队友） |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| 技巧 | 本性推荐本性 1、本性 2、本性 5，都是谐振相关的增益；可以跟所有谐振效应角色组队，但到了后期[雷可司](/zh-cn/characters/rex/)和[阿芙](/zh-cn/characters/alf/)都不缺谐振暴击了，她的谐振暴击提升几乎等于没有，在没解锁更高本性前只适合在[边沁](/zh-cn/characters/bentham/)队中就业。 |
+| 技巧 | 本性推荐本性 1、本性 2、本性 5，都是谐振相关的增益；可以跟所有谐振效应角色组队，但到了后期[雷可司](/zh-cn/characters/rex/)和[阿芙](/zh-cn/characters/alf/)都不缺谐振暴击了，她的谐振暴击提升几乎等于没有，创作者说在没解锁更高本性前她只适合在[边沁](/zh-cn/characters/bentham/)队中就业。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 出招顺序 | 技能（需要先开技能维持一段时间，给敌人挂满10层特殊标记）；库拉蒂：绝技 → 普攻 ×5（接着切其他角色攒满反应釜能量）；奇袭技入场 → 绝技（大招结束后会自动切出下一位角色，创作者推荐在编队中把压制角色放在她的下一位）；考狄莱：压制角色的动作；长按普攻（在压制角色的动作后摇间隙再切回她长按普攻，消耗标记触发全队增益）。创作者的时间表中冷、热启动都约7秒。 |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者称[摩戈](/zh-cn/characters/morgane/)是效应辅助，适合搭配谐振效应主C，也就是[雷可司](/zh-cn/characters/rex/)、[边沁](/zh-cn/characters/bentham/)、[阿芙](/zh-cn/characters/alf/)。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说她上一轮buff很长，长按技能接强普接绝技，5秒就过去了，导致实际通过时长和[馨西亚二世](/zh-cn/characters/cynthia-ii/)进队差不多，差距在2秒左右，所以也可以用[馨西亚二世](/zh-cn/characters/cynthia-ii/)替代。 |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 配队方面，创作者认为[摩戈](/zh-cn/characters/morgane/)最好跟打谐振伤害的队友一起组。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者让[摩戈](/zh-cn/characters/morgane/)长按E快速叠层苦痛，再蓄力重击清除苦痛提升全队振幅系数；绝技是延迟型，离场后还会存在一段时间，到时间后引爆为全队提供增益。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 她的技能是自动攻击的，可以边移动边攻击。 |

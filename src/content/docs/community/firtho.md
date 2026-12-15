@@ -1,36 +1,149 @@
 ---
 title: "Firtho guide"
-description: "Player advice on Firtho from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Firtho from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】入坑必看！超详细战斗机制讲解！如何成为白银高手？战斗系统从入门到精通攻略！谐振效果＋派生攻击＋反应釜催化剂一次讲清 (Bilibili, 梦轩dada, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1sryczgEmk/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【轴心实验】配队攻略 侦探标准队实战打法教学，全免费角色（考狄莱，梭闪，法索） (Bilibili, 缥缈群星, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1THCRzfEGB/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Firtho](/characters/firtho/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T3 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Firtho](/characters/firtho/) is the healer (治疗). |
+| Reason | The creator sums [Firtho](/characters/firtho/) up as burning HP for a lasting heal, and finds the team's overall damage environment better with a shield character in practice. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | A healer you get free from the main story; the creator calls her the first choice for low-cost teams. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | Her charged healing needs her on the field and first costs her own HP; when the main DPS can hold out, the creator finds that bringing her somewhat wastes a team slot. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's demonstration team, [Firtho](/characters/firtho/) heals the whole team and buffs it. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | Unchanged from the second test to the public test, at launch she is only a team Ultimate-efficiency add-on, similar to [Feys](/characters/feys/) but healing instead of shielding; the creator notes that most guard-class buff Motives need shields to trigger, which she cannot use. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | Rated T0.5: the creator says both T0.5 survival characters have their weaknesses, but in combat you can avoid more damage by parrying and dodging, so a healer's arrival is "saturation rescue". |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Reason | For the early team's support-healer slot the creator calls [Firtho](/characters/firtho/) a good choice: holding Skill gives the team a steady 12% ATK increase and heals. |
+| Reason | The creator says [Firtho](/characters/firtho/)'s support lies in her Skill, which trades her HP for team healing and damage, while her Ultimate is plain damage; early on, use her as a damage-buff support who switches in and holds Skill once before the team deals damage. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places her as a survival character who raises the whole team's ATK and energy regain; simple and easy to use. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | The creator calls him a 4-star survival character: early on, with no [Gratia](/characters/gratia/) and the survival slot empty, just take [Firtho](/characters/firtho/). |
+| Tip | The creator calls her a 4-star survival character: early on, with no [Gratia](/characters/gratia/) and the survival slot empty, just take [Firtho](/characters/firtho/). |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a 4-star war god: in the creator's tests of every team, adding her cut the clear time by about 20 seconds, as if the team had a 5-star general support. |
+| Reason | The creator credits her Skill and Ultimate with strong knock-ups, and her with her own damage reduction, damage boost and healing in one. |
+| Reason | Under a comment on survival characters, the creator replied that [Firtho](/characters/firtho/) is the only usable one in this game. |
+| Reason | Asked about rating her 夯 when others put her at T2 or T3, the creator replied that it is certain: on the creator experience server the creator timed clears of hard stages, and she improves a team a lot. |
 
 ## Level, skills and copies
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts her skill levels last: her buff values do not change with skill level. Raising Skill gives more healing. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Skill priority | Passive (点满) > 绝技准备效率 (点满) |
 | 本性 | 本性 5 |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says she does not depend on dupes: at 本性 0 she already earns her team slot, and in 1.0 the Radiatio damage dealers are all weak. |
+
 ## Motives and gear
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 医者的宣誓 |
+| Epiphany | 亡者归途 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | The Heart Rate Mystery |
+| Gear set | 医者的宣誓, 降灵的私语 |
+| Epiphany | 亡者归途, 致命之胛 |
+| Substats | 绝技充能效率,生命值%,生命值,战技等级 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | The Heart Rate Mystery, 死体苏生之谜 |
+| Gear set | 医者的宣誓 |
+| Epiphany | 亡者归途 |
+| Note | Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、生命值%、治疗加成、防御力%. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Gear set | 医者的宣誓 |
+| Epiphany | 亡者归途 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | The Heart Rate Mystery |
+| Gear set | 医者的宣誓 |
+| Epiphany | 亡者归途, 通行的代价 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -39,9 +152,79 @@ sources:
 | Epiphany | 亡者归途 |
 | Substats | 绝技准备效率 |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| Motive | The Heart Rate Mystery |
+| Gear set | 医者的宣誓 |
+| Epiphany | 亡者归途 |
+| Note | In Rex's team. |
+
 ## Teams and rotations
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Ultimate → Charged Skill (The charged Skill spends her energy for continuous healing and a team ATK buff); basic attack → switch (Basic attacks until the Reactor is full, then switch) |
+
+### Teammates for Firtho
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Firtho](/characters/firtho/) + [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) |
+| Note | On the card: Rex: 秩序与罚之谜, 服务与保护; Lorin: 形式主义之谜, 精英主义; Grimm: 闪光灯之谜, 降灵的私语. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → hold Skill |
+
+### Team for Firtho
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Firtho](/characters/firtho/) + [Rex](/characters/rex/) or [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Lorin](/characters/lorin/) + [Morgane](/characters/morgane/) or [Grimm](/characters/grimm/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | hold Skill → basic attack → switch (Hold the Skill for continuous healing and a damage buff, then basic attack until the Reactor energy is full, and switch) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry; hold Skill (Spends her own HP to heal the team and raise its ATK by 12%); Ultimate (If it is ready); switch |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says her extra Reactor energy recovery gives her wider use, so she fits most teams, though the Reactor catalysts still go to the main damage dealer or the suppression character. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Cold start (about 5 s) | hold Skill → Ultimate → basic attack (Hold Skill until it ends, Ultimate, then basic attacks until Reactor Energy is full) |
 | Hot start (about 3 s) | Tactical Assault entry → hold Skill → Ultimate (Ultimate as soon as the charge ends; Reactor Energy is then full) |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | Since [Firtho](/characters/firtho/) can be obtained free early on, the creator puts her straight into the early-game team. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | If the launch version gives her through the main story as the closed beta did, the creator would lock her into the fourth slot. |
+
+## How to play
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator likes how she plays: her 5th and 6th basic attacks can be looped. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Short-press Skill uses 6 serums for Radiation damage around her; held Skill lowers her damage taken and uses 18 serums, draining her HP to give the team an ATK buff, then heals the team; if she is hit during it she takes no damage, ends the skill and gives the team full stacks. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's pinned summary: hold Skill once 18 injections (针剂) are stored, to stack the full ATK buff on the team; healing continues after the skill ends; with too few injections, use basic attack first. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | Core use: on entry, hold Skill to raise the team's ATK; her Ultimate is a damage skill, so just throw it out when you have it. |
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Tip | In this team the creator's basic way to play [Firtho](/characters/firtho/) is as a passive add-on (挂件), only now and then using her Tactical Assault to renew her buff. |

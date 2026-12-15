@@ -1,28 +1,107 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 1 Bilibili guide: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 14 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 凉夏喵, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
 
 ## Role and rating
 
 | [Cynthia II](/characters/cynthia-ii/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T0 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Cynthia II](/characters/cynthia-ii/) is a general support that suits most teams (通辅). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | A widely usable 5-star support who fits many teams, the Detective's and [Cinderella](/characters/cinderella/)'s included; the creator recommends raising her. |
+| Reason | She also pulls enemies together. |
+| Reason | The creator says she supports both direct-damage and reaction teams, but demands good timing of her skills. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's demonstration team she is the support, who buffs the team. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls her a very strong 5-star support who fits every team of the launch version. |
+| Reason | Pinned comment: she is T0 compared with the standard 4-stars because she and her signature Motive are free and she is the most general buffer already at 本性 0; the standard 4-stars are each tied to one team, and only [Gucia](/characters/gucia/) at 本性 5 matches her general buffing, while 4-stars at high 本性 are hard to get. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her the strongest support: given free to everyone at launch, very versatile on her own, she raises your team's damage and the damage enemies take. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Reason | A 5-star that the game gives free, so everyone has her; a support whose first boost is in her basic attack: holding it with full Sugar (糖分) throws a bomb that makes enemies take more damage. Her second boost, team-wide, is in her Skill. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Reason | For the third slot the creator picks [Cynthia II](/characters/cynthia-ii/), a buffer every player owns, and calls her the general all-round buffer of the game with a wide range of teams. |
+| Reason | The creator sums her up as an all-rounder: 30–34% team ATK, 12% team damage and 15% enemy vulnerability, all lasting 40–50 s, a safety-net character who fits many teams. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a straightforward buffer and enemy-gathering support who fits every team in 1.0: an absolute all-rounder (万金油). |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her, given at login, the most widely used support: her signature Motive and kit give the team 15% damage up, 12 damage amplification and 10% ATK up, smaller than other dedicated supports but available from the start, so she can sit in any team and is a must for two-support bursts. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | [Cynthia II](/characters/cynthia-ii/) is the creator's most recommended support: her buff for the whole team is the most universal, and she fits every main DPS. |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a general damage-boost support who also enters on Reactor energy; her buff has two parts: one from enhanced basic attack and Ultimate, after which she leaves, the other from an enhanced Skill that needs Reactor energy. |
+| Reason | The creator finds the gap to [Morgane](/characters/morgane/) very small and says she fits any team; her weak points are her Ultimate and Passive, which feel deliberately held back. |
+
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator rates [Cynthia II](/characters/cynthia-ii/) as a very good support: she puts a debuff on enemies, raises her teammates' damage, and her Passive lets teammates block one hit, so she keeps them alive too. |
 
 ## Pulls
 
@@ -32,12 +111,80 @@ sources:
 
 ## Level, skills and copies
 
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | Prioritise raising her once you have her. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts her skill levels last: her buff values do not change with skill level. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+
+| Item | Gain: 春风满马 (2026-12-14) |
+| --- | --- |
+| 本性 1 | Raises the damage enemies take further and greatly raises the whole team's damage ceiling; fits every direct-damage and Resonance team of version 1.0; a must-raise all-rounder. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator recommends raising [Cynthia II](/characters/cynthia-ii/) on the grounds of her strength too. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Skill priority | 绝技准备效率 |
 | 本性 | 本性 1, 本性 3, 本性 5 |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 午间梦之谜, 庆典冷饮之谜 |
+| Gear set | 天生银汤匙 |
+| Epiphany | 银中剑 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 天生银汤匙 |
+| Epiphany | 银中剑 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 午间梦之谜, The Duplicity Mystery |
+| Gear set | 降灵的私语, 天生银汤匙 |
+| Epiphany | 变虫记, 少年的烦恼 |
+| Substats | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
+| Gear set | 天生银汤匙 |
+| Epiphany | 变虫记 |
+| Note | 小美人鱼之谜 and 繁盛辉光之谜 are equal second choices. Skill priority on the card: Skill > Ultimate = basic attack > Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、生命值%、防御力%. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Gear set | 天生银汤匙 |
+| Epiphany | 银中剑 |
+| Note | The creator notes the set has some support value. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Gear set | 天生银汤匙 |
+| Epiphany | 变虫记 |
+| Note | From the creator's buff card, with her signature Motive; the card counts 天生银汤匙 at 12% team ATK and the Epiphany at 8–12%, since some rotations skip her Tactical Assault. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 午间梦之谜, 庆典冷饮之谜 |
+| Gear set | 天生银汤匙, 比银河更早的光, 降灵的私语 |
+| Epiphany | 变虫记 |
+| Note | 天生银汤匙 is the creator's most general choice; otherwise pick by team: 比银河更早的光 in a direct-damage team (直伤队), 报应将至 or 降灵的私语 in a Resonance team. |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| Tip | The creator says the Reactor catalysts in her team change with each team's situation. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -52,7 +199,49 @@ sources:
 | Tip | Motive: 午间梦之谜, given at launch; Epiphany 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
 | Tip | Gear by team: 天生银汤匙 or 比银河更早的光 for direct-damage teams, 降灵的私语 for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| Motive | 午间梦之谜, The Duplicity Mystery, 无魂者之谜, 庆典冷饮之谜 |
+| Gear set | 天生银汤匙 |
+| Epiphany | 变虫记 |
+| Note | In Rex's team. |
+
 ## Teams and rotations
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator calls [Cynthia II](/characters/cynthia-ii/) a general support that fits many teams, but for each team's highest damage prefers its dedicated support. |
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| reference combo | Charged Attack → basic attack ×5 → Skill ×2 → Ultimate |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Ultimate (The Ultimate gathers enemies); Charged Attack (Applies vulnerability); Skill → switch (Enhanced Skill for the damage buff, then switch) |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | [Cinderella](/characters/cinderella/), [Detective (The Raven's Claws)](/characters/detective/) and [Rex](/characters/rex/) can all take her. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → Skill; hold basic attack (Candy bomb (糖果炸弹)) |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her an all-rounder that fits every team and is extremely simple to play. |
+
+### Team for Cynthia II
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Members | [Cynthia II](/characters/cynthia-ii/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+| Note | The card's first slot reads "any main DPS" (任意主C). |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → hold basic attack → Ultimate → switch (Enter with the Tactical Assault after the survival character, use the Skill, hold basic attack, use the Ultimate, and switch out once the Reactor energy is full) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -60,5 +249,39 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Cold start (about 5.5 s) | hold basic attack → Ultimate → Skill (Release basic attack; Ultimate after she throws the candy; press Skill again when the pointer hits the highlighted zone); Repeat twice. About 5.5 s; her buffs do not need a Tactical Assault, so she can take slot 1. |
+| Cold start (about 5.5 s) | hold basic attack → Ultimate → Skill (Hold basic attack and release; Ultimate after she throws the candy; then press Skill); Skill (Press Skill when the pointer reaches the highlighted zone; the on-screen bar marks this press ×2). About 5.5 s; her buffs do not need a Tactical Assault, so she can take slot 1. |
 | Hot start (3.6 s) | Tactical Assault entry → Ultimate → hold basic attack → Skill (Skill after the candy is thrown; one slam fills Reactor Energy) |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator explains that her regular E needs timing: pressed alone it brings three timed-press QTEs, but paired with basic attacks only one; entering by Tactical Assault with a full energy bar simplifies her play. |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | If her Charged Attack or enhanced Skill is interrupted, you must redo a long sequence, so mind the timing. |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Reason | Her second-stage charged Skill makes enemies vulnerable, her Ultimate pulls enemies together, and her boomerang keeps spinning after she switches out, so the main DPS can keep attacking. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator also finds her very useful in the roguelike mode (希尔伯特旅馆), where her enemy grouping was missed in the second test. |
+| Tip | Her use: enter, then Skill and Charged Attack in a row; the creator says this raises the damage dealer's total damage by 25%, and her Ultimate keeps grouping enemies. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | Open with a Charged Attack (Sugar is full on entering battle), then use Skill and bounce: two bounces fill the bar and the third spends it on the team buff. One charged attack plus one Skill puts up both buffs. |
+| Tip | Sugar refills slowly: from the second round, if it is short, the fourth basic attack starts a dash that builds 25 Sugar per second; once it is full, hold basic attack for the charged attack. |
+| Tip | Entering by Tactical Assault gives 100 Fluffiness (蓬松度) at once: hold basic attack, then Skill; skipping the bounces makes the rotation shorter. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Tip | Hold basic attack for her Charged Attack when her sweetness (糖分) is full (the candy-jar lid on the bar opens), and tap Skill for the special skill when fluffiness (蓬松度) is full; swapping her in for Tactical Assault after a teammate fills the Reactor fills fluffiness at once. |
+| Tip | She should usually still use her Ultimate, the creator says: her signature Motive and her four-piece set trigger on it, and it also groups enemies. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | So the creator uses her to open the fight, switches out after one combo and switches her back in when the time comes. |

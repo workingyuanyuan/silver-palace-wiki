@@ -32,7 +32,9 @@
    "268",
    "280",
    "292",
-   "304"
+   "304",
+   "316",
+   "328"
   ]
  },
  "noticeHash": {
@@ -63,7 +65,26 @@
   "zh-tw/279": "f88d0350132643db",
   "zh-cn/278": "053a02015cb2e63a",
   "ja-jp/281": "2494e3ac70665476",
-  "ko-kr/282": "8acd32e842b7eafe"
+  "ko-kr/282": "8acd32e842b7eafe",
+  "en-us/236": "6ad445dff1d78b7e",
+  "zh-tw/235": "5a2cc6b153013879",
+  "ja-jp/237": "04d6a3f2e5f109b3",
+  "ko-kr/238": "bf40612debb45d1b",
+  "en-us/268": "f577e8da7f09d8da",
+  "zh-tw/267": "7193678a3c857d0f",
+  "zh-cn/266": "4d417acd91701e07",
+  "ja-jp/269": "5ff28a93b0c45ad0",
+  "ko-kr/270": "491d9249a521128f",
+  "en-us/93": "55337a3f71f0ceea",
+  "zh-tw/92": "ac31e03937411860",
+  "zh-cn/91": "8845899f0c17f5f0",
+  "ja-jp/94": "eb8f8e6591cc5816",
+  "ko-kr/95": "00c8113de9115aea",
+  "en-us/107": "ed50f9c3e0bdade8",
+  "zh-tw/106": "d449aaa0ea6c6c5f",
+  "zh-cn/105": "b8437cbf48debc83",
+  "ja-jp/108": "8a854c5deb89fe27",
+  "ko-kr/109": "751d04cf9ea47f05"
  },
  "charHash": {
   "en-us/0": "2c0f7014ca64c1ba",

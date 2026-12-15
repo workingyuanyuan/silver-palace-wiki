@@ -27,4 +27,4 @@ sources:
 | プラットフォーム | PC（公式ランチャー、Epic Games Store）、iOS、Android、PlayStation 5 |
 | [操作キャラクター](/ja/characters/) | バージョン1.0で20人、うち★5は8人 |
 | [バージョン](/ja/versions/) | 1.0。限定のキャラクターガチャとモーティヴガチャが各1つ |
-| [コミュニティ攻略](/ja/community/) | プレイヤーのTierリスト、初心者向け助言、キャラクター 19 人の攻略（Bilibiliの動画 1 本） |
+| [コミュニティ攻略](/ja/community/) | プレイヤーのTierリスト、初心者向け助言、キャラクター 20 人の攻略（Bilibiliの動画 31 本） |

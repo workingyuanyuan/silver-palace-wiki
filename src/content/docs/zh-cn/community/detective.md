@@ -1,30 +1,128 @@
 ---
 title: "侦探攻略"
-description: "1 份 Bilibili 玩家攻略对侦探的建议：评价、养成、动机与装备、配队。"
+description: "16 份 Bilibili 玩家攻略对侦探的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Detective guide"
   - "偵探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 发布，2026-12-14 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、冰糖小堃、钓钩钧XJ、绝不是dd、梦轩dada、丸子、在下油甘、春风满马、黑礼服え、卡特亚、叫我棉被、棉花大哥哥、缥缈群星、树池来了的 16 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
 lastVerified: 2026-12-14
-caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。"
+caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、冰糖小堃 2026-12-12、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "【白银之城】入坑必看！不走弯路！这个角色一定要练！开服直接保送养老！平民零氪必看！你也能成为白银大佬！厄什栗/灰姑娘/红蔷薇/馨西亚二世/库拉蒂/汀思黎/雷可司（Bilibili，冰糖小堃，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1YwCtzoEWC/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？（Bilibili，钓钩钧XJ，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】公测必看！零基础全方位教学！抽卡价格＋战斗机制＋角色养成＋装备养成＋每日周常 入坑攻略 新手必看（Bilibili，梦轩dada，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1H4ywzBEQ7/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴（Bilibili，在下油甘，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！（Bilibili，卡特亚，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【轴心实验】配队攻略 侦探标准队实战打法教学，全免费角色（考狄莱，梭闪，法索）（Bilibili，缥缈群星，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1THCRzfEGB/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位与评价
 
 | [侦探](/zh-cn/characters/detective/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
-| [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5（乌鸦的白喙）、T0（本性 6、乌鸦的利爪） | T0 > T0.5 > T1 > T2 |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
+| [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5、T0（本性 6） | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者的角色分类图把[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)列为直伤型主C（直伤型主C）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者认为主角人手一个、上手容易，属于速切爆发型，阵容搭配比较万能，但强度略低于其他五星C。 |
+| 理由 | 创作者认为主角侦探更多是新手入门、了解战斗机制的启蒙角色。 |
+
+|  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者认为主角[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)特别强，强度仅次于限定五星[灰姑娘](/zh-cn/characters/cinderella/)，所以一定要练。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者说侦探单人就足以通关开服版本所有游戏内容，主线、boss、挑战、肉鸽、深渊都能轻松拿捏；释放大招后的范围缓速更能在所有场合强行创造稳定输出环境。 |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者说材料本里她的绝技就是核弹，范围也不错。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 对大部分只想专注剧情的佛系玩家来说，创作者认为她的强度完全足够，配队也可以随心所欲。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)可以先理解为直伤C，靠技能打伤害。 |
+| 技巧 | 创作者认为[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)非常简单：有子弹就放技能，没子弹就普攻，适合新手熟悉游戏。 |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 如果没有抽到[灰姑娘](/zh-cn/characters/cinderella/)，创作者用侦探替换她：侦探也是一位直伤主C，没有主C时可以让侦探亲自出来输出。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说侦探是非常标准的主C模板。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 创作者称[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)是开服最有性价比之人：强度非常优秀的直伤主C，完整配队下单人数值仅次于[灰姑娘](/zh-cn/characters/cinderella/)，本性也是免费给的；靠技能和普攻搓连招，开荒期小怪和Boss都能应对。 |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者也把主角侦探列为非常强力的直伤主C，相对偏对单；主角这么强让创作者颇感意外。 |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)是重力直伤C，伤害还可以而且手法很固定；简而言之是个OTK角色，90%伤害就在蓄力技能。 |
+
+## 抽取
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 建议 | 开荒缺主C就直接练[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)，这个角色不用抽。 |
+
 ## 等级、技能与本性
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1H4ywzBEQ7/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者说侦探主要靠技能的蓄力射击，以及吃满被动的绝技输出，所以这两项优先升级。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技能加点顺序 | 普攻 > 技能 > 绝技 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 普攻 > 绝技 > 奇袭技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -45,7 +143,49 @@ sources:
 | 技巧 | 技能加点比较有讲究：处决倍率跟随普攻成长、权重较高，导致普攻占比和技能近似；但开荒期处决的使用频率和收益不高，所以开荒期建议优先点技能，次点普攻和大招。 |
 | 技巧 | 本性方面，本性 2触发条件很宽松，跑图打怪更轻松；更重要的是过完主线就能直接送到本性 2。 |
 
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者演示时[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)为40级，[考狄莱](/zh-cn/characters/cordelia/)、[梭闪](/zh-cn/characters/susan/)、[法索](/zh-cn/characters/firtho/)为20级；画面中[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)、[考狄莱](/zh-cn/characters/cordelia/)、[法索](/zh-cn/characters/firtho/)的装备栏全部是空的，[考狄莱](/zh-cn/characters/cordelia/)和[法索](/zh-cn/characters/firtho/)的技能等级都是1级。 |
+
 ## 动机与装备
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 动机 | 镜中你我之谜、洞若观火之谜 |
+| 套装 | 天授君权 |
+| 启示 | 莫戈街惨案 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套装 | 天授君权 |
+| 启示 | 莫戈街惨案 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 动机 | 镜中你我之谜、白银失窃之谜 |
+| 套装 | 天授君权 |
+| 启示 | 最后一叶 |
+| 副属性 | 暴击率、暴击伤害、全技能等级、攻击力百分比 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 技巧 | 启示推荐带「最后一叶」，创作者说会比「莫戈街惨案」高5–8%的伤害。 |
+| 技巧 | 她的大部分暴击率来自启示的附记词条；创作者建议在附记暴击率满级之前，四件套先用火与烬，附记等级上去之后无损换给[灰姑娘](/zh-cn/characters/cinderella/)，自己再用回天授君权。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 动机 | 镜中你我之谜、小飞侠之谜、洞若观火之谜 |
+| 套装 | 天授君权 |
+| 启示 | 莫戈街惨案 |
+| 备注 | 小飞侠之谜与洞若观火之谜并列次选。卡上的加点顺序：技能 > 普攻 = 绝技 > 奇袭技。卡片的启示栏另列四项属性：暴击伤害、暴击率、攻击力%、全技能等级+1。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 动机 | 镜中你我之谜、小飞侠之谜、洞若观火之谜 |
+| 套装 | 天授君权 |
+| 催化剂 | 黑索金、金托帕、金榍石 |
+| 启示 | 莫戈街惨案、最后一叶 |
+| 备注 | 卡上是女性侦探（侦探（乌鸦的利爪））；队内压制角色带重黑铅、压缩钨、红莲玉。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -72,6 +212,101 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者说这套侦探重力直伤队能有效度过前期开荒，后期练度高了伤害也不低。 |
+
+### 侦探重力直伤队
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/) + [梭闪](/zh-cn/characters/susan/) + [库拉蒂](/zh-cn/characters/gratia/)或[菲斯](/zh-cn/characters/feys/) |
+| 出招顺序 | 菲斯：普攻 ×4 → 技能 → 蓄力攻击 → 绝技；梭闪：技能 → 长按技能 → 蓄力攻击 → 绝技；汀思黎：蓄力攻击 ×2 → 技能 → 普攻 ×4 → 绝技；绝技 → 技能 ×2 → 普攻 → 技能 ×4 → 普攻 → 技能 → 长按技能 → 处决。依此顺序上场，各角色反应釜打满再切人；创作者的连招以热启动为前提。 |
+
+### 侦探重力直伤队·配置二
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [劳伦](/zh-cn/characters/lorin/) + [梭闪](/zh-cn/characters/susan/) + [菲斯](/zh-cn/characters/feys/) |
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| 攒能连招 | 技能 ×2 → 普攻 → 技能（有2颗以上子弹时：短按两次技能，接一段普攻接近敌人后再按技能（攒能连招一））；技能 ×3 → 蓄力攻击（子弹多时：三次技能后接强化重击（攒能连招二））；普攻 ×5 → 技能（没有子弹时：先打一套普攻再接技能，直接打出技能的第三段伤害（攒能连招三））；长按技能 → 处决（能量条满时长按技能输出，期间搭配处决（F），创作者说整体伤害更高；绝技好了就用） |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 被问到前期想用主角当C怎么配队，创作者回答：有[汀思黎](/zh-cn/characters/tinsley/)用[汀思黎](/zh-cn/characters/tinsley/)，没有就用[咯噔队长](/zh-cn/characters/captain-kaboom/)，再加[馨西亚二世](/zh-cn/characters/cynthia-ii/)和任意生存。 |
+
+### 侦探队
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/) + [馨西亚二世](/zh-cn/characters/cynthia-ii/)或[梭闪](/zh-cn/characters/susan/) + [库拉蒂](/zh-cn/characters/gratia/) |
+| 备注 | 压制位：常驻抽到汀思黎就用她，否则用四星咯噔队长；支援位馨西亚二世，她去别的队时用梭闪。13:36 的编队画面是侦探（乌鸦的利爪）、汀思黎、馨西亚二世、库拉蒂。 |
+| 出招顺序 | 奇袭技入场 → 技能 → 普攻（技能穿插普攻）；技能（能量攒满后强化技能，重复操作）；绝技（有绝技就放） |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者的配队里，[梭闪](/zh-cn/characters/susan/)负责聚怪，并透过动机和启示给主角提升buff；[考狄莱](/zh-cn/characters/cordelia/)作为副C补充近身伤害；[菲斯](/zh-cn/characters/feys/)依旧负责护盾。 |
+
+### 重力队
+
+|  | 钓钩钧XJ (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [梭闪](/zh-cn/characters/susan/) + [考狄莱](/zh-cn/characters/cordelia/) + [菲斯](/zh-cn/characters/feys/) |
+| 备注 | 以主角为主C；创作者在体验服实际试过。 |
+| 出招顺序 | 梭闪：先把敌人聚在一起；奇袭技 → 技能（等反应釜能量充满后切换主角触发奇袭技，再接技能连段打出爆发） |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 后面队伍成型后，侦探也能转为速切。 |
+
+### 侦探（乌鸦的利爪）的队友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [馨西亚二世](/zh-cn/characters/cynthia-ii/) + [菲斯](/zh-cn/characters/feys/) + [考狄莱](/zh-cn/characters/cordelia/) |
+| 备注 | 卡上队友配置：馨西亚二世：午间梦之谜、比银河更早的光；菲斯：小聪明之谜、天生银汤匙；考狄莱：青春期之谜、城市的螺丝。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技 → 技能 ×2 → 普攻 → 技能 → 蓄力攻击（技能第1、2段接普攻第5段，再按技能打出第3段）；技能 ×2 → 长按技能 → 绝技 → 处决（技能第1、2段后长按技能，接绝技加处决收尾）；技能 ×2 → 普攻 → 技能 → 蓄力攻击 → 技能 ×2 → 长按技能（同样的循环：普攻为第5段） |
+
+### 标准配队
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [梭闪](/zh-cn/characters/susan/) + [菲斯](/zh-cn/characters/feys/) |
+| 备注 | 第四位是任意破盾位，因为创作者说1.0版没有重力属性的破盾位。破盾位在辅助挂完buff、打满反应釜能量后用奇袭技入场，一套输出把Boss打晕；梭闪提供重力属性buff，菲斯提供充能和护盾。 |
+
+### 周本配队
+
+|  | 在下油甘 (2026-12-12) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [咯噔队长](/zh-cn/characters/captain-kaboom/)或[汀思黎](/zh-cn/characters/tinsley/) + [菲斯](/zh-cn/characters/feys/)或[法索](/zh-cn/characters/firtho/)或[库拉蒂](/zh-cn/characters/gratia/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/) + [梭闪](/zh-cn/characters/susan/) |
+| 备注 | 给没有灰姑娘的玩家。第三位是任意生存位或馨西亚二世。流程与灰姑娘队相同：辅助先上buff，切破盾把Boss打晕，最后切输出。 |
+
+### 侦探（乌鸦的利爪）的配队
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/) + [梭闪](/zh-cn/characters/susan/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/) + [库拉蒂](/zh-cn/characters/gratia/)或[法索](/zh-cn/characters/firtho/)或[菲斯](/zh-cn/characters/feys/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 技能 → 普攻（技能（E）衔接普攻累积子弹）；长按技能（重力势能攒满后长按技能爆发） |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场（奇袭技入场和普攻都会回子弹）；技能（有子弹就连点技能消耗子弹；命中目标会转化为能量条，6发子弹打出能量条就满）；长按技能（能量条满后解锁强化技能，长按打出强化子弹）；绝技（在确保辅助buff覆盖的情况下，有绝技就开） |
+
+### 侦探（乌鸦的利爪）的推荐配队
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/)或[劳伦](/zh-cn/characters/lorin/)或[考狄莱](/zh-cn/characters/cordelia/) + [梭闪](/zh-cn/characters/susan/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/) + [库拉蒂](/zh-cn/characters/gratia/)或[法索](/zh-cn/characters/firtho/)或[菲斯](/zh-cn/characters/feys/) |
+| 备注 | 卡上栏位：副C四选一；辅助有谁带谁；生存位三人任选一位。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 压制位推荐[汀思黎](/zh-cn/characters/tinsley/)，开荒期可带[咯噔队长](/zh-cn/characters/captain-kaboom/)；辅助位推荐[梭闪](/zh-cn/characters/susan/)，重力属性指定辅助，能为全队提供高额重力伤害加成；最后一个位置开荒期队友还没成长、较缺充能，先带生存角色，中后期换上[馨西亚二世](/zh-cn/characters/cynthia-ii/)提高队伍伤害。 |
@@ -85,3 +320,58 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 出招顺序 | 技能 ×2 → 普攻（核心小连招：连点两下技能再按一下普攻，重复两遍就能攒满核心能量，解锁强化技能）；奇袭技入场 → 技能 ×2 → 普攻 → 技能 ×2 → 普攻 → 处决（处决延后，是因为镜中你我之谜的增伤需要打4次技能才能叠满）；长按技能 → 绝技 → 技能 ×2 → 普攻 → 技能 ×2 → 普攻 → 长按技能 |
+
+### 希尔伯特旅馆：侦探主控
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [考狄莱](/zh-cn/characters/cordelia/) + [梭闪](/zh-cn/characters/susan/) + [法索](/zh-cn/characters/firtho/) |
+| 备注 | 肉鸽希尔伯特旅馆用，适合刚开服角色比较少时：侦探主控，考狄莱破韧，梭闪辅助，法索生存。 |
+
+### 侦探标准配队
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [考狄莱](/zh-cn/characters/cordelia/) + [梭闪](/zh-cn/characters/susan/) + [法索](/zh-cn/characters/firtho/) |
+| 备注 | 全是免费角色；创作者说这队没有任何隐藏条件，有角色就能玩。 |
+| 基础连段（eeaea） | 技能 → 技能 → 普攻 → 技能 → 普攻。有绝技就开，剩下就是变式自由选择，比如eea、eeea、强化重击，平衡子弹消耗，同时确保脱手即可。 |
+| 实战 | 法索：绝技 → 技能；梭闪：技能 → 普攻 → 技能 → 绝技 → 切人（普攻连）；考狄莱：绝技 → 普攻 → 蓄力攻击（绝技连）；梭闪：技能 → 蓄力攻击（切回来补完后续）；绝技（侦探（乌鸦的利爪）出来可以直接开绝技，创造一个输出环境，之后自行选取连段）；考狄莱：技能 → 切人（考狄莱启动技能连，切侦探（乌鸦的利爪）输出）；考狄莱：普攻 → 化解 → 普攻 → 蓄力攻击（然后切回来接上后续；考狄莱重击出来就能再切回侦探（乌鸦的利爪）输出）。后续根据时间让梭闪打奇袭连续上增益即可。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说她可以当二队过渡用。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者说[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)的战斗手法很简单，需要关注的子弹和能量条都在血条上方。 |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 奇袭技攒势能，满了长按技能打穿透。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 她的出伤和手法都需要消耗子弹释放技能，但公测奇袭技有修改，每段都能回1颗子弹；搭配创作者的手法可做到近乎无限子弹循环输出，创作者说任何环境任何情况都能用视频里的手法碾过去。 |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 大世界战斗中她自带6颗子弹：连续点按6次技能，最后放长按技能。 |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 用法思路：普攻打子弹（条上方的就是子弹），子弹够了连续放技能；下方的条满了时长按技能打个强力攻击；最后有绝技就开。 |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 在希尔伯特旅馆中，创作者为侦探选择以技能触发的催化剂。 |
+| 技巧 | 在希尔伯特旅馆中，侦探的标签是低频、直伤，所以创作者尽量选择带有低频增势和直伤相关增益的礼宾卡。 |
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说这队练习难度并不高，需要的是对组队思路的理解。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说上场把技能6发打完，长按技能打蓄爆就行，其他绝技和普攻用处很小；创作者说蓄力技能大概10秒一轮，这没精确算过，纯靠感觉。 |

@@ -1,24 +1,58 @@
 ---
 title: "アーガス攻略"
-description: "Bilibiliのプレイヤー攻略 1 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成。"
+description: "Bilibiliのプレイヤー攻略 8 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "尔阁攻略"
   - "아르고스 공략"
-appliesTo: "バージョン1.0；叫我棉被の攻略 1 件（Bilibili、2026-12-14 投稿、2026-12-14 確認）"
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥の攻略 8 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14 確認）"
 lastVerified: 2026-12-14
-caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。"
+caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili、北夏咯咯、2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili、绝不是dd、2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili、丸子、2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili、春风满马、2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili、梦轩dada、2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili、叫我棉被、2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili、棉花大哥哥、2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
 ---
 
 ## 役割と評価
 
 | [アーガス](/ja/characters/argos/) | ランク | ランク（上から順） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T3 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| コツ | 制作者の役割分類図では、[アーガス](/ja/characters/argos/)は特化型サポート：氷共振サポート（专项型辅助·冰谐振辅助）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 制作者は[ベリンダ](/ja/characters/bentham/)と組む凍結編成の最適なサポートと呼ぶ。バフの中心は敵への氷被ダメージ増加の付与で、無凸でも使える。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | リリース版では凝結のサポーターとして[ベリンダ](/ja/characters/bentham/)しか支えられず、[ベリンダ](/ja/characters/bentham/)の強さを考えると、新しい凝結アタッカーを待つべきだという。 |
+| 理由 | 固定コメント：[ベリンダ](/ja/characters/bentham/)が弱いため[アーガス](/ja/characters/argos/)も T3。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 制作者は彼を凍結のサポーターで、[ベリンダ](/ja/characters/bentham/)の凍結編成の専用サポーターとし、その編成で使うと言う。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -26,12 +60,51 @@ sources:
 
 ## レベル・スキル・本性
 
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| コツ | カードではスキルレベルの強化は後回しでよいとしている。バフの数値がスキルレベルで変わらないため。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| スキル強化の優先順 | スキル > 必殺技 > 通常攻撃 > 奇襲 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | スキル強化の優先順 | パッシブ > 绝技准备效率 |
 | 本性 | 本性1、本性3、本性5 |
 
 ## モーティヴと装備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| モーティヴ | 偽心の謎、睡美人之谜 |
+| セット | 比银河更早的光 |
+| 啓示 | 丰草区的理发师 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| セット | 比银河更早的光 |
+| 啓示 | 丰草区的理发师 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| モーティヴ | 偽心の謎、睡美人之谜 |
+| セット | 降灵的私语、天生银汤匙 |
+| 啓示 | 丰草区的理发师 |
+| サブステータス | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| モーティヴ | 午间梦之谜、睡美人之谜、偽心の謎 |
+| セット | 比银河更早的光 |
+| 啓示 | 风草区的理发师 |
+| 注記 | 睡美人之谜と偽心の謎は同列の次点。カード上のスキル強化順：スキル > 必殺技 > 通常攻撃 = 奇襲。カードの啓示欄には4つのステータスも記載：绝技准备、攻击力%、凝结伤害、防御力%。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| モーティヴ | 偽心の謎 |
+| セット | 天生银汤匙、降灵的私语 |
+| 啓示 | 人间悲剧、神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,11 +115,58 @@ sources:
 
 ## 編成とスキル回し
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| スキル回し | 奇襲で出場 → スキル → 必殺技 → スキル（最後は強化スキル） |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| 理由 | [ベリンダ](/ja/characters/bentham/)を使う凍結編成なら育てる価値がある。必殺技で全体の攻撃力を上げ、強化2段目のチャージ攻撃で与ダメージバフを足し、撃ち終えたら[ベリンダ](/ja/characters/bentham/)にフィールドを渡す。 |
+
+### アーガスの編成
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| メンバー | [アーガス](/ja/characters/argos/) + [ベリンダ](/ja/characters/bentham/) + [シンシア2世](/ja/characters/cynthia-ii/) + [ティンズリー](/ja/characters/tinsley/) |
+| 注記 | カード上の装備：ベリンダ：不朽皮囊之谜、生命伪像；シンシア2世：午间梦之谜、降灵的私语；ティンズリー：隐秘齿轮之谜、百年学术积累。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| スキル回し | 奇襲 → 通常攻撃 → スキル（通常攻撃3段目、スキル短押し：波澜香槟）；必殺技 → スキル（スキル短押し：满沫香槟） |
+
+### アーガスの編成
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| メンバー | [アーガス](/ja/characters/argos/) + [ベリンダ](/ja/characters/bentham/) + [ティンズリー](/ja/characters/tinsley/) + [クラティ](/ja/characters/gratia/) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 制作者によると、彼は凍結バフを持つので凍結キャラ、つまり[ベリンダ](/ja/characters/bentham/)と組むのが合う。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| コツ | カードでは[ベリンダ](/ja/characters/bentham/)と任意の抑制役。装備降灵的私语も主に[ベリンダ](/ja/characters/bentham/)の支援用。 |
+| コツ | カードでは[ベリンダ](/ja/characters/bentham/)と任意の抑制役。装備は降灵的私语のみ推奨で、主に[ベリンダ](/ja/characters/bentham/)の支援用。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | コールドスタート（約3.9秒） | スキル → 通常攻撃 ×3 → スキル → 必殺技 → スキル長押し（最後はスキル長押しで退場） |
 | ホットスタート（3秒） | 奇襲で出場 → 通常攻撃 → スキル → 必殺技 → スキル長押し（通常攻撃は外れてもコアゲージが増え、リアクターエネルギーも確実に満タンになる） |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| コツ | 制作者は[アーガス](/ja/characters/argos/)を凍結属性のメインアタッカー、つまり[ベリンダ](/ja/characters/bentham/)と組ませる。 |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| コツ | 制作者によれば[アーガス](/ja/characters/argos/)は簡単。奇襲での出場でエネルギーが半分溜まり、動作の終わりに通常攻撃を押すと3段目が出てバーが満タンになる。そこでE Q Eを続けて撃ち、敵が受ける氷結ダメージを上げる。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| コツ | スキルのデバフには泡6点が必要。奇襲で登場すると3点、そのまま通常攻撃3段目につなげてさらに3点で、ちょうどスキル「波澜香槟」の6点になる。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| コツ | 制作者いわく、通常Eと強化Eのタイミングが重要。敵の黄色い光の攻撃に合わせてスキルを正確に使えば反撃でき、シャンパンの泡（香槟泡沫）も多く得られる。戦闘中は強化Eで頻繁に攻撃を防ぐことで、彼の仕組みを最大限に生かせる。 |

@@ -1,29 +1,103 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Feys from 12 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？ (Bilibili, 钓钩钧XJ, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Feys](/characters/feys/) | Tier | Tiers, best first |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T2 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Feys](/characters/feys/) is a shield character (护盾). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | Also a shield survival character; the creator calls her an all-round lesser substitute for [Gratia](/characters/gratia/), giving a shield, Ultimate charge and team ATK. |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator calls [Feys](/characters/feys/) a dependable caretaker role that gives the team shields. |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| Reason | She has some healing and a shield, but the creator calls her protection middling and says there are better options. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | Rated T0.5: the creator says both T0.5 survival characters have their weaknesses, but in combat you can avoid more damage by parrying and dodging, so a healer's arrival is "saturation rescue". |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Reason | For the fourth, sustain slot the creator picks [Feys](/characters/feys/): she shields the team, raises its Ultimate charge and adds team ATK, a good all-rounder. |
+| Reason | The creator's card adds up her buffs to 28% team ATK and 54.5% team Ultimate charge efficiency, each lasting 50 s. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls her a 4-star survival character who also gives the team shields and charge efficiency, a good choice early on without [Gratia](/characters/gratia/). |
 
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator names [Feys](/characters/feys/) and [Firtho](/characters/firtho/) as the two 4★ survival characters: their buffs and energy refill are a little below [Gratia](/characters/gratia/)'s, but they are easier to get. |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator places her in NPC because the game has many invincibility frames, so survival characters are little needed; the creator expects her standing to rise once harder survival stages come. |
+
+## Pulls
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Advice | She is featured together with [Cinderella](/characters/cinderella/) in version 1.0, so the creator expects that pulling for [Cinderella](/characters/cinderella/) will most likely bring her too. |
+
 ## Level, skills and copies
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | The card puts her skill levels last: her buff values do not change with skill level. Raising Skill gives a bigger shield. |
+| Tip | At 本性 1 she also gains healing, which the creator says widens her use. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | basic attack > Ultimate > Skill > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +105,51 @@ sources:
 | 本性 | 本性 2, 本性 5 |
 
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | 小聪明之谜, 骑士精神之谜 |
+| Gear set | 侍从的准则 |
+| Epiphany | 钻石项链 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 侍从的准则 |
+| Epiphany | 钻石项链 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | 小聪明之谜 |
+| Gear set | 比银河更早的光, 侍从的准则 |
+| Epiphany | 少年的烦恼, 再见，骑士时代 |
+| Substats | 绝技充能效率,防御力%,防御力,战技等级 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Tip | Asked whether she can wear 天生银汤匙, the creator replied yes, but set effects of the same name do not stack. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | 骑士精神之谜, 小聪明之谜 |
+| Gear set | 侍从的准则 |
+| Epiphany | 钻石项链 |
+| Note | Skill priority on the card: basic attack > Ultimate = Skill > Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、生命值%、防御力%、护盾强效. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Gear set | 侍从的准则 |
+| Epiphany | 钻石项链 |
+| Note | From the creator's buff card, with her signature Motive: Tactical Assault gives Ultimate charge and the shield gives ATK. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
+| Gear set | 侍从的准则 |
+| Epiphany | 再见，骑士时代, 钻石项链 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| Tip | The creator says the Reactor catalysts in her team usually go to the main damage dealer and the suppression character, and she is not considered for one. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -41,7 +160,68 @@ sources:
 
 ## Teams and rotations
 
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Rotation | Ultimate → Skill (The Skill enters scope mode (开镜)); hold basic attack (Spend all bullets; the last hit gives the shield); switch (Switch once the Reactor is full) |
+
+### Teammates for Feys
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Feys](/characters/feys/) + [Detective (The Raven's Claws)](/characters/detective/) + [Susan](/characters/susan/) + [Cordelia](/characters/cordelia/) |
+| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权; Susan: 无声雨之谜, 比银河更早的光; Cordelia: 青春期之谜, 城市的螺丝. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Skill (Short-press Skill to enter the shooting state); hold basic attack (Keep shooting); Release pressure (释放压力); Ultimate |
+
+### Team for Feys
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Feys](/characters/feys/) + [Cinderella](/characters/cinderella/) or [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) or [Susan](/characters/susan/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Charged Attack → basic attack → switch (Spend all bullets with Charged Attack to shield the team, then stay on field with basic attack until the Reactor energy is full, and switch) |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | If you pulled her, she can replace [Firtho](/characters/firtho/) in [Cinderella](/characters/cinderella/)'s team: she also raises the team's ATK and Ultimate charge efficiency. |
+
+|  | 卡特亚 (2026-12-14) |
+| --- | --- |
+| Rotation | Ultimate → Skill → hold basic attack → basic attack ×3 → Parry (Hold basic attack to spend her energy; a right-click Parry ends the round) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a fairly general survival slot that any team needing survival can use, but because her 本性 5 raises the whole team's Gravitas damage, she suits a team with [Detective (The Raven's Claws)](/characters/detective/) better. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Cold start (about 5.5 s) | basic attack → Ultimate → Skill → hold basic attack → basic attack (Skill enters aiming; hold basic attack to fire every bullet, one more basic attack, then switch out) |
 | Hot start (4.5 s) | Tactical Assault entry → Ultimate → Skill → hold basic attack → basic attack |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls her the best transitional survival character for the first team, since [Firtho](/characters/firtho/) goes to support the second team. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator explains that [Feys](/characters/feys/)'s shield is E plus a charge once her energy bar is full; entering by Tactical Assault usually fills it, otherwise basic attacks or counters build it. |
+| Tip | The creator says [Feys](/characters/feys/) is played like [Gratia](/characters/gratia/): shield with E once her special energy is full, finish with the Ultimate, and switch at the gold light. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Fill her gauge with Tactical Assault and basic attacks, then Skill and hold basic attack to keep shooting, which turns the gauge into the nap gauge (小憩时间); when it is full, releasing pressure shields the team based on her DEF. She can also stop at her 2nd basic hit to lie down among enemies and recover laziness (慵懒感); meanwhile you can switch out and she stays on the field charging. |
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
+| --- | --- |
+| Tip | After her Tactical Assault, tap Skill and then hold basic attack to shield the team, then swap out; in this team she skips her Ultimate, which the creator says adds little and does low damage. |
+| Tip | Save the Reactor energy so [Feys](/characters/feys/) comes in with her Tactical Assault: the creator says her gear triggers on it, and 侍从的准则 also needs a shield after it. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls her a general survival support who enters on Reactor energy, fires her Skill shots, uses her Ultimate and switches out. |

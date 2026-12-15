@@ -1,30 +1,101 @@
 ---
 title: "梭闪攻略"
-description: "1 份 Bilibili 玩家攻略对梭闪的建议：评价、养成、动机与装备、配队。"
+description: "11 份 Bilibili 玩家攻略对梭闪的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Susan guide"
   - "梭閃攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 发布，2026-12-14 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥、缥缈群星、树池来了的 11 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
 lastVerified: 2026-12-14
-caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。"
+caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？（Bilibili，钓钩钧XJ，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【轴心实验】配队攻略 侦探标准队实战打法教学，全免费角色（考狄莱，梭闪，法索）（Bilibili，缥缈群星，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1THCRzfEGB/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位与评价
 
 | [梭闪](/zh-cn/characters/susan/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T1 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者的角色分类图把[梭闪](/zh-cn/characters/susan/)列为专项型辅助：重力牵引，适合侦探重力队（专项型辅助·重力牵引辅助）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 重力属性辅助，有一定聚怪能力，还能提升队友的全伤害和暴伤，更适合直伤队伍。 |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者把[梭闪](/zh-cn/characters/susan/)列为新增的四星辅助之一。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 绝技范围大、有一定聚怪能力，但创作者认为她伤害偏低，在深渊高难本不好用。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 创作者认为现版本[梭闪](/zh-cn/characters/susan/)可看做侦探专辅：从动机、技能再到本性都在提升重力伤害，技能组有多次聚怪效果。 |
+| 理由 | 置顶留言：[格林](/zh-cn/characters/grimm/)、[梭闪](/zh-cn/characters/susan/)有人带所以是T2。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称她为重力队的专辅，多与[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)一起使用：技能提供不错的伤害增幅，但需要一段时间站场输出且操作较复杂，也会承担阵容输出。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 创作者称她是重力属性的专属辅助，解锁完全部本性后能提供大量重力属性增益；直接和[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)组队就行，未来即使有新的重力输出，她这一身拐力也能搭配。 |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者称她是重力专辅，1.0是[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)的专辅；创作者觉得这种远程射箭角色做成主C也挺好的。 |
+| 理由 | 创作者说她和[格林](/zh-cn/characters/grimm/)一样，在人上人只是因为主C伤害差了一点；但凡来个[汀思黎](/zh-cn/characters/tinsley/)和[灰姑娘](/zh-cn/characters/cinderella/)那种C位，分分钟上顶级。 |
+
 ## 等级、技能与本性
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 本性 | 本性 1 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 技巧 | 优先解锁本性 1。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 培养主角作为主力输出的话，创作者建议顺手拉一下[梭闪](/zh-cn/characters/susan/)。 |
+| 技巧 | 卡上建议技能等级最后再练：她的增益数值不随技能等级变化。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加点顺序 | 技能 > 绝技 > 普攻 > 奇袭技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -32,6 +103,37 @@ sources:
 | 本性 | 本性 1、本性 3、本性 5 |
 
 ## 动机与装备
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 动机 | 无声雨之谜、昔日身影之谜 |
+| 套装 | 比银河更早的光 |
+| 启示 | 少年的烦恼 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套装 | 比银河更早的光 |
+| 启示 | 少年的烦恼 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 动机 | 无声雨之谜 |
+| 套装 | 比银河更早的光、天生银汤匙 |
+| 启示 | 少年的烦恼 |
+| 副属性 | 绝技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 动机 | 无声雨之谜 |
+| 套装 | 比银河更早的光 |
+| 启示 | 少年的烦恼 |
+| 备注 | 卡上的加点顺序：技能 > 绝技 > 普攻 = 奇袭技。卡片的启示栏另列四项属性：绝技准备、攻击力%、暴击率、重力伤害。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 动机 | 无声雨之谜 |
+| 套装 | 天生银汤匙 |
+| 启示 | 少年的烦恼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -46,7 +148,67 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 连招参考 | 普攻 ×4 → 技能 ×2（普攻第四段后连续短按两次技能，羽翼满弓）；长按技能 → 蓄力攻击 → 绝技（再长按技能获得箭矢，蓄力重击释放箭矢，最后以绝技收尾） |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者说她毫无疑问是主角的最佳支援位，也是重力队伍的队友。 |
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场 → 绝技（绝技聚怪）；技能 ×2 → 长按技能 → 长按普攻（两段技能） |
+
+### 梭闪的队友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成员 | [梭闪](/zh-cn/characters/susan/) + [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [馨西亚二世](/zh-cn/characters/cynthia-ii/) + [考狄莱](/zh-cn/characters/cordelia/) |
+| 备注 | 卡上队友配置：侦探（乌鸦的利爪）：镜中你我之谜、天授君权；馨西亚二世：午间梦之谜、降灵的私语；考狄莱：青春期之谜、城市的螺丝。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招顺序 | 奇袭技 → 绝技 → 技能；长按技能 → 长按普攻。短按技能：素白信笺；长按技能：暗纹信件；长按普攻：镀银信函。 |
+
+### 梭闪的配队
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成员 | [梭闪](/zh-cn/characters/susan/) + [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/) + [菲斯](/zh-cn/characters/feys/)或[库拉蒂](/zh-cn/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 普攻 → 技能 → 长按技能 → 蓄力攻击 → 绝技 → 切人（普攻攒满能量槽，两段E接长按E接蓄力普攻，最后绝技收尾再切人） |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说她有聚怪技能，所以对群时相当好用，推荐和重力角色组队，比如[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)。 |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 冷启动（5 秒） | 技能 → 普攻 ×4 → 技能 → 长按技能 → 绝技 → 长按普攻（看到第4次普攻向后撤时需要立马点击技能，再长按技能进入蓄力状态，接着开大打断，最后长按普攻期间直接切走）。她的部分增益需要奇袭技才能触发，可以考虑挪到2号位。 |
 | 热启动（约 3 秒） | 奇袭技入场 → 技能 → 长按技能 → 绝技 → 长按普攻 |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者认为[梭闪](/zh-cn/characters/susan/)适合搭配重力属性主C，1.0版本也就是搭配侦探。 |
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| 普攻连 | 技能 → 普攻 → 技能 → 绝技 → 切人（技能＋普攻到第四段＋技能＋绝技切人）；技能 → 蓄力攻击（切回来打强化技能＋强化重击；切回来接的技能是拓展部分，可以直接打重击） |
+| 奇袭连 | 奇袭技 → 技能 → 绝技 → 切人；蓄力攻击（同样切回来打重击） |
+
+## 操作
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 创作者说在队伍中以奇袭技入场，[梭闪](/zh-cn/characters/susan/)就比较简单。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 短按技能积攒【多线送递】，攒满两次后即可使用长按技能造成大范围伤害，同时解锁蓄力攻击；实战中一般奇袭技入场后接一次短按技能即可直接攒满。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说她也需要反应釜能量入场打奇袭技，奇袭技、强普、技能加绝技一股脑全扔完就能切走。 |

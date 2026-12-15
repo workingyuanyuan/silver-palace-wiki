@@ -1,29 +1,94 @@
 ---
 title: "格林攻略"
-description: "1 份 Bilibili 玩家攻略對格林的建議：評價、養成、動機與裝備、配隊。"
+description: "11 份 Bilibili 玩家攻略對格林的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Grimm guide"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "1.0 版本；叫我棉被的 1 份攻略（Bilibili，2026-12-14 發布，2026-12-14 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 11 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
 lastVerified: 2026-12-14
-caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。"
+caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评（Bilibili，北夏咯咯，2026-12-12）"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！（Bilibili，绝不是dd，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看（Bilibili，丸子，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1SnCRzbELL/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## 定位與評價
 
 | [格林](/zh-tw/characters/grimm/) | 梯度 | 梯度（高到低） |
 | --- | --- | --- |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T2 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 創作者的角色分類圖把[格林](/zh-tw/characters/grimm/)列為專項型輔助，適合電諧振隊伍（专项型辅助·电谐振辅助）。 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者稱他是電隊最佳輔助，最佳隊友是[雷可司](/zh-tw/characters/rex/)和[勞倫](/zh-tw/characters/lorin/)；拐力全面，易傷、增傷、攻擊、暴傷都有，本體就能用。 |
+
+|  | 绝不是dd (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者認為他是電激隊的必備角色：先上標記再蓄力拍照降電激抗性，開絕技還能把減抗續上。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 理由 | 創作者稱他是電激隊專輔。 |
+| 理由 | 置頂留言：[格林](/zh-tw/characters/grimm/)有人帶所以是T2。 |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者稱他為電激隊的專輔，與[雷可司](/zh-tw/characters/rex/)一起配隊使用最佳。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把[格林](/zh-tw/characters/grimm/)定位為電激輔助，放進以[雷可司](/zh-tw/characters/rex/)為首的電隊，並認為他在電隊非常不錯：依創作者整理，他能提供8%全隊傷害加深、10%電激易傷和5%電激傷害增加。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者稱他是電激屬性的專屬輔助，操作簡單、啟動速度快，最適配的隊友是[雷可司](/zh-tw/characters/rex/)。 |
 
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說他和[梭閃](/zh-tw/characters/susan/)一樣，在人上人只是因為主C傷害差了一點；但凡來個[汀思黎](/zh-tw/characters/tinsley/)和[灰姑娘](/zh-tw/characters/cinderella/)那種C位，分分鐘上頂級。 |
+
 ## 等級、技能與本性
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 理由 | 同樣本性越高拐力越強。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 卡上建議技能等級最後再練：他的增益數值不隨技能等級變化。 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 技能加點順序 | 絕技 > 技能 > 普攻 > 奇襲技 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -31,6 +96,37 @@ sources:
 | 本性 | 本性 1、本性 2、本性 5 |
 
 ## 動機與裝備
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 動機 | 閃光燈之謎、睡美人之謎 |
+| 套裝 | 降靈的私語 |
+| 啟示 | 小辦事員之死 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 套裝 | 降靈的私語 |
+| 啟示 | 小辦事員之死 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 動機 | 閃光燈之謎 |
+| 套裝 | 降靈的私語、天生銀湯匙 |
+| 啟示 | 小辦事員之死 |
+| 副屬性 | 絕技充能效率 |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 動機 | 午間夢之謎、睡美人之謎、閃光燈之謎 |
+| 套裝 | 降靈的私語 |
+| 啟示 | 小辦事員之死 |
+| 備註 | 睡美人之謎與閃光燈之謎並列次選。卡上的加點順序：絕技 > 技能 > 普攻 = 奇襲技。卡片的啟示欄另列四項屬性：絕技準備、攻擊力%、電激傷害、生命值%。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 動機 | 閃光燈之謎 |
+| 套裝 | 天生銀湯匙、降靈的私語 |
+| 啟示 | 小辦事員之死 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -42,10 +138,76 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| 技巧 | 動機選擇比較多，主要看特效是否帶全隊增益：最推薦兩張5星睡美人之謎和午間夢之謎，4星動機中除了狩獵眼之謎都可以帶；行裝只推薦降靈的私語，主要輔助[雷可司](/zh-tw/characters/rex/)。 |
+| 技巧 | 動機選擇比較多，主要看特效是否帶全隊增益：創作者最推薦兩張5星睡美人之謎和午間夢之謎，4星動機中除了狩獵眼之謎都可以帶；行裝在1.0只推薦降靈的私語，主要輔助[雷可司](/zh-tw/characters/rex/)。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+| --- | --- |
+| 動機 | 閃光燈之謎、假真心之謎、慶典冷飲之謎 |
+| 套裝 | 降靈的私語 |
+| 啟示 | 小辦事員之死 |
+| 備註 | 雷可司隊中的配置。 |
 
 ## 配隊與出招順序
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| 連招參考 | 技能 ×2 → 絕技 → 切人（格林登場時滿能量條，連續兩次技能點亮3節電池，放絕技後即可離場；若EEQ後反應釜不滿，可在E之前打幾段普攻） |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技入場 → 絕技 → 技能 ×2 → 長按普攻 |
+
+### 格林的隊友
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 成員 | [格林](/zh-tw/characters/grimm/) + [雷可司](/zh-tw/characters/rex/) + [古科](/zh-tw/characters/gucia/) + [勞倫](/zh-tw/characters/lorin/) |
+| 備註 | 卡上隊友配置：雷可司：秩序與罰之謎、服務與保護；古科：象牙塔之謎、降靈的私語；勞倫：形式主義之謎、精英主義。 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| 出招順序 | 奇襲技 → 絕技 → 技能（短按技能後接技能派生） |
+
+### 格林的配隊
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| 成員 | [格林](/zh-tw/characters/grimm/) + [雷可司](/zh-tw/characters/rex/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/) + [庫拉蒂](/zh-tw/characters/gratia/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| 出招順序 | 絕技 → 技能 ×2 → 蓄力攻擊 → 切人（絕技後先按兩下技能，再以蓄力A對準判定槽才能切人；創作者說在複雜戰局中需要更強的時局判斷能力） |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說還沒抽到[雷可司](/zh-tw/characters/rex/)時，[格林](/zh-tw/characters/grimm/)可以先不入隊；抽到後可以用[雷可司](/zh-tw/characters/rex/)、[格林](/zh-tw/characters/grimm/)和[勞倫](/zh-tw/characters/lorin/)組電隊。 |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| 出招順序 | 奇襲技入場（補充能量條）；技能 ×2；絕技（有絕技就開，搭配被動）；切人 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說[格林](/zh-tw/characters/grimm/)的技能裡有電激拐力，所以比較適合跟電激屬性角色，也就是[雷可司](/zh-tw/characters/rex/)組隊；反應釜見[雷可司](/zh-tw/characters/rex/)的隊伍。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 冷啟動（約 4 秒）或熱啟動（約 2.5 秒） | 技能 ×2 → 絕技 → 技能 → 普攻（然後普攻攢滿能量即可；熱啟動也是同樣的操作）。他攜帶的啟示需要奇襲技觸發，可以考慮挪到2號位。 |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者認為[格林](/zh-tw/characters/grimm/)適合搭配電激屬性主C，也就是[雷可司](/zh-tw/characters/rex/)。 |
+
+## 操作
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| 技巧 | 他也能自己用掉電池站場輸出，但創作者不推薦讓他站場；更推薦奇襲技入場後連按兩次技能，給敵人施加【持續追蹤】並獲得3顆相機電池，之後留在後台，場上友方用奇襲技入場時他會自動消耗1顆電池給該角色添加電激傷害增幅。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| 理由 | 把[格林](/zh-tw/characters/grimm/)當輔助時不要放長按蓄力攻擊：創作者說它會直接消耗3枚相機電池，換來40%的電激傷害加深，只加給[格林](/zh-tw/characters/grimm/)自己，不是全隊增傷，電池耗盡還會影響隊伍主C的傷害。 |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者稱他是電激專輔，循環手法比[梭閃](/zh-tw/characters/susan/)還簡單：不需要反應釜打奇襲技入場，隨時能切出來；兩段技能加絕技就能把buff上滿，再順勢切回主C爆發。 |

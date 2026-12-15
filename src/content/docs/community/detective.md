@@ -1,30 +1,128 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 1 Bilibili guide: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0; 1 guide by 叫我棉被 (Bilibili, published 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
+  - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1G1ywzxEYy/
+  - title: "【白银之城】开服不懂练谁？看完就会！全角色配队/手法/定位简评 (Bilibili, 北夏咯咯, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV15rCtzcEqR/
+  - title: "【白银之城】入坑必看！不走弯路！这个角色一定要练！开服直接保送养老！平民零氪必看！你也能成为白银大佬！厄什栗/灰姑娘/红蔷薇/馨西亚二世/库拉蒂/汀思黎/雷可司 (Bilibili, 冰糖小堃, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1YwCtzoEWC/
+  - title: "怎么可能成为你的助手？不止探案！《白银之城》玩前必看隐藏玩法？ (Bilibili, 钓钩钧XJ, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1zQC4zeEwu/
+  - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
+  - title: "【白银之城】公测必看！零基础全方位教学！抽卡价格＋战斗机制＋角色养成＋装备养成＋每日周常 入坑攻略 新手必看 (Bilibili, 梦轩dada, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1H4ywzBEQ7/
+  - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1L8CdzGEKK/
+  - title: "【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴 (Bilibili, 在下油甘, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1PDCdzZEfB/
+  - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
+  - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【轴心实验】配队攻略 侦探标准队实战打法教学，全免费角色（考狄莱，梭闪，法索） (Bilibili, 缥缈群星, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1THCRzfEGB/
+  - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1skCQzmERD/
 ---
 
 ## Role and rating
 
 | [Detective](/characters/detective/) | Tier | Tiers, best first |
 | --- | --- | --- |
-| [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5 (The Raven's Beak), T0 (本性 6, The Raven's Claws) | T0 > T0.5 > T1 > T2 |
+| [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) | T0.5 | T0 > T0.5 > T1 > T2 > T3- |
+| [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) | T1 | T0 > T1 > T2 > T3 |
+| [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
+| [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5, T0 (本性 6) | T0 > T0.5 > T1 > T2 |
+| [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | On the creator's role chart, [Detective (The Raven's Claws)](/characters/detective/) is a direct-damage main DPS (直伤型主C). |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator rates the Detective as a character everyone has and can pick up easily: a quick-swap burst type that fits almost any team, though a little weaker than the other 5-star damage dealers. |
+| Reason | The creator sees the Detective mainly as a starter character for learning the combat system. |
+
+|  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator rates [Detective (The Raven's Claws)](/characters/detective/) as especially strong, second only to the limited 5-star [Cinderella](/characters/cinderella/), and so a must to raise. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Reason | The creator says the Detective alone can clear all launch content (story, bosses, challenges, the roguelike, the Abyss), and the slow field after her Ultimate makes a steady damage window anywhere. |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Reason | In material stages the creator calls her Ultimate a nuke, with decent range. |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Reason | For players who mostly want to follow the story, the creator finds her strength fully enough and her teams flexible. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says to think of [Detective (The Raven's Claws)](/characters/detective/) at first as a direct-damage dealer who deals damage with Skill. |
+| Tip | The creator calls [Detective (The Raven's Claws)](/characters/detective/) very simple: Skill when you have bullets, basic attack when you do not, which suits new players learning the game. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | Without [Cinderella](/characters/cinderella/), the creator puts the Detective in her place: also a direct-damage main DPS, who can carry the fight herself when you have no other main DPS. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls the Detective a very standard main damage dealer template. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Reason | The creator calls [Detective (The Raven's Claws)](/characters/detective/) the best value at launch: a strong direct-damage main DPS whose single-target numbers in a full team are second only to [Cinderella](/characters/cinderella/), with dupes given free, and whose Skill and basic attack combos carry both small enemies and bosses early on. |
+| Reason | The creator calls [Detective (The Raven's Claws)](/characters/detective/) the best value at launch: a strong direct-damage main DPS whose own numbers in a full team are second only to [Cinderella](/characters/cinderella/), with dupes given free, and whose Skill and basic attack combos carry both small enemies and bosses early on. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator also counts the protagonist Detective among the very strong direct-damage main DPS, leaning more to single targets, and finds her surprisingly strong. |
+
+|  | 树池来了 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls [Detective (The Raven's Claws)](/characters/detective/) a Gravitas direct-damage dealer with decent damage and a very fixed routine: a one-turn-kill (OTK) character with 90% of the damage in the charged Skill. |
+
+## Pulls
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Advice | If you lack a main DPS early on, raise [Detective (The Raven's Claws)](/characters/detective/) directly; no pulls are needed for this character. |
 
 ## Level, skills and copies
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1H4ywzBEQ7/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator says the Detective deals most of the damage with the charged shot of the Skill and with the Ultimate once its passive is fully stacked, so those two come first. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Skill priority | basic attack > Skill > Ultimate |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -45,7 +143,49 @@ sources:
 | Tip | Skill points need care: Execution's multiplier grows with basic attack, so basic attack and Skill shares end up close, but Execution is used less and gains less early on, so raise Skill first, then basic attack and Ultimate. |
 | Tip | The creator singles out 本性 2: its condition is easy to meet, making open-world fights easier, and finishing the main story gives it directly. |
 
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's demonstration [Detective (The Raven's Claws)](/characters/detective/) is level 40 and [Cordelia](/characters/cordelia/), [Susan](/characters/susan/) and [Firtho](/characters/firtho/) are level 20; the equipment screens shown for [Detective (The Raven's Claws)](/characters/detective/), [Cordelia](/characters/cordelia/) and [Firtho](/characters/firtho/) have every slot empty, and the skill trees shown for [Cordelia](/characters/cordelia/) and [Firtho](/characters/firtho/) are at level 1. |
+
 ## Motives and gear
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, 洞若观火之谜 |
+| Gear set | 天授君权 |
+| Epiphany | 莫戈街惨案 |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Gear set | 天授君权 |
+| Epiphany | 莫戈街惨案 |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, 白银失窃之谜 |
+| Gear set | 天授君权 |
+| Epiphany | 最后一叶 |
+| Substats | 暴击率、暴击伤害、全技能等级、攻击力百分比 |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Tip | Recommended Epiphany: 最后一叶, which the creator finds deals 5–8% more damage than 莫戈街惨案. |
+| Tip | Most of her crit rate comes from her Epiphany sub-stats; until those crit stats are maxed, the creator suggests 火与烬 as the 4-piece, then handing it to [Cinderella](/characters/cinderella/) and switching back to 天授君权. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, 小飞侠之谜, 洞若观火之谜 |
+| Gear set | 天授君权 |
+| Epiphany | 莫戈街惨案 |
+| Note | 小飞侠之谜 and 洞若观火之谜 are equal second choices. Skill priority on the card: Skill > basic attack = Ultimate > Tactical Assault. The card's Epiphany box also lists four stats: 暴击伤害、暴击率、攻击力%、全技能等级+1. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, 小飞侠之谜, 洞若观火之谜 |
+| Gear set | 天授君权 |
+| Catalyst | 黑索金, 金托帕, 金榍石 |
+| Epiphany | 莫戈街惨案, 最后一叶 |
+| Note | The card shows the female Detective (Detective (The Raven's Claws)); for the suppression character of the team the creator names 重黑铅, 压缩钨 and 红莲玉. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -72,6 +212,101 @@ sources:
 
 ## Teams and rotations
 
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Reason | The creator says this gravity direct-damage team gets through early progression well and still deals good damage once investment is high. |
+
+### Detective gravity direct-damage team
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Susan](/characters/susan/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+| Rotation | Feys: basic attack ×4 → Skill → Charged Attack → Ultimate; Susan: Skill → hold Skill → Charged Attack → Ultimate; Tinsley: Charged Attack ×2 → Skill → basic attack ×4 → Ultimate; Ultimate → Skill ×2 → basic attack → Skill ×4 → basic attack → Skill → hold Skill → Execution. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+
+### Detective gravity team, second loadout
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Lorin](/characters/lorin/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
+
+|  | 阿酷Cool (2026-12-12) |
+| --- | --- |
+| energy-building combos (攒能连招) | Skill ×2 → basic attack → Skill (With 2 or more bullets: two short Skills, a basic attack to close in, then Skill (combo 1)); Skill ×3 → Charged Attack (With more bullets: three Skills, then an enhanced Charged Attack (combo 2)); basic attack ×5 → Skill (With no bullets: a basic-attack string, then Skill, which goes straight to its third hit (combo 3)); hold Skill → Execution (When the energy bar is full, hold Skill to deal damage and use Execution (F) with it; the creator says total damage is higher. The Ultimate is used whenever ready) |
+
+|  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
+| --- | --- |
+| Tip | Asked how to build an early team around the Detective, the creator answers: [Tinsley](/characters/tinsley/) if you have her, otherwise [Captain Kaboom](/characters/captain-kaboom/), plus [Cynthia II](/characters/cynthia-ii/) and any survival character. |
+
+### Detective team
+
+|  | 北夏咯咯 (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Cynthia II](/characters/cynthia-ii/) or [Susan](/characters/susan/) + [Gratia](/characters/gratia/) |
+| Note | Breaker Tinsley if you got her from the standard banner, else the 4-star Captain Kaboom; support Cynthia II, or Susan when Cynthia II is in another team. The team screen at 13:36 shows Detective (The Raven's Claws), Tinsley, Cynthia II and Gratia. |
+| Rotation | Tactical Assault entry → Skill → basic attack (Weave Skills between basic attacks); Skill (Enhanced Skill once the gauge is full; repeat); Ultimate (Use the Ultimate whenever it is ready) |
+
+|  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
+| --- | --- |
+| Reason | In the creator's team, [Susan](/characters/susan/) gathers enemies and buffs the protagonist through her Motive and Epiphany, [Cordelia](/characters/cordelia/) as sub-DPS adds close-range damage, and [Feys](/characters/feys/) again provides shields. |
+
+### Gravity team (重力队)
+
+|  | 钓钩钧XJ (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Susan](/characters/susan/) + [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) |
+| Note | The protagonist as main DPS. A team the creator tried on the preview server. |
+| Rotation | Susan: Gather the enemies together first; Tactical Assault → Skill (Once the Reactor energy is full, switch to the protagonist to trigger the Tactical Assault, then chain Skill for burst damage) |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | Once your team takes shape, the Detective can also move to a quick-swap role. |
+
+### Teammates for Detective (The Raven's Claws)
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) + [Cordelia](/characters/cordelia/) |
+| Note | On the card: Cynthia II: 午间梦之谜, 比银河更早的光; Feys: 小聪明之谜, 天生银汤匙; Cordelia: 青春期之谜, 城市的螺丝. |
+
+|  | 丸子 (2026-12-12) |
+| --- | --- |
+| Rotation | Tactical Assault → Skill ×2 → basic attack → Skill → Charged Attack (Skill hits 1 and 2, the 5th basic attack, then Skill hit 3); Skill ×2 → hold Skill → Ultimate → Execution (Skill hits 1 and 2, then hold Skill, Ultimate and Execution to finish); Skill ×2 → basic attack → Skill → Charged Attack → Skill ×2 → hold Skill (Same pattern again: the basic attack is the 5th hit) |
+
+### Standard team
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
+| Note | The fourth member is any break character, because the creator knows of no Gravitas break character in version 1.0. The break character enters with Tactical Assault once the supports have buffed and filled Reactor energy, and Stuns the boss; Susan gives a Gravitas buff and Feys energy and a shield. |
+
+### Weekly boss team
+
+|  | 在下油甘 (2026-12-12) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Captain Kaboom](/characters/captain-kaboom/) or [Tinsley](/characters/tinsley/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Cynthia II](/characters/cynthia-ii/) + [Susan](/characters/susan/) |
+| Note | For players without Cinderella. The third slot is any survival character or Cynthia II. Same order as with Cinderella: supports buff first, the break character Stuns the boss, then the damage dealer attacks. |
+
+### Team for Detective (The Raven's Claws)
+
+|  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Susan](/characters/susan/) or [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+
+|  | 春风满马 (2026-12-14) |
+| --- | --- |
+| Rotation | Skill → basic attack (Skill (E) into basic attack builds bullets); hold Skill (Hold the Skill to burst once gravity potential (重力势能) is full) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry (Entering with Tactical Assault and using basic attack restore bullets); Skill (With bullets, tap Skill repeatedly to spend them; hits fill the energy bar, and six bullets fill it); hold Skill (A full bar unlocks the enhanced Skill: hold it to fire an enhanced bullet); Ultimate (Use the Ultimate when it is ready, while the supports' buffs are up) |
+
+### Recommended team for Detective (The Raven's Claws)
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) or [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | Slots on the card: sub-DPS one of four; support whichever of the two you have (有谁带谁); survival any one of three. |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | Suppressor [Tinsley](/characters/tinsley/) ([Captain Kaboom](/characters/captain-kaboom/) early on); support [Susan](/characters/susan/), a Gravitas support who gives the team a large Gravitas damage bonus; the last slot holds a survival character early, when the rest of the team lacks energy, and [Cynthia II](/characters/cynthia-ii/) later for more damage. |
@@ -85,3 +320,58 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Rotation | Skill ×2 → basic attack (The core combo: two taps of Skill, then one basic attack; twice fills core energy and unlocks the enhanced Skill); Tactical Assault entry → Skill ×2 → basic attack → Skill ×2 → basic attack → Execution (Execution is delayed because The Doppelganger Mystery needs four Skills to stack fully); hold Skill → Ultimate → Skill ×2 → basic attack → Skill ×2 → basic attack → hold Skill |
+
+### Hilbert Hotel team with the Detective as controller
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) + [Firtho](/characters/firtho/) |
+| Note | For the roguelike Hilbert Hotel (希尔伯特旅馆), when you have few characters at launch: the Detective as controller, Cordelia as stagger assist, Susan as buff assist, Firtho as survival assist. |
+
+### Standard Detective team
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) + [Firtho](/characters/firtho/) |
+| Note | All four are free characters; the creator says the team has no hidden requirement and works as soon as you have them. |
+| Basic string (eeaea) | Skill → Skill → basic attack → Skill → basic attack. Use the Ultimate whenever it is ready; the rest is free variation, such as eea, eeea or the enhanced heavy attack, balancing bullet use while making sure her attack carries on when you switch out (脱手). |
+| Live fight | Firtho: Ultimate → Skill; Susan: Skill → basic attack → Skill → Ultimate → switch (Her basic-attack combo (普攻连)); Cordelia: Ultimate → basic attack → Charged Attack (Her Ultimate combo (绝技连)); Susan: Skill → Charged Attack (Back to finish the rest of her combo); Ultimate (She can use her Ultimate at once on coming in, to create a window for damage, then any string you choose); Cordelia: Skill → switch (Start her Skill combo (技能连) and switch to Detective (The Raven's Claws) for damage); Cordelia: basic attack → Parry → basic attack → Charged Attack (Switch back to finish her combo; once her heavy attack is out, switch back to Detective (The Raven's Claws) for damage). After that, going by the timing, have Susan use her ambush combo (奇袭连) to renew the buffs. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says she can serve as a transitional carry for a second team. |
+
+## How to play
+
+|  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
+| --- | --- |
+| Tip | The creator calls [Detective (The Raven's Claws)](/characters/detective/) simple to play: watch the bullets and the energy bar above the HP bar. |
+
+|  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
+| --- | --- |
+| Tip | Tactical Assault builds up potential (势能); when it is full, hold Skill for a piercing attack. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+| --- | --- |
+| Tip | Her damage and rotation spend bullets on Skills, but in the public test each hit of Tactical Assault returns 1 bullet, so with the creator's rotation the loop barely runs dry; the creator says this rotation carries her through any situation. |
+
+|  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
+| --- | --- |
+| Tip | In open-world fights she starts with 6 bullets: tap Skill 6 times in a row, then finish with a held Skill. |
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
+| --- | --- |
+| Tip | Her use: basic attack builds bullets (shown above the bar); with enough bullets, use Skill repeatedly; when the lower bar fills, hold Skill for a big attack; use the Ultimate when it is ready. |
+
+|  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
+| --- | --- |
+| Tip | In the Hilbert Hotel (希尔伯特旅馆) the creator picks Catalyst triggered by Skill for the Detective. |
+| Tip | In the Hilbert Hotel (希尔伯特旅馆), since the Detective's tags are low-frequency and direct damage (低频/直伤), the creator picks concierge cards (礼宾卡) with low-frequency boosts (低频增势) and direct-damage buffs. |
+
+|  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says the team is not hard to practise: what it needs is an understanding of how the team works together. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says that on the field you fire all six Skill shots, then hold Skill for the charged burst, and that her Ultimate and basic attack matter little; the creator puts the charged Skill at about one round per 10 seconds, by feel. |
