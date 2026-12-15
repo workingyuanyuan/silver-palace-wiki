@@ -23,5 +23,13 @@
  ],
  "versions": [
   "1-0"
+ ],
+ "systems": [
+  "combat",
+  "elements",
+  "banners",
+  "warrant",
+  "accounts",
+  "requirements"
  ]
 }

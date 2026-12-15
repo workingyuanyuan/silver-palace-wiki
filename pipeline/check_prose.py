@@ -60,6 +60,8 @@ PATTERNS_JAKO = {
 ALLOW = {
     # The launch version page names the four servers once, with the fact that they share no data.
     'versions/1-0.md': {'SERVER'},
+    # The servers page names the four servers in its table: it is the page that describes them.
+    'systems/accounts.md': {'SERVER'},
 }
 
 

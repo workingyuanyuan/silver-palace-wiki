@@ -58,7 +58,7 @@ const SECTIONS = ['characters', 'versions', 'systems', 'community'].filter(hasPa
 // Section index pages that the home page links within its first 5,000 extracted characters, in
 // every language where they exist; each lists the pages of its section. Add each index page as
 // its section is written.
-const INDEX_PAGES = ['characters', 'versions', 'community'];
+const INDEX_PAGES = ['characters', 'versions', 'systems', 'community'];
 
 // Each language's page cites its own language's edition of an official notice or page
 // (`/<lang>/newsDetail?id=<n>`, `/<lang>/roles`): the notice has another id in each language,

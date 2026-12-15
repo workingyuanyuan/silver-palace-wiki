@@ -16,9 +16,9 @@ const json = (file, fallback) => {
 	const url = new URL(file, import.meta.url);
 	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
 };
-// Written later by a pipeline: the slugs of the character and version pages, in the order the
-// sidebar lists them (`{ "characters": [...], "versions": [...] }`). Absent until then.
-const lists = { characters: [], versions: [], ...json('./src/sidebar.json', {}) };
+// The slugs of each section's pages, in the order the sidebar lists them: `characters` and
+// `versions` written by the pipeline, `systems` kept by hand with its hand-written pages.
+const lists = { characters: [], versions: [], systems: [], ...json('./src/sidebar.json', {}) };
 // The guide pages of the community section (../COMMUNITY.md), written with that section.
 const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists. */
@@ -64,7 +64,11 @@ export default defineConfig({
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					['versions', ...lists.versions.map((s) => `versions/${s}`)],
 				),
-				...group('Systems', { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' }, ['systems']),
+				...group(
+					'Systems',
+					{ 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
+					['systems', ...lists.systems.map((s) => `systems/${s}`)],
+				),
 				...group(
 					'Community guides',
 					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },

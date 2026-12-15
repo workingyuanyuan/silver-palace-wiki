@@ -1,0 +1,27 @@
+---
+title: "시스템"
+description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양."
+appliesTo: "1.0 버전"
+caveat: "공연·독백 기간과 「탐정의 지령」 수행 기록의 초기화 시각은 서버 시간이며, 네 서버마다 다르다."
+lastVerified: 2026-12-15
+sources:
+  - title: "탐정 실전 매뉴얼 1 (2026-12-11)"
+    url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=222
+  - title: "<실버 팰리스> 정식 출시 FAQ (2026-12-11)"
+    url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=246
+  - title: "「개미의 복수」 기간 한정 공연 오프닝 (2026-12-14)"
+    url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=258
+  - title: "「그녀의 마음, 용광로」 기간 한정 독백 오프닝 (2026-12-14)"
+    url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=294
+  - title: "「탐정의 지령」 안내 (2026-12-11)"
+    url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=282
+---
+
+| 시스템 | 요약 |
+| --- | --- |
+| [전투](/ko/systems/combat/) | 피해를 주면 적의 그로기 게이지가 차고, 그로기 상태의 적은 처형할 수 있다 |
+| [속성](/ko/systems/elements/) | 일곱 속성, 속성마다 공명 효과가 있다 |
+| [공연과 독백](/ko/systems/banners/) | 공연은 캐릭터를, 독백은 동기를 준다 |
+| [탐정의 지령](/ko/systems/warrant/) | 수행 기록으로 수행 레벨을 올려 보상을 받는다 |
+| [서버와 계정](/ko/systems/accounts/) | 네 서버. 같은 서버 안에서는 플랫폼 간 진행도 공유 |
+| [사양](/ko/systems/requirements/) | PC, iOS, Android, PlayStation 5 |
