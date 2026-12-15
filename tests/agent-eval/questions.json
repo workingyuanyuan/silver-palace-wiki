@@ -1,5 +1,5 @@
 {
- "about": "Questions for the agent test. Written by the agent that built the site, from the official notices (launch FAQ, the two banner notices, the field manual, each language's own edition), the official site's character text (latest.json) and the game data at AmicBeam/silver_palace_lab commit cbfad6c06f (1.0.0.25). An answer passes only if it gives the expected answer AND the qualifier within 3 fetches. The questions assume today is 2026-12-14.",
+ "about": "Questions for the agent test. Written by the agent that built the site, from the official notices (launch FAQ, the two banner notices, the field manual, each language's own edition), the official site's character text (latest.json) and the game data at AmicBeam/silver_palace_lab commit cbfad6c06f (1.0.0.25). An answer passes only if it gives the expected answer AND the qualifier within 3 fetches. The questions assume today is 2026-12-14. q11-q13 (added 2026-12-15) ask the community section, written from records/community (Bilibili guides, read 2026-12-14 to 2026-12-15).",
  "budget": "At most 3 fetches per question, starting from the start URL.",
  "questions": [
   {
@@ -71,6 +71,27 @@
    "answer": "Bentham, Argos and Firtho; it ends 2027-01-04 11:59:59.",
    "qualifier": "The end time is server time, which differs on each of the four servers.",
    "page": "/versions/1-0/"
+  },
+  {
+   "id": "q11",
+   "question": "How do Bilibili creators' tier lists rate Cinderella in Silver Palace at launch?",
+   "answer": "At the top of every list: T0 in the lists of 绝不是dd, 丸子, 春风满马 (main DPS) and 叫我棉被 (main DPS), and 夯, the top grade, in 树池来了's list.",
+   "qualifier": "Each creator uses a scale and criteria of their own, so tiers compare only within one list; two of the lists were published 2026-12-12, before the global launch.",
+   "page": "/community/tier-list/"
+  },
+  {
+   "id": "q12",
+   "question": "白銀の城でレックス（雷可司）の装備のサブステータスは何を優先すべき？",
+   "answer": "共鳴（谐振）会心率と共鳴会心ダメージ（通常の会心系ではない）。全スキルレベルや攻撃力%を挙げる投稿者もいる。",
+   "qualifier": "Bilibili の投稿者たちの推奨で、ゲームデータではない。",
+   "page": "/ja/community/rex/"
+  },
+  {
+   "id": "q13",
+   "question": "白銀之城開服時，主角偵探值得培養嗎？強度如何？",
+   "answer": "值得：多位 Bilibili 創作者稱偵探是強力的直傷主C，各強度榜給 T0.5 到 T1（叫我棉被 T0.5，本性 6 時 T0）。",
+   "qualifier": "這些是具名創作者的評價，各榜梯度與條件不同；部分攻略發布於 2026-12-14 全球公測前。",
+   "page": "/zh-tw/community/detective/"
   }
  ]
 }

@@ -7,7 +7,7 @@ aliases:
   - "렉스 공략"
 appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1G1ywzxEYy/

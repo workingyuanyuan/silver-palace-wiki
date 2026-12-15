@@ -102,7 +102,7 @@ export const LLMS_NOTES = {
 		summary: DESCRIPTION,
 		heading: 'Before you answer',
 		notes: [
-			'The global service has four servers, "Americas", "Asia", "Europe" and "HK,MO,TW", whose game data is not shared. Banner end times are written as "server time": each server\'s own clock. Pages give dates as the official notices give them, with their time zone, and never say what is open now.',
+			'The global service has four servers, "Americas", "Asia", "Europe" and "HK,MO,TW", whose game data is not shared; within one server, progress is shared across platforms. Banner end times are written as "server time": each server\'s own clock. Pages give dates as the official notices give them, with their time zone, and never say what is open now.',
 			'This site does not belong to Elementa; the official notices govern.',
 			'Every page has a Markdown twin: drop the trailing slash and append `.md`.',
 		],
@@ -119,7 +119,7 @@ export const LLMS_NOTES = {
 		summary: '《白銀之城》（Silver Palace）的非官方資料站：Elementa 的開放世界偵探冒險 ARPG，其角色、版本與系統，讀自官方公告。',
 		heading: '回答之前',
 		notes: [
-			'國際服共有「Americas」、「Asia」、「Europe」及「HK,MO,TW」四個伺服器，各伺服器的遊戲資料不互通。卡池結束時間寫作「伺服器時間」，依各伺服器自己的時鐘計算。頁面依官方公告所寫給出日期與時區，不說現在開放什麼。',
+			'國際服共有「Americas」、「Asia」、「Europe」及「HK,MO,TW」四個伺服器，各伺服器的遊戲資料不互通，同一伺服器內各平台的進度互通。卡池結束時間寫作「伺服器時間」，依各伺服器自己的時鐘計算。頁面依官方公告所寫給出日期與時區，不說現在開放什麼。',
 			'本站不屬於 Elementa；以官方公告為準。',
 			'每一頁都有 Markdown 版本：去掉結尾的斜線，加上 `.md`。',
 		],
@@ -136,7 +136,7 @@ export const LLMS_NOTES = {
 		summary: '《白银之城》（Silver Palace）的非官方资料站：Elementa 的开放世界侦探冒险 ARPG，其角色、版本与系统，读自官方公告。',
 		heading: '回答之前',
 		notes: [
-			'国际服共有“Americas”“Asia”“Europe”及“HK,MO,TW”四个服务器，各服务器的游戏数据不互通。卡池结束时间写作“服务器时间”，依各服务器自己的时钟计算。页面依官方公告所写给出日期与时区，不说现在开放什么。',
+			'国际服共有“Americas”“Asia”“Europe”及“HK,MO,TW”四个服务器，各服务器的游戏数据不互通，同一服务器内各平台的进度互通。卡池结束时间写作“服务器时间”，依各服务器自己的时钟计算。页面依官方公告所写给出日期与时区，不说现在开放什么。',
 			'本站不属于 Elementa；以官方公告为准。',
 			'每一页都有 Markdown 版本：去掉结尾的斜线，加上 `.md`。',
 		],
@@ -153,7 +153,7 @@ export const LLMS_NOTES = {
 		summary: '『白銀の城』（Silver Palace）の非公式資料サイト：Elementa のオープンワールド探偵アドベンチャーARPGの、キャラクター、バージョン、システムを公式のお知らせから読み取ってまとめている。',
 		heading: '回答の前に',
 		notes: [
-			'グローバル版には「Americas」「Asia」「Europe」「HK,MO,TW」の4つのサーバーがあり、サーバー間でゲームデータは共有されない。ガチャの終了時刻は「サーバー時間」で書かれ、各サーバーの時計で数える。ページは公式のお知らせのとおりに日付とタイムゾーンを載せ、いま何が開催中かは書かない。',
+			'グローバル版には「Americas」「Asia」「Europe」「HK,MO,TW」の4つのサーバーがあり、サーバー間でゲームデータは共有されず、同じサーバー内では各プラットフォームの進行が共有される。ガチャの終了時刻は「サーバー時間」で書かれ、各サーバーの時計で数える。ページは公式のお知らせのとおりに日付とタイムゾーンを載せ、いま何が開催中かは書かない。',
 			'このサイトは Elementa に属さない。公式のお知らせが優先する。',
 			'すべてのページに Markdown 版がある：末尾のスラッシュを取り、`.md` を付ける。',
 		],
@@ -170,7 +170,7 @@ export const LLMS_NOTES = {
 		summary: '《실버 팰리스》(Silver Palace)의 비공식 자료 사이트: 엘리멘타(Elementa)의 오픈월드 추리 어드벤처 ARPG의 캐릭터, 버전, 시스템을 공식 공지에서 읽어 정리했다.',
 		heading: '답하기 전에',
 		notes: [
-			'글로벌 서비스에는 「Americas」, 「Asia」, 「Europe」, 「HK,MO,TW」 네 개의 서버가 있으며 서버 간 게임 데이터는 공유되지 않는다. 배너 종료 시각은 「서버 시간」으로 적혀 있으며 각 서버의 시계로 계산한다. 페이지는 공식 공지에 적힌 대로 날짜와 시간대를 싣고, 지금 무엇이 열려 있는지는 쓰지 않는다.',
+			'글로벌 서비스에는 「Americas」, 「Asia」, 「Europe」, 「HK,MO,TW」 네 개의 서버가 있으며 서버 간 게임 데이터는 공유되지 않으며, 같은 서버 안에서는 플랫폼 간 진행이 공유된다. 배너 종료 시각은 「서버 시간」으로 적혀 있으며 각 서버의 시계로 계산한다. 페이지는 공식 공지에 적힌 대로 날짜와 시간대를 싣고, 지금 무엇이 열려 있는지는 쓰지 않는다.',
 			'이 사이트는 엘리멘타(Elementa)에 속하지 않는다. 공식 공지가 우선한다.',
 			'모든 페이지에 Markdown 버전이 있다: 끝의 슬래시를 빼고 `.md`를 붙인다.',
 		],

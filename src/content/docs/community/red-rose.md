@@ -8,7 +8,7 @@ aliases:
   - "붉은 장미 공략"
 appliesTo: "Version 1.0, creator preview server; 3 guides by 春风满马, 绝不是dd, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 春风满马, 2026-12-12, 绝不是dd, 2026-12-12."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 春风满马, 2026-12-12, 绝不是dd, 2026-12-12."
 sources:
   - title: "【白银之城】入坑教科书全面指南！零基础全系统入坑解析！系统介绍  卡池解析 角色介绍 玩法解析 (Bilibili, 春风满马, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1KYC4zmE24/

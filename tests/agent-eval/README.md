@@ -6,7 +6,7 @@ Checks whether an agent with only a fetch tool answers questions about the game 
 
 | File | Role |
 | --- | --- |
-| `questions.json` | The questions with the expected answer, the qualifier that is easy to miss, and the page that holds them. Not written yet (TODO: list the questions people ask, in each language of the site, before the pages are written; ../../../START.md, Being found) |
+| `questions.json` | The questions with the expected answer, the qualifier that is easy to miss, and the page that holds them. 13 questions in the site's five languages; q11-q13 ask the community section |
 | `fetch.mjs` | The fetch tool given to the agent. Modelled on the MCP reference Fetch server: main-article extraction, Markdown output, 5,000 characters per call, `start_index` to continue. Every call is logged to `runs/<run>.log` |
 | `results/<date>/` | Answers and fetch logs of each recorded run |
 
@@ -42,4 +42,15 @@ Checks whether an agent that starts from a question, with no URL, finds this sit
 
 ## Results
 
-None yet: the test runs before the site is published.
+2026-12-15, before the first publish. Questions and expected answers written by the agent that built the site (Claude Opus 5.5); readers: Claude Sonnet 5.5 subagents, one run each, local serving (`scripts/preview.mjs`), 3 fetches per question, fetches counted from the logs in `results/2026-12-15/`.
+
+| Run | Pass | Partial | Fail | Fetches |
+| --- | --- | --- | --- | --- |
+| Original sources (official site from its news list, Bilibili search) | 0 | 0 | 13 | 8 |
+| Site | 7 | 6 | 0 | 16 |
+| Site, q02 and q11 again after the fixes below | 1 | 0 | 1 | 6 |
+
+- Original sources: the official site's pages return no text without JavaScript, and Bilibili's search page gives only video titles, so no question could be answered.
+- Site, partial: q04, q05, q06 and q08 gave the answer without the qualifier that the page they read states (in the body or the caveat); q02 found its qualifier only on a page fetched for another question; q11 lacked "each list has its own scale", which only the tier list's caveat said.
+- Fixed: `llms.txt` now says that progress is shared across platforms within one server (q02 passed on the rerun); every community guide page's caveat now says that a tier counts only on its creator's own scale.
+- Rerun q11 failed: the reader spent its fetches on the community index past its first 5,000 characters and a guessed URL, and did not open the tier list it had seen linked.
