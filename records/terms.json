@@ -8,5 +8,9 @@
   "辐射": {"en": "Radiatio", "zh-TW": "輻射", "zh-CN": "辐射", "ja": "輝核", "ko": "방사"},
   "纯化": {"en": "Alba", "zh-TW": "純化", "zh-CN": "纯化", "ja": "純化", "ko": "정화"},
   "腐化": {"en": "Ferrugo", "zh-TW": "腐化", "zh-CN": "腐化", "ja": "腐食", "ko": "부식"}
+ },
+ "catalystElement": {
+  "_why": "A catalyst whose game-data element is 通用 fits any element (pipeline/build_items.py). No cached notice names it: the site's own word in each language.",
+  "通用": {"en": "Any", "zh-TW": "通用", "zh-CN": "通用", "ja": "共通", "ko": "공통"}
  }
 }

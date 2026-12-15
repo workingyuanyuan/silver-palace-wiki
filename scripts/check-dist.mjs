@@ -27,6 +27,9 @@
 //     its source (scripts/check-page-text.mjs).
 // 12. Heading levels: h2, h3 and h4 get smaller in that order at a phone width and on wide
 //     windows (scripts/check-headings.mjs).
+// 13. Game text: every skill, 本性, Motive, gear set and catalyst name and text on a page equals
+//     records/gametext.json for its language, and its sources are the pages it was read from
+//     (scripts/check-gametext.mjs).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
@@ -47,6 +50,7 @@ import { checkFound, headFacts } from './check-found.mjs';
 import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
 import { checkHeadings } from './check-headings.mjs';
+import { checkGametext, GAME_TEXT_SOURCE } from './check-gametext.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -478,7 +482,10 @@ async function main() {
 			const names = (d) => (d.aliases ? [d.title, ...d.aliases].map(String).sort() : null);
 			if (Boolean(data.aliases) !== Boolean(twin.aliases)) failHere(id, `aliases present in only one of ${id} and ${otherId}`);
 			else if (data.aliases && !same(names(data), names(twin))) failHere(id, `title and aliases do not name the same set as ${otherId}`);
-			if (!same(data.sources?.map((s) => sourceKey(s.url)), twin.sources?.map((s) => sourceKey(s.url)))) failHere(id, `source URLs differ from ${otherId}`);
+			// Game text comes from another edition in each language (AGENTS.md, Decisions); its sources are
+			// checked against the records by scripts/check-gametext.mjs instead.
+			const keys = (d) => d.sources?.filter((s) => !GAME_TEXT_SOURCE.test(s.url)).map((s) => sourceKey(s.url));
+			if (!same(keys(data), keys(twin))) failHere(id, `source URLs differ from ${otherId}`);
 			const otherMd = readTwin(otherId);
 			if (!same(codeBlocks(md), codeBlocks(otherMd))) failHere(id, `code blocks differ from ${otherId}`);
 			if (headings(md).length !== headings(otherMd).length) failHere(id, `number of headings differs from ${otherId}`);
@@ -544,6 +551,9 @@ async function main() {
 
 	// 12. Heading levels get smaller from h2 to h4 in the skin's sizes.
 	checkHeadings(fail);
+
+	// 13. Game text equals records/gametext.json (scripts/check-gametext.mjs).
+	checkGametext(fail);
 
 	// 14. Prose ledger: text the site writes itself, read once by a reader.
 	const proseError = await proseDone;

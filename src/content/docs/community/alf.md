@@ -72,7 +72,7 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Reason | The creator rates her a 4-star Resonance main DPS with a good ceiling who borrows well: like [Rex](/characters/rex/) she is a Hero (英雄) and can use his signature Motive 秩序与罚之谜 for its Resonance Crit, and as an Ignis character she gains from [Red Rose](/characters/red-rose/)'s large Ignis damage bonus. |
+| Reason | The creator rates her a 4-star Resonance main DPS with a good ceiling who borrows well: like [Rex](/characters/rex/) she is a Hero (英雄) and can use his signature Motive The Ordinance Mystery for its Resonance Crit, and as an Ignis character she gains from [Red Rose](/characters/red-rose/)'s large Ignis damage bonus. |
 | Tip | Her dupes carry a large final-damage bonus and strengthen her Resonance Effect damage; fully built, the creator's sheet puts her ceiling a little above [Rex](/characters/rex/) with a shorter rotation, though with two 5-star teammates she costs more than [Rex](/characters/rex/)'s team with three 4-stars. |
 
 |  | 树池来了 (2026-12-14) |
@@ -93,15 +93,15 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate |
+| Skill priority | Standard Attack > Skill > Ultimate |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate > Tactical Assault |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Resonance Effect DMG (80.1%) > basic attack (12%) > Ultimate (4%) > Skill (2.7%) > Tactical Assault (1.2%) |
+| Skill priority | Resonance Effect DMG (80.1%) > Standard Attack (12%) > Ultimate (4%) > Skill (2.7%) > Tactical Assault (1.2%) |
 | 本性 | 本性 6 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
@@ -121,55 +121,55 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 求知欲之谜, 白银失窃之谜 |
-| Gear set | 生命伪像 |
-| Epiphany | 直到死亡分离我们 |
+| Motive | The Curiosity Mystery, The Stolen Silver Mystery |
+| Gear set | Illusion of Life |
+| Epiphanies | 直到死亡分离我们 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 生命伪像 |
-| Epiphany | 直到死亡分离我们 |
+| Gear set | Illusion of Life |
+| Epiphanies | 直到死亡分离我们 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 求知欲之谜 |
-| Gear set | 生命伪像 |
-| Epiphany | 直到死亡分离我们 |
+| Motive | The Ordinance Mystery, The Curiosity Mystery |
+| Gear set | Illusion of Life |
+| Epiphanies | 直到死亡分离我们 |
 | Substats | 谐振暴击、谐振暴击倍率、全技能等级、普攻等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 求知欲之谜, 雏鸟破壳之谜 |
-| Gear set | 生命伪像 |
-| Epiphany | 直到死亡分离我们 |
-| Note | 求知欲之谜 and 雏鸟破壳之谜 are equal second choices. Skill priority on the card: basic attack > Skill > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、燃烧伤害. |
+| Motive | The Ordinance Mystery, The Curiosity Mystery, The Hatching Fledgling Mystery |
+| Gear set | Illusion of Life |
+| Epiphanies | 直到死亡分离我们 |
+| Note | The Curiosity Mystery and The Hatching Fledgling Mystery are equal second choices. Skill priority on the card: Standard Attack > Skill > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、燃烧伤害. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Gear set | 群花与命运 |
-| Catalyst | 异火盐, 异火矿 |
-| Epiphany | 直到死亡分离我们 |
-| Note | The card's third catalyst for her reads 浓硫酸. The Gear row also shows 复返的时序; for the suppression or healing character of her team the creator names 方铅矿, 压缩钨 and 红莲玉. |
+| Gear set | Flora and Fate |
+| Catalyst | Blaze Salts, Galmei |
+| Epiphanies | 直到死亡分离我们 |
+| Note | The card's third catalyst for her reads 浓硫酸. The Implements row also shows 复返的时序; for the suppression or healing character of her team the creator names Galena, Wolframite and Lotus Agate. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, The Doppelganger Mystery, 小飞侠之谜, 求知欲之谜, 白银失窃之谜 |
-| Gear set | 生命伪像 |
-| Epiphany | 直至死亡分离我们 |
+| Motive | The Ordinance Mystery, The Doppelganger Mystery, The Peter Pan Mystery, The Curiosity Mystery, The Stolen Silver Mystery |
+| Gear set | Illusion of Life |
+| Epiphanies | 直至死亡分离我们 |
 | Substats | 谐振暴击/谐振暴击倍率/全技能等级/攻击百分比 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
-| 秩序与罚之谜 | 1阶 100% · 5阶 126.4% |
+| The Ordinance Mystery | 1阶 100% · 5阶 126.4% |
 | The Doppelganger Mystery | 1阶 85.14% |
-| 小飞侠之谜 | 1阶 73.7% |
-| 求知欲之谜 | 1阶 72.1% |
-| 白银失窃之谜 | 1阶 71.39% |
-| Measured against | Output relative to 秩序与罚之谜 at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
+| The Peter Pan Mystery | 1阶 73.7% |
+| The Curiosity Mystery | 1阶 72.1% |
+| The Stolen Silver Mystery | 1阶 71.39% |
+| Measured against | Output relative to The Ordinance Mystery at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Motive: 秩序与罚之谜 first, then The Doppelganger Mystery; other Motives reach only about 70%, so use what you have early but get a 秩序与罚之谜 to build her properly. |
+| Tip | Motive: The Ordinance Mystery first, then The Doppelganger Mystery; other Motives reach only about 70%, so use what you have early but get a The Ordinance Mystery to build her properly. |
 
 ## Teams and rotations
 
@@ -178,22 +178,22 @@ sources:
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
 | Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Gucia](/characters/gucia/) or [Morgane](/characters/morgane/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) |
-| Rotation | Firtho: basic attack ×3 → hold Skill → Ultimate; Morgane: hold Skill → Charged Attack → Ultimate; Cordelia: Ultimate → Charged Attack → Skill ×2 → basic attack ×3 → Parry → basic attack → Charged Attack; Skill → Charged Attack ×2 → Execution → Ultimate → Charged Attack → basic attack ×5 → Charged Attack ×2. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+| Rotation | Firtho: Standard Attack ×3 → hold Skill → Ultimate; Morgane: hold Skill → Charged Attack → Ultimate; Cordelia: Ultimate → Charged Attack → Skill ×2 → Standard Attack ×3 → Parry → Standard Attack → Charged Attack; Skill → Charged Attack ×2 → Execution → Ultimate → Charged Attack → Standard Attack ×5 → Charged Attack ×2. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Ultimate → Charged Attack; Skill → basic attack (Skill plus basic attacks to spend all bullets, then keep attacking) |
+| Rotation | Tactical Assault entry → Ultimate → Charged Attack; Skill → Standard Attack (Skill plus basic attacks to spend all bullets, then keep attacking) |
 
 ### Teammates for Alf
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Morgane: 爱与死之谜, 降灵的私语; Gucia: 象牙塔之谜, 天生银汤匙; Cordelia: 青春期之谜, 城市的螺丝. The card sets no sub-stat requirement for Morgane and Gucia. |
+| Note | On the card: Morgane: The Love and Death Mystery, Séance Whispers; Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Cordelia: The Adolescence Mystery, Cogs of the City. The card sets no sub-stat requirement for Morgane and Gucia. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Skill (Short-press Skill: sliding shot (滑铲射击), then continuous shots ×5 (连续射击)); Clumsy strike (拙稚的一击); Execution → Ultimate (Then clumsy strike (拙稚的一击) again); basic attack ×3 → Skill (Basic hits 1–3, sliding shot, continuous shots ×5, clumsy strike) |
+| Rotation | Tactical Assault → Skill (Short-press Skill: sliding shot (滑铲射击), then continuous shots ×5 (连续射击)); Clumsy strike (拙稚的一击); Execution → Ultimate (Then clumsy strike (拙稚的一击) again); Standard Attack ×3 → Skill (Basic hits 1–3, sliding shot, continuous shots ×5, clumsy strike) |
 
 ### Weekly boss team
 
@@ -210,11 +210,11 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | hold basic attack → Skill → Ultimate (Hold basic attack to fire six shotgun shells, tap the Skill (E) to burst, then use the Ultimate) |
+| Rotation | hold basic attack → Skill → Ultimate (Hold Standard Attack to fire six shotgun shells, tap the Skill (E) to burst, then use the Ultimate) |
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry; Skill (A short press enters the shooting state); basic attack (Tap until the bullets are spent); Charged Attack (Once the bullets are spent, a Charged Attack fires an enhanced shot); Ultimate; hold basic attack (After the Ultimate ends, another enhanced shot completes the burst) |
+| Rotation | Tactical Assault entry; Skill (A short press enters the shooting state); Standard Attack (Tap until the bullets are spent); Charged Attack (Once the bullets are spent, a Charged Attack fires an enhanced shot); Ultimate; hold basic attack (After the Ultimate ends, another enhanced shot completes the burst) |
 
 ### Recommended team for Alf
 
@@ -264,7 +264,7 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says this set fits within the boss's downed time, so as main damage dealer [Alf](/characters/alf/) starts the next loop after one set, or she can join another main damage dealer's team as sub damage dealer for the burst. |
-| Tip | Out of bullets, [Alf](/characters/alf/) can stay on the field with basic attack, which restores them; the creator says this works, though its DPS is lower than opening with the full set. |
+| Tip | Out of bullets, [Alf](/characters/alf/) can stay on the field with Standard Attack, which restores them; the creator says this works, though its DPS is lower than opening with the full set. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |

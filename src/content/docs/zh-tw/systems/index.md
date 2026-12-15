@@ -1,6 +1,6 @@
 ---
 title: "系統"
-description: "《白銀之城》1.0 版本的系統：戰鬥、屬性、卡池、偵探行令、伺服器與配備需求。"
+description: "《白銀之城》1.0 版本的系統：戰鬥、屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝與催化劑。"
 appliesTo: "1.0 版本"
 caveat: "卡池期間與「偵探行令」行錄紀事的更新時間都是伺服器時間，四個伺服器各不相同。"
 lastVerified: 2026-12-15
@@ -15,6 +15,12 @@ sources:
     url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=291
   - title: "「偵探行令」說明 (2026-12-11)"
     url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=279
+  - title: "AmicBeam/silver_palace_lab：release-motives.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+  - title: "AmicBeam/silver_palace_lab：release-suits.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+  - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
 ---
 
 | 系統 | 簡述 |
@@ -25,3 +31,10 @@ sources:
 | [偵探行令](/zh-tw/systems/warrant/) | 完成行錄紀事以提升行錄等級，領取獎勵 |
 | [伺服器與帳號](/zh-tw/systems/accounts/) | 四個伺服器；同一伺服器內各平台進度互通 |
 | [配備需求](/zh-tw/systems/requirements/) | PC、iOS、Android 與 PlayStation 5 |
+| [動機](/zh-tw/systems/motives/) | 72 種動機，三星至五星，被動分五個共感階段[^1] |
+| [套裝](/zh-tw/systems/gear-sets/) | 16 種套裝效果，其中 6 種有部分效果須某項數值達到門檻[^2] |
+| [催化劑](/zh-tw/systems/catalysts/) | 21 種催化劑：燃燒 6 種、電激 5 種、重力 4 種、通用 6 種[^3] |
+
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)

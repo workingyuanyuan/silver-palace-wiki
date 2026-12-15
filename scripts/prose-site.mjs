@@ -6,8 +6,11 @@
 // - skip(path, lang): text a page shows as the game gives it (records/characters.json,
 //   records/banners.json): names, occupations, epithets, quotes, introductions and banner names
 //   are the game's, not the site's prose. On community pages also the names of Motives, gear sets
-//   and catalysts (records/community-terms.json, records/community-names.json), and what the guides
+//   and catalysts (records/community-terms.json, records/community-names.json, records/gametext.json), and what the guides
 //   give as written: creators, video titles, conditions and tier names (records/community/sources.json).
+//   On a character page and on systems/motives, systems/gear-sets and systems/catalysts also the game
+//   text of records/gametext.json: profession, skill, 本性, Motive, passive, gear set and catalyst
+//   names and texts, each line and each text joined on one line as a table cell shows it.
 
 import { readFileSync, existsSync } from 'node:fs';
 
@@ -18,6 +21,29 @@ const json = (rel) => {
 };
 const KEY = { '': 'en', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN', ja: 'ja', ko: 'ko' };
 const lines = (texts) => texts.flatMap((t) => (t || '').split('\n')).map((t) => t.trim()).filter(Boolean);
+/** A game text in every form a page shows it: whole, each line, and joined on one line. */
+const forms = (t) => (t ? [t, ...t.split('\n'), t.split('\n').filter((x) => x.trim()).join(' ')] : []);
+/** The game text of records/gametext.json that a page shows (pipeline/build_gametext.py page_texts). */
+function gametext(bare, key) {
+	if (!existsSync(new URL('../records/gametext.json', import.meta.url))) return [];
+	const g = json('records/gametext.json');
+	const out = [];
+	const add = (t) => out.push(...forms(t[key]));
+	const one = /^characters\/([a-z0-9-]+)\/$/.exec(bare);
+	if (one && g.characters[one[1]]) {
+		const c = g.characters[one[1]];
+		add(g.professions[c.profession]);
+		for (const s of c.skills) add(s.name), add(s.text);
+		for (const f of c.forms) for (const d of f.dupes) add(d.name), add(d.text);
+	} else if (bare === 'systems/motives/') {
+		for (const m of g.motives) {
+			add(m.name), add(m.passive), add(g.professions[m.profession]);
+			for (const r of m.refine) add(r);
+		}
+	} else if (bare === 'systems/gear-sets/') for (const x of g.suits) add(x.name), add(x.effect);
+	else if (bare === 'systems/catalysts/') for (const x of g.catalysts) add(x.name), add(x.effect);
+	return out;
+}
 
 export default {
 	derived: ['zh-cn/community'],
@@ -36,6 +62,10 @@ export default {
 			}
 			const hand = json('records/community-names.json');
 			for (const r of Object.values(hand.motives)) texts.push(r[key]);
+			if (existsSync(new URL('../records/gametext.json', import.meta.url))) {
+				const g = json('records/gametext.json');
+				for (const x of [...g.motives, ...g.suits, ...g.catalysts]) texts.push(x.name[key]);
+			}
 			if (existsSync(new URL('../records/community/sources.json', import.meta.url))) {
 				for (const s of json('records/community/sources.json').sources) texts.push(s.creator, s.title, s.conditions, ...(s.scale || []));
 			}
@@ -44,8 +74,9 @@ export default {
 		const one = /^characters\/([a-z0-9-]+)\/$/.exec(bare);
 		if (one) {
 			const c = chars.find((x) => x.slug === one[1]);
-			return c ? lines([...names(c), c.quote[key], c.intro[key]]) : [];
+			return c ? [...lines([...names(c), c.quote[key], c.intro[key]]), ...gametext(bare, key).map((t) => t.trim()).filter(Boolean)] : [];
 		}
+		if (/^systems\/(motives|gear-sets|catalysts)\/$/.test(bare)) return gametext(bare, key).map((t) => t.trim()).filter(Boolean);
 		if (/^versions\//.test(bare)) {
 			const b = json('records/banners.json');
 			const texts = [b.standard[key]];

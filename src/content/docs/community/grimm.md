@@ -88,7 +88,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Ultimate > Skill > basic attack > Tactical Assault |
+| Skill priority | Ultimate > Skill > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -99,52 +99,52 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 闪光灯之谜, 睡美人之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 小办事员之死 |
+| Motive | The Flashbulb Mystery, The Sleeping Beauty Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 降灵的私语 |
-| Epiphany | 小办事员之死 |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 闪光灯之谜 |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 小办事员之死 |
+| Motive | The Flashbulb Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 小办事员之死 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 午间梦之谜, 睡美人之谜, 闪光灯之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 小办事员之死 |
-| Note | 睡美人之谜 and 闪光灯之谜 are equal second choices. Skill priority on the card: Ultimate > Skill > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、电激伤害、生命值%. |
+| Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Flashbulb Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
+| Note | The Sleeping Beauty Mystery and The Flashbulb Mystery are equal second choices. Skill priority on the card: Ultimate > Skill > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、电激伤害、生命值%. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 闪光灯之谜 |
-| Gear set | 天生银汤匙, 降灵的私语 |
-| Epiphany | 小办事员之死 |
+| Motive | The Flashbulb Mystery |
+| Gear set | Born With a Silver Spoon, Séance Whispers |
+| Epiphanies | 小办事员之死 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 睡美人之谜, 午间梦之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 小办事员之死 |
+| Motive | The Sleeping Beauty Mystery, The Daydream Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
 | Substats | 绝技准备效率 |
-| Note | Any 4-star Motive except 狩猎眼之谜 also works. |
+| Note | Any 4-star Motive except The Hunting Eye Mystery also works. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | The creator picks Motives by whether their effect buffs the whole team: the 5-star 睡美人之谜 and 午间梦之谜 are the top picks, and any 4-star Motive except 狩猎眼之谜 works; for Gear the creator recommends only 降灵的私语 in 1.0, mainly to support [Rex](/characters/rex/). |
+| Tip | The creator picks Motives by whether their effect buffs the whole team: the 5-star The Sleeping Beauty Mystery and The Daydream Mystery are the top picks, and any 4-star Motive except The Hunting Eye Mystery works; for Implements the creator recommends only Séance Whispers in 1.0, mainly to support [Rex](/characters/rex/). |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
-| Motive | 闪光灯之谜, The Duplicity Mystery, 庆典冷饮之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 小办事员之死 |
+| Motive | The Flashbulb Mystery, The Duplicity Mystery, The Festival Drinks Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
 | Note | In Rex's team. |
 
 ## Teams and rotations
@@ -162,7 +162,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Grimm](/characters/grimm/) + [Rex](/characters/rex/) + [Gucia](/characters/gucia/) + [Lorin](/characters/lorin/) |
-| Note | On the card: Rex: 秩序与罚之谜, 服务与保护; Gucia: 象牙塔之谜, 降灵的私语; Lorin: 形式主义之谜, 精英主义. |
+| Note | On the card: Rex: The Ordinance Mystery, To Serve and Protect; Gucia: The Ivory Tower Mystery, Séance Whispers; Lorin: The Formalism Mystery, Elitism. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -192,7 +192,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Cold start (about 4 s) or hot start (about 2.5 s) | Skill ×2 → Ultimate → Skill → basic attack (Basic attacks until energy is full; the same for a hot start). His Epiphany triggers on a Tactical Assault, so the creator suggests slot 2. |
+| Cold start (about 4 s) or hot start (about 2.5 s) | Skill ×2 → Ultimate → Skill → Standard Attack (Basic attacks until energy is full; the same for a hot start). His Epiphanies triggers on a Tactical Assault, so the creator suggests slot 2. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |

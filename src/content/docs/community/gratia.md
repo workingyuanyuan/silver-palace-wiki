@@ -111,7 +111,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Ultimate > Skill > basic attack > Tactical Assault |
+| Skill priority | Ultimate > Skill > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -126,49 +126,49 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 骑士精神之谜, 野家族之谜 |
-| Gear set | 街头泥土联盟 |
-| Epiphany | 再见，骑士时代 |
+| Motive | The Chivalry Mystery, The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 街头泥土联盟 |
-| Epiphany | 再见，骑士时代 |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 骑士精神之谜, 野家族之谜 |
-| Gear set | 侍从的准则, 降灵的私语 |
-| Epiphany | 再见，骑士时代, 钻石项链 |
+| Motive | The Chivalry Mystery, The Wild Ones Mystery |
+| Gear set | Retainer's Code, Séance Whispers |
+| Epiphanies | 再见，骑士时代, 钻石项链 |
 | Substats | 绝技充能效率,生命值百分比,生命值,战技等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
-| Gear set | 街头泥土联盟 |
-| Epiphany | 再见骑士时代 |
-| Note | 小聪明之谜 and 野家族之谜 are equal second choices. Skill priority on the card: Ultimate > Skill > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、防御力%、生命值%、治疗加成. |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见骑士时代 |
+| Note | The Clever Tricks Mystery and The Wild Ones Mystery are equal second choices. Skill priority on the card: Ultimate > Skill > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、防御力%、生命值%、治疗加成. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
-| Gear set | 街头泥土联盟 |
-| Epiphany | 再见，骑士时代, 钻石项链 |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代, 钻石项链 |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Tip | The creator says the Reactor catalysts in her team follow the team type: 方铅矿, 压缩钨 and 荧光铀 in a Resonance team; 重黑铅, 压缩钨 and 红莲玉 in a direct-damage team. |
+| Tip | The creator says the Reactor catalysts in her team follow the team type: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
-| Gear set | 街头泥土联盟 |
-| Epiphany | 再见，骑士时代, 钻石项链 |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代, 钻石项链 |
 | Substats | 绝技准备效率 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | She is not picky about Motives, since a survival character does not deal the damage; what matters is the Motive's team buff: 5-star 骑士精神之谜 first, with almost no gap to 4-star 小聪明之谜 and 野家族之谜. |
+| Tip | She is not picky about Motives, since a survival character does not deal the damage; what matters is the Motive's team buff: 5-star The Chivalry Mystery first, with almost no gap to 4-star The Clever Tricks Mystery and The Wild Ones Mystery. |
 
 ## Teams and rotations
 
@@ -178,18 +178,18 @@ sources:
 
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
-| Rotation | Ultimate → Skill (The Skill puts up a shield); basic attack → switch (Basic attacks until the Reactor is full, then switch) |
+| Rotation | Ultimate → Skill (The Skill puts up a shield); Standard Attack → switch (Basic attacks until the Reactor is full, then switch) |
 
 ### Teammates for Gratia
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Gratia](/characters/gratia/) + [Bentham](/characters/bentham/) + [Argos](/characters/argos/) + [Tinsley](/characters/tinsley/) |
-| Note | On the card: Bentham: 不朽皮囊之谜, 生命伪像; Argos: The Duplicity Mystery, 降灵的私语; Tinsley: 隐秘齿轮之谜, 百年学术积累. |
+| Note | On the card: Bentham: The Undying Flesh Mystery, Illusion of Life; Argos: The Duplicity Mystery, Séance Whispers; Tinsley: The Unrecognised Gear Mystery, Centuries of Wisdom. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Ultimate → Skill; Charged Attack → basic attack ×2 (A second-level charge, then the 4th and 5th basic hits) |
+| Rotation | Tactical Assault → Ultimate → Skill; Charged Attack → Standard Attack ×2 (A second-level charge, then the 4th and 5th basic hits) |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -201,7 +201,7 @@ sources:
 
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
-| Rotation | Ultimate → Skill → Charged Attack → basic attack ×2 (Then the Reactor energy is full and she can switch out) |
+| Rotation | Ultimate → Skill → Charged Attack → Standard Attack ×2 (Then the Reactor energy is full and she can switch out) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -209,7 +209,7 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Cold start (about 5.5 s) or hot start (5 s) | Ultimate → Skill → basic attack (Ultimate, Skill for the shield, then basic attacks until Reactor Energy is full; the same for a hot start). Advanced: after her Ultimate throws the gun there is a pause before it returns; switch out there and slot in teammates' Skills. |
+| Cold start (about 5.5 s) or hot start (5 s) | Ultimate → Skill → Standard Attack (Ultimate, Skill for the shield, then basic attacks until Reactor Energy is full; the same for a hot start). Advanced: after her Ultimate throws the gun there is a pause before it returns; switch out there and slot in teammates' Skills. |
 
 ## How to play
 

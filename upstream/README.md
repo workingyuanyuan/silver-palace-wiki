@@ -18,7 +18,7 @@ It changes no page. `GITHUB_TOKEN`, when set, is sent to the GitHub API for its 
 | The official site's character text (`latest.json`, keys `characters.<n>.*`), in all five languages | Its hash per character at the last `--write` | `manifest.json` (`charHash`) |
 | The game data: the newest commit of `AmicBeam/silver_palace_lab` that touches `packages/engine/src/data` | The last commit that touched it at the pin, and the head seen at the last `--write` | `records/pins.json`, `manifest.json` (`dataHead`) |
 
-Not watched: the character art on the roles page (a new character also changes the character text), the mainland site `silverpalace.leyuansu.com`, store pages.
+Not watched: the character art on the roles page (a new character also changes the character text), the mainland site `silverpalace.leyuansu.com`, store pages, and the game text sources `sp.csxylic.com` and `silverpalacearchive.com` (skills, 本性, Motives, gear sets, catalysts: a new lab pin is the signal to run `python3 -I pipeline/fetch_gametext.py --refresh` and `pipeline/build_gametext.py`, whose cross-check against the lab fails on any difference; `pipeline/README.md`).
 
 ## The report
 

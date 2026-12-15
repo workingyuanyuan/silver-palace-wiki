@@ -83,7 +83,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -93,42 +93,42 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 象牙塔之谜, 白雪公主之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 变虫记 |
+| Motive | The Ivory Tower Mystery, The Snow White Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 变虫记 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 降灵的私语 |
-| Epiphany | 变虫记 |
+| Gear set | Séance Whispers |
+| Epiphanies | 变虫记 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 象牙塔之谜 |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 变虫记, 银中剑 |
+| Motive | The Ivory Tower Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 变虫记, 银中剑 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 白雪公主之谜, 象牙塔之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 变虫记 |
-| Note | Skill priority on the card: Skill > Ultimate = basic attack > Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、纯化伤害、生命值%. |
+| Motive | The Snow White Mystery, The Ivory Tower Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 变虫记 |
+| Note | Skill priority on the card: Skill > Ultimate = Standard Attack > Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、纯化伤害、生命值%. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 象牙塔之谜, 白雪公主之谜 |
-| Gear set | 天生银汤匙, 降灵的私语 |
-| Epiphany | 变虫记 |
+| Motive | The Ivory Tower Mystery, The Snow White Mystery |
+| Gear set | Born With a Silver Spoon, Séance Whispers |
+| Epiphanies | 变虫记 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 白雪公主之谜, 象牙塔之谜, 空铠甲之谜 |
-| Gear set | 降灵的私语, 比银河更早的光, 天生银汤匙 |
-| Epiphany | 变虫记 |
+| Motive | The Snow White Mystery, The Ivory Tower Mystery, The Empty Armour Mystery |
+| Gear set | Séance Whispers, The Pre-Argent Light, Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
 | Substats | 绝技充能效率 |
-| Note | Sets by team: 降灵的私语 in Resonance Effect teams; 比银河更早的光 or 天生银汤匙 in direct-damage teams. |
+| Note | Sets by team: Séance Whispers in Resonance Effect teams; The Pre-Argent Light or Born With a Silver Spoon in direct-damage teams. |
 
 ## Teams and rotations
 

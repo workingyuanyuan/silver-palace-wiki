@@ -1,0 +1,154 @@
+"""Fetch the client text of skills, 本性, Motives, gear sets and catalysts into cache/gametext/ (not committed).
+
+Usage: python3 -I pipeline/fetch_gametext.py [--refresh]   (after pipeline/fetch_official.py, which
+fetches cache/lab/: the ids to fetch come from the pinned game data)
+
+From https://sp.csxylic.com/ (global client text, data version 1.0.0.25; en, zh-TW, ja, ko and the
+zh-CN text in the HTML, the other languages in the page's `<script id="page-i18n">` arrays):
+  - /characters/<id>/ for each id of release-roster.json (21): skills, 本性, profession
+    -> cache/gametext/sp/characters/<id>.html
+  - /motives/<id>/ for each Motive of release-motives.json (72): name, profession, passive name
+    -> cache/gametext/sp/motives/<id>.html
+  - /equipment/suit/<id>/ for the gear sets 1-13, /items/720000<id>/ for 14-16 (no suit page):
+    name and effect -> cache/gametext/sp/suits/<id>.html
+  - /items/<id>/ for each catalyst of release-catalysts.json (21): name and effect
+    -> cache/gametext/sp/catalysts/<id>.html
+  - /items/<id>/ of one Motive (the item type 动机 in every language) -> cache/gametext/sp/items/<id>.html;
+    /equipment/ (the equipment categories 行装, 启示) -> cache/gametext/sp/equipment.html
+  - the site's UI strings (labels such as 本性 and 套装 that no page-i18n array holds): the script
+    bundle a character page loads, and the `/i18n/<lang>.<hash>.json` files it names for zh, en,
+    zhtw, ja and ko -> cache/gametext/sp/ui/
+From https://silverpalacearchive.com/ (English Motive effects of all five refinement levels):
+  - /motives (to read the build id), /motives/_payload.json?<build> (the list: slug and id of
+    every Motive), /motives/<slug>/_payload.json?<build> per Motive (72)
+    -> cache/gametext/archive/motives/<slug>.payload.json, and their Motives by id in
+    cache/gametext/archive/motives.json
+And each site's robots.txt -> cache/gametext/<site>/robots.txt.
+
+robots.txt, read 2026-12-15:
+  sp.csxylic.com: `User-agent: *` / `Content-Signal: search=yes,ai-train=no,use=reference` /
+    `Allow: /` (Cloudflare-managed; named training crawlers are disallowed, Claude-User is not named).
+  silverpalacearchive.com: `User-Agent: *` / `Disallow:` (empty); no Content-Signal.
+Only the named pages above are fetched (no crawling), one at a time, at least 1 s apart, with a
+browser User-Agent. Files already in cache/ are kept unless --refresh is given.
+"""
+import json
+import pathlib
+import re
+import sys
+import time
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LAB = ROOT / 'cache' / 'lab'
+OUT = ROOT / 'cache' / 'gametext'
+SP = 'https://sp.csxylic.com'
+ARCHIVE = 'https://silverpalacearchive.com'
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+REFRESH = '--refresh' in sys.argv
+GAP = 1.2
+_last = [0.0]
+count = {'sp': 0, 'archive': 0}
+
+
+def get(url):
+    wait = _last[0] + GAP - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en,zh;q=0.8'})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read()
+    finally:
+        _last[0] = time.time()
+
+
+def fetch(site, url, path):
+    if path.exists() and not REFRESH:
+        return path.read_bytes()
+    data = get(url)
+    count[site] += 1
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return data
+
+
+def load(name):
+    return json.loads((LAB / name).read_text())
+
+
+def sp():
+    fetch('sp', f'{SP}/robots.txt', OUT / 'sp' / 'robots.txt')
+    for r in load('release-roster.json'):
+        fetch('sp', f"{SP}/characters/{r['id']}/", OUT / 'sp' / 'characters' / f"{r['id']}.html")
+    for m in load('release-motives.json')['items']:
+        fetch('sp', f"{SP}/motives/{m['id']}/", OUT / 'sp' / 'motives' / f"{m['id']}.html")
+    for s in load('release-suits.json'):
+        n = int(s['id'])
+        url = f'{SP}/equipment/suit/{n}/' if n <= 13 else f'{SP}/items/{72000000 + n}/'
+        fetch('sp', url, OUT / 'sp' / 'suits' / f'{n}.html')
+    for c in load('release-catalysts.json'):
+        fetch('sp', f"{SP}/items/{c['id']}/", OUT / 'sp' / 'catalysts' / f"{c['id']}.html")
+    mid = load('release-motives.json')['items'][0]['id']
+    fetch('sp', f'{SP}/items/{mid}/', OUT / 'sp' / 'items' / f'{mid}.html')
+    fetch('sp', f'{SP}/equipment/', OUT / 'sp' / 'equipment.html')
+    page = (OUT / 'sp' / 'characters' / f"{load('release-roster.json')[0]['id']}.html").read_text()
+    js = re.search(r'/_astro/Base\.astro_astro_type_script_index_0_lang\.[A-Za-z0-9_-]+\.js', page).group(0)
+    bundle = fetch('sp', f'{SP}{js}', OUT / 'sp' / 'ui' / 'base.js').decode()
+    for lang in ('zh', 'en', 'zhtw', 'ja', 'ko'):
+        name = re.search(rf'/i18n/{lang}\.[0-9a-f]+\.json', bundle).group(0)
+        fetch('sp', f'{SP}{name}', OUT / 'sp' / 'ui' / f'{lang}.json')
+
+
+def devalue(raw):
+    """A Nuxt payload (devalue: a flat array whose numbers point at other entries) -> plain JSON."""
+    d = json.loads(raw)
+
+    def res(i):
+        if not isinstance(i, int) or i < 0:
+            return i
+        v = d[i]
+        if isinstance(v, list):
+            if v and isinstance(v[0], str):  # ["ShallowReactive", n], ["Set", ...]
+                return res(v[1]) if len(v) > 1 else None
+            return [res(x) for x in v]
+        if isinstance(v, dict):
+            return {k: res(x) for k, x in v.items()}
+        return v
+    return res(0)
+
+
+def archive():
+    fetch('archive', f'{ARCHIVE}/robots.txt', OUT / 'archive' / 'robots.txt')
+    html = fetch('archive', f'{ARCHIVE}/motives', OUT / 'archive' / 'motives.html').decode()
+    build = re.search(r'_payload\.json\?([0-9a-f-]+)', html).group(1)
+    raw = fetch('archive', f'{ARCHIVE}/motives/_payload.json?{build}', OUT / 'archive' / 'motives.payload.json')
+    lists = [v for k, v in devalue(raw)['data'].items() if k != 'site' and isinstance(v, list)]
+    if len(lists) != 1:
+        sys.exit('archive: the Motive list payload has no single list')
+    # The list's icons do not name every Motive's id (two reuse another's icon): read each page's id.
+    out = {}
+    for m in lists[0]:
+        raw = fetch('archive', f"{ARCHIVE}/motives/{m['slug']}/_payload.json?{build}", OUT / 'archive' / 'motives' / f"{m['slug']}.payload.json")
+        page = next(v for k, v in devalue(raw)['data'].items() if k != 'site')['m']
+        if page['id'] in out:
+            sys.exit(f"archive: Motive {page['id']} on two pages")
+        out[page['id']] = {'slug': page['slug'], 'name': page['name'], 'refine': page['refine']}
+    want = [m['id'] for m in load('release-motives.json')['items']]
+    missing = [i for i in want if i not in out]
+    if missing:
+        sys.exit(f'archive: no Motive page for {missing}')
+    (OUT / 'archive' / 'motives.json').write_text(json.dumps({'build': build, 'motives': out}, ensure_ascii=False, indent=1) + '\n')
+
+
+def main():
+    if not (LAB / 'release-roster.json').exists():
+        sys.exit('cache/lab/ is missing: run python3 -I pipeline/fetch_official.py first')
+    sp()
+    archive()
+    print(f"fetched {count['sp']} files from sp.csxylic.com and {count['archive']} from silverpalacearchive.com "
+          f"(the rest already in cache/gametext/)")
+
+
+if __name__ == '__main__':
+    main()

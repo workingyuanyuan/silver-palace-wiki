@@ -69,7 +69,7 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Reason | The creator puts him in the same spot as [Gucia](/characters/gucia/), lacking teammates, until a Radiatio DPS arrives; his Epiphany 卑鄙者的王冠 only stacks fully once the Radiatio teammates are all there. |
+| Reason | The creator puts him in the same spot as [Gucia](/characters/gucia/), lacking teammates, until a Radiatio DPS arrives; his Epiphanies 卑鄙者的王冠 only stacks fully once the Radiatio teammates are all there. |
 
 |  | 树池来了 (2026-12-14) |
 | --- | --- |
@@ -83,7 +83,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -98,48 +98,48 @@ sources:
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 比银河更早的光 |
-| Epiphany | 卑鄙者的王冠 |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 卑鄙者的王冠 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 机械造物之谜 |
-| Gear set | 天生银汤匙, 比银河更早的光 |
-| Epiphany | 卑鄙者的王冠, 少年的烦恼 |
+| Motive | The Mechanical Creations Mystery |
+| Gear set | Born With a Silver Spoon, The Pre-Argent Light |
+| Epiphanies | 卑鄙者的王冠, 少年的烦恼 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 异鳞漂泊之谜, 机械造物之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 卑鄙者的王冠 |
-| Note | Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、辐射伤害、暴击率. |
+| Motive | The Scaled Sojourner Mystery, The Mechanical Creations Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 卑鄙者的王冠 |
+| Note | Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、辐射伤害、暴击率. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 异鳞漂泊之谜 |
-| Gear set | 天生银汤匙, 比银河更早的光, 降灵的私语 |
-| Epiphany | 人间悲剧, 神父与面包贼 |
+| Motive | The Scaled Sojourner Mystery |
+| Gear set | Born With a Silver Spoon, The Pre-Argent Light, Séance Whispers |
+| Epiphanies | 人间悲剧, 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 异鳞漂泊之谜, 机械造物之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 卑鄙者的王冠 |
+| Motive | The Scaled Sojourner Mystery, The Mechanical Creations Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 卑鄙者的王冠 |
 | Substats | 绝技准备效率 |
 
 ## Teams and rotations
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Ultimate → basic attack → hold Skill (Basic attacks until the orbs (豆) are full) |
+| Rotation | Tactical Assault entry → Ultimate → Standard Attack → hold Skill (Basic attacks until the orbs (豆) are full) |
 
 ### Teammates for Skink
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Skink](/characters/skink/) + [Detective (The Raven's Claws)](/characters/detective/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
-| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权; Susan: 无声雨之谜, 比银河更早的光; Feys: 小聪明之谜, 侍从的准则. |
+| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right; Susan: The Silent Rain Mystery, The Pre-Argent Light; Feys: The Clever Tricks Mystery, Retainer's Code. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -154,7 +154,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | basic attack → hold Skill → Ultimate (Build darts (短镖) with attacks, hold the Skill to fire them all, then use the Ultimate to give the team a Radiatio damage bonus) |
+| Rotation | Standard Attack → hold Skill → Ultimate (Build darts (短镖) with attacks, hold the Skill to fire them all, then use the Ultimate to give the team a Radiatio damage bonus) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -172,4 +172,4 @@ sources:
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
-| Reason | The creator explains that his damage buff comes from holding Skill, whose darts refill only through Tactical Assault and basic attack, so after a Tactical Assault entry he must basic-attack for a few seconds to fill it. |
+| Reason | The creator explains that his damage buff comes from holding Skill, whose darts refill only through Tactical Assault and Standard Attack, so after a Tactical Assault entry he must basic-attack for a few seconds to fill it. |

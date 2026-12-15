@@ -86,15 +86,15 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate |
+| Skill priority | Skill > Standard Attack > Ultimate |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | 破势伤害 > 击破增势 > Skill > Ultimate > basic attack |
+| Skill priority | 破势伤害 > 击破增势 > Skill > Ultimate > Standard Attack |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -104,48 +104,48 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 形式主义之谜, 生死相依之谜 |
-| Gear set | 精英主义 |
-| Epiphany | 雷霆之击 |
+| Motive | The Formalism Mystery, The Entwined Fates Mystery |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 精英主义 |
-| Epiphany | 雷霆之击 |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 形式主义之谜, 生死相依之谜 |
-| Gear set | 精英主义, 嗨，方块杰克 |
-| Epiphany | 雷霆之击 |
+| Motive | The Formalism Mystery, The Entwined Fates Mystery |
+| Gear set | Elitism, Hey, Jack |
+| Epiphanies | 雷霆之击 |
 | Substats | 破势伤害、攻击力%、全技能等级、战技等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 形式主义之谜, 昔日身影之谜 |
-| Gear set | 精英主义 |
-| Epiphany | 雷霆之击 |
-| Note | Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 破势伤害、击破增势、绝技准备、攻击力%. |
+| Motive | The Formalism Mystery, The Remembered Figure Mystery |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
+| Note | Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、绝技准备、攻击力%. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 形式主义之谜 |
-| Gear set | 嗨，方块杰克 |
-| Epiphany | 人间悲剧, 雷霆之击 |
-| Note | Reactor: 方铅矿, 压缩钨 and 荧光铀 in Rex's team; 重黑铅, 压缩钨 and 红莲玉 in a direct-damage team. |
+| Motive | The Formalism Mystery |
+| Gear set | Hey, Jack |
+| Epiphanies | 人间悲剧, 雷霆之击 |
+| Note | Reactor: Galena, Wolframite and Fluorescent Uranium in Rex's team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 形式主义之谜 |
-| Gear set | 精英主义 |
-| Epiphany | 雷霆之击 |
+| Motive | The Formalism Mystery |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
 | Substats | 破势伤害/全技能等级/攻击百分比/技能等级 |
 
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| reference combo | Skill (He enters by Tactical Assault with a full energy bar, so a short Skill on entry stores a ball); Ultimate (The Ultimate gives a second ball); hold Skill (With two balls, hold Skill for the enhanced Skill that breaks toughness fast); basic attack → Dodge → basic attack → Dodge → basic attack → Skill → basic attack → Dodge → basic attack → Dodge → basic attack → Skill → hold Skill (Then alternate basic attacks and dodges) |
+| reference combo | Skill (He enters by Tactical Assault with a full energy bar, so a short Skill on entry stores a ball); Ultimate (The Ultimate gives a second ball); hold Skill (With two balls, hold Skill for the enhanced Skill that breaks toughness fast); Standard Attack → Dodge → Standard Attack → Dodge → Standard Attack → Skill → Standard Attack → Dodge → Standard Attack → Dodge → Standard Attack → Skill → hold Skill (Then alternate basic attacks and dodges) |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -153,18 +153,18 @@ sources:
 
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Ultimate → Skill (The Skill builds orbs (球)); hold Skill → basic attack → Skill (Hold Skill, then a string of basic attacks, then Skill again to build orbs) |
+| Rotation | Tactical Assault entry → Ultimate → Skill (The Skill builds orbs (球)); hold Skill → Standard Attack → Skill (Hold Skill, then a string of basic attacks, then Skill again to build orbs) |
 
 ### Teammates for Lorin
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Lorin](/characters/lorin/) + [Rex](/characters/rex/) + [Gucia](/characters/gucia/) + [Grimm](/characters/grimm/) |
-| Note | On the card: Rex: 秩序与罚之谜, 服务与保护; Gucia: 象牙塔之谜, 天生银汤匙; Grimm: 闪光灯之谜, 降灵的私语. |
+| Note | On the card: Rex: The Ordinance Mystery, To Serve and Protect; Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Grimm: The Flashbulb Mystery, Séance Whispers. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Skill → Ultimate → hold Skill; basic attack → Skill → hold Skill (The basic attack is the 5th hit) |
+| Rotation | Tactical Assault → Skill → Ultimate → hold Skill; Standard Attack → Skill → hold Skill (The basic attack is the 5th hit) |
 
 ### Team for Lorin
 
@@ -178,7 +178,7 @@ sources:
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry; Skill (A rising punch (升龙拳)); basic attack (To land); Ultimate; hold Skill (The Ultimate and Skill fill the beans (豆子) of his passive gauge and unlock the enhanced Skill; held, it throws punches that go on hands-off); switch (Switch out the moment the punches start) |
+| Rotation | Tactical Assault entry; Skill (A rising punch (升龙拳)); Standard Attack (To land); Ultimate; hold Skill (The Ultimate and Skill fill the beans (豆子) of his passive gauge and unlock the enhanced Skill; held, it throws punches that go on hands-off); switch (Switch out the moment the punches start) |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -186,7 +186,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Ultimate → Skill → basic attack; hold Skill (After landing, hold Skill for a string of punches); basic attack → Dodge → basic attack → Dodge → basic attack (The creator says this fills energy fastest); Skill → basic attack → hold Skill (Repeat once after landing, then leave on a held Skill) |
+| Rotation | Tactical Assault entry → Ultimate → Skill → Standard Attack; hold Skill (After landing, hold Skill for a string of punches); Standard Attack → Dodge → Standard Attack → Dodge → Standard Attack (The creator says this fills energy fastest); Skill → Standard Attack → hold Skill (Repeat once after landing, then leave on a held Skill) |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |

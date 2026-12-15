@@ -23,9 +23,10 @@ Placeholders, each a Simplified name of the pinned game data (records/pins.json)
 {chr:X} release-roster `name` (雾宁 and 海基 are the Detective's two forms, shown with that form's
 epithet), {motive:X}, {suit:X}, {catalyst:X} (release-motives/-suits/-catalysts `name`), {el:X}
 (records/terms.json), {dupe:n}, {term:X} (records/community-names.json `words`). Characters come from records/characters.json in each language;
-Motives from records/community-names.json where a notice gives an official name, otherwise the
-Simplified name in en, ja and ko and its s2tw conversion in zh-tw (owner, 2026-12-14); suits and
-catalysts the same. The data names are kept in records/community-terms.json, which this script
+Motives, suits and catalysts by the client's name in each language (records/gametext.json, from
+sp.csxylic.com; owner, 2026-12-15), else records/community-names.json where a notice gives an
+official name, otherwise the Simplified name in en, ja and ko and its s2tw conversion in zh-tw
+(owner, 2026-12-14). The data names are kept in records/community-terms.json, which this script
 writes whenever cache/lab/ holds the data, so that a clone without cache/ builds the same pages.
 In Korean, a particle right after a placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit.
 
@@ -53,6 +54,7 @@ REC = RECORDS / 'community'
 LAB = ROOT / 'cache' / 'lab'
 TERMS = RECORDS / 'community-terms.json'
 NAMES = RECORDS / 'community-names.json'
+GAMETEXT = RECORDS / 'gametext.json'
 
 LANGS = ('en', 'zh-tw', 'zh-cn', 'ja', 'ko')
 TEXT_LANGS = ('en', 'zh-tw', 'ja', 'ko')  # the languages a claim is written in; zh-cn is converted
@@ -303,6 +305,9 @@ class Names:
         self.order = [c['slug'] for c in self.chars]
         self.elements = load(RECORDS / 'terms.json')['element']
         self.hand = load(NAMES)
+        # The client's names in each language (records/gametext.json, pipeline/build_gametext.py), by id.
+        gt = load(GAMETEXT) if GAMETEXT.exists() else {}
+        self.gametext = {group: {x['id']: x['name'] for x in gt.get(key, [])} for group, key in (('motives', 'motives'), ('suits', 'suits'), ('catalysts', 'catalysts'))}
         if (LAB / 'release-roster.json').exists() and all((LAB / f).exists() for f in ('release-motives.json', 'release-suits.json', 'release-catalysts.json')):
             self.terms = self._from_lab()
             self.from_lab = True
@@ -364,6 +369,9 @@ class Names:
             raise Bad(f'{{{kind}:{name}}}: not a name in release-{group}.json')
         if lang == 'zh-cn':
             return name
+        game = self.gametext.get(group, {}).get(r['id'])
+        if game:
+            return game[REC_LANG[lang]]
         official = self.hand.get(group, {}).get(r['id'], {})
         if REC_LANG[lang] in official:
             return official[REC_LANG[lang]]
@@ -1167,7 +1175,8 @@ def build(rec):
 
 
 def home_rows(info):
-    """Keep one row linking /community/ in each hand-written home page, after the versions row; none without the section."""
+    """Keep one row linking /community/ in each hand-written home page, after the versions or systems row (the
+    sections' order: AGENTS.md); none without the section."""
     for lang in LANGS:
         f = DOCS / PREFIX[lang] / 'index.md'
         if not f.exists():
@@ -1180,9 +1189,9 @@ def home_rows(info):
             n, v = info['n'], info['v']
             cell = t['home'].format(n=n, s='' if n == 1 else 's', v=v, vs='' if v == 1 else 's', platforms=t['sep'].join(info['platforms']))
             row = f'| [{HOME_LABEL[lang]}]{link} | {cell} |'
-            at_ = max((i for i, ln in enumerate(lines) if ln.startswith('| [') and f'(/{PREFIX[lang]}versions/)' in ln), default=None)
+            at_ = max((i for i, ln in enumerate(lines) if ln.startswith('| [') and any(f'(/{PREFIX[lang]}{s}/)' in ln for s in ('versions', 'systems'))), default=None)
             if at_ is None:
-                die(f'{f}: no versions row to put the community row after')
+                die(f'{f}: no versions or systems row to put the community row after')
             lines.insert(at_ + 1, row)
         f.write_text('\n'.join(lines), encoding='utf-8')
 

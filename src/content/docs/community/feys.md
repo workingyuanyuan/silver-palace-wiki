@@ -97,7 +97,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack > Ultimate > Skill > Tactical Assault |
+| Skill priority | Standard Attack > Ultimate > Skill > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -108,44 +108,44 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 小聪明之谜, 骑士精神之谜 |
-| Gear set | 侍从的准则 |
-| Epiphany | 钻石项链 |
+| Motive | The Clever Tricks Mystery, The Chivalry Mystery |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 侍从的准则 |
-| Epiphany | 钻石项链 |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 小聪明之谜 |
-| Gear set | 比银河更早的光, 侍从的准则 |
-| Epiphany | 少年的烦恼, 再见，骑士时代 |
+| Motive | The Clever Tricks Mystery |
+| Gear set | The Pre-Argent Light, Retainer's Code |
+| Epiphanies | 少年的烦恼, 再见，骑士时代 |
 | Substats | 绝技充能效率,防御力%,防御力,战技等级 |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Tip | Asked whether she can wear 天生银汤匙, the creator replied yes, but set effects of the same name do not stack. |
+| Tip | Asked whether she can wear Born With a Silver Spoon, the creator replied yes, but set effects of the same name do not stack. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜 |
-| Gear set | 侍从的准则 |
-| Epiphany | 钻石项链 |
-| Note | Skill priority on the card: basic attack > Ultimate = Skill > Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、生命值%、防御力%、护盾强效. |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
+| Note | Skill priority on the card: Standard Attack > Ultimate = Skill > Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、生命值%、防御力%、护盾强效. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Gear set | 侍从的准则 |
-| Epiphany | 钻石项链 |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
 | Note | From the creator's buff card, with her signature Motive: Tactical Assault gives Ultimate charge and the shield gives ATK. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
-| Gear set | 侍从的准则 |
-| Epiphany | 再见，骑士时代, 钻石项链 |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | Retainer's Code |
+| Epiphanies | 再见，骑士时代, 钻石项链 |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
@@ -153,9 +153,9 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 骑士精神之谜, 小聪明之谜, 野家族之谜 |
-| Gear set | 侍从的准则 |
-| Epiphany | 钻石项链 |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
 | Substats | 绝技准备效率 |
 
 ## Teams and rotations
@@ -169,7 +169,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Feys](/characters/feys/) + [Detective (The Raven's Claws)](/characters/detective/) + [Susan](/characters/susan/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权; Susan: 无声雨之谜, 比银河更早的光; Cordelia: 青春期之谜, 城市的螺丝. |
+| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right; Susan: The Silent Rain Mystery, The Pre-Argent Light; Cordelia: The Adolescence Mystery, Cogs of the City. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -183,7 +183,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Charged Attack → basic attack → switch (Spend all bullets with Charged Attack to shield the team, then stay on field with basic attack until the Reactor energy is full, and switch) |
+| Rotation | Charged Attack → Standard Attack → switch (Spend all bullets with Charged Attack to shield the team, then stay on field with Standard Attack until the Reactor energy is full, and switch) |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
@@ -191,7 +191,7 @@ sources:
 
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
-| Rotation | Ultimate → Skill → hold basic attack → basic attack ×3 → Parry (Hold basic attack to spend her energy; a right-click Parry ends the round) |
+| Rotation | Ultimate → Skill → hold basic attack → Standard Attack ×3 → Parry (Hold Standard Attack to spend her energy; a right-click Parry ends the round) |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -199,8 +199,8 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Cold start (about 5.5 s) | basic attack → Ultimate → Skill → hold basic attack → basic attack (Skill enters aiming; hold basic attack to fire every bullet, one more basic attack, then switch out) |
-| Hot start (4.5 s) | Tactical Assault entry → Ultimate → Skill → hold basic attack → basic attack |
+| Cold start (about 5.5 s) | Standard Attack → Ultimate → Skill → hold basic attack → Standard Attack (Skill enters aiming; hold basic attack to fire every bullet, one more basic attack, then switch out) |
+| Hot start (4.5 s) | Tactical Assault entry → Ultimate → Skill → hold basic attack → Standard Attack |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -219,8 +219,8 @@ sources:
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Tip | After her Tactical Assault, tap Skill and then hold basic attack to shield the team, then swap out; in this team she skips her Ultimate, which the creator says adds little and does low damage. |
-| Tip | Save the Reactor energy so [Feys](/characters/feys/) comes in with her Tactical Assault: the creator says her gear triggers on it, and 侍从的准则 also needs a shield after it. |
+| Tip | After her Tactical Assault, tap Skill and then hold Standard Attack to shield the team, then swap out; in this team she skips her Ultimate, which the creator says adds little and does low damage. |
+| Tip | Save the Reactor energy so [Feys](/characters/feys/) comes in with her Tactical Assault: the creator says her gear triggers on it, and Retainer's Code also needs a shield after it. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |

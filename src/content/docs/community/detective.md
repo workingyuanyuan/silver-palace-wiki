@@ -82,7 +82,7 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says to think of [Detective (The Raven's Claws)](/characters/detective/) at first as a direct-damage dealer who deals damage with Skill. |
-| Tip | The creator calls [Detective (The Raven's Claws)](/characters/detective/) very simple: Skill when you have bullets, basic attack when you do not, which suits new players learning the game. |
+| Tip | The creator calls [Detective (The Raven's Claws)](/characters/detective/) very simple: Skill when you have bullets, Standard Attack when you do not, which suits new players learning the game. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
@@ -118,15 +118,15 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate |
+| Skill priority | Standard Attack > Skill > Ultimate |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack (30.7%) > Skill (30.5%) > Ultimate (13.9%) > Tactical Assault (3.8%) |
+| Skill priority | Standard Attack (30.7%) > Skill (30.5%) > Ultimate (13.9%) > Tactical Assault (3.8%) |
 | 本性 | 本性 2 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
@@ -151,64 +151,64 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | The Doppelganger Mystery, 洞若观火之谜 |
-| Gear set | 天授君权 |
-| Epiphany | 莫戈街惨案 |
+| Motive | The Doppelganger Mystery, The Lucidity Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 莫戈街惨案 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 天授君权 |
-| Epiphany | 莫戈街惨案 |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 莫戈街惨案 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | The Doppelganger Mystery, 白银失窃之谜 |
-| Gear set | 天授君权 |
-| Epiphany | 最后一叶 |
+| Motive | The Doppelganger Mystery, The Stolen Silver Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 最后一叶 |
 | Substats | 暴击率、暴击伤害、全技能等级、攻击力百分比 |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Tip | Recommended Epiphany: 最后一叶, which the creator finds deals 5–8% more damage than 莫戈街惨案. |
-| Tip | Most of her crit rate comes from her Epiphany sub-stats; until those crit stats are maxed, the creator suggests 火与烬 as the 4-piece, then handing it to [Cinderella](/characters/cinderella/) and switching back to 天授君权. |
+| Tip | Recommended Epiphanies: 最后一叶, which the creator finds deals 5–8% more damage than 莫戈街惨案. |
+| Tip | Most of her crit rate comes from her Epiphanies sub-stats; until those crit stats are maxed, the creator suggests Embers and Flame as the 4-piece, then handing it to [Cinderella](/characters/cinderella/) and switching back to Queen's Divine Right. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | The Doppelganger Mystery, 小飞侠之谜, 洞若观火之谜 |
-| Gear set | 天授君权 |
-| Epiphany | 莫戈街惨案 |
-| Note | 小飞侠之谜 and 洞若观火之谜 are equal second choices. Skill priority on the card: Skill > basic attack = Ultimate > Tactical Assault. The card's Epiphany box also lists four stats: 暴击伤害、暴击率、攻击力%、全技能等级+1. |
+| Motive | The Doppelganger Mystery, The Peter Pan Mystery, The Lucidity Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 莫戈街惨案 |
+| Note | The Peter Pan Mystery and The Lucidity Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack = Ultimate > Tactical Assault. The card's Epiphanies box also lists four stats: 暴击伤害、暴击率、攻击力%、全技能等级+1. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | The Doppelganger Mystery, 小飞侠之谜, 洞若观火之谜 |
-| Gear set | 天授君权 |
-| Catalyst | 黑索金, 金托帕, 金榍石 |
-| Epiphany | 莫戈街惨案, 最后一叶 |
-| Note | The card shows the female Detective (Detective (The Raven's Claws)); for the suppression character of the team the creator names 重黑铅, 压缩钨 and 红莲玉. |
+| Motive | The Doppelganger Mystery, The Peter Pan Mystery, The Lucidity Mystery |
+| Gear set | Queen's Divine Right |
+| Catalyst | Hexogen, Golden Topaz, Titanite |
+| Epiphanies | 莫戈街惨案, 最后一叶 |
+| Note | The card shows the female Detective (Detective (The Raven's Claws)); for the suppression character of the team the creator names Heavy Black Lead, Wolframite and Lotus Agate. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | The Doppelganger Mystery, 秩序与罚之谜, 小飞侠之谜, 白银失窃之谜, 围猎者之谜, 雏鸟破壳之谜, 洞若观火之谜 |
-| Gear set | 天授君权 |
-| Epiphany | 最后一叶 |
+| Motive | The Doppelganger Mystery, The Ordinance Mystery, The Peter Pan Mystery, The Stolen Silver Mystery, The Hunted Hunter Mystery, The Hatching Fledgling Mystery, The Lucidity Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 最后一叶 |
 | Substats | 暴击/暴伤/全技能等级/攻击百分比 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
 | The Doppelganger Mystery | 1阶 100% · 5阶 115.4% |
-| 秩序与罚之谜 | 1阶 90.23% |
-| 小飞侠之谜 | 1阶 87.48% |
-| 白银失窃之谜 | 1阶 82.24% |
-| 围猎者之谜 | 1阶 80.09% |
-| 雏鸟破壳之谜 | 1阶 78.87% |
-| 洞若观火之谜 | 1阶 75.46% |
+| The Ordinance Mystery | 1阶 90.23% |
+| The Peter Pan Mystery | 1阶 87.48% |
+| The Stolen Silver Mystery | 1阶 82.24% |
+| The Hunted Hunter Mystery | 1阶 80.09% |
+| The Hatching Fledgling Mystery | 1阶 78.87% |
+| The Lucidity Mystery | 1阶 75.46% |
 | Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Motive: The Doppelganger Mystery first, then 秩序与罚之谜 and 小飞侠之谜; 白银失窃之谜 and 围猎者之谜 also do well enough for the early game. |
-| Tip | On the Epiphany, Skill level or Ultimate level substats are worth keeping if they come first. |
+| Tip | Motive: The Doppelganger Mystery first, then The Ordinance Mystery and The Peter Pan Mystery; The Stolen Silver Mystery and The Hunted Hunter Mystery also do well enough for the early game. |
+| Tip | On the Epiphanies, Skill level or Ultimate level substats are worth keeping if they come first. |
 
 ## Teams and rotations
 
@@ -221,7 +221,7 @@ sources:
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
 | Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Susan](/characters/susan/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
-| Rotation | Feys: basic attack ×4 → Skill → Charged Attack → Ultimate; Susan: Skill → hold Skill → Charged Attack → Ultimate; Tinsley: Charged Attack ×2 → Skill → basic attack ×4 → Ultimate; Ultimate → Skill ×2 → basic attack → Skill ×4 → basic attack → Skill → hold Skill → Execution. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+| Rotation | Feys: Standard Attack ×4 → Skill → Charged Attack → Ultimate; Susan: Skill → hold Skill → Charged Attack → Ultimate; Tinsley: Charged Attack ×2 → Skill → Standard Attack ×4 → Ultimate; Ultimate → Skill ×2 → Standard Attack → Skill ×4 → Standard Attack → Skill → hold Skill → Execution. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
 
 ### Detective gravity team, second loadout
 
@@ -231,7 +231,7 @@ sources:
 
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
-| energy-building combos (攒能连招) | Skill ×2 → basic attack → Skill (With 2 or more bullets: two short Skills, a basic attack to close in, then Skill (combo 1)); Skill ×3 → Charged Attack (With more bullets: three Skills, then an enhanced Charged Attack (combo 2)); basic attack ×5 → Skill (With no bullets: a basic-attack string, then Skill, which goes straight to its third hit (combo 3)); hold Skill → Execution (When the energy bar is full, hold Skill to deal damage and use Execution (F) with it; the creator says total damage is higher. The Ultimate is used whenever ready) |
+| energy-building combos (攒能连招) | Skill ×2 → Standard Attack → Skill (With 2 or more bullets: two short Skills, a basic attack to close in, then Skill (combo 1)); Skill ×3 → Charged Attack (With more bullets: three Skills, then an enhanced Charged Attack (combo 2)); Standard Attack ×5 → Skill (With no bullets: a basic-attack string, then Skill, which goes straight to its third hit (combo 3)); hold Skill → Execution (When the energy bar is full, hold Skill to deal damage and use Execution (F) with it; the creator says total damage is higher. The Ultimate is used whenever ready) |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -243,11 +243,11 @@ sources:
 | --- | --- |
 | Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) + [Cynthia II](/characters/cynthia-ii/) or [Susan](/characters/susan/) + [Gratia](/characters/gratia/) |
 | Note | Breaker Tinsley if you got her from the standard banner, else the 4-star Captain Kaboom; support Cynthia II, or Susan when Cynthia II is in another team. The team screen at 13:36 shows Detective (The Raven's Claws), Tinsley, Cynthia II and Gratia. |
-| Rotation | Tactical Assault entry → Skill → basic attack (Weave Skills between basic attacks); Skill (Enhanced Skill once the gauge is full; repeat); Ultimate (Use the Ultimate whenever it is ready) |
+| Rotation | Tactical Assault entry → Skill → Standard Attack (Weave Skills between basic attacks); Skill (Enhanced Skill once the gauge is full; repeat); Ultimate (Use the Ultimate whenever it is ready) |
 
 |  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
 | --- | --- |
-| Reason | In the creator's team, [Susan](/characters/susan/) gathers enemies and buffs the protagonist through her Motive and Epiphany, [Cordelia](/characters/cordelia/) as sub-DPS adds close-range damage, and [Feys](/characters/feys/) again provides shields. |
+| Reason | In the creator's team, [Susan](/characters/susan/) gathers enemies and buffs the protagonist through her Motive and Epiphanies, [Cordelia](/characters/cordelia/) as sub-DPS adds close-range damage, and [Feys](/characters/feys/) again provides shields. |
 
 ### Gravity team (重力队)
 
@@ -266,11 +266,11 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Cynthia II: 午间梦之谜, 比银河更早的光; Feys: 小聪明之谜, 天生银汤匙; Cordelia: 青春期之谜, 城市的螺丝. |
+| Note | On the card: Cynthia II: The Daydream Mystery, The Pre-Argent Light; Feys: The Clever Tricks Mystery, Born With a Silver Spoon; Cordelia: The Adolescence Mystery, Cogs of the City. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Skill ×2 → basic attack → Skill → Charged Attack (Skill hits 1 and 2, the 5th basic attack, then Skill hit 3); Skill ×2 → hold Skill → Ultimate → Execution (Skill hits 1 and 2, then hold Skill, Ultimate and Execution to finish); Skill ×2 → basic attack → Skill → Charged Attack → Skill ×2 → hold Skill (Same pattern again: the basic attack is the 5th hit) |
+| Rotation | Tactical Assault → Skill ×2 → Standard Attack → Skill → Charged Attack (Skill hits 1 and 2, the 5th basic attack, then Skill hit 3); Skill ×2 → hold Skill → Ultimate → Execution (Skill hits 1 and 2, then hold Skill, Ultimate and Execution to finish); Skill ×2 → Standard Attack → Skill → Charged Attack → Skill ×2 → hold Skill (Same pattern again: the basic attack is the 5th hit) |
 
 ### Standard team
 
@@ -294,11 +294,11 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Skill → basic attack (Skill (E) into basic attack builds bullets); hold Skill (Hold the Skill to burst once gravity potential (重力势能) is full) |
+| Rotation | Skill → Standard Attack (Skill (E) into Standard Attack builds bullets); hold Skill (Hold the Skill to burst once gravity potential (重力势能) is full) |
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry (Entering with Tactical Assault and using basic attack restore bullets); Skill (With bullets, tap Skill repeatedly to spend them; hits fill the energy bar, and six bullets fill it); hold Skill (A full bar unlocks the enhanced Skill: hold it to fire an enhanced bullet); Ultimate (Use the Ultimate when it is ready, while the supports' buffs are up) |
+| Rotation | Tactical Assault entry (Entering with Tactical Assault and using Standard Attack restore bullets); Skill (With bullets, tap Skill repeatedly to spend them; hits fill the energy bar, and six bullets fill it); hold Skill (A full bar unlocks the enhanced Skill: hold it to fire an enhanced bullet); Ultimate (Use the Ultimate when it is ready, while the supports' buffs are up) |
 
 ### Recommended team for Detective (The Raven's Claws)
 
@@ -319,7 +319,7 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Rotation | Skill ×2 → basic attack (The core combo: two taps of Skill, then one basic attack; twice fills core energy and unlocks the enhanced Skill); Tactical Assault entry → Skill ×2 → basic attack → Skill ×2 → basic attack → Execution (Execution is delayed because The Doppelganger Mystery needs four Skills to stack fully); hold Skill → Ultimate → Skill ×2 → basic attack → Skill ×2 → basic attack → hold Skill |
+| Rotation | Skill ×2 → Standard Attack (The core combo: two taps of Skill, then one basic attack; twice fills core energy and unlocks the enhanced Skill); Tactical Assault entry → Skill ×2 → Standard Attack → Skill ×2 → Standard Attack → Execution (Execution is delayed because The Doppelganger Mystery needs four Skills to stack fully); hold Skill → Ultimate → Skill ×2 → Standard Attack → Skill ×2 → Standard Attack → hold Skill |
 
 ### Hilbert Hotel team with the Detective as controller
 
@@ -334,8 +334,8 @@ sources:
 | --- | --- |
 | Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) + [Firtho](/characters/firtho/) |
 | Note | All four are free characters; the creator says the team has no hidden requirement and works as soon as you have them. |
-| Basic string (eeaea) | Skill → Skill → basic attack → Skill → basic attack. Use the Ultimate whenever it is ready; the rest is free variation, such as eea, eeea or the enhanced heavy attack, balancing bullet use while making sure her attack carries on when you switch out (脱手). |
-| Live fight | Firtho: Ultimate → Skill; Susan: Skill → basic attack → Skill → Ultimate → switch (Her basic-attack combo (普攻连)); Cordelia: Ultimate → basic attack → Charged Attack (Her Ultimate combo (绝技连)); Susan: Skill → Charged Attack (Back to finish the rest of her combo); Ultimate (She can use her Ultimate at once on coming in, to create a window for damage, then any string you choose); Cordelia: Skill → switch (Start her Skill combo (技能连) and switch to Detective (The Raven's Claws) for damage); Cordelia: basic attack → Parry → basic attack → Charged Attack (Switch back to finish her combo; once her heavy attack is out, switch back to Detective (The Raven's Claws) for damage). After that, going by the timing, have Susan use her ambush combo (奇袭连) to renew the buffs. |
+| Basic string (eeaea) | Skill → Skill → Standard Attack → Skill → Standard Attack. Use the Ultimate whenever it is ready; the rest is free variation, such as eea, eeea or the enhanced heavy attack, balancing bullet use while making sure her attack carries on when you switch out (脱手). |
+| Live fight | Firtho: Ultimate → Skill; Susan: Skill → Standard Attack → Skill → Ultimate → switch (Her basic-attack combo (普攻连)); Cordelia: Ultimate → Standard Attack → Charged Attack (Her Ultimate combo (绝技连)); Susan: Skill → Charged Attack (Back to finish the rest of her combo); Ultimate (She can use her Ultimate at once on coming in, to create a window for damage, then any string you choose); Cordelia: Skill → switch (Start her Skill combo (技能连) and switch to Detective (The Raven's Claws) for damage); Cordelia: Standard Attack → Parry → Standard Attack → Charged Attack (Switch back to finish her combo; once her heavy attack is out, switch back to Detective (The Raven's Claws) for damage). After that, going by the timing, have Susan use her ambush combo (奇袭连) to renew the buffs. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -361,7 +361,7 @@ sources:
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Tip | Her use: basic attack builds bullets (shown above the bar); with enough bullets, use Skill repeatedly; when the lower bar fills, hold Skill for a big attack; use the Ultimate when it is ready. |
+| Tip | Her use: Standard Attack builds bullets (shown above the bar); with enough bullets, use Skill repeatedly; when the lower bar fills, hold Skill for a big attack; use the Ultimate when it is ready. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
@@ -374,4 +374,4 @@ sources:
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator says that on the field you fire all six Skill shots, then hold Skill for the charged burst, and that her Ultimate and basic attack matter little; the creator puts the charged Skill at about one round per 10 seconds, by feel. |
+| Tip | The creator says that on the field you fire all six Skill shots, then hold Skill for the charged burst, and that her Ultimate and Standard Attack matter little; the creator puts the charged Skill at about one round per 10 seconds, by feel. |

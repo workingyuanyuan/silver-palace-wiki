@@ -66,7 +66,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -77,41 +77,41 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | The Duplicity Mystery, 睡美人之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 丰草区的理发师 |
+| Motive | The Duplicity Mystery, The Sleeping Beauty Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 丰草区的理发师 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 比银河更早的光 |
-| Epiphany | 丰草区的理发师 |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 丰草区的理发师 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | The Duplicity Mystery, 睡美人之谜 |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 丰草区的理发师 |
+| Motive | The Duplicity Mystery, The Sleeping Beauty Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 丰草区的理发师 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 午间梦之谜, 睡美人之谜, The Duplicity Mystery |
-| Gear set | 比银河更早的光 |
-| Epiphany | 风草区的理发师 |
-| Note | 睡美人之谜 and The Duplicity Mystery are equal second choices. Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、凝结伤害、防御力%. |
+| Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Duplicity Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 风草区的理发师 |
+| Note | The Sleeping Beauty Mystery and The Duplicity Mystery are equal second choices. Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、凝结伤害、防御力%. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Motive | The Duplicity Mystery |
-| Gear set | 天生银汤匙, 降灵的私语 |
-| Epiphany | 人间悲剧, 神父与面包贼 |
+| Gear set | Born With a Silver Spoon, Séance Whispers |
+| Epiphanies | 人间悲剧, 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Gear set | 降灵的私语 |
-| Epiphany | 丰草区的理发师 |
+| Gear set | Séance Whispers |
+| Epiphanies | 丰草区的理发师 |
 | Substats | 绝技准备效率 |
-| Note | Motives: any except 狩猎眼之谜. |
+| Note | Motives: any except The Hunting Eye Mystery. |
 
 ## Teams and rotations
 
@@ -128,11 +128,11 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Argos](/characters/argos/) + [Bentham](/characters/bentham/) + [Cynthia II](/characters/cynthia-ii/) + [Tinsley](/characters/tinsley/) |
-| Note | On the card: Bentham: 不朽皮囊之谜, 生命伪像; Cynthia II: 午间梦之谜, 降灵的私语; Tinsley: 隐秘齿轮之谜, 百年学术积累. |
+| Note | On the card: Bentham: The Undying Flesh Mystery, Illusion of Life; Cynthia II: The Daydream Mystery, Séance Whispers; Tinsley: The Unrecognised Gear Mystery, Centuries of Wisdom. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → basic attack → Skill (The 3rd basic hit, then Skill: wave champagne (波澜香槟)); Ultimate → Skill (Skill: full-foam champagne (满沫香槟)) |
+| Rotation | Tactical Assault → Standard Attack → Skill (The 3rd basic hit, then Skill: wave champagne (波澜香槟)); Ultimate → Skill (Skill: full-foam champagne (满沫香槟)) |
 
 ### Team for Argos
 
@@ -146,12 +146,12 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Tip | The card pairs him with [Bentham](/characters/bentham/) and any suppressor; for his Gear the creator recommends only 降灵的私语, mainly to support [Bentham](/characters/bentham/). |
+| Tip | The card pairs him with [Bentham](/characters/bentham/) and any suppressor; for his Implements the creator recommends only Séance Whispers, mainly to support [Bentham](/characters/bentham/). |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Cold start (about 3.9 s) | Skill → basic attack ×3 → Skill → Ultimate → hold Skill (Leave on a held Skill) |
-| Hot start (3 s) | Tactical Assault entry → basic attack → Skill → Ultimate → hold Skill (Basic attacks add to the core bar even when they miss, and Reactor Energy is sure to fill) |
+| Cold start (about 3.9 s) | Skill → Standard Attack ×3 → Skill → Ultimate → hold Skill (Leave on a held Skill) |
+| Hot start (3 s) | Tactical Assault entry → Standard Attack → Skill → Ultimate → hold Skill (Basic attacks add to the core bar even when they miss, and Reactor Energy is sure to fill) |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |

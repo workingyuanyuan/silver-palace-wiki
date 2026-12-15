@@ -99,7 +99,7 @@ sources:
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator calls [Rex](/characters/rex/) the only pure damage dealer among the standard characters: his basic attack feels very good, attacks quickly and is easy to pick up. |
+| Tip | The creator calls [Rex](/characters/rex/) the only pure damage dealer among the standard characters: his Standard Attack feels very good, attacks quickly and is easy to pick up. |
 
 ## Pulls
 
@@ -111,11 +111,11 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate |
+| Skill priority | Standard Attack > Skill > Ultimate |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
@@ -123,7 +123,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Resonance Effect DMG (80.2%) > basic attack (10.4%) > Skill (6.1%) > Ultimate (2.5%) > Tactical Assault (0.8%) |
+| Skill priority | Resonance Effect DMG (80.2%) > Standard Attack (10.4%) > Skill (6.1%) > Ultimate (2.5%) > Tactical Assault (0.8%) |
 | 本性 | 本性 1 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
@@ -153,66 +153,66 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 围猎者之谜 |
-| Gear set | 服务与保护 |
-| Epiphany | 魔犬的诅咒 |
+| Motive | The Ordinance Mystery, The Hunted Hunter Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 服务与保护 |
-| Epiphany | 魔犬的诅咒 |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
 | Substats | 谐振双暴（不是常规双暴） |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 白银失窃之谜 |
-| Gear set | 服务与保护 |
-| Epiphany | 魔犬的诅咒 |
+| Motive | The Ordinance Mystery, The Stolen Silver Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
 | Substats | 谐振暴击、谐振暴击倍率、全技能等级、攻击力% |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 雏鸟破壳之谜, 白银失窃之谜 |
-| Gear set | 服务与保护 |
-| Epiphany | 魔犬的诅咒 |
-| Note | 雏鸟破壳之谜 and 白银失窃之谜 are equal second choices. Skill priority on the card: Skill > basic attack > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、电激伤害. |
+| Motive | The Ordinance Mystery, The Hatching Fledgling Mystery, The Stolen Silver Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
+| Note | The Hatching Fledgling Mystery and The Stolen Silver Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、电激伤害. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 围猎者之谜 |
-| Gear set | 服务与保护 |
-| Catalyst | 夜明方, 电气石, 电锡石 |
-| Epiphany | 雷霆之击 |
-| Note | For the suppression or healing character of his team the creator names 方铅矿, 压缩钨 and 红莲玉. |
+| Motive | The Ordinance Mystery, The Hunted Hunter Mystery |
+| Gear set | To Serve and Protect |
+| Catalyst | Nightshine Pearl, Tourmaline, Refined Tourmaline |
+| Epiphanies | 雷霆之击 |
+| Note | For the suppression or healing character of his team the creator names Galena, Wolframite and Lotus Agate. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, The Doppelganger Mystery, 小飞侠之谜, 白银失窃之谜, 围猎者之谜, 雏鸟破壳之谜 |
-| Gear set | 服务与保护, 生命伪像 |
-| Epiphany | 魔犬的诅咒 |
+| Motive | The Ordinance Mystery, The Doppelganger Mystery, The Peter Pan Mystery, The Stolen Silver Mystery, The Hunted Hunter Mystery, The Hatching Fledgling Mystery |
+| Gear set | To Serve and Protect, Illusion of Life |
+| Epiphanies | 魔犬的诅咒 |
 | Substats | 谐振暴击/谐振暴击倍率/攻击百分比/全技能等级 |
-| Note | The card shows 服务与保护; the creator switches to 生命伪像 once 秩序与罚之谜 is at refinement 5. |
+| Note | The card shows To Serve and Protect; the creator switches to Illusion of Life once The Ordinance Mystery is at refinement 5. |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
-| 秩序与罚之谜 | 1阶 100% · 5阶 115.1% |
+| The Ordinance Mystery | 1阶 100% · 5阶 115.1% |
 | The Doppelganger Mystery | 1阶 86.49% |
-| 小飞侠之谜 | 1阶 75.6% |
-| 白银失窃之谜 | 1阶 73.6% |
-| 围猎者之谜 | 1阶 71.52% |
-| 雏鸟破壳之谜 | 1阶 69.86% |
+| The Peter Pan Mystery | 1阶 75.6% |
+| The Stolen Silver Mystery | 1阶 73.6% |
+| The Hunted Hunter Mystery | 1阶 71.52% |
+| The Hatching Fledgling Mystery | 1阶 69.86% |
 | Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | His signature Motive 秩序与罚之谜 gives a lot of Resonance Crit Rate and Crit DMG for steadier damage (fully built, his Resonance Crit Rate reaches 100%); at refinement 5 he overflows on Resonance Crit, so switch his Gear to 生命伪像. Next best: The Doppelganger Mystery, then only 小飞侠之谜 and 白银失窃之谜. |
+| Tip | His signature Motive The Ordinance Mystery gives a lot of Resonance Crit Rate and Crit DMG for steadier damage (fully built, his Resonance Crit Rate reaches 100%); at refinement 5 he overflows on Resonance Crit, so switch his Implements to Illusion of Life. Next best: The Doppelganger Mystery, then only The Peter Pan Mystery and The Stolen Silver Mystery. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
-| Motive | 秩序与罚之谜, 雏鸟破壳之谜, 围猎者之谜, 白银失窃之谜 |
-| Gear set | 服务与保护 |
-| Epiphany | 魔犬的诅咒, 雷霆之击 |
-| Note | The creator calls either Epiphany fine: in the creator's test the clear took 2:41 with 魔犬的诅咒 and 2:42 with 雷霆之击. For the set, wear one that adds Resonance crit multiplier. |
+| Motive | The Ordinance Mystery, The Hatching Fledgling Mystery, The Hunted Hunter Mystery, The Stolen Silver Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒, 雷霆之击 |
+| Note | The creator calls either Epiphanies fine: in the creator's test the clear took 2:41 with 魔犬的诅咒 and 2:42 with 雷霆之击. For the set, wear one that adds Resonance crit multiplier. |
 
 ## Teams and rotations
 
@@ -225,11 +225,11 @@ sources:
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
 | Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) or [Morgane](/characters/morgane/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
-| Rotation | Feys: basic attack ×4 → Skill → Charged Attack → Ultimate; Grimm: Skill ×2 → Ultimate → basic attack ×2 → Skill; Lorin: Ultimate → Skill → hold Skill → basic attack → Dodge → basic attack → Dodge → basic attack → Skill → basic attack → Dodge → basic attack → Dodge → basic attack → Skill → hold Skill; Skill → basic attack ×2 → Skill → basic attack ×2 → Skill → Ultimate → Execution → Skill → basic attack ×2 → Skill → basic attack ×2 → Skill. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+| Rotation | Feys: Standard Attack ×4 → Skill → Charged Attack → Ultimate; Grimm: Skill ×2 → Ultimate → Standard Attack ×2 → Skill; Lorin: Ultimate → Skill → hold Skill → Standard Attack → Dodge → Standard Attack → Dodge → Standard Attack → Skill → Standard Attack → Dodge → Standard Attack → Dodge → Standard Attack → Skill → hold Skill; Skill → Standard Attack ×2 → Skill → Standard Attack ×2 → Skill → Ultimate → Execution → Skill → Standard Attack ×2 → Skill → Standard Attack ×2 → Skill. Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
 
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
-| reference combo | Skill → basic attack ×2 → Skill → basic attack ×2 (He enters by Tactical Assault with 1 star; two Skill + basic-attack strings fill three stars); Skill (At three stars, the enhanced Skill (强化E)); Ultimate (The creator says the Ultimate hits hard and refills the energy bar); Skill → basic attack ×2 → Skill → basic attack ×2 → Skill (Three stars again quickly, and another enhanced Skill) |
+| reference combo | Skill → Standard Attack ×2 → Skill → Standard Attack ×2 (He enters by Tactical Assault with 1 star; two Skill + basic-attack strings fill three stars); Skill (At three stars, the enhanced Skill (强化E)); Ultimate (The creator says the Ultimate hits hard and refills the energy bar); Skill → Standard Attack ×2 → Skill → Standard Attack ×2 → Skill (Three stars again quickly, and another enhanced Skill) |
 
 ### Rex's Fulmen team
 
@@ -237,7 +237,7 @@ sources:
 | --- | --- |
 | Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Morgane](/characters/morgane/) or [Grimm](/characters/grimm/) + [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
 | Note | A Resonance team: breaker Lorin, support Morgane or the Fulmen 4-star Grimm. The team screens show Rex, Morgane, Lorin, Feys (08:18) and Rex, Lorin, Grimm, Firtho (13:31). |
-| Rotation | Tactical Assault entry → Skill ×2; Skill (Enhanced Skill); Ultimate → Skill ×2 → basic attack (Basic attacks build the Skill gauge); Skill (Enhanced Skill again) |
+| Rotation | Tactical Assault entry → Skill ×2; Skill (Enhanced Skill); Ultimate → Skill ×2 → Standard Attack (Basic attacks build the Skill gauge); Skill (Enhanced Skill again) |
 
 |  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
 | --- | --- |
@@ -255,11 +255,11 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Rex](/characters/rex/) + [Gucia](/characters/gucia/) + [Grimm](/characters/grimm/) + [Lorin](/characters/lorin/) |
-| Note | On the card: Gucia: 象牙塔之谜, 天生银汤匙; Grimm: 闪光灯之谜, 降灵的私语; Lorin: 形式主义之谜, 精英主义. |
+| Note | On the card: Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Grimm: The Flashbulb Mystery, Séance Whispers; Lorin: The Formalism Mystery, Elitism. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Skill ×3 → Ultimate → Skill → Execution → Skill (Skill forms in order: twin batons, long staff, nunchaku; after the Ultimate, twin batons before and after Execution); Dash heavy cleave (疾冲重劈); basic attack ×2 → Skill (The 3rd and 4th basic hits, then twin-baton Skill); Dash heavy cleave (疾冲重劈), then nunchaku Skill |
+| Rotation | Tactical Assault → Skill ×3 → Ultimate → Skill → Execution → Skill (Skill forms in order: twin batons, long staff, nunchaku; after the Ultimate, twin batons before and after Execution); Dash heavy cleave (疾冲重劈); Standard Attack ×2 → Skill (The 3rd and 4th basic hits, then twin-baton Skill); Dash heavy cleave (疾冲重劈), then nunchaku Skill |
 
 ### Team for Rex
 
@@ -269,7 +269,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Skill → basic attack (Mostly Skill chained into basic attack (E–A); basic attacks build Rage (怒意)); hold Skill (Hold the Skill once Rage is full) |
+| Rotation | Skill → Standard Attack (Mostly Skill chained into Standard Attack (E–A); basic attacks build Rage (怒意)); hold Skill (Hold the Skill once Rage is full) |
 
 ### Once you have Rex
 
@@ -329,6 +329,6 @@ sources:
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator uses his Ultimate to link back into the Skill-and-basic attack loop: finish a combo, use Ultimate, and go again once his resources are full. |
+| Tip | The creator uses his Ultimate to link back into the Skill-and-Standard Attack loop: finish a combo, use Ultimate, and go again once his resources are full. |
 | Tip | The creator says his Tactical Assault mainly serves to trigger the damage bonus of his signature Motive. |
-| Tip | The creator calls rage (怒意) his core resource: once it is full, chain Skill into basic attack for multi-hit damage while turning the anomaly bar for multi-hit bursts. |
+| Tip | The creator calls rage (怒意) his core resource: once it is full, chain Skill into Standard Attack for multi-hit damage while turning the anomaly bar for multi-hit bursts. |

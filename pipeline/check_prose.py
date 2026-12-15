@@ -20,8 +20,9 @@ With no argument (as in `pnpm verify`), checks every page. Text the page quotes 
 left out before matching: a blockquote line, a link's text read without its address, a
 link to a guide video with its text (the title or creator as published; community/), and a
 name in 「」 or 『』. Footnote lines are not checked.
-TODO: once pages show the game's own text from records, leave that text out here too (as
-endfield-wiki/pipeline/check_prose.py does with its game text): a client string may say anything.
+The game's own text from records/gametext.json (skill, 本性, Motive, gear set and catalyst names
+and texts, professions) is left out too, on the pages that show it, as those pages write it
+(pipeline/build_gametext.py page_texts and inline): a client string may say anything (限时 …).
 A line that must keep a hit carries no marker: rewrite it instead, or add the page to ALLOW
 below with the reason.
 """
@@ -29,6 +30,12 @@ import os
 import pathlib
 import re
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build_gametext import inline, load_record, page_texts  # noqa: E402
+
+GAMETEXT = load_record()
+REC_LANG = {'': 'en', 'zh-tw/': 'zh-TW', 'zh-cn/': 'zh-CN', 'ja/': 'ja', 'ko/': 'ko'}
 
 PATTERNS = {
     'SOURCE': [r'(?-i:NGA)', r'Enka', r'HoYoWiki', r'HoYoLAB', r'Prydwen', r'Game8', r'Fandom', r'wiki\.gg', r'官方公告', r'公告(稱|只|中|寫|列|提到|未)', r'official notices?',
@@ -86,10 +93,16 @@ def check(path):
     if rel.startswith('community/'):
         allowed.add('SOURCE')  # the community section's prose names its creator: the attribution is the fact (../COMMUNITY.md)
     jako = re.search(r'src/content/docs/(ja|ko)/', norm) is not None
+    prefix = re.search(r'src/content/docs/(zh-tw/|zh-cn/|ja/|ko/)?', norm)
+    game = [inline(t) for t in page_texts(rel[:-3], REC_LANG[prefix.group(1) or ''], GAMETEXT)] if prefix else []
+    game = sorted(set(game), key=len, reverse=True)
     hits = []
     for n, line in enumerate(body_of(open(path, encoding='utf8').read()).split('\n'), 1):
         if re.match(r'\[\^\w+\]:', line):
             continue
+        for t in game:
+            if t in line:
+                line = line.replace(t, '')
         line = own_text(line)
         for kind, pats in PATTERNS.items():
             if kind in allowed:

@@ -27,5 +27,5 @@ sources:
 | 플랫폼 | PC(공식 런처, Epic Games Store), iOS, Android, PlayStation 5 |
 | [조작 가능 캐릭터](/ko/characters/) | 1.0 버전 20명, 그중 5성 8명 |
 | [버전](/ko/versions/) | 1.0, 한정 공연과 한정 독백 각 1개 |
-| [시스템](/ko/systems/) | 전투, 일곱 속성, 공연과 독백, 탐정의 지령, 서버와 사양 |
+| [시스템](/ko/systems/) | 전투, 일곱 속성, 공연과 독백, 탐정의 지령, 서버, 사양, 동기, 세트, 촉매제 |
 | [커뮤니티 공략](/ko/community/) | 플레이어의 티어 리스트, 초보자 조언, 캐릭터 20명의 공략(Bilibili 영상 31편) |

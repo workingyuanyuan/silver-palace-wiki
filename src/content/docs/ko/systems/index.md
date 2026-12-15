@@ -1,6 +1,6 @@
 ---
 title: "시스템"
-description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양."
+description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양, 동기, 장비 세트, 촉매제."
 appliesTo: "1.0 버전"
 caveat: "공연·독백 기간과 「탐정의 지령」 수행 기록의 초기화 시각은 서버 시간이며, 네 서버마다 다르다."
 lastVerified: 2026-12-15
@@ -15,6 +15,12 @@ sources:
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=294
   - title: "「탐정의 지령」 안내 (2026-12-11)"
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=282
+  - title: "AmicBeam/silver_palace_lab: release-motives.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+  - title: "AmicBeam/silver_palace_lab: release-suits.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+  - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
 ---
 
 | 시스템 | 요약 |
@@ -25,3 +31,10 @@ sources:
 | [탐정의 지령](/ko/systems/warrant/) | 수행 기록으로 수행 레벨을 올려 보상을 받는다 |
 | [서버와 계정](/ko/systems/accounts/) | 네 서버. 같은 서버 안에서는 플랫폼 간 진행도 공유 |
 | [사양](/ko/systems/requirements/) | PC, iOS, Android, PlayStation 5 |
+| [동기](/ko/systems/motives/) | 3성~5성 동기 72종. 패시브는 5단계[^1] |
+| [장비 세트](/ko/systems/gear-sets/) | 세트 효과 16종. 그중 6종은 효과 일부에 능력치 기준이 있다[^2] |
+| [촉매제](/ko/systems/catalysts/) | 촉매제 21종: 연소 6종, 전격 5종, 중력 4종, 공통 6종[^3] |
+
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)

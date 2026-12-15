@@ -94,21 +94,21 @@ sources:
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator presents [Tinsley](/characters/tinsley/) as a Resonance suppression character: her huge weapon feels like a greatsword and is less fluid, but her toughness damage (削韧) is very high. |
-| Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her basic attack is interrupted. |
+| Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her Standard Attack is interrupted. |
 
 ## Level, skills and copies
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack |
+| Skill priority | Skill > Ultimate > Standard Attack |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill (47.7%) > Ultimate (18.2%) > Resonance Effect DMG (16.5%) > basic attack (9.8%) > Tactical Assault (7.7%) |
+| Skill priority | Skill (47.7%) > Ultimate (18.2%) > Resonance Effect DMG (16.5%) > Standard Attack (9.8%) > Tactical Assault (7.7%) |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -132,69 +132,69 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 隐秘齿轮之谜, 生死相依之谜 |
-| Gear set | 百年学术积累 |
-| Epiphany | 圣骑士之歌 |
+| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 百年学术积累 |
-| Epiphany | 圣骑士之歌 |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 隐秘齿轮之谜, 生死相依之谜 |
-| Gear set | 百年学术积累 |
-| Epiphany | 圣骑士之歌 |
+| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
 | Substats | 攻击力百分比、破势伤害、全技能等级、战技等级 |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Tip | The creator says to take the gear shown: this Epiphany and set are made for her, and she gets all their buffs automatically. |
+| Tip | The creator says to take the gear shown: this Epiphanies and set are made for her, and she gets all their buffs automatically. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 隐秘齿轮之谜, 形式主义之谜, 灰姑娘之谜 |
-| Gear set | 百年学术积累 |
-| Epiphany | 圣骑士之歌 |
-| Note | 形式主义之谜 and 灰姑娘之谜 are equal second choices. Skill priority on the card: Skill > basic attack > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 破势伤害、击破增势、暴击率、绝技准备. |
+| Motive | The Unrecognised Gear Mystery, The Formalism Mystery, The Cinderella Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
+| Note | The Formalism Mystery and The Cinderella Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、暴击率、绝技准备. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 隐秘齿轮之谜, 生死相依之谜, 形式主义之谜 |
-| Gear set | 百年学术积累, 精英主义 |
-| Epiphany | 圣骑士之歌, 血海深仇 |
-| Note | 形式主义之谜 is for a player who wants faster Stun. The Gear row also shows 城市的扳手. |
+| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery, The Formalism Mystery |
+| Gear set | Centuries of Wisdom, Elitism |
+| Epiphanies | 圣骑士之歌, 血海深仇 |
+| Note | The Formalism Mystery is for a player who wants faster Stun. The Implements row also shows 城市的扳手. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Tip | The creator picks her Reactor catalysts by role: 方铅矿, 压缩钨 and 荧光铀 in a Resonance team; 重黑铅, 压缩钨 and 红莲玉 in a direct-damage team; the main damage dealer's catalysts depend on that character. |
+| Tip | The creator picks her Reactor catalysts by role: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team; the main damage dealer's catalysts depend on that character. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 隐秘齿轮之谜, 灰姑娘之谜, 骑士精神之谜, 昔日身影之谜, 形式主义之谜 |
-| Gear set | 百年学术积累 |
-| Epiphany | 圣骑士之歌 |
+| Motive | The Unrecognised Gear Mystery, The Cinderella Mystery, The Chivalry Mystery, The Remembered Figure Mystery, The Formalism Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
 | Substats | 破势伤害/全技能等级/攻击百分比/技能等级 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
-| 隐秘齿轮之谜 | 1阶 100% · 5阶 124.7% |
-| 灰姑娘之谜 | 80.2%~88.8% |
-| 骑士精神之谜 | 1阶 77.69% |
-| 昔日身影之谜 | 1阶 75.2% |
-| 形式主义之谜 | 1阶 73.13% |
+| The Unrecognised Gear Mystery | 1阶 100% · 5阶 124.7% |
+| The Cinderella Mystery | 80.2%~88.8% |
+| The Chivalry Mystery | 1阶 77.69% |
+| The Remembered Figure Mystery | 1阶 75.2% |
+| The Formalism Mystery | 1阶 73.13% |
 | Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Next after 隐秘齿轮之谜 is 灰姑娘之谜: 88.8% against enemies below half HP, where its damage bonus triggers, and 80.2% above; other Motives are early-game stopgaps. Keep Skill DMG substats on the Epiphany too. |
+| Tip | Next after The Unrecognised Gear Mystery is The Cinderella Mystery: 88.8% against enemies below half HP, where its damage bonus triggers, and 80.2% above; other Motives are early-game stopgaps. Keep Skill DMG substats on the Epiphanies too. |
 
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| simplest version | hold basic attack (Hold the attack key (charging) right after entering until the bullets are full); Skill → basic attack (A short Skill, then tap attack to aim and fire, marking the enemy's weak point (弱点击破)); Ultimate (After all bullets are fired, the Ultimate detonates the weak-point marks for damage) |
+| simplest version | hold basic attack (Hold the attack key (charging) right after entering until the bullets are full); Skill → Standard Attack (A short Skill, then tap attack to aim and fire, marking the enemy's weak point (弱点击破)); Ultimate (After all bullets are fired, the Ultimate detonates the weak-point marks for damage) |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -202,14 +202,14 @@ sources:
 
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Charged Attack (Hold the Charged Attack to load enhanced bullets until full); Skill → basic attack (Skill enters gun mode; spend all bullets with basic attacks); Ultimate (If the enemy is not broken yet, load bullets again and repeat) |
+| Rotation | Tactical Assault entry → Charged Attack (Hold the Charged Attack to load enhanced bullets until full); Skill → Standard Attack (Skill enters gun mode; spend all bullets with basic attacks); Ultimate (If the enemy is not broken yet, load bullets again and repeat) |
 
 ### Teammates for Tinsley
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Tinsley](/characters/tinsley/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Cynthia II](/characters/cynthia-ii/) |
-| Note | On the card: Morgane: 爱与死之谜, 降灵的私语; Gucia: 象牙塔之谜, 天生银汤匙; Cynthia II: 午间梦之谜, 比银河更早的光. |
+| Note | On the card: Morgane: The Love and Death Mystery, Séance Whispers; Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Cynthia II: The Daydream Mystery, The Pre-Argent Light. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -253,7 +253,7 @@ sources:
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Reason | The creator puts her among the best-feeling characters to play: holding basic attack gives heavy, weighty attacks. |
+| Reason | The creator puts her among the best-feeling characters to play: holding Standard Attack gives heavy, weighty attacks. |
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |

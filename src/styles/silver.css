@@ -786,7 +786,9 @@ h1#_top {
 	font-style: normal;
 	color: var(--sl-color-gray-1);
 }
-.sl-markdown-content blockquote p:first-child {
+/* The character's quote line opens the Introduction's block quote, the only one right under an h2;
+   a skill's block quote (under its h3) is plain quoted text. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 + blockquote > p:first-child {
 	font-family: var(--sp-title-font);
 	font-size: 1.08rem;
 	font-weight: 600;

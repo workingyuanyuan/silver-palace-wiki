@@ -86,7 +86,7 @@ sources:
 
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
-| Reason | The creator calls her an Ignis Skill Striker (战技输出) who deals damage mainly with her enhanced basic attack and her transformed state after her Ultimate; long invincibility frames on her Skill, the enemy-grouping effect of her basic attack after her Ultimate and her own damage multipliers make her good against one enemy or many. |
+| Reason | The creator calls her an Ignis Skill Striker (战技输出) who deals damage mainly with her enhanced Standard Attack and her transformed state after her Ultimate; long invincibility frames on her Skill, the enemy-grouping effect of her Standard Attack after her Ultimate and her own damage multipliers make her good against one enemy or many. |
 | Reason | Her skills convert resources poorly, so she needs some warm-up to reach her full damage; the creator still calls her the strongest main DPS for early progression (开荒). |
 | Tip | The creator says that as a burst main DPS she fits coming in once the enemy is Stunned, to take the full benefit of her teammates' buffs. |
 
@@ -119,7 +119,7 @@ sources:
 | Reason | The creator rates [Cinderella](/characters/cinderella/) as a main damage dealer whose difficulty is both high and low: reaching her ceiling depends on banking resources and spending them quickly in a fixed combo once the suppressor has stunned the enemy, which takes practice. |
 | Reason | The creator also calls her easy, because she has plenty of super armor (霸体) and on-field damage: staying on the field does not show her full strength, but it is more than enough for open-world mobs in the early game. |
 | Reason | Her skills cover a very wide area and her super armor keeps enemy attacks from interrupting her, so the creator calls her in a class of her own for the early game, with an explosive damage ceiling as well. |
-| Reason | In the creator's view, a direct-damage team does its best damage when supports apply buffs, the main damage dealer banks resources, the suppressor stuns the enemy and the main damage dealer bursts during the stun; her Ultimate enters a burst state that empowers her basic attack and Skill and ends with a second-stage Ultimate, which fits that pattern. |
+| Reason | In the creator's view, a direct-damage team does its best damage when supports apply buffs, the main damage dealer banks resources, the suppressor stuns the enemy and the main damage dealer bursts during the stun; her Ultimate enters a burst state that empowers her Standard Attack and Skill and ends with a second-stage Ultimate, which fits that pattern. |
 | Reason | Counting the damage she deals within 12 seconds, the creator puts her at least two grades above the other main damage dealers. |
 | Reason | In the pinned comment the creator sums her up as strong both early and late, calls 本性 2 overpowered and 本性 6 even more so, with few bosses surviving half a burst, and rates her top without question (夯). |
 
@@ -214,7 +214,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack > Ultimate > Skill > Tactical Assault |
+| Skill priority | Standard Attack > Ultimate > Skill > Tactical Assault |
 
 | Item | Gain: [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) | Conditions |
 | --- | --- | --- |
@@ -225,7 +225,7 @@ sources:
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate > Tactical Assault |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
 
 |  | 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
@@ -249,14 +249,14 @@ sources:
 
 |  | 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
-| Reason | The creator calls 本性 1 and 本性 2 interlocking: 本性 1 speeds up her fourth basic attack hit (60 heat) and 本性 2 adds 40 heat, so she reliably lands three enhanced Skill and Charged Attack in one Ultimate. |
+| Reason | The creator calls 本性 1 and 本性 2 interlocking: 本性 1 speeds up her fourth Standard Attack hit (60 heat) and 本性 2 adds 40 heat, so she reliably lands three enhanced Skill and Charged Attack in one Ultimate. |
 | Reason | 本性 4 and 本性 5 are decent, the creator says, but both add to damage multipliers that are already diluted. |
 | Reason | 本性 3 is fine in itself, but the creator notes that the carriage finisher is not a large share of her damage at 本性 0. |
 | Reason | The creator calls 本性 6 a mechanics change that alters how she plays: her energy cycle is solved outright and she gains strong enemy grouping. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack (Lv.10) > Ultimate (Lv.10) > Skill (Lv.9) > Tactical Assault (Lv.5) |
+| Skill priority | Standard Attack (Lv.10) > Ultimate (Lv.10) > Skill (Lv.9) > Tactical Assault (Lv.5) |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
@@ -278,7 +278,7 @@ sources:
 | 本性 3 | ≈12% | — |
 | 本性 4 | ≈10–13% | Estimated from the in-game ATK increase after dilution by her own stats and teammates' buffs. |
 | 本性 5 | ≈6–7% | After dilution by the various buffs. |
-| 本性 6 | ≈42% | From ignoring 55% of the enemy's DEF alone; the creator counts the pull on enemies as no gain, since her basic attack range is already large. |
+| 本性 6 | ≈42% | From ignoring 55% of the enemy's DEF alone; the creator counts the pull on enemies as no gain, since her Standard Attack range is already large. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
@@ -286,7 +286,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack (74.2%) > Skill (9.6%) > Resonance Effect DMG (8.5%) > Ultimate (5.2%) > Tactical Assault (2.5%) |
+| Skill priority | Standard Attack (74.2%) > Skill (9.6%) > Resonance Effect DMG (8.5%) > Ultimate (5.2%) > Tactical Assault (2.5%) |
 | 本性 | 本性 1, 本性 2, 本性 6 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
@@ -304,7 +304,7 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1MxC1zNE5a/) (2026-12-14) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate > Tactical Assault |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
 
 | Item | Gain: 丸子 (2026-12-14) |
 | --- | --- |
@@ -326,112 +326,112 @@ sources:
 
 |  | 丸子 (2026-12-14) |
 | --- | --- |
-| Tip | Because Execution makes up a large share of a damage dealer's rotation in this game, the creator recommends levelling basic attack first, provided the creator experience server's situation carries over to the public release. |
-| Tip | The creator's skill-level order for her is basic attack > Skill > Ultimate > Tactical Assault; in the creator's figures, basic attack (Execution and enhanced Charged Attacks included) makes up 75.3% of her skill damage, Skill 18.4% and Ultimate 6.3%, and of all her damage 51.5% is skill damage without Execution, 33.7% Execution and 14.8% Resonance. |
+| Tip | Because Execution makes up a large share of a damage dealer's rotation in this game, the creator recommends levelling Standard Attack first, provided the creator experience server's situation carries over to the public release. |
+| Tip | The creator's skill-level order for her is Standard Attack > Skill > Ultimate > Tactical Assault; in the creator's figures, Standard Attack (Execution and enhanced Charged Attacks included) makes up 75.3% of her skill damage, Skill 18.4% and Ultimate 6.3%, and of all her damage 51.5% is skill damage without Execution, 33.7% Execution and 14.8% Resonance. |
 | Tip | At 本性 3 the creator notes that, using the 本性 2 rotation, the bonus to her follow-up (共燃于烬) from enhanced Charged Attack uses is maxed every time; 本性 4 and 本性 5 give an ATK boost and a team Ignis damage boost that the creator says are up for almost the whole rotation. |
 
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 焚尽灰姑娘之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
-| Note | The card labels the second, 焚尽灰姑娘之谜, a deep Motive (深层动机). |
+| Motive | The Burning Stone Mystery, The Burned to Cinders Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Note | The card labels the second, The Burned to Cinders Mystery, a deep Motive (深层动机). |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 
 |  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
 | --- | --- |
-| Epiphany | 灰姑娘 |
-| Note | The creator says her Epiphany needs these lines: all skill levels, CRIT Rate, CRIT DMG and ATK%. |
+| Epiphanies | 灰姑娘 |
+| Note | The creator says her Epiphanies needs these lines: all skill levels, CRIT Rate, CRIT DMG and ATK%. |
 
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 小红帽之谜, 地下棺椁之谜, 劳作群蜂之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery, The Toiling Bees Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Substats | 暴击、暴伤、攻击百分比、全技能等级 |
-| Note | The creator's order: her signature Motive first, then 小红帽之谜 > 地下棺椁之谜 > 劳作群蜂之谜; a 4-piece set; sub-stats as shown on screen at 2:14. |
+| Note | The creator's order: her signature Motive first, then The Little Red Riding Hood Mystery > The Buried Coffin Mystery > The Toiling Bees Mystery; a 4-piece set; sub-stats as shown on screen at 2:14. |
 
 |  | 午觉已到 (2026-12-12) |
 | --- | --- |
 | Reason | The creator says her signature Motive The Burning Stone Mystery suits her mechanics best: its Ignis damage bonus stacks up to 10 times, her Ultimate fills the stacks at once, and it raises CRIT DMG, which the creator finds matches her damage rhythm. |
-| Tip | Next best: 小红帽之谜 > 地下棺椁之谜 > 劳作群蜂之谜; all three give a damage bonus after her Ultimate, and the creator rates their gain for her as second only to her signature Motive. |
-| Reason | The creator prefers 小红帽之谜 over 地下棺椁之谜: the latter's damage bonus is 2–4% higher, but at full level 小红帽之谜 has about 150 more base ATK. |
-| Tip | The creator says 焚尽灰姑娘之谜 gives a sizable Ignis damage multiplier, but keeping its 16-second buff after Tactical Assault up asks something of your play. |
-| Tip | For her Epiphany, the creator recommends Cinderella (灰姑娘), which shares her name: when she lands a critical hit after transforming, it raises Ignis damage. |
-| Tip | The creator recommends the 4-piece 火与烬, which gives her CRIT DMG for 20 seconds after she transforms. |
-| Reason | Sub-stats: CRIT Rate, CRIT DMG, ATK% and all skill levels; the creator aims for 100% CRIT Rate, giving as the reason that her Epiphany and her 4-piece set both trigger on critical hits, so her damage is steadier at 100%. |
+| Tip | Next best: The Little Red Riding Hood Mystery > The Buried Coffin Mystery > The Toiling Bees Mystery; all three give a damage bonus after her Ultimate, and the creator rates their gain for her as second only to her signature Motive. |
+| Reason | The creator prefers The Little Red Riding Hood Mystery over The Buried Coffin Mystery: the latter's damage bonus is 2–4% higher, but at full level The Little Red Riding Hood Mystery has about 150 more base ATK. |
+| Tip | The creator says The Burned to Cinders Mystery gives a sizable Ignis damage multiplier, but keeping its 16-second buff after Tactical Assault up asks something of your play. |
+| Tip | For her Epiphanies, the creator recommends Cinderella (灰姑娘), which shares her name: when she lands a critical hit after transforming, it raises Ignis damage. |
+| Tip | The creator recommends the 4-piece Embers and Flame, which gives her CRIT DMG for 20 seconds after she transforms. |
+| Reason | Sub-stats: CRIT Rate, CRIT DMG, ATK% and all skill levels; the creator aims for 100% CRIT Rate, giving as the reason that her Epiphanies and her 4-piece set both trigger on critical hits, so her damage is steadier at 100%. |
 
 |  | [小琨爱小蛊](https://www.bilibili.com/video/BV1krC4z3E1w/) (2026-12-12) |
 | --- | --- |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Substats | 暴击/暴伤/攻击力%/全技能等级 |
-| Note | The creator's best-in-slot set (毕业套装), 4-piece 火与烬; the stats are the standard spread for a direct-damage DPS. |
+| Note | The creator's best-in-slot set (毕业套装), 4-piece Embers and Flame; the stats are the standard spread for a direct-damage DPS. |
 
 |  | 小琨爱小蛊 (2026-12-12) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 劳作群蜂之谜, 不朽皮囊之谜, 小红帽之谜, 地下棺椁之谜 |
-| Note | In the order of the creator's damage table, signature Motive first; the creator advises against 焚尽灰姑娘之谜. |
+| Motive | The Burning Stone Mystery, The Toiling Bees Mystery, The Undying Flesh Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery |
+| Note | In the order of the creator's damage table, signature Motive first; the creator advises against The Burned to Cinders Mystery. |
 
 | Item | Gain: 小琨爱小蛊 (2026-12-12) |
 | --- | --- |
 | The Burning Stone Mystery | 1903 · 100.00% |
-| 劳作群蜂之谜 | 精5 · 1696 · 89.12% |
-| 不朽皮囊之谜 | 精5 · 1660 · 87.23% |
-| 小红帽之谜 | 1654 · 86.92% |
-| 地下棺椁之谜 | 精5 · 1623 · 85.29% |
-| 焚尽灰姑娘之谜 | 精1 · 68.37% |
+| The Toiling Bees Mystery | 精5 · 1696 · 89.12% |
+| The Undying Flesh Mystery | 精5 · 1660 · 87.23% |
+| The Little Red Riding Hood Mystery | 1654 · 86.92% |
+| The Buried Coffin Mystery | 精5 · 1623 · 85.29% |
+| The Burned to Cinders Mystery | 精1 · 68.37% |
 | Measured against | Damage in the creator's table and its share of the signature Motive's damage (专动 = 100%); 精5 and 精1 are the refinement levels the creator lists. |
 
 |  | 小琨爱小蛊 (2026-12-12) |
 | --- | --- |
 | Tip | Right after launch you cannot farm the best-in-slot set, so the creator advises tapping auto-equip (一键携带), which picks the set that suits you best, and not spending many resources farming sets early. |
 | Tip | For the Reactor, which gives an entry buff, the creator also just taps auto-equip (一键装配) and says not to worry much about strength. |
-| Tip | The creator finds 小红帽之谜 and the 精5 劳作群蜂之谜, 不朽皮囊之谜 and 地下棺椁之谜 about equal, all at 80–90% of the signature Motive, while 焚尽灰姑娘之谜 falls clearly behind, and advises choosing from the top three of the creator's table. |
-| Tip | Since the 4-star Motive in the creator's table are at 精5, the creator thinks 小红帽之谜 may be the better value, and leaves the choice to the player. |
+| Tip | The creator finds The Little Red Riding Hood Mystery and the 精5 The Toiling Bees Mystery, The Undying Flesh Mystery and The Buried Coffin Mystery about equal, all at 80–90% of the signature Motive, while The Burned to Cinders Mystery falls clearly behind, and advises choosing from the top three of the creator's table. |
+| Tip | Since the 4-star Motive in the creator's table are at 精5, the creator thinks The Little Red Riding Hood Mystery may be the better value, and leaves the choice to the player. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 小红帽之谜, 地下棺椁之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
-| Note | 小红帽之谜 and 地下棺椁之谜 are equal second choices. Skill priority on the card: basic attack > Ultimate > Skill = Tactical Assault. The card's Epiphany box also lists four stats: 暴击伤害、暴击率、攻击力%、全技能等级+1. |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Note | The Little Red Riding Hood Mystery and The Buried Coffin Mystery are equal second choices. Skill priority on the card: Standard Attack > Ultimate > Skill = Tactical Assault. The card's Epiphanies box also lists four stats: 暴击伤害、暴击率、攻击力%、全技能等级+1. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 不朽皮囊之谜, 地下棺椁之谜, 小红帽之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Motive | The Burning Stone Mystery, The Undying Flesh Mystery, The Buried Coffin Mystery, The Little Red Riding Hood Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Note | Motive order as in the creator's damage comparison (343–385). |
 
 | Item | Gain: 卡特亚 (2026-12-14) |
 | --- | --- |
 | The Burning Stone Mystery | 共感1阶 100% · 共感2阶 105.04% |
-| 不朽皮囊之谜 | 共感1阶，暴击反应釜 74.53% · 共感5阶，暴击反应釜 85.62% |
-| 地下棺椁之谜 | 共感1阶，暴击反应釜 73.36% · 共感5阶，暴击反应釜 83.94% |
-| 小红帽之谜 | 共感1阶 73.23% · 共感1阶，暴击反应釜 77.30% |
-| 劳作群蜂之谜 | 共感5阶，暴击反应釜 76.79% |
+| The Undying Flesh Mystery | 共感1阶，暴击反应釜 74.53% · 共感5阶，暴击反应釜 85.62% |
+| The Buried Coffin Mystery | 共感1阶，暴击反应釜 73.36% · 共感5阶，暴击反应釜 83.94% |
+| The Little Red Riding Hood Mystery | 共感1阶 73.23% · 共感1阶，暴击反应釜 77.30% |
+| The Toiling Bees Mystery | 共感5阶，暴击反应釜 76.79% |
 | The Office Mystery | 共感5阶，暴击反应釜 73.73% |
-| 机械造物之谜 | 共感5阶，暴击反应釜 66.09% |
-| 焚尽灰姑娘之谜 | 共感1阶，暴击反应釜 65.60% |
-| 异鳞漂泊之谜 | 共感5阶，不考虑准备率 64.21% |
+| The Mechanical Creations Mystery | 共感5阶，暴击反应釜 66.09% |
+| The Burned to Cinders Mystery | 共感1阶，暴击反应釜 65.60% |
+| The Scaled Sojourner Mystery | 共感5阶，不考虑准备率 64.21% |
 | Measured against | Expected damage against The Burning Stone Mystery at resonance 1 (共感1阶) = 100%, from the creator's chart, which the creator presents as a rough guide. |
 
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
-| Reason | Below her signature Motive, the creator's pick for the better substitute is the 4-star 不朽皮囊之谜, though early on a 4-star Motive is not easy to raise with duplicates (同卡突破) either. |
-| Tip | Raising Epiphany is mid-to-late-game content: early resources are limited, so give the main DPS at most a little affix rolling (附记). Common damage affixes are Crit Rate, Crit DMG, ATK% and all-skill level. |
+| Reason | Below her signature Motive, the creator's pick for the better substitute is the 4-star The Undying Flesh Mystery, though early on a 4-star Motive is not easy to raise with duplicates (同卡突破) either. |
+| Tip | Raising Epiphanies is mid-to-late-game content: early resources are limited, so give the main DPS at most a little affix rolling (附记). Common damage affixes are Crit Rate, Crit DMG, ATK% and all-skill level. |
 | Reason | With her signature Motive, maxed Crit Rate affixes overflow a little (more so after duplicates), so Crit could be swapped for other affixes; but early on, when Crit cannot be maxed, the creator strongly advises taking useful affixes first and studying them later. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Note | Skill-level order from the creator's card (21:10); the subtitle at 21:08 writes the first step as basic attack ≥ Skill. |
+| Note | Skill-level order from the creator's card (21:10); the subtitle at 21:08 writes the first step as Standard Attack ≥ Skill. |
 
 |  | 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
@@ -439,11 +439,11 @@ sources:
 
 |  | 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 小红帽之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Substats | 暴击、暴伤、大攻击、全技能等级（前期可先用小攻击、大招回能效率、普攻等词条） |
-| Note | Her signature Motive first, 小红帽之谜 if you skip it. The stats are what the creator wants on the four endings of the Epiphany; those lines are hard to farm early, so flat ATK, Ultimate charge efficiency or basic attack lines will do meanwhile. |
+| Note | Her signature Motive first, The Little Red Riding Hood Mystery if you skip it. The stats are what the creator wants on the four endings of the Epiphanies; those lines are hard to farm early, so flat ATK, Ultimate charge efficiency or Standard Attack lines will do meanwhile. |
 
 | Item | Gain: 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
@@ -453,68 +453,68 @@ sources:
 |  | 老懂是我了_DongGaming (2026-12-14) |
 | --- | --- |
 | Reason | The creator sums up her signature The Burning Stone Mystery as 24% CRIT Rate, 33.6% CRIT DMG and 24% fire damage after her Ultimate, spread evenly and mostly on crit, which makes it comfortable to build around. |
-| Reason | Without the signature, 小红帽之谜 also works: after her Ultimate it stacks up to 30% ATK on her, the creator says. |
+| Reason | Without the signature, The Little Red Riding Hood Mystery also works: after her Ultimate it stacks up to 30% ATK on her, the creator says. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 小红帽之谜, 劳作群蜂之谜, 地下棺椁之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘, 怒海白影 |
-| Main stats | Epiphany 灰姑娘: ATK and Ignis DMG bonus; 怒海白影: ATK and 绝技准备效率 |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Toiling Bees Mystery, The Buried Coffin Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘, 怒海白影 |
+| Main stats | Epiphanies 灰姑娘: ATK and Ignis DMG bonus; 怒海白影: ATK and 绝技准备效率 |
 | Substats | Late-game annotations (附记): crit rate, crit DMG, all-skill level, ATK% |
-| Note | The Burning Stone Mystery first; the creator gives the five-star 小红帽之谜 (from the shop) and the four-star 劳作群蜂之谜 and 地下棺椁之谜 as alternatives. |
+| Note | The Burning Stone Mystery first; the creator gives the five-star The Little Red Riding Hood Mystery (from the shop) and the four-star The Toiling Bees Mystery and The Buried Coffin Mystery as alternatives. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Catalyst | 金虎眼, 黑索金, 沥青铀 |
-| Note | The Catalyst are carried by her and the suppressor; the suppressor takes 重黑铅, 压缩钨 and 红莲玉. |
+| Catalyst | Tiger's Eye, Hexogen, Asphaltnium |
+| Note | The Catalyst are carried by her and the suppressor; the suppressor takes Heavy Black Lead, Wolframite and Lotus Agate. |
 
 | Item | Gain: 梦轩dada (2026-12-14) |
 | --- | --- |
-| 小红帽之谜 | ≈76% |
-| 劳作群蜂之谜 | ≈80% |
-| 地下棺椁之谜 | ≈82% |
-| Measured against | Share of what The Burning Stone Mystery gives (100%), at launch: Motives not yet at high refinement and Epiphany just started. |
+| The Little Red Riding Hood Mystery | ≈76% |
+| The Toiling Bees Mystery | ≈80% |
+| The Buried Coffin Mystery | ≈82% |
+| Measured against | Share of what The Burning Stone Mystery gives (100%), at launch: Motives not yet at high refinement and Epiphanies just started. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Reason | At launch the Motives cannot be raised to high refinement and the Epiphany have only just started, so she lacks crit rate and the three alternatives fall well behind The Burning Stone Mystery; once the Epiphany are finished and the three are maxed, the creator says they are not much worse, so choose by your own situation. |
-| Tip | Of the two Epiphany the creator recommends, Cinderella (灰姑娘) suits her mechanics and has the highest damage ceiling; for long fights or cold starts take Raging Sea White Shadow (怒海白影), whose buff is steady and whose charge efficiency gets her going quickly. |
-| Tip | For Gear, take 火与烬 without a second thought; gear main stats are fixed, so just equip it. |
+| Reason | At launch the Motives cannot be raised to high refinement and the Epiphanies have only just started, so she lacks crit rate and the three alternatives fall well behind The Burning Stone Mystery; once the Epiphanies are finished and the three are maxed, the creator says they are not much worse, so choose by your own situation. |
+| Tip | Of the two Epiphanies the creator recommends, Cinderella (灰姑娘) suits her mechanics and has the highest damage ceiling; for long fights or cold starts take Raging Sea White Shadow (怒海白影), whose buff is steady and whose charge efficiency gets her going quickly. |
+| Tip | For Implements, take Embers and Flame without a second thought; gear main stats are fixed, so just equip it. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 小红帽之谜, 不朽皮囊之谜, 地下棺椁之谜, 劳作群蜂之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Undying Flesh Mystery, The Buried Coffin Mystery, The Toiling Bees Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Substats | 暴击/暴伤/全技能等级/普攻等级 |
 
 | Item | Gain: 叫我棉被 (2026-12-14) |
 | --- | --- |
 | The Burning Stone Mystery | 1阶 100% · 5阶 117.13% |
-| 小红帽之谜 | 1阶 76.85% |
-| 不朽皮囊之谜 | 1阶 72.51% |
-| 地下棺椁之谜 | 1阶 69.19% |
-| 劳作群蜂之谜 | 1阶 67.89% |
+| The Little Red Riding Hood Mystery | 1阶 76.85% |
+| The Undying Flesh Mystery | 1阶 72.51% |
+| The Buried Coffin Mystery | 1阶 69.19% |
+| The Toiling Bees Mystery | 1阶 67.89% |
 | Measured against | Output relative to the signature Motive at refinement 1 (1阶) = 100%, from the creator's full-team base rotation. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Reason | The creator's reason for The Burning Stone Mystery: as a direct-damage DPS she gains most from Crit Rate and Crit DMG, which her signature Motive supplies in quantity; with the Epiphany substats maxed her Crit Rate reaches exactly 100%. |
-| Tip | Until a good Motive comes along early on, 小红帽之谜 or 不朽皮囊之谜 can fill in; on the Epiphany, keep pieces with ATK% or basic attack DMG while the four recommended substats are not yet complete. |
+| Reason | The creator's reason for The Burning Stone Mystery: as a direct-damage DPS she gains most from Crit Rate and Crit DMG, which her signature Motive supplies in quantity; with the Epiphanies substats maxed her Crit Rate reaches exactly 100%. |
+| Tip | Until a good Motive comes along early on, The Little Red Riding Hood Mystery or The Undying Flesh Mystery can fill in; on the Epiphanies, keep pieces with ATK% or basic attack DMG while the four recommended substats are not yet complete. |
 
 |  | [丸子](https://www.bilibili.com/video/BV1MxC1zNE5a/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, 不朽皮囊之谜 |
-| Gear set | 火与烬 |
-| Epiphany | 灰姑娘 |
+| Motive | The Burning Stone Mystery, The Undying Flesh Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
 | Substats | 暴击、暴伤、全技能等级、普攻等级/攻击力% |
-| Note | On the card 不朽皮囊之谜 is marked as the lower substitute for her signature The Burning Stone Mystery, and 火与烬 is the only set recommended. |
+| Note | On the card The Undying Flesh Mystery is marked as the lower substitute for her signature The Burning Stone Mystery, and Embers and Flame is the only set recommended. |
 
 |  | 丸子 (2026-12-14) |
 | --- | --- |
 | Tip | For launch the creator recommends her signature Motive The Burning Stone Mystery; with the full loadout and that Motive at refinement 1 (1阶), her crit rate is 101%. |
-| Tip | If you plan to pull her signature Motive to refinement 5 (5阶), the creator notes her crit rate overflows by 25%, so the crit-rate sub-stats on her Epiphany can be swapped for ATK%, with the Catalyst 黑索金. |
+| Tip | If you plan to pull her signature Motive to refinement 5 (5阶), the creator notes her crit rate overflows by 25%, so the crit-rate sub-stats on her Epiphanies can be swapped for ATK%, with the Catalyst Hexogen. |
 
 ## Teams and rotations
 
@@ -523,7 +523,7 @@ sources:
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
-| Rotation | Gratia: basic attack ×4 → Charged Attack → basic attack → Skill → Ultimate; Cynthia II: Charged Attack → Skill → Ultimate; Cordelia: Ultimate → Charged Attack → Skill ×2 → basic attack ×3 → Parry → basic attack → Charged Attack → basic attack ×2 → Parry; Ultimate → Skill → basic attack ×2 → Charged Attack → basic attack ×4 → Execution → Skill → basic attack ×2 → Ultimate, second hit → Skill (The panel writes the second-stage Ultimate as 二段Q). Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
+| Rotation | Gratia: Standard Attack ×4 → Charged Attack → Standard Attack → Skill → Ultimate; Cynthia II: Charged Attack → Skill → Ultimate; Cordelia: Ultimate → Charged Attack → Skill ×2 → Standard Attack ×3 → Parry → Standard Attack → Charged Attack → Standard Attack ×2 → Parry; Ultimate → Skill → Standard Attack ×2 → Charged Attack → Standard Attack ×4 → Execution → Skill → Standard Attack ×2 → Ultimate, second hit → Skill (The panel writes the second-stage Ultimate as 二段Q). Members enter in this order, each switching out at a full Reactor; the creator's combos assume a hot start (热启动). |
 
 ### Cinderella with Red Rose
 
@@ -533,7 +533,7 @@ sources:
 
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
-| reference combo | Ultimate → Skill (After the Ultimate on entry, Skill first to spend the gun-chamber energy); basic attack ×4 → Charged Attack (Enhanced basic attacks fill the sword; a Charged Attack fires all swords, hitting a wide area. Repeat during the Ultimate); Skill → basic attack ×4 → Charged Attack → Ultimate → Skill |
+| reference combo | Ultimate → Skill (After the Ultimate on entry, Skill first to spend the gun-chamber energy); Standard Attack ×4 → Charged Attack (Enhanced basic attacks fill the sword; a Charged Attack fires all swords, hitting a wide area. Repeat during the Ultimate); Skill → Standard Attack ×4 → Charged Attack → Ultimate → Skill |
 
 ### Ignis team
 
@@ -541,7 +541,7 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
 | Note | Breaker Cordelia, support Cynthia II, survival Gratia, Firtho or Feys; the team screen at 13:26 shows Cinderella, Cordelia, Cynthia II and Gratia. The creator adds that Red Rose was a strong teammate in the earlier test. |
-| Rotation | Tactical Assault entry → Ultimate → basic attack; Charged Attack (Whenever the Charged Attack is ready; use the Skill whenever it is available); At the end of the Ultimate her carriage finisher (马车收尾) fires by itself; Skill → switch (Skill in machine-gun mode (机枪) to spend the gauge, then switch) |
+| Rotation | Tactical Assault entry → Ultimate → Standard Attack; Charged Attack (Whenever the Charged Attack is ready; use the Skill whenever it is available); At the end of the Ultimate her carriage finisher (马车收尾) fires by itself; Skill → switch (Skill in machine-gun mode (机枪) to spend the gauge, then switch) |
 
 |  | [钓钩钧XJ](https://www.bilibili.com/video/BV1zQC4zeEwu/) (2026-12-12) |
 | --- | --- |
@@ -575,7 +575,7 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
 | Note | Cinderella is the main DPS, Cordelia the sub-DPS, Cynthia II the support and Gratia the survival slot. |
-| Rotation | Gratia: Ultimate → Skill → basic attack → switch (the Ultimate raises the team's damage and the Skill shields the team; basic attacks until the Reactor energy is full); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (holding the basic attack and the Skill buff the team; switch when the Reactor energy is full); Cordelia: Tactical Assault entry → Skill → basic attack → Charged Attack → Ultimate → switch (after the Skill, ride the vehicle to build up its speed (转速) and attack until the Charged Attack comes out; repeat until the enemy is broken); Tactical Assault entry → Ultimate → Execution → basic attack → hold Skill (the Ultimate at once puts her in her empowered mode; F for the Execution; then basic attacks, the Skill whenever ready and the held basic attack whenever possible; after the Ultimate ends, bring out the carriage (马车) and hold the Skill to sweep the enemy with machine-gun fire). Switch as the situation requires; the creator's demonstration against a boss. |
+| Rotation | Gratia: Ultimate → Skill → Standard Attack → switch (the Ultimate raises the team's damage and the Skill shields the team; basic attacks until the Reactor energy is full); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (holding the basic attack and the Skill buff the team; switch when the Reactor energy is full); Cordelia: Tactical Assault entry → Skill → Standard Attack → Charged Attack → Ultimate → switch (after the Skill, ride the vehicle to build up its speed (转速) and attack until the Charged Attack comes out; repeat until the enemy is broken); Tactical Assault entry → Ultimate → Execution → Standard Attack → hold Skill (the Ultimate at once puts her in her empowered mode; F for the Execution; then basic attacks, the Skill whenever ready and the held basic attack whenever possible; after the Ultimate ends, bring out the carriage (马车) and hold the Skill to sweep the enemy with machine-gun fire). Switch as the situation requires; the creator's demonstration against a boss. |
 
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
@@ -596,7 +596,7 @@ sources:
 
 |  | 午觉已到 (2026-12-12) |
 | --- | --- |
-| Her own cycle | basic attack → Dodge (Basic attacks, blocks (格挡) and dodges fill her gauge); Skill (Spend the gauge until her Ultimate is ready); Ultimate (If it is ready when she comes in, transform at once); basic attack → Skill → hold basic attack (Both build swords, so she easily releases several enhanced Charged Attacks; the round ends when her Ultimate ends) |
+| Her own cycle | Standard Attack → Dodge (Basic attacks, blocks (格挡) and dodges fill her gauge); Skill (Spend the gauge until her Ultimate is ready); Ultimate (If it is ready when she comes in, transform at once); Standard Attack → Skill → hold basic attack (Both build swords, so she easily releases several enhanced Charged Attacks; the round ends when her Ultimate ends) |
 
 |  | [小琨爱小蛊](https://www.bilibili.com/video/BV1krC4z3E1w/) (2026-12-12) |
 | --- | --- |
@@ -612,12 +612,12 @@ sources:
 |  | 小琨爱小蛊 (2026-12-12) |
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) + [Cordelia](/characters/cordelia/) |
-| Rotation | Cynthia II: basic attack ×5 → Skill ×2 → Charged Attack (Her two Skill presses are QTEs that spend Fluffiness (蓬松度) to buff the team; the held Charged Attack puts Sugar Overload (甜度过量), a debuff, on the enemy. In the demo run she opens with her Ultimate); Gratia: Skill → switch (Switch out right after Skill; she builds buffs and shields for the team. In the demo run the creator presses Q before Skill); Cordelia: basic attack → Charged Attack (basic attack or Skill fills the gauge under her; at its third stage, hold basic attack to spend it and Stun the enemy as fast as possible); Ultimate (Use the Ultimate if it is ready, then her burst string) |
+| Rotation | Cynthia II: Standard Attack ×5 → Skill ×2 → Charged Attack (Her two Skill presses are QTEs that spend Fluffiness (蓬松度) to buff the team; the held Charged Attack puts Sugar Overload (甜度过量), a debuff, on the enemy. In the demo run she opens with her Ultimate); Gratia: Skill → switch (Switch out right after Skill; she builds buffs and shields for the team. In the demo run the creator presses Q before Skill); Cordelia: Standard Attack → Charged Attack (Standard Attack or Skill fills the gauge under her; at its third stage, hold Standard Attack to spend it and Stun the enemy as fast as possible); Ultimate (Use the Ultimate if it is ready, then her burst string) |
 
 |  | 小琨爱小蛊 (2026-12-12) |
 | --- | --- |
-| Creator's preferred: 1 Skill and 2 Charged Attack per Ultimate | Ultimate → basic attack ×4 → Skill → Charged Attack → basic attack ×4 → Charged Attack (The carriage hit then finishes the string and ends her Ultimate). Afterwards, keep building both gauges. |
-| 2 Skill and 1 Charged Attack per Ultimate | Ultimate → Skill → basic attack ×4 → Charged Attack → basic attack → Skill (A few basic attacks before the last Skill; the second Charged Attack does not come out in this version) |
+| Creator's preferred: 1 Skill and 2 Charged Attack per Ultimate | Ultimate → Standard Attack ×4 → Skill → Charged Attack → Standard Attack ×4 → Charged Attack (The carriage hit then finishes the string and ends her Ultimate). Afterwards, keep building both gauges. |
+| 2 Skill and 1 Charged Attack per Ultimate | Ultimate → Skill → Standard Attack ×4 → Charged Attack → Standard Attack → Skill (A few basic attacks before the last Skill; the second Charged Attack does not come out in this version) |
 
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
@@ -654,7 +654,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Ultimate → basic attack (Enter with the Ultimate (Q), then keep up basic attack; weave in the Skill (E) for its invincibility frames and enhanced heavy attacks) |
+| Rotation | Ultimate → Standard Attack (Enter with the Ultimate (Q), then keep up Standard Attack; weave in the Skill (E) for its invincibility frames and enhanced heavy attacks) |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
@@ -666,13 +666,13 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) or [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
 | Note | Slots on the creator's chart: main DPS (输出(主C)), suppression sub-DPS (压制(副C)), support (支援(辅助)), healing (治疗). Without Cinderella, Detective (The Raven's Claws) takes her place; Gratia or Feys can take Firtho's: use whichever of the three you have. |
-| Rotation | hold Skill (Open with her gunfire; you can switch out while she is still shooting (合轴)); Firtho: Ultimate → hold Skill → basic attack ×2 (Two basic attacks fill the Reactor energy); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill (Entering by Tactical Assault fills her Fluffiness (蓬松度), so she needs no Skill bounces first; hold basic attack to throw the sugar, then one Skill bounce); Cordelia: Tactical Assault entry → Ultimate → basic attack → Charged Attack (After one round she can leave); Cordelia: Skill → basic attack → Parry → basic attack → Charged Attack (Only if the boss is about to be stunned: one more round); Skill → Ultimate → Execution → Skill → Charged Attack → basic attack → Charged Attack → Skill (Her burst; the Ultimate ends with the carriage). Shown with Cinderella's gear left off so that the enemy would survive: a demonstration of the order only. |
+| Rotation | hold Skill (Open with her gunfire; you can switch out while she is still shooting (合轴)); Firtho: Ultimate → hold Skill → Standard Attack ×2 (Two basic attacks fill the Reactor energy); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill (Entering by Tactical Assault fills her Fluffiness (蓬松度), so she needs no Skill bounces first; hold Standard Attack to throw the sugar, then one Skill bounce); Cordelia: Tactical Assault entry → Ultimate → Standard Attack → Charged Attack (After one round she can leave); Cordelia: Skill → Standard Attack → Parry → Standard Attack → Charged Attack (Only if the boss is about to be stunned: one more round); Skill → Ultimate → Execution → Skill → Charged Attack → Standard Attack → Charged Attack → Skill (Her burst; the Ultimate ends with the carriage). Shown with Cinderella's gear left off so that the enemy would survive: a demonstration of the order only. |
 
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
-| At 本性 0 | hold Skill (Switch to Firtho while she is shooting (合轴)); Firtho: Ultimate → hold Skill → basic attack ×2; Tactical Assault entry → Skill → Ultimate → Skill → hold basic attack → basic attack → hold basic attack → Skill. With Firtho as the only teammate: the creator found no enemy in the preview server that could take her full combo. |
-| At 本性 1 | hold Skill (The opener is the same as at 本性 0); Firtho: Ultimate → hold Skill → basic attack ×2; Tactical Assault entry → Ultimate → Skill → basic attack → Charged Attack → Skill → basic attack → basic attack ×2 → Skill (Each basic attack after a Skill is the fourth hit, which the Skill chains into at 本性 1). The creator is not sure this technique is the best; Firtho is the only teammate. |
-| At 本性 2 | hold Skill (She can fire freely right from the start); Firtho: Ultimate → hold Skill → basic attack (Fast-forwarded in the video); Tactical Assault entry → Ultimate → Charged Attack → Skill → basic attack → Charged Attack → Skill → basic attack → Charged Attack → Skill. With Firtho as the only teammate: the creator found no enemy in the preview server that could take her full combo. |
+| At 本性 0 | hold Skill (Switch to Firtho while she is shooting (合轴)); Firtho: Ultimate → hold Skill → Standard Attack ×2; Tactical Assault entry → Skill → Ultimate → Skill → hold basic attack → Standard Attack → hold basic attack → Skill. With Firtho as the only teammate: the creator found no enemy in the preview server that could take her full combo. |
+| At 本性 1 | hold Skill (The opener is the same as at 本性 0); Firtho: Ultimate → hold Skill → Standard Attack ×2; Tactical Assault entry → Ultimate → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Standard Attack ×2 → Skill (Each Standard Attack after a Skill is the fourth hit, which the Skill chains into at 本性 1). The creator is not sure this technique is the best; Firtho is the only teammate. |
+| At 本性 2 | hold Skill (She can fire freely right from the start); Firtho: Ultimate → hold Skill → Standard Attack (Fast-forwarded in the video); Tactical Assault entry → Ultimate → Charged Attack → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Charged Attack → Skill. With Firtho as the only teammate: the creator found no enemy in the preview server that could take her full combo. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
@@ -684,8 +684,8 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) or [Gratia](/characters/gratia/) |
 | Note | Slots as the creator names them: main damage, stun sub-DPS, buffer, shield sustain. The creator picked the cheapest line-up on purpose: Cordelia and Feys are four-stars that are easy to get. Gratia can take the sustain slot if you pull her off-banner. |
-| Opening with full energy | Cordelia: Skill → Skill → basic attack → Parry → basic attack → Charged Attack (Tap Skill to ride the chainsaw onto the boss for 3–4 s, tap again to finish, basic attack to the third hit, right-click to parry for the special parry (特殊化解), basic attack for the fourth hit, then hold for the two-stage chainsaw Charged Attack and swap as it swings); hold Skill (Spend all vengeful fire (复仇之火) to build heat, and quick-swap back as she shoots); Cordelia: Skill → Skill → basic attack → Parry → basic attack → Charged Attack (The same combo again); Feys: Tactical Assault (Swap to Cynthia II the moment it fires); Cynthia II: Skill → Skill → Charged Attack (Time the taps during her bounces to fill fluffiness (蓬松度), tap Skill again to spend it (team damage +12%), which also fills her Reactor; then hold basic attack and swap when her hand flashes gold); Tactical Assault; Feys: Skill → Charged Attack (This shields the team, and her leap closes in on the boss); Cynthia II: Ultimate; Cordelia: Ultimate (The boss breaks just then); Ultimate → Execution → Skill → basic attack ×2 → Charged Attack → basic attack string → Charged Attack → Skill (Skill spends Blazing Ash (烈焰灰烟) for her special skill; two basic attack taps fill heat for the enhanced Charged Attack; another basic attack string fills it again; when Blazing Ash is full again, a second special skill. The second part of her Ultimate then fires on its own) |
-| Recharge loop (充能轴) | Cordelia: Her standard on-field combo; hold Skill (If vengeful fire is not full, use basic attack until it is, then hold Skill); Cordelia: switch (Quick-swap back to her). No need to bring in Cynthia II or Feys during recharge: their buffs last long enough. |
+| Opening with full energy | Cordelia: Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (Tap Skill to ride the chainsaw onto the boss for 3–4 s, tap again to finish, Standard Attack to the third hit, right-click to parry for the special parry (特殊化解), Standard Attack for the fourth hit, then hold for the two-stage chainsaw Charged Attack and swap as it swings); hold Skill (Spend all vengeful fire (复仇之火) to build heat, and quick-swap back as she shoots); Cordelia: Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (The same combo again); Feys: Tactical Assault (Swap to Cynthia II the moment it fires); Cynthia II: Skill → Skill → Charged Attack (Time the taps during her bounces to fill fluffiness (蓬松度), tap Skill again to spend it (team damage +12%), which also fills her Reactor; then hold Standard Attack and swap when her hand flashes gold); Tactical Assault; Feys: Skill → Charged Attack (This shields the team, and her leap closes in on the boss); Cynthia II: Ultimate; Cordelia: Ultimate (The boss breaks just then); Ultimate → Execution → Skill → Standard Attack ×2 → Charged Attack → basic attack string → Charged Attack → Skill (Skill spends Blazing Ash (烈焰灰烟) for her special skill; two Standard Attack taps fill heat for the enhanced Charged Attack; another Standard Attack string fills it again; when Blazing Ash is full again, a second special skill. The second part of her Ultimate then fires on its own) |
+| Recharge loop (充能轴) | Cordelia: Her standard on-field combo; hold Skill (If vengeful fire is not full, use Standard Attack until it is, then hold Skill); Cordelia: switch (Quick-swap back to her). No need to bring in Cynthia II or Feys during recharge: their buffs last long enough. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
@@ -714,14 +714,14 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Red Rose](/characters/red-rose/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) + [Cynthia II](/characters/cynthia-ii/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) |
 | Note | One suppressor is a must: Tinsley or Cordelia. The other two come from Red Rose, Cynthia II, Firtho and Gratia, the supports from Cynthia II, Firtho and Gratia. |
-| Rotation | The supports apply their buffs at the start; basic attack string ×2 → Skill (Fill the first bar of vengeance fire (复仇之火), then spend it with Skill); switch → Parry (Spend Reactor energy to switch to the suppressor, parry one yellow flash to trigger 重黑铅, which raises the team's crit DMG, and bring the enemy close to a stun); Tactical Assault → basic attack → hold Skill (Switch back with Reactor energy to trigger the Catalyst effects; a few basic attack fill her second bar, then hold Skill to spend it and stun the enemy); Ultimate → Charged Attack → basic attack ×4 → Charged Attack → basic attack ×4 → Charged Attack → Execution → Ultimate, second hit (Right after the stun begins). The creator's highest-damage flow for the team, best for hard stages; for everyday mob clearing, playing it more simply will also do. |
+| Rotation | The supports apply their buffs at the start; basic attack string ×2 → Skill (Fill the first bar of vengeance fire (复仇之火), then spend it with Skill); switch → Parry (Spend Reactor energy to switch to the suppressor, parry one yellow flash to trigger Heavy Black Lead, which raises the team's crit DMG, and bring the enemy close to a stun); Tactical Assault → Standard Attack → hold Skill (Switch back with Reactor energy to trigger the Catalyst effects; a few Standard Attack fill her second bar, then hold Skill to spend it and stun the enemy); Ultimate → Charged Attack → Standard Attack ×4 → Charged Attack → Standard Attack ×4 → Charged Attack → Execution → Ultimate, second hit (Right after the stun begins). The creator's highest-damage flow for the team, best for hard stages; for everyday mob clearing, playing it more simply will also do. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Expert play (高手打法) | Before the stun, bank two bars of vengeance fire (复仇之火) for one enhanced Charged Attack; The suppressor stuns the enemy; Ultimate → Charged Attack → basic attack ×4 → Charged Attack → basic attack ×4 → Charged Attack → Execution → Ultimate, second hit (No Skill here) |
-| Beginner play (新手打法) | basic attack (Keep attacking); hold Skill (When vengeance fire (复仇之火) is full); hold basic attack (When heat (热能) is full); Ultimate (When it is ready; during it keep using basic attack, hold it when heat is full, and use Skill whenever it is available) |
-| With 本性 1 | Bank only one bar of vengeance fire (复仇之火) before the stun; The suppressor stuns the enemy; Ultimate → Skill → basic attack → Charged Attack → basic attack ×4 → Charged Attack → Skill → basic attack → Execution → Ultimate, second hit (本性 1 lets her weave in Skill twice) |
-| With 本性 2 | Bank 120 heat (热能) before the stun; The suppressor stuns the enemy; Ultimate → Charged Attack → Skill → basic attack ×2 → Charged Attack → basic attack → Skill → basic attack → Charged Attack → basic attack → Execution → Skill → Ultimate, second hit (The second-stage Ultimate always lands after the stun ends, which the creator says does not matter: three Charged Attack and three Skill in one stun are what count) |
+| Expert play (高手打法) | Before the stun, bank two bars of vengeance fire (复仇之火) for one enhanced Charged Attack; The suppressor stuns the enemy; Ultimate → Charged Attack → Standard Attack ×4 → Charged Attack → Standard Attack ×4 → Charged Attack → Execution → Ultimate, second hit (No Skill here) |
+| Beginner play (新手打法) | Standard Attack (Keep attacking); hold Skill (When vengeance fire (复仇之火) is full); hold basic attack (When heat (热能) is full); Ultimate (When it is ready; during it keep using Standard Attack, hold it when heat is full, and use Skill whenever it is available) |
+| With 本性 1 | Bank only one bar of vengeance fire (复仇之火) before the stun; The suppressor stuns the enemy; Ultimate → Skill → Standard Attack → Charged Attack → Standard Attack ×4 → Charged Attack → Skill → Standard Attack → Execution → Ultimate, second hit (本性 1 lets her weave in Skill twice) |
+| With 本性 2 | Bank 120 heat (热能) before the stun; The suppressor stuns the enemy; Ultimate → Charged Attack → Skill → Standard Attack ×2 → Charged Attack → Standard Attack → Skill → Standard Attack → Charged Attack → Standard Attack → Execution → Skill → Ultimate, second hit (The second-stage Ultimate always lands after the stun ends, which the creator says does not matter: three Charged Attack and three Skill in one stun are what count) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -737,8 +737,8 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Basic | Tactical Assault entry → Ultimate → Execution; basic attack ×4 → hold basic attack → Skill → basic attack ×4 → hold basic attack; Ultimate, second hit → Skill (Tap Skill before leaving; she finishes it in the background). Simpler: after Ultimate and Execution, use Skill, then hold basic attack; she chains her basic and charged attacks and the second Ultimate hit herself. |
-| Advanced | Skill (Switch in to tap Skill while the suppressor's Tactical Assault plays, for one extra hit); Tactical Assault entry → Ultimate → Skill → Execution; hold basic attack → basic attack ×4 → hold basic attack → Skill → basic attack ×2; Ultimate, second hit → Skill (The Ultimate state ends here; tap Skill before switching out) |
+| Basic | Tactical Assault entry → Ultimate → Execution; Standard Attack ×4 → hold basic attack → Skill → Standard Attack ×4 → hold basic attack; Ultimate, second hit → Skill (Tap Skill before leaving; she finishes it in the background). Simpler: after Ultimate and Execution, use Skill, then hold basic attack; she chains her basic and charged attacks and the second Ultimate hit herself. |
+| Advanced | Skill (Switch in to tap Skill while the suppressor's Tactical Assault plays, for one extra hit); Tactical Assault entry → Ultimate → Skill → Execution; hold basic attack → Standard Attack ×4 → hold basic attack → Skill → Standard Attack ×2; Ultimate, second hit → Skill (The Ultimate state ends here; tap Skill before switching out) |
 
 ### Hilbert Hotel team with Cinderella as controller
 
@@ -754,20 +754,20 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1MxC1zNE5a/) (2026-12-14) |
 | --- | --- |
 | Tip | Since [Red Rose](/characters/red-rose/) is on the second-half banner, the creator fills her team with other general supports during the first half of the launch version. |
-| Tip | The creator notes that [Cordelia](/characters/cordelia/) is an Ignis suppressor who raises the team's Ignis damage with the Epiphany 红舞鞋, or her own output with 奉承与真心; roll her sub-stats on 奉承与真心, because 红舞鞋 later goes to [Red Rose](/characters/red-rose/). |
+| Tip | The creator notes that [Cordelia](/characters/cordelia/) is an Ignis suppressor who raises the team's Ignis damage with the Epiphanies 红舞鞋, or her own output with 奉承与真心; roll her sub-stats on 奉承与真心, because 红舞鞋 later goes to [Red Rose](/characters/red-rose/). |
 
 ### Launch team for Cinderella
 
 |  | 丸子 (2026-12-14) |
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) |
-| Note | The fourth slot is Feys or any survival character. On the summary card: Feys: 小聪明之谜, Epiphany 再见，骑士时代, 比银河更早的光; Cynthia II: 午间梦之谜, Epiphany 变虫记, 天生银汤匙; Cordelia: 青春期之谜, Epiphany 红舞鞋, 城市的螺丝, sub-stats 破势伤害, ATK%, basic attack level, All Skill Level. |
+| Note | The fourth slot is Feys or any survival character. On the summary card: Feys: The Clever Tricks Mystery, Epiphanies 再见，骑士时代, The Pre-Argent Light; Cynthia II: The Daydream Mystery, Epiphanies 变虫记, Born With a Silver Spoon; Cordelia: The Adolescence Mystery, Epiphanies 红舞鞋, Cogs of the City, sub-stats 破势伤害, ATK%, basic attack level, All Skill Level. |
 
 |  | 丸子 (2026-12-14) |
 | --- | --- |
-| 本性 0 | Tactical Assault → Skill → Ultimate → Skill → Execution (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态); press Execution during the following Skill); basic attack ×3 → Charged Attack → basic attack ×4 → Charged Attack → Skill (Quench-state basic attacks, hits 1–3 then 1–4, each followed by an enhanced Charged Attack); Her follow-up (共燃于烬) is released by itself when the quench state ends |
-| 本性 1 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → basic attack → Charged Attack → Skill → basic attack → Execution → basic attack ×3 → Skill (Each single basic attack here is the 4th hit of the quench-state string; the Charged Attack is enhanced; hits 1–3 after Execution); Her follow-up (共燃于烬) is released by itself when the quench state ends; Charged Attack (Enhanced Charged Attack) |
-| 本性 2 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → basic attack → Charged Attack → Execution → Skill → basic attack → Charged Attack → Skill → basic attack → Charged Attack (Each basic attack here is the 4th hit of the quench-state string; each Charged Attack is enhanced); Her follow-up (共燃于烬) is released by itself when the quench state ends. Simplified by the creator: Skill, then hold basic attack, repeated. |
+| 本性 0 | Tactical Assault → Skill → Ultimate → Skill → Execution (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态); press Execution during the following Skill); Standard Attack ×3 → Charged Attack → Standard Attack ×4 → Charged Attack → Skill (Quench-state basic attacks, hits 1–3 then 1–4, each followed by an enhanced Charged Attack); Her follow-up (共燃于烬) is released by itself when the quench state ends |
+| 本性 1 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Execution → Standard Attack ×3 → Skill (Each single basic attack here is the 4th hit of the quench-state string; the Charged Attack is enhanced; hits 1–3 after Execution); Her follow-up (共燃于烬) is released by itself when the quench state ends; Charged Attack (Enhanced Charged Attack) |
+| 本性 2 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → Standard Attack → Charged Attack → Execution → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Charged Attack (Each basic attack here is the 4th hit of the quench-state string; each Charged Attack is enhanced); Her follow-up (共燃于烬) is released by itself when the quench state ends. Simplified by the creator: Skill, then hold Standard Attack, repeated. |
 
 ## How to play
 
@@ -782,11 +782,11 @@ sources:
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
-| Tip | Her Ultimate puts her in her empowered state (淬炼); build heat (过热) with her enhanced basic attack and Skill, spend the full gauge on her enhanced Charged Attack, and finish with the carriage (战车). |
+| Tip | Her Ultimate puts her in her empowered state (淬炼); build heat (过热) with her enhanced Standard Attack and Skill, spend the full gauge on her enhanced Charged Attack, and finish with the carriage (战车). |
 
 |  | [小琨爱小蛊](https://www.bilibili.com/video/BV1krC4z3E1w/) (2026-12-12) |
 | --- | --- |
-| Tip | Outside her Ultimate, basic attack, dodge and parry as the fight asks; when the heat gauge (热能) is full, hold Skill to fire, and when the Fire of Vengeance gauge (复仇之火) is full, hold basic attack for a strong Charged Attack. |
+| Tip | Outside her Ultimate, basic attack, dodge and parry as the fight asks; when the heat gauge (热能) is full, hold Skill to fire, and when the Fire of Vengeance gauge (复仇之火) is full, hold Standard Attack for a strong Charged Attack. |
 | Tip | The creator finds the two Ultimate strings about equally worthwhile in real fights; use whichever feels more natural. |
 | Tip | She also has derived combos that raise her DPS slightly; the creator suggests learning them in the game's tutorial stages, which teach frame by frame. |
 
@@ -796,13 +796,13 @@ sources:
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Tip | Her basic pattern: while she has bar, hold Skill; with no bar, use basic attack; once the blades above the bar fill, hold basic attack. The same pattern holds with the Ultimate in. |
+| Tip | Her basic pattern: while she has bar, hold Skill; with no bar, use Standard Attack; once the blades above the bar fill, hold Standard Attack. The same pattern holds with the Ultimate in. |
 | Reason | The creator rates her Ultimate as quite important: with her signature The Burning Stone Mystery, it grants 10 stacks at once, and 10 stacks add extra Crit DMG. |
 | Tip | The basic idea: teammates put up their buffs, then [Cinderella](/characters/cinderella/) comes in for a burst. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Tip | Her core loop as the creator puts it: after the Ultimate, tap Skill, use basic attack until the sword gauge (剑槽) is full, then hold basic attack for the enhanced Charged Attack. |
+| Tip | Her core loop as the creator puts it: after the Ultimate, tap Skill, use Standard Attack until the sword gauge (剑槽) is full, then hold Standard Attack for the enhanced Charged Attack. |
 | Tip | Before her Ultimate, a held Skill with a full fire gauge also does good damage, the creator says. |
 | Tip | Hold Skill at least once before her Ultimate to build heat (热能); the creator says a 本性 0 Cinderella otherwise lacks the heat for two enhanced Charged Attack in one Ultimate. |
 | Tip | The creator's ideal moment for her opening Ultimate: once every teammate buff is up and, against a single target, the boss has just been stunned with the break vulnerability on its health bar at 150%. |
@@ -812,31 +812,31 @@ sources:
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
 | Tip | Her sweep with a held Skill fires much faster after a while, so the creator holds it only once vengeance fire (复仇之火) is full, which spends it faster and saves a few seconds. |
-| Reason | One set of her basic attack in the quench state (淬火) gives exactly 120 heat (热能), enough for her special heavy attack, so the creator's damage combo during a stun is one full set of basic attack followed by a Charged Attack. |
+| Reason | One set of her Standard Attack in the quench state (淬火) gives exactly 120 heat (热能), enough for her special heavy attack, so the creator's damage combo during a stun is one full set of Standard Attack followed by a Charged Attack. |
 | Tip | Her back-jump Skill in the burst state is not used in the stun rotation at 本性 0; the creator brings it into the burst rotation only from 本性 1. |
-| Reason | The creator puts her core damage in the empowered four-hit basic attack string of the quench state plus the Charged Attack that spends heat, where most of her multipliers sit. |
+| Reason | The creator puts her core damage in the empowered four-hit Standard Attack string of the quench state plus the Charged Attack that spends heat, where most of her multipliers sit. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1M8CmzgEPQ/) (2026-12-14) |
 | --- | --- |
-| Tip | Her core, as the creator teaches it: enter with the Ultimate, fill the sword gauge above her HP bar with basic attacks, then hold basic attack for a high-damage enhanced Charged Attack; after about two of these the Ultimate runs out and its second hit is released by itself. |
+| Tip | Her core, as the creator teaches it: enter with the Ultimate, fill the sword gauge above her HP bar with Standard Attacks, then hold Standard Attack for a high-damage enhanced Charged Attack; after about two of these the Ultimate runs out and its second hit is released by itself. |
 | Tip | Execution makes up about 40% of her output, so the creator lets a teammate stun the enemy, then brings her in to use the Ultimate first and Execution after, so the Execution gets the Ultimate's damage buffs. |
-| Tip | Against small enemies outside instances the creator skips the Ultimate: her energy refills while exploring, so open with Skill and add a few basic attacks. |
+| Tip | Against small enemies outside instances the creator skips the Ultimate: her energy refills while exploring, so open with Skill and add a few Standard Attacks. |
 | Tip | Since she finishes her Skill on her own after switching out, the creator switches her in between bursts just to cast a Skill, adding damage and filling the sword gauge for her Ultimate. |
 | Tip | For the advanced burst, the creator packs the Ultimate state with its highest per-second multipliers, the enhanced Skill first and the enhanced Charged Attack second: cast a normal Skill early, let her energy refill during the teammates' warm-up and cast another, so she enters her Ultimate with a full sword gauge (剑形印记) for an extra enhanced Charged Attack, and front-load the enhanced Skills to earn one more gold bar before the state ends. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
-| Tip | In the Hilbert Hotel (希尔伯特旅馆), since [Cinderella](/characters/cinderella/) deals her damage with basic attacks, the creator picks Catalyst that trigger on basic attack. |
+| Tip | In the Hilbert Hotel (希尔伯特旅馆), since [Cinderella](/characters/cinderella/) deals her damage with basic attacks, the creator picks Catalyst that trigger on Standard Attack. |
 | Tip | In the Hilbert Hotel (希尔伯特旅馆), since [Cinderella](/characters/cinderella/)'s tags are high-frequency and direct damage (高频/直伤), the creator picks concierge cards (礼宾卡) with high-frequency boosts (高频增势) and direct-damage buffs such as crit rate, crit damage and ATK bonus. |
 
 |  | [丸子](https://www.bilibili.com/video/BV1MxC1zNE5a/) (2026-12-14) |
 | --- | --- |
-| Tip | Outside her Ultimate, the creator's loop is a Charged Attack followed straight into the 3rd to 5th basic attack hits to build Vengeance Fire (复仇之火) quickly, then Skill, then the enhanced Charged Attack once the heat (热能) gauge is full. |
-| Tip | During the quench state (淬火状态) after her Ultimate, the creator's pattern becomes enhanced Skill into basic attack, alternating enhanced Skill and enhanced Charged Attack for burst damage. |
-| Tip | The creator uses the fact that after a Charged Attack her basic attack string continues from the 3rd hit to refill Vengeance Fire quickly, and short-presses Skill as the 4th hit ends to shoot for extra Vengeance Fire. |
-| Tip | The creator's tip: just hold basic attack; she combos normally and fires the enhanced Charged Attack by herself when her heat gauge is full, so the whole operation is holding basic attack and pressing Skill whenever it is ready. |
+| Tip | Outside her Ultimate, the creator's loop is a Charged Attack followed straight into the 3rd to 5th Standard Attack hits to build Vengeance Fire (复仇之火) quickly, then Skill, then the enhanced Charged Attack once the heat (热能) gauge is full. |
+| Tip | During the quench state (淬火状态) after her Ultimate, the creator's pattern becomes enhanced Skill into Standard Attack, alternating enhanced Skill and enhanced Charged Attack for burst damage. |
+| Tip | The creator uses the fact that after a Charged Attack her Standard Attack string continues from the 3rd hit to refill Vengeance Fire quickly, and short-presses Skill as the 4th hit ends to shoot for extra Vengeance Fire. |
+| Tip | The creator's tip: just hold Standard Attack; she combos normally and fires the enhanced Charged Attack by herself when her heat gauge is full, so the whole operation is holding Standard Attack and pressing Skill whenever it is ready. |
 | Tip | To make her 本性 0 combo easier, the creator relies on input buffering: press Skill during her Tactical Assault entry animation so she draws the gun as soon as it ends, and after the bullets run out, fire the charged shot when the chain-sword gauge lights up to the point shown in the video, then use the Ultimate. |
-| Tip | The creator mashes Skill during the Ultimate animation, and does the same for Execution and basic attack: mash Execution while the quench-state Skill plays and it fires as the animation ends. |
+| Tip | The creator mashes Skill during the Ultimate animation, and does the same for Execution and Standard Attack: mash Execution while the quench-state Skill plays and it fires as the animation ends. |
 | Tip | From 本性 1, the creator's best combo fits three quench-state Skill casts into the quench state (淬火状态), which changes her whole rotation. |
-| Tip | At 本性 2 she fits three sets of quench-state Skill plus enhanced Charged Attack into one quench state (淬火状态); since holding the left mouse button finishes the 4th basic attack hit and the enhanced Charged Attack by itself, the creator's simplified operation is Skill, then hold basic attack, repeated. |
-| Tip | In the pinned comment the creator notes that her heat values differ between the creator experience server and the public release, so the number of basic attack hits used to refill heat in the quench state has been adjusted as well. |
+| Tip | At 本性 2 she fits three sets of quench-state Skill plus enhanced Charged Attack into one quench state (淬火状态); since holding the left mouse button finishes the 4th Standard Attack hit and the enhanced Charged Attack by itself, the creator's simplified operation is Skill, then hold Standard Attack, repeated. |
+| Tip | In the pinned comment the creator notes that her heat values differ between the creator experience server and the public release, so the number of Standard Attack hits used to refill heat in the quench state has been adjusted as well. |

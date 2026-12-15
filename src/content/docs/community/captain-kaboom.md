@@ -58,7 +58,7 @@ sources:
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Reason | Compared with [Lorin](/characters/lorin/) and [Cordelia](/characters/cordelia/), her edge is her Savior class, which opens 空铠甲之谜 and 象牙塔之谜 to her, so her team buff is a little higher; the creator puts her in T3 mainly because this version has no Radiation team, while [Lorin](/characters/lorin/) and [Cordelia](/characters/cordelia/) give the team their element damage at high 本性. |
+| Reason | Compared with [Lorin](/characters/lorin/) and [Cordelia](/characters/cordelia/), her edge is her Savior class, which opens The Empty Armour Mystery and The Ivory Tower Mystery to her, so her team buff is a little higher; the creator puts her in T3 mainly because this version has no Radiation team, while [Lorin](/characters/lorin/) and [Cordelia](/characters/cordelia/) give the team their element damage at high 本性. |
 | Reason | Pinned comment: the three 4-star breakers are close (on damage alone she is even higher), but in 1.0 the Electric and Fire teams have damage dealers while she has no Radiation one to support, so she is T3, with promise later. |
 
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
@@ -90,7 +90,7 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | basic attack > Skill > Ultimate |
+| Skill priority | Standard Attack > Skill > Ultimate |
 | 本性 | 本性 2 |
 
 |  | 丸子 (2026-12-12) |
@@ -99,11 +99,11 @@ sources:
 
 | Item | Gain: [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) | Conditions |
 | --- | --- | --- |
-| 本性 2 | Her basic attack spin pulls enemies together; without it the automatic spin may miss. | Small open-world fights. |
+| 本性 2 | Her Standard Attack spin pulls enemies together; without it the automatic spin may miss. | Small open-world fights. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
@@ -111,7 +111,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | 击破增势 > 破势伤害 > basic attack > Skill > Ultimate |
+| Skill priority | 击破增势 > 破势伤害 > Standard Attack > Skill > Ultimate |
 | 本性 | 本性 2, 本性 6 |
 
 |  | 叫我棉被 (2026-12-14) |
@@ -126,52 +126,52 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 小大人之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
+| Motive | The Would-Be Adult Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 小大人之谜, 象牙塔之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
+| Motive | The Would-Be Adult Mystery, The Ivory Tower Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
 | Substats | 破势伤害、蓄力伤害加成、全技能等级、普攻等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 小大人之谜, 白雪公主之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
-| Note | Skill priority on the card: Skill > basic attack > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 破势伤害、击破增势、攻击力%、暴击率. |
+| Motive | The Would-Be Adult Mystery, The Snow White Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
+| Note | Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、攻击力%、暴击率. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 小大人之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
-| Note | Reactor: 方铅矿, 压缩钨 and 荧光铀 in a Resonance team; 重黑铅, 压缩钨 and 红莲玉 in a direct-damage team. |
+| Motive | The Would-Be Adult Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
+| Note | Reactor: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 白雪公主之谜, 小大人之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 荒岛生存记 |
+| Motive | The Snow White Mystery, The Would-Be Adult Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
 | Substats | 破势伤害/攻击百分比/全技能等级/普攻等级 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Recommended Epiphany substats: Break DMG (破势伤害), ATK%, All Skill Level, and basic attack level or Ultimate charge efficiency; with a survival character in the team, Ultimate charge efficiency can be skipped. |
+| Tip | Recommended Epiphanies substats: Break DMG (破势伤害), ATK%, All Skill Level, and basic attack level or Ultimate charge efficiency; with a survival character in the team, Ultimate charge efficiency can be skipped. |
 
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| reference combo | Skill → basic attack ×2 → Charged Attack → Ultimate → Skill → basic attack ×2 → Charged Attack |
+| reference combo | Skill → Standard Attack ×2 → Charged Attack → Ultimate → Skill → Standard Attack ×2 → Charged Attack |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -186,11 +186,11 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Captain Kaboom](/characters/captain-kaboom/) + [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) |
-| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权; Cynthia II: 午间梦之谜, 降灵的私语; Feys: 小聪明之谜, 比银河更早的光. |
+| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right; Cynthia II: The Daydream Mystery, Séance Whispers; Feys: The Clever Tricks Mystery, The Pre-Argent Light. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Ultimate → hold basic attack → Skill (A level-3 charge); basic attack ×2 → hold basic attack (Basic hits 1–2, then a level-3 charge) |
+| Rotation | Tactical Assault → Ultimate → hold basic attack → Skill (A level-3 charge); Standard Attack ×2 → hold basic attack (Basic hits 1–2, then a level-3 charge) |
 
 ### Team for Captain Kaboom
 

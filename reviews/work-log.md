@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-15: skills, 本性, Motives, gear sets and catalysts
+
+- Text from the game client 1.0.0.25: en, zh-tw, ja and ko as sp.csxylic.com publishes each language's edition, zh-cn from the lab's Simplified data at 79cfe5b; English Motive effects from silverpalacearchive.com; zh-tw Motive effects are the lab's Simplified text in OpenCC s2tw characters. Sources surveyed and rejected are in `SOURCES.md`. Fetches: 139 to sp.csxylic.com, 76 to the archive, at least 1.3 s apart.
+- Built by a Claude Opus 5.5 subagent (effort high): `pipeline/fetch_gametext.py`, `build_gametext.py`, `build_items.py`, `records/gametext.json`, `scripts/check-gametext.mjs`; Skills and 本性 sections and a Class row on the 20 character pages; Systems pages for the 72 Motives, 16 gear sets and 21 catalysts, in five languages. 34 client plural templates resolved to the word the game shows. The Detective's two forms have the same skill and 本性 text in every language, so the page has one table.
+- Independent check (Claude Opus 5.5, effort high, own scripts, fresh fetches): 5 characters in full plus 11 more, 8 Motives at all five refinements, 4 gear sets and 7 catalysts, in five languages: no wrong or missing text. Two whitespace differences accepted: runs of three or more line breaks shown as one paragraph break, and a catalyst's line breaks joined with spaces in a table cell. The 79 places where en, ja or ko writes a number as a word were confirmed as the client's own wording.
+- By hand: gear sets 14–16 kept in the one table (no source groups them as Implements); a Rarity row cites the lab in each Motive table; the zh-tw Motive caveat names the Simplified source.
+- Prose reader (Sonnet): 1,042 then 37 units; 17 community descriptions and 2 footnote notes accepted, the zh-tw Motive caveat rewritten. `pnpm verify` passes (285 pages). Rex, the zh-tw Detective and the Motives page checked in a browser.
+
 ## 2026-12-15: community section (社群攻略)
 
 - Guides: 31 Bilibili videos by 21 creators, published 2026-12-12 to 2026-12-14 (two days before launch and on launch day); 1,530 claims on 22 guide pages (20 characters, the Detective and a beginner page) plus the index and the tier list, in five languages. Pages show each creator's newest guide per subject, so 1,338 claims appear. Five candidates were declined (`records/community/seen.json`): one made on the closed test build, a first impression, a review, a joke video and a collection route.

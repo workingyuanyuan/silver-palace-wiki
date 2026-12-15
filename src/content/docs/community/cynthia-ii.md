@@ -75,7 +75,7 @@ sources:
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Reason | A 5-star that the game gives free, so everyone has her; a support whose first boost is in her basic attack: holding it with full Sugar (糖分) throws a bomb that makes enemies take more damage. Her second boost, team-wide, is in her Skill. |
+| Reason | A 5-star that the game gives free, so everyone has her; a support whose first boost is in her Standard Attack: holding it with full Sugar (糖分) throws a bomb that makes enemies take more damage. Her second boost, team-wide, is in her Skill. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
@@ -96,7 +96,7 @@ sources:
 
 |  | 树池来了 (2026-12-14) |
 | --- | --- |
-| Reason | The creator calls her a general damage-boost support who also enters on Reactor energy; her buff has two parts: one from enhanced basic attack and Ultimate, after which she leaves, the other from an enhanced Skill that needs Reactor energy. |
+| Reason | The creator calls her a general damage-boost support who also enters on Reactor energy; her buff has two parts: one from enhanced Standard Attack and Ultimate, after which she leaves, the other from an enhanced Skill that needs Reactor energy. |
 | Reason | The creator finds the gap to [Morgane](/characters/morgane/) very small and says she fits any team; her weak points are her Ultimate and Passive, which feel deliberately held back. |
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
@@ -121,7 +121,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 | Item | Gain: 春风满马 (2026-12-14) |
 | --- | --- |
@@ -140,47 +140,47 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 午间梦之谜, 庆典冷饮之谜 |
-| Gear set | 天生银汤匙 |
-| Epiphany | 银中剑 |
+| Motive | The Daydream Mystery, The Festival Drinks Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 银中剑 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 天生银汤匙 |
-| Epiphany | 银中剑 |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 银中剑 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 午间梦之谜, The Duplicity Mystery |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 变虫记, 少年的烦恼 |
+| Motive | The Daydream Mystery, The Duplicity Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 变虫记, 少年的烦恼 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
-| Gear set | 天生银汤匙 |
-| Epiphany | 变虫记 |
-| Note | 小美人鱼之谜 and 繁盛辉光之谜 are equal second choices. Skill priority on the card: Skill > Ultimate = basic attack > Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、生命值%、防御力%. |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Prosperity Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
+| Note | The Little Mermaid Mystery and The Prosperity Mystery are equal second choices. Skill priority on the card: Skill > Ultimate = Standard Attack > Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、生命值%、防御力%. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Gear set | 天生银汤匙 |
-| Epiphany | 银中剑 |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 银中剑 |
 | Note | The creator notes the set has some support value. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Gear set | 天生银汤匙 |
-| Epiphany | 变虫记 |
-| Note | From the creator's buff card, with her signature Motive; the card counts 天生银汤匙 at 12% team ATK and the Epiphany at 8–12%, since some rotations skip her Tactical Assault. |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
+| Note | From the creator's buff card, with her signature Motive; the card counts Born With a Silver Spoon at 12% team ATK and the Epiphanies at 8–12%, since some rotations skip her Tactical Assault. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 午间梦之谜, 庆典冷饮之谜 |
-| Gear set | 天生银汤匙, 比银河更早的光, 降灵的私语 |
-| Epiphany | 变虫记 |
-| Note | 天生银汤匙 is the creator's most general choice; otherwise pick by team: 比银河更早的光 in a direct-damage team (直伤队), 报应将至 or 降灵的私语 in a Resonance team. |
+| Motive | The Daydream Mystery, The Festival Drinks Mystery |
+| Gear set | Born With a Silver Spoon, The Pre-Argent Light, Séance Whispers |
+| Epiphanies | 变虫记 |
+| Note | Born With a Silver Spoon is the creator's most general choice; otherwise pick by team: The Pre-Argent Light in a direct-damage team (直伤队), 报应将至 or Séance Whispers in a Resonance team. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
@@ -188,22 +188,22 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 午间梦之谜 |
-| Gear set | 天生银汤匙, 比银河更早的光, 降灵的私语 |
-| Epiphany | 变虫记 |
+| Motive | The Daydream Mystery |
+| Gear set | Born With a Silver Spoon, The Pre-Argent Light, Séance Whispers |
+| Epiphanies | 变虫记 |
 | Substats | 绝技充能效率 |
-| Note | Sets by team: 天生银汤匙 or 比银河更早的光 for direct-damage teams, 降灵的私语 for Resonance teams. |
+| Note | Sets by team: Born With a Silver Spoon or The Pre-Argent Light for direct-damage teams, Séance Whispers for Resonance teams. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Motive: 午间梦之谜, given at launch; Epiphany 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
-| Tip | Gear by team: 天生银汤匙 or 比银河更早的光 for direct-damage teams, 降灵的私语 for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
+| Tip | Motive: The Daydream Mystery, given at launch; Epiphanies 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
+| Tip | Implements by team: Born With a Silver Spoon or The Pre-Argent Light for direct-damage teams, Séance Whispers for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
-| Motive | 午间梦之谜, The Duplicity Mystery, 无魂者之谜, 庆典冷饮之谜 |
-| Gear set | 天生银汤匙 |
-| Epiphany | 变虫记 |
+| Motive | The Daydream Mystery, The Duplicity Mystery, The Soulless Mystery, The Festival Drinks Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
 | Note | In Rex's team. |
 
 ## Teams and rotations
@@ -214,7 +214,7 @@ sources:
 
 |  | 阿酷Cool (2026-12-12) |
 | --- | --- |
-| reference combo | Charged Attack → basic attack ×5 → Skill ×2 → Ultimate |
+| reference combo | Charged Attack → Standard Attack ×5 → Skill ×2 → Ultimate |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -241,7 +241,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Skill → hold basic attack → Ultimate → switch (Enter with the Tactical Assault after the survival character, use the Skill, hold basic attack, use the Ultimate, and switch out once the Reactor energy is full) |
+| Rotation | Tactical Assault entry → Skill → hold basic attack → Ultimate → switch (Enter with the Tactical Assault after the survival character, use the Skill, hold Standard Attack, use the Ultimate, and switch out once the Reactor energy is full) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -274,12 +274,12 @@ sources:
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
 | Tip | Open with a Charged Attack (Sugar is full on entering battle), then use Skill and bounce: two bounces fill the bar and the third spends it on the team buff. One charged attack plus one Skill puts up both buffs. |
-| Tip | Sugar refills slowly: from the second round, if it is short, the fourth basic attack starts a dash that builds 25 Sugar per second; once it is full, hold basic attack for the charged attack. |
-| Tip | Entering by Tactical Assault gives 100 Fluffiness (蓬松度) at once: hold basic attack, then Skill; skipping the bounces makes the rotation shorter. |
+| Tip | Sugar refills slowly: from the second round, if it is short, the fourth Standard Attack starts a dash that builds 25 Sugar per second; once it is full, hold Standard Attack for the charged attack. |
+| Tip | Entering by Tactical Assault gives 100 Fluffiness (蓬松度) at once: hold Standard Attack, then Skill; skipping the bounces makes the rotation shorter. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Tip | Hold basic attack for her Charged Attack when her sweetness (糖分) is full (the candy-jar lid on the bar opens), and tap Skill for the special skill when fluffiness (蓬松度) is full; swapping her in for Tactical Assault after a teammate fills the Reactor fills fluffiness at once. |
+| Tip | Hold Standard Attack for her Charged Attack when her sweetness (糖分) is full (the candy-jar lid on the bar opens), and tap Skill for the special skill when fluffiness (蓬松度) is full; swapping her in for Tactical Assault after a teammate fills the Reactor fills fluffiness at once. |
 | Tip | She should usually still use her Ultimate, the creator says: her signature Motive and her four-piece set trigger on it, and it also groups enemies. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |

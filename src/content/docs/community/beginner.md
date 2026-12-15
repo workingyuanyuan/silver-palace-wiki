@@ -123,7 +123,7 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Tip | On the creator experience server, Execution makes up a large share of a damage dealer's damage, so the creator's skill-level advice almost always puts basic attack first. |
+| Tip | On the creator experience server, Execution makes up a large share of a damage dealer's damage, so the creator's skill-level advice almost always puts Standard Attack first. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -148,12 +148,12 @@ sources:
 |  | [冰糖小堃](https://www.bilibili.com/video/BV1YwCtzoEWC/) (2026-12-12) |
 | --- | --- |
 | Tip | Don't buy Motive cards in the shop unless you need them. |
-| Tip | Don't farm Gear early: the Gear stages only drop gold pieces from tier IV (N4) on, so early runs are wasted; make do with what you have. |
+| Tip | Don't farm Implements early: the Implements stages only drop gold pieces from tier IV (N4) on, so early runs are wasted; make do with what you have. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1jsCdz1Etp/) (2026-12-12) |
 | --- | --- |
-| Tip | Farm Gear sets in Training (历练) > Gear Overhaul (行装整顿); if you don't know which set to wear, tap One-click Equip (一键携带). |
-| Tip | Annotation (附记) on an Epiphany is long-term, late-game growth: don't rush it early on. |
+| Tip | Farm Implements sets in Training (历练) > Gear Overhaul (行装整顿); if you don't know which set to wear, tap One-click Equip (一键携带). |
+| Tip | Annotation (附记) on an Epiphanies is long-term, late-game growth: don't rush it early on. |
 
 |  | [打游戏的老二](https://www.bilibili.com/video/BV1j9CszxEL7/) (2026-12-12) |
 | --- | --- |
@@ -163,7 +163,7 @@ sources:
 |  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
 | --- | --- |
 | Tip | The four pieces of a gear set have fixed stats, so in the creator's words you need not farm them, only level them up with fodder. |
-| Tip | The creator says the Epiphany's base lines are fixed, but one line can be rerolled by spending an item from dismantling gear, and to confirm once a good line comes up. |
+| Tip | The creator says the Epiphanies's base lines are fixed, but one line can be rerolled by spending an item from dismantling gear, and to confirm once a good line comes up. |
 | Tip | The creator suggests the 破势伤害 stat mainly for sub-DPS characters, because it adds damage before the enemy is stunned. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
@@ -173,25 +173,25 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV19nyczXEyd/) (2026-12-12) |
 | --- | --- |
-| Tip | When rerolling an Epiphany's extra lines (附记), first roll the four starting lines you want, then stack them to the maximum; the creator's reason is that replacing a line loses its stacks. |
-| Tip | Each reroll of extra lines (附记) costs a lot, so the creator finds chasing perfect lines early not worth it and suggests farming them later, once Gear and 盎司 come in steadily. |
+| Tip | When rerolling an Epiphanies's extra lines (附记), first roll the four starting lines you want, then stack them to the maximum; the creator's reason is that replacing a line loses its stacks. |
+| Tip | Each reroll of extra lines (附记) costs a lot, so the creator finds chasing perfect lines early not worth it and suggests farming them later, once Implements and 盎司 come in steadily. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | Tip | Early on, while the team's power cap is low, the creator gives Catalyst to the core damage dealer and the supports it needs first, then spends what power is left. |
-| Tip | Before using a Catalyst, read its trigger condition and drawbacks: some need a dodge for the full effect, as the creator shows with 方铅矿, and some carry a negative effect, such as the bleed of 压缩钨. |
+| Tip | Before using a Catalyst, read its trigger condition and drawbacks: some need a dodge for the full effect, as the creator shows with Galena, and some carry a negative effect, such as the bleed of Wolframite. |
 | Tip | In combat, enter with the Tactical Assault and complete each catalyst's trigger action; while you own few Catalyst at launch, the creator says the one-tap loadout (一键装配) will do, and you can adjust later to your team's play. |
 | Tip | The creator advises a crit rate to crit damage ratio of about 1:2, for ordinary crit and for Resonance crit alike, which the creator says are counted separately. |
 | Tip | In the creator's view, 破势伤害 suits suppression characters who deal damage on the field before the enemy is stunned, since it stops applying once the enemy is stunned. |
 | Tip | The creator says to build enough 绝技准备效率 that after each Tactical Assault entry and the character's own rotation its Ultimate is ready, to buff the next character, or so the main damage dealer can open with its Ultimate for a fast burst. |
-| Tip | The creator sees no need to worry about the 125% 绝技准备效率 that the 4-piece 降灵的私语 requires: the passives of the survival healers in 1.0 give some, so unlock the passive and field the character and the set triggers. |
+| Tip | The creator sees no need to worry about the 125% 绝技准备效率 that the 4-piece Séance Whispers requires: the passives of the survival healers in 1.0 give some, so unlock the passive and field the character and the set triggers. |
 | Tip | Without a fitting Motive, the creator says to pick a substitute that suits the character's play style, and to check before equipping that the Motive's identity (身份) requirement matches the character, or its effect will not apply. |
-| Tip | The creator says to complete the Gear set for its set effect first, then improve the ending effects (结局效果) of the Epiphany step by step. |
+| Tip | The creator says to complete the Implements set for its set effect first, then improve the ending effects (结局效果) of the Epiphanies step by step. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
-| Tip | For the extra lines (附记) of an Epiphany, the creator advises first rerolling the four lines that suit the character best, and only then stacking them. |
-| Tip | By the creator's estimate one reroll of an Epiphany's extra lines (附记) costs about 30 stamina when farming the highest-level stage, so finished lines are hard to get and the creator advises against spending much on them early. |
+| Tip | For the extra lines (附记) of an Epiphanies, the creator advises first rerolling the four lines that suit the character best, and only then stacking them. |
+| Tip | By the creator's estimate one reroll of an Epiphanies's extra lines (附记) costs about 30 stamina when farming the highest-level stage, so finished lines are hard to get and the creator advises against spending much on them early. |
 | Tip | The creator's general extra lines by role: direct-damage characters crit rate, crit damage, ATK% and all skills; effect characters Resonance crit rate, Resonance crit multiplier, all skills and ATK%; stagger (破韧) characters 破势伤害, ATK%, all skills, and 绝技准备效率 or ATK; supports 绝技准备效率. |
 | Tip | The creator uses these general lines early to save stamina and time, and swaps them later when going for a finished build. |
 
@@ -248,7 +248,7 @@ sources:
 | --- | --- |
 | Tip | The creator's standard team has four slots: 1 the main damage dealer, who comes in once the boss is Stunned; 2 a break sub-DPS that fights on the field before the Stun; 3 a support that buffs the team with Tactical Assault and Ultimate; 4 an energy and survival support with a shield or healing. |
 | Tip | If you lack neither energy nor survival in a fight, swap slot 4 for a second slot-3 support so the team gets more damage buffs. |
-| Reason | Early on, skill levels are limited, you may have only a few 4- and 3-star Motive, your Epiphany and Gear are far from complete, and most fights are against small enemies, groups and elites, so the creator builds early teams for fast, comfortable clearing rather than the late-game ceiling. |
+| Reason | Early on, skill levels are limited, you may have only a few 4- and 3-star Motive, your Epiphanies and Implements are far from complete, and most fights are against small enemies, groups and elites, so the creator builds early teams for fast, comfortable clearing rather than the late-game ceiling. |
 | Tip | The creator judges early teams in three settings: sudden small fights in the open world, material stages, and weekly bosses; the first two matter most early on. |
 | Tip | For weekly bosses, do not team up casually as for daily runs: build by the four-slot logic. |
 
@@ -258,11 +258,11 @@ sources:
 | --- | --- |
 | Members | [Detective (The Raven's Claws)](/characters/detective/) + [Captain Kaboom](/characters/captain-kaboom/) + [Cordelia](/characters/cordelia/) + [Alf](/characters/alf/) |
 | Note | For players without Cinderella: Detective (The Raven's Claws) or Alf with Captain Kaboom, Tinsley or Cordelia, and the creator prefers these four together; apart from the protagonist all are free 4-star characters, so the team costs very little. |
-| Rotation | Captain Kaboom: hold basic attack; Cordelia: Ultimate → basic attack → hold basic attack (Switch in once she starts spinning); Alf: Ultimate; Detective (The Raven's Claws): Ultimate; Captain Kaboom: Ultimate. With all four built this basically ends the fight; if any enemy is left, switch to Detective (The Raven's Claws) or Alf to finish it on the field. |
+| Rotation | Captain Kaboom: hold basic attack; Cordelia: Ultimate → Standard Attack → hold basic attack (Switch in once she starts spinning); Alf: Ultimate; Detective (The Raven's Claws): Ultimate; Captain Kaboom: Ultimate. With all four built this basically ends the fight; if any enemy is left, switch to Detective (The Raven's Claws) or Alf to finish it on the field. |
 
 |  | 在下油甘 (2026-12-12) |
 | --- | --- |
-| Small open-world fight, without Cinderella | Captain Kaboom: basic attack (Open with her basic attack spin; at 本性 2 it pulls the enemies together); switch (To Detective (The Raven's Claws) or Alf, who stays on the field and attacks). Without 本性 2 the automatic spin may miss; if you fear being hit, switch to a survival character for a shield first. |
+| Small open-world fight, without Cinderella | Captain Kaboom: Standard Attack (Open with her Standard Attack spin; at 本性 2 it pulls the enemies together); switch (To Detective (The Raven's Claws) or Alf, who stays on the field and attacks). Without 本性 2 the automatic spin may miss; if you fear being hit, switch to a survival character for a shield first. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -332,7 +332,7 @@ sources:
 |  | [卡特亚](https://www.bilibili.com/video/BV1jsCdz1Etp/) (2026-12-12) |
 | --- | --- |
 | Tip | For progression, raise the account level (声望) first, then clear the breakthrough tasks that raise the world level (危情等级), which lifts the characters' growth cap. |
-| Tip | If a fight is too hard, the creator advises trying Simplified mode (简化模式) in the combat settings first: just mashing basic attack makes the character launch all kinds of attacks on its own, and the assist options can be turned on too. |
+| Tip | If a fight is too hard, the creator advises trying Simplified mode (简化模式) in the combat settings first: just mashing Standard Attack makes the character launch all kinds of attacks on its own, and the assist options can be turned on too. |
 | Tip | Use the horse for open-world exploration: it runs on the ground and also flies, and the main story gives it early. |
 | Tip | Stage Plan (阶段计划) is a newcomer guide: early on, when unsure what to do, follow it. |
 | Tip | If you get stuck on a puzzle while exploring, look it up in the Tutorial Encyclopedia (教程百科). |
@@ -341,7 +341,7 @@ sources:
 | Tip | A stunned enemy stops moving, so the stun is still the main DPS's best window to deal damage. |
 | Tip | If you cannot react to attacks in time, you can turn on Simplified mode (简化模式) so that the game stops time for you; even without it, the game pauses for you when you are hit often. |
 | Tip | The core approach to combat: the survival character keeps you alive, the support buffs, the sub-DPS fills the enemy's stun bar, then the main DPS comes in for the Execution and deals steady damage. |
-| Tip | With a new character you don't know how to use, turn on Simplified mode (简化模式) and hold basic attack to see how the game itself uses the character. |
+| Tip | With a new character you don't know how to use, turn on Simplified mode (简化模式) and hold Standard Attack to see how the game itself uses the character. |
 | Tip | The other way is the character's own beginner tutorial under Combat Paradigm (作战范式) in To-do (待办事项): every character has one, combo branches included, so try it after getting the character. |
 | Tip | The creator adds that there are stun phases and Execution, but enemies take no extra damage during a stun, so rotations matter little: damage is the same whenever it lands, so in real fights there is little to think about; just attack. |
 
@@ -350,7 +350,7 @@ sources:
 | Tip | While flying on the mount, the creator says that planning your flight stamina well greatly speeds up getting around the map. |
 | Tip | The creator's order for riding: explore the districts first to earn tack sets (马具套组), spend them to learn riding skills (骑术), then use the faster riding and flight to finish exploring the open world. |
 | Tip | For the daily activity list (城中漫游), the creator says that logging in and spending your stamina is about enough to fill it. |
-| Tip | The creator rates parrying yellow-flash attacks as paying off well in real fights, because after a Parry some characters' Parry Counter continues their basic attack chain or skips ahead in it. |
+| Tip | The creator rates parrying yellow-flash attacks as paying off well in real fights, because after a Parry some characters' Parry Counter continues their Standard Attack chain or skips ahead in it. |
 | Tip | The creator calls simplified mode (简化模式) a mode for switching your brain off, with somewhat lower damage, while classic mode (经典模式) keeps normal damage but asks for thought and input during fights. |
 | Tip | While learning a character, the creator pauses a fight with Esc and opens the tutorial encyclopedia (教程百科) to see the combos taught for the team's characters. |
 | Tip | The creator plays a fight in three phases: while the enemy is at normal toughness and attacks aggressively, so you cannot go all out on damage, the Healer and Support enter first to buff the team; then the Breaker stays on the field to fill the Stun meter and the bonus multiplier; once the enemy is Stunned the main damage dealer enters to burst, and the cycle starts again when the Stun ends. |
@@ -365,7 +365,7 @@ sources:
 | Tip | Before the enemy's stun bar is full, the creator keeps the sub-DPS on the field longer to fill it; after the break, switch to the main DPS for the Execution and the burst. |
 | Tip | The creator's order in short: the survival character buffs and shields, the support buffs, the sub-DPS breaks the enemy, and the main DPS deals the damage. |
 | Tip | Once the enemy is broken, the creator says to use the Execution (F on PC) promptly, for a good hit of damage. |
-| Tip | The creator's answer to each warning glow: parry (化解) a yellow glow, which in the creator's words pays off well; dodge a red one and follow with a basic attack for a dodge counter; against a blue one use strong toughness-breaking attacks or Skill. |
+| Tip | The creator's answer to each warning glow: parry (化解) a yellow glow, which in the creator's words pays off well; dodge a red one and follow with a Standard Attack for a dodge counter; against a blue one use strong toughness-breaking attacks or Skill. |
 | Tip | The creator calls switch-cancelling (合轴) fairly important: when a character's Skill lasts long, switch to another character and the first finishes it on its own, which in the creator's words loses nothing and raises the team's damage. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
@@ -379,7 +379,7 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Tip | The creator notes that holding basic attack finishes a basic-attack string by itself, including enhanced attacks that come up during it, such as the enhanced Charged Attack of [Cinderella](/characters/cinderella/) and [Cordelia](/characters/cordelia/). |
+| Tip | The creator notes that holding Standard Attack finishes a basic-attack string by itself, including enhanced attacks that come up during it, such as the enhanced Charged Attack of [Cinderella](/characters/cinderella/) and [Cordelia](/characters/cordelia/). |
 | Tip | Asked about the two combat modes, the creator replied that simple mode does full combos by holding the left mouse button and adds aids such as a time stop on block, but lowers damage; standard mode is normal combo play. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -411,7 +411,7 @@ sources:
 | Tip | The creator says the game needs no complex inputs: players can use the simplified mode (简化模式) of the launch build and simply turn on slow motion (时缓). |
 | Tip | Since parrying and dodging are mostly the job of the suppressor in slot 2, the creator advises watching the enemy's attack cues closely while playing the suppressor. |
 | Tip | You need not fill the Reactor before every switch, but many characters' skill resources are tied to their Tactical Assault, which shortens the wind-up of key skills; for easy play the creator finds it fine to switch each time a character has filled the Reactor. |
-| Tip | In the roguelike Hilbert Hotel (希尔伯特旅馆) you can farm whichever tier you need, but the creator's priority is raising the world level, which unlocks higher difficulties that drop better Epiphany. |
+| Tip | In the roguelike Hilbert Hotel (希尔伯特旅馆) you can farm whichever tier you need, but the creator's priority is raising the world level, which unlocks higher difficulties that drop better Epiphanies. |
 | Tip | In the Hilbert Hotel (希尔伯特旅馆) the controller carries up to three different Catalyst; the creator picks ones that match the controller's way of dealing damage, and for characters who deal Resonance effect damage, ones triggered by Resonance effects. |
 | Tip | Idle schedule points (空闲行程), which can be turned into antique coins (古董币), cap at 300; the creator advises not letting them overflow early on, and says that later, once antique coins are no longer short, it does not matter. |
 | Tip | Bounties (悬赏令) can be refreshed by hand with Reactor crystals (反应釜晶体), but the creator finds the cost high and usually advises against it. |

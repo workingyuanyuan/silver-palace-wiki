@@ -102,7 +102,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -117,60 +117,60 @@ sources:
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途 |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Motive | The Heart Rate Mystery |
-| Gear set | 医者的宣誓, 降灵的私语 |
-| Epiphany | 亡者归途, 致命之胛 |
+| Gear set | Hippocratic Oath, Séance Whispers |
+| Epiphanies | 亡者归途, 致命之胛 |
 | Substats | 绝技充能效率,生命值%,生命值,战技等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | The Heart Rate Mystery, 死体苏生之谜 |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途 |
-| Note | Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、生命值%、治疗加成、防御力%. |
+| Motive | The Heart Rate Mystery, The Resurrection Mystery |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
+| Note | Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、生命值%、治疗加成、防御力%. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途 |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Motive | The Heart Rate Mystery |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途, 通行的代价 |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途, 通行的代价 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | The Heart Rate Mystery, 死体苏生之谜 |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途 |
+| Motive | The Heart Rate Mystery, The Resurrection Mystery |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
 | Substats | 绝技准备效率 |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
 | Motive | The Heart Rate Mystery |
-| Gear set | 医者的宣誓 |
-| Epiphany | 亡者归途 |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
 | Note | In Rex's team. |
 
 ## Teams and rotations
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Rotation | Ultimate → Charged Skill (The charged Skill spends her energy for continuous healing and a team ATK buff); basic attack → switch (Basic attacks until the Reactor is full, then switch) |
+| Rotation | Ultimate → Charged Skill (The charged Skill spends her energy for continuous healing and a team ATK buff); Standard Attack → switch (Basic attacks until the Reactor is full, then switch) |
 
 ### Teammates for Firtho
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Firtho](/characters/firtho/) + [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) |
-| Note | On the card: Rex: 秩序与罚之谜, 服务与保护; Lorin: 形式主义之谜, 精英主义; Grimm: 闪光灯之谜, 降灵的私语. |
+| Note | On the card: Rex: The Ordinance Mystery, To Serve and Protect; Lorin: The Formalism Mystery, Elitism; Grimm: The Flashbulb Mystery, Séance Whispers. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -184,7 +184,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | hold Skill → basic attack → switch (Hold the Skill for continuous healing and a damage buff, then basic attack until the Reactor energy is full, and switch) |
+| Rotation | hold Skill → Standard Attack → switch (Hold the Skill for continuous healing and a damage buff, then Standard Attack until the Reactor energy is full, and switch) |
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
@@ -196,7 +196,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Cold start (about 5 s) | hold Skill → Ultimate → basic attack (Hold Skill until it ends, Ultimate, then basic attacks until Reactor Energy is full) |
+| Cold start (about 5 s) | hold Skill → Ultimate → Standard Attack (Hold Skill until it ends, Ultimate, then basic attacks until Reactor Energy is full) |
 | Hot start (about 3 s) | Tactical Assault entry → hold Skill → Ultimate (Ultimate as soon as the charge ends; Reactor Energy is then full) |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
@@ -219,7 +219,7 @@ sources:
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| Tip | In the creator's pinned summary: hold Skill once 18 injections (针剂) are stored, to stack the full ATK buff on the team; healing continues after the skill ends; with too few injections, use basic attack first. |
+| Tip | In the creator's pinned summary: hold Skill once 18 injections (针剂) are stored, to stack the full ATK buff on the team; healing continues after the skill ends; with too few injections, use Standard Attack first. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |

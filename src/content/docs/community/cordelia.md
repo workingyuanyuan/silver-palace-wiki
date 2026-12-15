@@ -130,7 +130,7 @@ sources:
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Skill priority | basic attack > Ultimate > Skill |
+| Skill priority | Standard Attack > Ultimate > Skill |
 | 本性 | 本性 1 |
 
 |  | 丸子 (2026-12-12) |
@@ -139,11 +139,11 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Ultimate > basic attack > Skill > Tactical Assault |
+| Skill priority | Ultimate > Standard Attack > Skill > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Passive > 击破增势 > Ultimate > basic attack level |
+| Skill priority | Passive > 击破增势 > Ultimate > Standard Attack level |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
@@ -157,57 +157,57 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 青春期之谜, 塔间振翅之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 奉承与真心 |
+| Motive | The Adolescence Mystery, The Wingbeats Among Towers Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 城市的螺丝 |
-| Epiphany | 奉承与真心 |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 青春期之谜, 新生庆典之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 红舞鞋, 奉承与真心 |
+| Motive | The Adolescence Mystery, The Rite of Awakening Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 红舞鞋, 奉承与真心 |
 | Substats | 攻击力百分比、破势伤害、全技能等级、普攻等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 青春期之谜, 新生庆典之谜, 塔间振翅之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 奉承与真心 |
-| Note | 新生庆典之谜 and 塔间振翅之谜 are equal second choices. Skill priority on the card: Ultimate > basic attack > Skill = Tactical Assault. The card's Epiphany box also lists four stats: 破势伤害、击破增势、暴击率、攻击力%. |
+| Motive | The Adolescence Mystery, The Rite of Awakening Mystery, The Wingbeats Among Towers Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
+| Note | The Rite of Awakening Mystery and The Wingbeats Among Towers Mystery are equal second choices. Skill priority on the card: Ultimate > Standard Attack > Skill = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、暴击率、攻击力%. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Gear set | 城市的螺丝 |
-| Epiphany | 奉承与真心 |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
 
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
-| Reason | Why 城市的螺丝: the creator explains that 击破增势 does not speed up stunning but raises how fast the Execution vulnerability multiplier grows, so Executions after a stun hit harder; and 破势伤害 raises damage by the stun a character deals, which suits a stun-focused suppressor like her. |
+| Reason | Why Cogs of the City: the creator explains that 击破增势 does not speed up stunning but raises how fast the Execution vulnerability multiplier grows, so Executions after a stun hit harder; and 破势伤害 raises damage by the stun a character deals, which suits a stun-focused suppressor like her. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 青春期之谜 |
-| Gear set | 城市的螺丝 |
-| Catalyst | 重黑铅, 压缩钨, 红莲玉 |
-| Epiphany | 神父与面包贼 |
+| Motive | The Adolescence Mystery |
+| Gear set | Cogs of the City |
+| Catalyst | Heavy Black Lead, Wolframite, Lotus Agate |
+| Epiphanies | 神父与面包贼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜, 青春期之谜, 新生庆典之谜 |
-| Gear set | 城市的螺丝 |
-| Epiphany | 奉承与真心 |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Adolescence Mystery, The Rite of Awakening Mystery |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
 | Substats | 破势伤害/全技能等级/攻击百分比/绝技充能效率/暴击率 |
-| Note | The card lists the Motives 爱与死之谜 / 小美人鱼之谜 > 青春期之谜 / 新生庆典之谜; 本性: optional. |
+| Note | The card lists the Motives The Love and Death Mystery / The Little Mermaid Mystery > The Adolescence Mystery / The Rite of Awakening Mystery; 本性: optional. |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Motive: 爱与死之谜 and 小美人鱼之谜 have higher base stats, a team ATK buff and an energy stat, which the creator says suit her needs; next are 青春期之谜 or 新生庆典之谜. |
-| Tip | She depends heavily on energy: without [Gratia](/characters/gratia/) in the team, make the last Epiphany substat Ultimate charge efficiency; if energy is not short, Crit Rate gains slightly more than Ultimate level. |
+| Tip | Motive: The Love and Death Mystery and The Little Mermaid Mystery have higher base stats, a team ATK buff and an energy stat, which the creator says suit her needs; next are The Adolescence Mystery or The Rite of Awakening Mystery. |
+| Tip | She depends heavily on energy: without [Gratia](/characters/gratia/) in the team, make the last Epiphanies substat Ultimate charge efficiency; if energy is not short, Crit Rate gains slightly more than Ultimate level. |
 
 ## Teams and rotations
 
@@ -217,18 +217,18 @@ sources:
 
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Skill → basic attack (Skill builds energy; basic attacks until the Charged Attack); Ultimate (Keep looping until the enemy breaks) |
+| Rotation | Tactical Assault entry → Skill → Standard Attack (Skill builds energy; basic attacks until the Charged Attack); Ultimate (Keep looping until the enemy breaks) |
 
 ### Teammates for Cordelia
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) + [Detective (The Raven's Claws)](/characters/detective/) |
-| Note | On the card: Cynthia II: 午间梦之谜, 降灵的私语; Feys: 小聪明之谜, 比银河更早的光; Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权. |
+| Note | On the card: Cynthia II: The Daydream Mystery, Séance Whispers; Feys: The Clever Tricks Mystery, The Pre-Argent Light; Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault → Ultimate → basic attack → hold basic attack (The basic attack is the 4th hit; the hold gives a second-stage charge); Skill → basic attack ×3 → Parry (Basic hits 1–3, then her special parry); basic attack → hold basic attack (The 4th basic hit, then a second-stage charge) |
+| Rotation | Tactical Assault → Ultimate → Standard Attack → hold basic attack (The basic attack is the 4th hit; the hold gives a second-stage charge); Skill → Standard Attack ×3 → Parry (Basic hits 1–3, then her special parry); Standard Attack → hold basic attack (The 4th basic hit, then a second-stage charge) |
 
 ### Team for Cordelia
 
@@ -238,21 +238,21 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Ultimate → hold basic attack (After entering with the Tactical Assault, use the Ultimate at once and hold basic attack) |
+| Rotation | Tactical Assault entry → Ultimate → hold basic attack (After entering with the Tactical Assault, use the Ultimate at once and hold Standard Attack) |
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| With the Ultimate ready | Tactical Assault entry; Ultimate (The creator says she relies on it: it fills her whole passive gauge); basic attack; hold basic attack (A special three-hit follow-up; once it starts it is fully hands-off, and the remaining hits land from the background); switch |
+| With the Ultimate ready | Tactical Assault entry; Ultimate (The creator says she relies on it: it fills her whole passive gauge); Standard Attack; hold basic attack (A special three-hit follow-up; once it starts it is fully hands-off, and the remaining hits land from the background); switch |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Without the Ultimate | Skill → basic attack → Parry → basic attack → Charged Attack |
-| With the Ultimate | Ultimate → basic attack → Charged Attack |
+| Without the Ultimate | Skill → Standard Attack → Parry → Standard Attack → Charged Attack |
+| With the Ultimate | Ultimate → Standard Attack → Charged Attack |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Combo 1 (连段手法一) | Skill → Skill → basic attack → Parry → basic attack → Charged Attack (From the card: the first Skill starts the saw for about three seconds, the second cancels it; hold basic attack at the end for the two-stage chainsaw) |
-| Combo 2 (连段手法二), against enemies that attack often | Parry → basic attack → basic attack → Parry → basic attack → Charged Attack (A successful right-click parry, a basic attack counter, basic attack, parry, basic attack; with two chainsaw bars hold for the two-stage chainsaw, otherwise start over). The card's note: the combo that opens with two Skill presses is easily interrupted by targets that attack often, so this one suits them better. |
+| Combo 1 (连段手法一) | Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (From the card: the first Skill starts the saw for about three seconds, the second cancels it; hold Standard Attack at the end for the two-stage chainsaw) |
+| Combo 2 (连段手法二), against enemies that attack often | Parry → Standard Attack → Standard Attack → Parry → Standard Attack → Charged Attack (A successful right-click parry, a Standard Attack counter, Standard Attack, parry, Standard Attack; with two chainsaw bars hold for the two-stage chainsaw, otherwise start over). The card's note: the combo that opens with two Skill presses is easily interrupted by targets that attack often, so this one suits them better. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -264,12 +264,12 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Rotation | Tactical Assault entry → hold Skill (Hold Skill until the stamina bar empties); Ultimate → basic attack → hold basic attack (Once Reactor Energy is full, switch straight to the main DPS; her remaining damage finishes in the background). To shorten her field time further, slot her Skill into the warm-up phase as a swap. |
+| Rotation | Tactical Assault entry → hold Skill (Hold Skill until the stamina bar empties); Ultimate → Standard Attack → hold basic attack (Once Reactor Energy is full, switch straight to the main DPS; her remaining damage finishes in the background). To shorten her field time further, slot her Skill into the warm-up phase as a swap. |
 
 |  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
 | --- | --- |
-| Skill combo (技能连) | Skill (In a real fight she is left on the field to finish it on her own); switch; basic attack → Parry → basic attack → Charged Attack (Back on the field: basic attack, then a parry (化解) that cancels the third hit at once, then the fourth hit and the heavy attack; after the fourth hit you may switch out or not, as you choose) |
-| Ultimate combo (绝技连) | Ultimate → basic attack → Charged Attack (Ultimate, then the fourth hit of basic attack, then the heavy attack). When the Ultimate is ready, use it and follow up; there is no strict requirement. |
+| Skill combo (技能连) | Skill (In a real fight she is left on the field to finish it on her own); switch; Standard Attack → Parry → Standard Attack → Charged Attack (Back on the field: Standard Attack, then a parry (化解) that cancels the third hit at once, then the fourth hit and the heavy attack; after the fourth hit you may switch out or not, as you choose) |
+| Ultimate combo (绝技连) | Ultimate → Standard Attack → Charged Attack (Ultimate, then the fourth hit of Standard Attack, then the heavy attack). When the Ultimate is ready, use it and follow up; there is no strict requirement. |
 
 ## How to play
 
@@ -292,13 +292,13 @@ sources:
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
-| Tip | In the creator's pinned summary: after the Ultimate, tap basic attack once to go into the fourth hit, then hold it for the charged follow-up; new players can let it finish before switching. |
+| Tip | In the creator's pinned summary: after the Ultimate, tap Standard Attack once to go into the fourth hit, then hold it for the charged follow-up; new players can let it finish before switching. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
-| Tip | Her use: first build the chainsaw-speed bar, then hold basic attack after the fourth basic attack to cut. Pressing Parry (化解) during the third basic attack builds a large chunk at once. |
+| Tip | Her use: first build the chainsaw-speed bar, then hold Standard Attack after the fourth basic attack to cut. Pressing Parry (化解) during the third basic attack builds a large chunk at once. |
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
-| Tip | To get the most out of her toughness damage, aim for her two-stage chainsaw Charged Attack: it needs two full chainsaw bars (the little gear left of the bar spins) and must follow her fourth basic attack hit; holding in place does not release it. |
-| Tip | The creator wants this in muscle memory: between her third and fourth basic attack hits, right-click for the special parry, which earns a whole chainsaw bar; never go straight from the third hit to the fourth. |
+| Tip | To get the most out of her toughness damage, aim for her two-stage chainsaw Charged Attack: it needs two full chainsaw bars (the little gear left of the bar spins) and must follow her fourth Standard Attack hit; holding in place does not release it. |
+| Tip | The creator wants this in muscle memory: between her third and fourth Standard Attack hits, right-click for the special parry, which earns a whole chainsaw bar; never go straight from the third hit to the fourth. |

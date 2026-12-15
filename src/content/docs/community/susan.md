@@ -95,7 +95,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > Ultimate > basic attack > Tactical Assault |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -106,51 +106,51 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 无声雨之谜, 昔日身影之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 少年的烦恼 |
+| Motive | The Silent Rain Mystery, The Remembered Figure Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 比银河更早的光 |
-| Epiphany | 少年的烦恼 |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 无声雨之谜 |
-| Gear set | 比银河更早的光, 天生银汤匙 |
-| Epiphany | 少年的烦恼 |
+| Motive | The Silent Rain Mystery |
+| Gear set | The Pre-Argent Light, Born With a Silver Spoon |
+| Epiphanies | 少年的烦恼 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 无声雨之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 少年的烦恼 |
-| Note | Skill priority on the card: Skill > Ultimate > basic attack = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、攻击力%、暴击率、重力伤害. |
+| Motive | The Silent Rain Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
+| Note | Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、暴击率、重力伤害. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 无声雨之谜 |
-| Gear set | 天生银汤匙 |
-| Epiphany | 少年的烦恼 |
+| Motive | The Silent Rain Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 少年的烦恼 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 无声雨之谜 |
-| Gear set | 比银河更早的光 |
-| Epiphany | 少年的烦恼 |
+| Motive | The Silent Rain Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
 | Substats | 绝技充能效率 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Tip | Motive: only 无声雨之谜, which gives the team 6% Gravitas damage; on the Epiphany only Ultimate charge efficiency, since her own damage share is too low to farm damage substats. |
+| Tip | Motive: only The Silent Rain Mystery, which gives the team 6% Gravitas damage; on the Epiphanies only Ultimate charge efficiency, since her own damage share is too low to farm damage substats. |
 
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| reference combo | basic attack ×4 → Skill ×2 (After the fourth basic hit, two short Skills fill both wings of the bow); hold Skill → Charged Attack → Ultimate (Hold Skill to get the arrow, release it with a Charged Attack, and finish with the Ultimate) |
+| reference combo | Standard Attack ×4 → Skill ×2 (After the fourth basic hit, two short Skills fill both wings of the bow); hold Skill → Charged Attack → Ultimate (Hold Skill to get the arrow, release it with a Charged Attack, and finish with the Ultimate) |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
@@ -165,7 +165,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Members | [Susan](/characters/susan/) + [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, 天授君权; Cynthia II: 午间梦之谜, 降灵的私语; Cordelia: 青春期之谜, 城市的螺丝. |
+| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right; Cynthia II: The Daydream Mystery, Séance Whispers; Cordelia: The Adolescence Mystery, Cogs of the City. |
 
 |  | 丸子 (2026-12-12) |
 | --- | --- |
@@ -179,7 +179,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | basic attack → Skill → hold Skill → Charged Attack → Ultimate → switch (Fill the energy gauge with basic attack, then the two-stage Skill (两段E), held Skill, a charged basic attack, and finish with the Ultimate before switching) |
+| Rotation | Standard Attack → Skill → hold Skill → Charged Attack → Ultimate → switch (Fill the energy gauge with Standard Attack, then the two-stage Skill (两段E), held Skill, a charged Standard Attack, and finish with the Ultimate before switching) |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -187,7 +187,7 @@ sources:
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Cold start (5 s) | Skill → basic attack ×4 → Skill → hold Skill → Ultimate → hold basic attack (Tap Skill right as the fourth basic attack hops back; hold Skill to charge, cancel it with the Ultimate, and switch out while holding basic attack). Some of her buffs need a Tactical Assault, so the creator suggests slot 2. |
+| Cold start (5 s) | Skill → Standard Attack ×4 → Skill → hold Skill → Ultimate → hold basic attack (Tap Skill right as the fourth basic attack hops back; hold Skill to charge, cancel it with the Ultimate, and switch out while holding basic attack). Some of her buffs need a Tactical Assault, so the creator suggests slot 2. |
 | Hot start (about 3 s) | Tactical Assault entry → Skill → hold Skill → Ultimate → hold basic attack |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
@@ -196,7 +196,7 @@ sources:
 
 |  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
 | --- | --- |
-| Basic-attack combo (普攻连) | Skill → basic attack → Skill → Ultimate → switch (Skill, basic attack up to the fourth hit, Skill, then Ultimate and switch out); Skill → Charged Attack (Back on the field: the enhanced Skill and the enhanced heavy attack; the Skill here is an extra, and you can go straight to the heavy attack) |
+| Basic-attack combo (普攻连) | Skill → Standard Attack → Skill → Ultimate → switch (Skill, Standard Attack up to the fourth hit, Skill, then Ultimate and switch out); Skill → Charged Attack (Back on the field: the enhanced Skill and the enhanced heavy attack; the Skill here is an extra, and you can go straight to the heavy attack) |
 | Ambush combo (奇袭连) | Tactical Assault → Skill → Ultimate → switch; Charged Attack (Come back for the heavy attack, as in the basic-attack combo) |
 
 ## How to play
@@ -211,4 +211,4 @@ sources:
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator says she too enters on Reactor energy with her Tactical Assault, and that she can throw out Tactical Assault, enhanced basic attack, Skill and Ultimate in one go and switch out. |
+| Tip | The creator says she too enters on Reactor energy with her Tactical Assault, and that she can throw out Tactical Assault, enhanced Standard Attack, Skill and Ultimate in one go and switch out. |

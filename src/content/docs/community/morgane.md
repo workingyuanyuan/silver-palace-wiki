@@ -95,7 +95,7 @@ sources:
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Skill priority | Skill > basic attack > Ultimate > Tactical Assault |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -106,41 +106,41 @@ sources:
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 枯朽之屋的倒塌 |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
-| Gear set | 降灵的私语 |
-| Epiphany | 枯朽之屋的倒塌 |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
-| Motive | 爱与死之谜, 繁盛辉光之谜 |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 枯朽之屋的倒塌 |
+| Motive | The Love and Death Mystery, The Prosperity Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 枯朽之屋的倒塌 |
 | Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 枯朽之屋的倒塌 |
-| Note | 小美人鱼之谜 and 繁盛辉光之谜 are equal second choices. Skill priority on the card: Skill > basic attack > Ultimate = Tactical Assault. The card's Epiphany box also lists four stats: 绝技准备、谐振暴伤、攻击力%、暴击率. |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Prosperity Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Note | The Little Mermaid Mystery and The Prosperity Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、谐振暴伤、攻击力%、暴击率. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
-| Gear set | 降灵的私语, 天生银汤匙 |
-| Epiphany | 枯朽之屋的倒塌 |
-| Note | The card marks 爱与死之谜 as her signature Motive; without it, 小美人鱼之谜 or 繁盛辉光之谜. One of the two Gear sets. |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Prosperity Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Note | The card marks The Love and Death Mystery as her signature Motive; without it, The Little Mermaid Mystery or The Prosperity Mystery. One of the two Implements sets. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
-| Motive | 爱与死之谜, 小美人鱼之谜, 繁盛辉光之谜 |
-| Gear set | 降灵的私语 |
-| Epiphany | 枯朽之屋的倒塌 |
+| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Prosperity Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
 | Substats | 绝技准备效率 |
 
 ## Teams and rotations
@@ -151,7 +151,7 @@ sources:
 
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
-| Rotation | Tactical Assault entry → Skill (The Skill attacks automatically); basic attack → Charged Attack (Basic attacks bring the enemy's stacks to 10; the Charged Attack detonates them); Ultimate (The Ultimate switches out by itself) |
+| Rotation | Tactical Assault entry → Skill (The Skill attacks automatically); Standard Attack → Charged Attack (Basic attacks bring the enemy's stacks to 10; the Charged Attack detonates them); Ultimate (The Ultimate switches out by itself) |
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
@@ -174,7 +174,7 @@ sources:
 
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
-| Rotation | Skill → basic attack → Charged Attack → Ultimate (After the Skill, keep up basic attack to 10 stacks of Agony (苦痛), detonate them with the Charged Attack, then the Ultimate switches to a teammate by itself) |
+| Rotation | Skill → Standard Attack → Charged Attack → Ultimate (After the Skill, keep up Standard Attack to 10 stacks of Agony (苦痛), detonate them with the Charged Attack, then the Ultimate switches to a teammate by itself) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -182,7 +182,7 @@ sources:
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
-| Rotation | Skill (Her Skill must run for a while to put 10 special marks on the enemy); Gratia: Ultimate → basic attack ×5 (Switch to others to fill Reactor Energy); Tactical Assault entry → Ultimate (Her Ultimate switches out to the next character in formation, so the creator puts the suppressor right after her); Cordelia: the suppressor's actions; hold basic attack (Switch back during the suppressor's recovery and hold basic attack to consume the marks and trigger the team buff). Both cold and hot start take about 7 s in the creator's table. |
+| Rotation | Skill (Her Skill must run for a while to put 10 special marks on the enemy); Gratia: Ultimate → Standard Attack ×5 (Switch to others to fill Reactor Energy); Tactical Assault entry → Ultimate (Her Ultimate switches out to the next character in formation, so the creator puts the suppressor right after her); Cordelia: the suppressor's actions; hold basic attack (Switch back during the suppressor's recovery and hold basic attack to consume the marks and trigger the team buff). Both cold and hot start take about 7 s in the creator's table. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
@@ -190,7 +190,7 @@ sources:
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator says her buff takes long to apply (hold Skill, enhanced basic attack, then Ultimate, and 5 seconds pass), so her actual clear time was close to that with [Cynthia II](/characters/cynthia-ii/) in the team, about 2 seconds apart, and [Cynthia II](/characters/cynthia-ii/) can replace her. |
+| Tip | The creator says her buff takes long to apply (hold Skill, enhanced Standard Attack, then Ultimate, and 5 seconds pass), so her actual clear time was close to that with [Cynthia II](/characters/cynthia-ii/) in the team, about 2 seconds apart, and [Cynthia II](/characters/cynthia-ii/) can replace her. |
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
