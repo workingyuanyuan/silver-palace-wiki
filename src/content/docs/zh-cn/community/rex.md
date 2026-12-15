@@ -1,12 +1,12 @@
 ---
 title: "雷可司攻略"
-description: "15 份 Bilibili 玩家攻略对雷可司的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "16 份 Bilibili 玩家攻略对雷可司的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Rex guide"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume的 15 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume的 16 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
+lastVerified: 2026-12-16
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -27,10 +27,12 @@ sources:
     url: https://www.bilibili.com/video/BV1wKCQzVEXh/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
-    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！（Bilibili，树池来了，2026-12-14）"
@@ -84,6 +86,11 @@ sources:
 | --- | --- |
 | 理由 | 评为T0，因为公测上线了谐振压制[汀思黎](/zh-cn/characters/tinsley/)，再配合[摩戈](/zh-cn/characters/morgane/)或[格林](/zh-cn/characters/grimm/)，整体谐振队的强度都有所提升。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者说[雷可司](/zh-cn/characters/rex/)是常驻池中唯一一位正经C位，抽出来可以直接当主C打，而且队友非常好凑。 |
+| 技巧 | 创作者用零强化装备实测几轮，觉得电队体验下来比较一般：深渊通关速度和4星[阿芙](/zh-cn/characters/alf/)差不多，有时还追不上，因为电队叠条体感比较难叠；创作者强调这不是详细的强度测试。 |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | 理由 | 创作者把他同样归为输出模板。 |
@@ -102,6 +109,10 @@ sources:
 | 技巧 | 创作者说[雷可司](/zh-cn/characters/rex/)是常驻角色中唯一的纯输出角色：常规攻击手感非常好、攻击频率高、上手很简单。 |
 
 ## 抽取
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 建议 | 创作者说抽出[雷可司](/zh-cn/characters/rex/)也可以放心练：这是开荒攻略，体系搭配好，开荒打本还是轻轻松松。 |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -177,13 +188,14 @@ sources:
 | 启示 | 魔犬的诅咒 |
 | 备注 | 雏鸟破壳之谜与白银失窃之谜并列次选。卡上的加点顺序：技能 > 常规攻击 > 绝技 = 奇袭技。卡片的启示栏另列四项属性：谐振暴伤、谐振暴击、攻击力%、电激伤害。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 动机 | 秩序与罚之谜、围猎者之谜 |
 | 套装 | 服务与保护 |
-| 催化剂 | 夜明方、电气石、电锡石 |
-| 启示 | 雷霆之击 |
-| 备注 | 队内压制或治疗角色带方铅矿、压缩钨、红莲玉。 |
+| 催化剂 | 电气石、电锡石 |
+| 启示 | 魔犬的诅咒 |
+| 副属性 | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
+| 备注 | 创作者说服务与保护与启示魔犬的诅咒有联动效果，推荐无脑带。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -271,18 +283,23 @@ sources:
 | --- | --- |
 | 出招顺序 | 技能 → 常规攻击（以E接A的技能与常规攻击衔接为主；常规攻击累积怒意）；长按技能（怒意满后长按技能） |
 
-### 抽到雷可司后
+### 电激谐振队
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| 成员 | [雷可司](/zh-cn/characters/rex/) + [劳伦](/zh-cn/characters/lorin/) + [格林](/zh-cn/characters/grimm/) + [法索](/zh-cn/characters/firtho/) |
+| 成员 | [雷可司](/zh-cn/characters/rex/) + [劳伦](/zh-cn/characters/lorin/) + [格林](/zh-cn/characters/grimm/) + [法索](/zh-cn/characters/firtho/)或[摩戈](/zh-cn/characters/morgane/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/)或[库拉蒂](/zh-cn/characters/gratia/) |
+| 备注 | 主线赠送的劳伦是破韧位，格林是电激辅助；4号位创作者灵活补治疗、生存或增伤辅助：缺治疗选法索，出了摩戈可以换上她补增伤；视频中也把馨西亚二世、库拉蒂放在这一位。 |
 
-### 雷可司的推荐配队
+### 雷可司队
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 成员 | [雷可司](/zh-cn/characters/rex/) + [汀思黎](/zh-cn/characters/tinsley/)或[咯噔队长](/zh-cn/characters/captain-kaboom/)或[劳伦](/zh-cn/characters/lorin/)或[考狄莱](/zh-cn/characters/cordelia/) + [摩戈](/zh-cn/characters/morgane/)或[格林](/zh-cn/characters/grimm/)或[古科](/zh-cn/characters/gucia/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/) + [库拉蒂](/zh-cn/characters/gratia/)或[法索](/zh-cn/characters/firtho/)或[菲斯](/zh-cn/characters/feys/) |
-| 备注 | 卡上栏位：副C四选一；辅助四人任意一位；生存位三选一。 |
+| 成员 | [雷可司](/zh-cn/characters/rex/) + [汀思黎](/zh-cn/characters/tinsley/)或[劳伦](/zh-cn/characters/lorin/)或[考狄莱](/zh-cn/characters/cordelia/)或[咯噔队长](/zh-cn/characters/captain-kaboom/) + [摩戈](/zh-cn/characters/morgane/)或[馨西亚二世](/zh-cn/characters/cynthia-ii/)或[古科](/zh-cn/characters/gucia/)或[尔阁](/zh-cn/characters/argos/) + [库拉蒂](/zh-cn/characters/gratia/)或[法索](/zh-cn/characters/firtho/)或[菲斯](/zh-cn/characters/feys/) |
+| 备注 | 五星常驻中唯一的主C，电激属性的谐振C。副C首选击晕速度最快的汀思黎，其次同属性的劳伦、输出总量更高的考狄莱、咯噔队长；支援位首选谐振专辅摩戈，其次馨西亚二世、古科、尔阁。反应釜卡按库拉蒂、摩戈、汀思黎、雷可司的顺序编队并依次切人，分别带金河沙；沥青铀、荧光铀；压缩钨、绿硫矾、红莲玉；电气石、电锡石。 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 技能（底部有白色进度条时开启技能）；常规攻击 ×3（平A三次后能量条就会充回来）；技能 → 常规攻击 ×3（接着重复EAAA流程；每次开大都会攒一个白色条上的红点）；技能（红点有三个之后开一次强化技能）；绝技（有大开大） |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -326,6 +343,10 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 创作者说[雷可司](/zh-cn/characters/rex/)的化解有不错的伤害和谐振积累能力，实战中可以积极利用。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者置顶的一图流：[格林](/zh-cn/characters/grimm/)用奇袭技进场连按两次技能，换[劳伦](/zh-cn/characters/lorin/)破韧；再切[雷可司](/zh-cn/characters/rex/)持续攻击攒满电激谐振值，触发超导后继续攻击。 |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |

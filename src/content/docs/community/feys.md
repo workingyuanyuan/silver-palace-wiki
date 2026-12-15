@@ -5,8 +5,8 @@ aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -25,8 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -141,15 +141,12 @@ sources:
 | Epiphanies | 钻石项链 |
 | Note | From the creator's buff card, with her signature Motive: Tactical Assault gives Ultimate charge and the shield gives ATK. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
 | Gear set | Retainer's Code |
-| Epiphanies | 再见，骑士时代, 钻石项链 |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Tip | The creator says the Reactor catalysts in her team usually go to the main damage dealer and the suppression character, and she is not considered for one. |
+| Epiphanies | 钻石项链 |
+| Substats | 绝技准备效率、防御力、技能等级、全技能等级 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -193,9 +190,9 @@ sources:
 | --- | --- |
 | Rotation | Ultimate → Skill → hold basic attack → Standard Attack ×3 → Parry (Hold Standard Attack to spend her energy; a right-click Parry ends the round) |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Reason | The creator calls her a fairly general survival slot that any team needing survival can use, but because her 本性 5 raises the whole team's Gravitas damage, she suits a team with [Detective (The Raven's Claws)](/characters/detective/) better. |
+| Rotation | Standard Attack (Standard Attack or Tactical Assault fills the energy bar); Skill → Standard Attack (When the bar is full, convert it); Standard Attack (Once a bar is spent, Standard Attack shields teammates) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

@@ -1,13 +1,13 @@
 ---
 title: "邊沁攻略"
-description: "9 份 Bilibili 玩家攻略對邊沁的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "10 份 Bilibili 玩家攻略對邊沁的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Bentham guide"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、梦轩dada、叫我棉被、树池来了的 9 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、梦轩dada、叫我棉被、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
@@ -139,13 +141,13 @@ sources:
 | 啟示 | 殺死汝愛 |
 | 備註 | 卡上的加點順序：常規攻擊 > 技能 > 絕技 = 奇襲技。卡片的啟示欄另列四項屬性：諧振暴傷、諧振暴擊、攻擊力%、凝結傷害。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 動機 | 辦公室之謎 |
 | 套裝 | 生命偽像 |
-| 催化劑 | 夜明方、瀝青鈾 |
+| 催化劑 | 夜明方、濃硝酸 |
 | 啟示 | 殺死汝愛 |
-| 備註 | 卡上兩者之間還有一個寫作濃硫酸的反應釜。卡上行裝欄前期帶雷霆之擊湊諧振暴擊率，後期換生命偽像追上限；隊內壓制或治療角色帶方鉛礦、壓縮鎢、紅蓮玉。 |
+| 副屬性 | 諧振暴擊、諧振爆傷、攻擊力、絕技準備效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -216,12 +218,16 @@ sources:
 | --- | --- |
 | 出招順序 | 奇襲技入場 → 技能 → 常規攻擊 → 長按普攻（奇襲技入場後接二段E，銜接常規攻擊後長按常規攻擊輸出）；絕技 → 長按普攻 |
 
-### 邊沁的推薦配隊
+### 邊沁隊
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 成員 | [邊沁](/zh-tw/characters/bentham/) + [汀思黎](/zh-tw/characters/tinsley/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/) + [摩戈](/zh-tw/characters/morgane/)或[古科](/zh-tw/characters/gucia/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/)或[爾閣](/zh-tw/characters/argos/) |
-| 備註 | 卡上欄位：副C四選一；輔助有誰帶誰。 |
+| 成員 | [邊沁](/zh-tw/characters/bentham/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/)或[梭閃](/zh-tw/characters/susan/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 四星凝結屬性的諧振C。副C首選五星數值高的汀思黎；本性相同時生存位選操作更簡單的法索。一圖流與反應釜卡則按庫拉蒂、摩戈、汀思黎、邊沁的順序編隊並依次切人，分別帶方鉛礦；瀝青鈾、螢光鈾；壓縮鎢、綠硫礬、紅蓮玉；夜明方、濃硝酸。 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 出招順序 | 技能（有戰技直接開）；長按進入派生狀態；血條上方的小硬幣標記亮著就按右鍵，沒亮就按左鍵；絕技（有大開大） |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

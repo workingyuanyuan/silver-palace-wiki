@@ -5,8 +5,8 @@ aliases:
   - "古科攻略"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "Version 1.0, creator preview server; 8 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 8 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -19,8 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
@@ -116,11 +116,12 @@ sources:
 | Epiphanies | 变虫记 |
 | Note | Skill priority on the card: Skill > Ultimate = Standard Attack > Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、攻击力%、纯化伤害、生命值%. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Ivory Tower Mystery, The Snow White Mystery |
-| Gear set | Born With a Silver Spoon, Séance Whispers |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
 | Epiphanies | 变虫记 |
+| Substats | 绝技准备效率（首选），其他可以随便选 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -151,9 +152,9 @@ sources:
 | --- | --- |
 | Rotation | hold Skill (Build Academic Zeal (学术热忱) through all kinds of actions, once it is full, hold the Skill to apply a Alba damage-taken debuff to enemies) |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Reason | The creator calls her a Resonance support who can join every Resonance team. |
+| Rotation | Tactical Assault entry → Ultimate → Charged Attack → hold Skill → switch. The creator advises entering with Tactical Assault, since her energy builds slowly. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

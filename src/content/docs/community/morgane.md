@@ -1,12 +1,12 @@
 ---
 title: "Morgane guide"
-description: "Player advice on Morgane from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Morgane from 13 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "摩戈攻略"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -21,8 +21,12 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -70,6 +74,10 @@ sources:
 | --- | --- |
 | Reason | Rated T0.5: the only 5-star Resonance support in 1.0, her amplification is used mostly in Resonance teams, often with [Rex](/characters/rex/) and [Bentham](/characters/bentham/), and she is harder to obtain and less versatile than [Cynthia II](/characters/cynthia-ii/). |
 | Reason | The creator notes her play is fairly complex, and that although a support she also carries part of the team's damage. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Morgane](/characters/morgane/) as a support of Resonance teams, counting from her 18% Resonance crit for characters such as [Rex](/characters/rex/), [Alf](/characters/alf/) and [Bentham](/characters/bentham/), and 12% damage deepening for the whole team, so she can also fill slot 4 of any team. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -129,12 +137,13 @@ sources:
 | Epiphanies | 枯朽之屋的倒塌 |
 | Note | The Little Mermaid Mystery and The Prosperity Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、谐振暴伤、攻击力%、暴击率. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Motive | The Love and Death Mystery, The Little Mermaid Mystery, The Prosperity Mystery |
-| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Motive | The Love and Death Mystery, The Prosperity Mystery |
+| Gear set | Séance Whispers |
 | Epiphanies | 枯朽之屋的倒塌 |
-| Note | The card marks The Love and Death Mystery as her signature Motive; without it, The Little Mermaid Mystery or The Prosperity Mystery. One of the two Implements sets. |
+| Substats | 提升绝技准备效率 |
+| Note | The creator calls her a support for any Resonance team; at launch she fits the Bentham, Alf and Rex teams. The Prosperity Mystery is the 4-star pick without her signature The Love and Death Mystery. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -176,6 +185,18 @@ sources:
 | --- | --- |
 | Rotation | Skill → Standard Attack → Charged Attack → Ultimate (After the Skill, keep up Standard Attack to 10 stacks of Agony (苦痛), detonate them with the Charged Attack, then the Ultimate switches to a teammate by itself) |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | Although her 12% damage deepening would fit any team, the creator would put [Morgane](/characters/morgane/) in a Resonance team first, with a Resonance main damage dealer such as [Rex](/characters/rex/), [Alf](/characters/alf/) or [Bentham](/characters/bentham/). |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| Rotation | Skill (Stacks 苦痛 on the enemy; watch the count below its HP bar); Charged Attack (At 10 stacks a special charged attack unlocks; hold it to give the team 18% Resonance crit); Ultimate (If it is ready) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Rotation | Standard Attack (Fill the energy bar at the bottom); Skill (Fire the laser); Charged Attack (After the laser, one Charged Attack takes back the pain (苦痛)); Ultimate |
+
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | Her recommended 本性 1, 本性 2 and 本性 5 are all Resonance buffs; she works with any Resonance Effect character, but late on [Rex](/characters/rex/) and [Alf](/characters/alf/) no longer lack Resonance Crit, so her Resonance Crit boost adds almost nothing, and the creator says that until higher dupes she only suits [Bentham](/characters/bentham/)'s team. |
@@ -205,3 +226,8 @@ sources:
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
 | Tip | Her Skill attacks automatically, so you can keep moving while it attacks. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls [Morgane](/characters/morgane/) very easy and fun, with skills that mostly go on hands-off: unlike most supports she can stack her buff after you switch out, so she takes almost no field time. |
+| Tip | The creator says her Ultimate gives the team its 12% only when the flower bursts, on switching back to her or after 15 seconds: so switch back to [Morgane](/characters/morgane/) at once after the game switches out, then to the main damage dealer; or open with her Ultimate and switch back to her just before the main damage dealer's burst. |

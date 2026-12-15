@@ -1,12 +1,12 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -39,6 +39,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
   - title: "【白银之城】灰姑娘攻略！开荒战神！补几命最划算？只抽一个就能组队！配队养成＋爆发连招＋抽取建议一次讲清！ 技能 实机 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV17NC1zUEYi/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】厄什栗攻略！火队T0大C 开荒战神灰姑娘 养成/配队/技能详解 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1M8CmzgEPQ/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -49,6 +51,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城灰姑娘攻略 丨 最硬核手法拉表教学.伤害断档领先！【白银之城】厄什栗攻略.角色技能.配装.配队全解析 (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
+  - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1i2CRzrE4f/
 ---
 
 ## Role and rating
@@ -254,15 +258,7 @@ sources:
 | Reason | 本性 3 is fine in itself, but the creator notes that the carriage finisher is not a large share of her damage at 本性 0. |
 | Reason | The creator calls 本性 6 a mechanics change that alters how she plays: her energy cycle is solved outright and she gains strong enemy grouping. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
-| --- | --- |
-| Skill priority | Standard Attack (Lv.10) > Ultimate (Lv.10) > Skill (Lv.9) > Tactical Assault (Lv.5) |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| 本性 | 本性 2, 本性 6 |
-
-| Item | Gain: 梦轩dada (2026-12-14) | Conditions |
+| Item | Gain: [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) | Conditions |
 | --- | --- | --- |
 | 本性 1 | ≈25% | — |
 | 本性 2 | ≈26% | Ideal state; the flow needs very high proficiency. |
@@ -455,32 +451,14 @@ sources:
 | Reason | The creator sums up her signature The Burning Stone Mystery as 24% CRIT Rate, 33.6% CRIT DMG and 24% fire damage after her Ultimate, spread evenly and mostly on crit, which makes it comfortable to build around. |
 | Reason | Without the signature, The Little Red Riding Hood Mystery also works: after her Ultimate it stacks up to 30% ATK on her, the creator says. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Toiling Bees Mystery, The Buried Coffin Mystery |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery, The Undying Flesh Mystery |
 | Gear set | Embers and Flame |
-| Epiphanies | 灰姑娘, 怒海白影 |
-| Main stats | Epiphanies 灰姑娘: ATK and Ignis DMG bonus; 怒海白影: ATK and 绝技准备效率 |
-| Substats | Late-game annotations (附记): crit rate, crit DMG, all-skill level, ATK% |
-| Note | The Burning Stone Mystery first; the creator gives the five-star The Little Red Riding Hood Mystery (from the shop) and the four-star The Toiling Bees Mystery and The Buried Coffin Mystery as alternatives. |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Catalyst | Tiger's Eye, Hexogen, Asphaltnium |
-| Note | The Catalyst are carried by her and the suppressor; the suppressor takes Heavy Black Lead, Wolframite and Lotus Agate. |
-
-| Item | Gain: 梦轩dada (2026-12-14) |
-| --- | --- |
-| The Little Red Riding Hood Mystery | ≈76% |
-| The Toiling Bees Mystery | ≈80% |
-| The Buried Coffin Mystery | ≈82% |
-| Measured against | Share of what The Burning Stone Mystery gives (100%), at launch: Motives not yet at high refinement and Epiphanies just started. |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Reason | At launch the Motives cannot be raised to high refinement and the Epiphanies have only just started, so she lacks crit rate and the three alternatives fall well behind The Burning Stone Mystery; once the Epiphanies are finished and the three are maxed, the creator says they are not much worse, so choose by your own situation. |
-| Tip | Of the two Epiphanies the creator recommends, Cinderella (灰姑娘) suits her mechanics and has the highest damage ceiling; for long fights or cold starts take Raging Sea White Shadow (怒海白影), whose buff is steady and whose charge efficiency gets her going quickly. |
-| Tip | For Implements, take Embers and Flame without a second thought; gear main stats are fixed, so just equip it. |
+| Catalyst | Tiger's Eye, Hexogen |
+| Epiphanies | 灰姑娘 |
+| Substats | 暴击率、暴击伤害、大攻击、全技能等级 |
+| Note | The card writes the gear set as 火与炬. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -687,41 +665,16 @@ sources:
 | Opening with full energy | Cordelia: Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (Tap Skill to ride the chainsaw onto the boss for 3–4 s, tap again to finish, Standard Attack to the third hit, right-click to parry for the special parry (特殊化解), Standard Attack for the fourth hit, then hold for the two-stage chainsaw Charged Attack and swap as it swings); hold Skill (Spend all vengeful fire (复仇之火) to build heat, and quick-swap back as she shoots); Cordelia: Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (The same combo again); Feys: Tactical Assault (Swap to Cynthia II the moment it fires); Cynthia II: Skill → Skill → Charged Attack (Time the taps during her bounces to fill fluffiness (蓬松度), tap Skill again to spend it (team damage +12%), which also fills her Reactor; then hold Standard Attack and swap when her hand flashes gold); Tactical Assault; Feys: Skill → Charged Attack (This shields the team, and her leap closes in on the boss); Cynthia II: Ultimate; Cordelia: Ultimate (The boss breaks just then); Ultimate → Execution → Skill → Standard Attack ×2 → Charged Attack → basic attack string → Charged Attack → Skill (Skill spends Blazing Ash (烈焰灰烟) for her special skill; two Standard Attack taps fill heat for the enhanced Charged Attack; another Standard Attack string fills it again; when Blazing Ash is full again, a second special skill. The second part of her Ultimate then fires on its own) |
 | Recharge loop (充能轴) | Cordelia: Her standard on-field combo; hold Skill (If vengeful fire is not full, use Standard Attack until it is, then hold Skill); Cordelia: switch (Quick-swap back to her). No need to bring in Cynthia II or Feys during recharge: their buffs last long enough. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
-| --- | --- |
-| Tip | The creator finds her teams flexible: she is not tied to particular characters, and many can join her. |
-| Tip | Of the two suppressors, the creator says [Cordelia](/characters/cordelia/) is weaker than [Tinsley](/characters/tinsley/) until [Cordelia](/characters/cordelia/) reaches 本性 5. |
-| Tip | Try not to give her two Guardian (护卫) teammates. |
-| Tip | For the creator, [Red Rose](/characters/red-rose/) with [Cynthia II](/characters/cynthia-ii/) gives the highest damage; to keep the team alive, the creator says to take one support and one survival character instead. |
+### Cinderella team
 
-### High-end team
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) or [Lorin](/characters/lorin/) or [Captain Kaboom](/characters/captain-kaboom/) + [Cynthia II](/characters/cynthia-ii/) or [Red Rose](/characters/red-rose/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | A Ignis direct-damage main damage dealer with many team options. Sub-DPS Tinsley (faster suppression) or Cordelia (same element), or Lorin, then Captain Kaboom, by your 本性 levels and taste; Red Rose from the second half of 1.0 is a strong Ignis support worth saving pulls for. The Reactor card lines up Cynthia II, Gratia, Cordelia, Cinderella, switched in that order, with Rhodonite; Asphaltnium and Fluorescent Uranium; Wolframite, Green Vitriol and Lotus Agate; Tiger's Eye and Hexogen. |
 
 |  | 梦轩dada (2026-12-14) |
 | --- | --- |
-| Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Tinsley](/characters/tinsley/) + [Gratia](/characters/gratia/) or [Red Rose](/characters/red-rose/) |
-| Note | All five-star. The creator notes that Red Rose, from the second half of version 1.0, can later replace Gratia. |
-
-### Budget team
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Firtho](/characters/firtho/) + [Cynthia II](/characters/cynthia-ii/) |
-| Note | Cordelia and Firtho are four-star characters given in the new-player period; with Cynthia II added, pulling Cinderella alone completes the team. |
-
-### Team slots
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Red Rose](/characters/red-rose/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) + [Cynthia II](/characters/cynthia-ii/) or [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) |
-| Note | One suppressor is a must: Tinsley or Cordelia. The other two come from Red Rose, Cynthia II, Firtho and Gratia, the supports from Cynthia II, Firtho and Gratia. |
-| Rotation | The supports apply their buffs at the start; basic attack string ×2 → Skill (Fill the first bar of vengeance fire (复仇之火), then spend it with Skill); switch → Parry (Spend Reactor energy to switch to the suppressor, parry one yellow flash to trigger Heavy Black Lead, which raises the team's crit DMG, and bring the enemy close to a stun); Tactical Assault → Standard Attack → hold Skill (Switch back with Reactor energy to trigger the Catalyst effects; a few Standard Attack fill her second bar, then hold Skill to spend it and stun the enemy); Ultimate → Charged Attack → Standard Attack ×4 → Charged Attack → Standard Attack ×4 → Charged Attack → Execution → Ultimate, second hit (Right after the stun begins). The creator's highest-damage flow for the team, best for hard stages; for everyday mob clearing, playing it more simply will also do. |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Expert play (高手打法) | Before the stun, bank two bars of vengeance fire (复仇之火) for one enhanced Charged Attack; The suppressor stuns the enemy; Ultimate → Charged Attack → Standard Attack ×4 → Charged Attack → Standard Attack ×4 → Charged Attack → Execution → Ultimate, second hit (No Skill here) |
-| Beginner play (新手打法) | Standard Attack (Keep attacking); hold Skill (When vengeance fire (复仇之火) is full); hold basic attack (When heat (热能) is full); Ultimate (When it is ready; during it keep using Standard Attack, hold it when heat is full, and use Skill whenever it is available) |
-| With 本性 1 | Bank only one bar of vengeance fire (复仇之火) before the stun; The suppressor stuns the enemy; Ultimate → Skill → Standard Attack → Charged Attack → Standard Attack ×4 → Charged Attack → Skill → Standard Attack → Execution → Ultimate, second hit (本性 1 lets her weave in Skill twice) |
-| With 本性 2 | Bank 120 heat (热能) before the stun; The suppressor stuns the enemy; Ultimate → Charged Attack → Skill → Standard Attack ×2 → Charged Attack → Standard Attack → Skill → Standard Attack → Charged Attack → Standard Attack → Execution → Skill → Ultimate, second hit (The second-stage Ultimate always lands after the stun ends, which the creator says does not matter: three Charged Attack and three Skill in one stun are what count) |
+| Rotation | Standard Attack (Without the Ultimate, build the yellow energy bar at the bottom); hold Skill (When it is full, turn the energy into swords); hold basic attack (With the swords full, the held Charged Attack speeds up the Ultimate charge); Ultimate (When it is charged, hold the left button down; press Skill once whenever the yellow bar is full) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -751,23 +704,12 @@ sources:
 | --- | --- |
 | Tip | The creator says her range is large and her Skill carries invincibility, so in real fights she can go without a survival character, since she hardly loses HP. |
 
-|  | [丸子](https://www.bilibili.com/video/BV1MxC1zNE5a/) (2026-12-14) |
-| --- | --- |
-| Tip | Since [Red Rose](/characters/red-rose/) is on the second-half banner, the creator fills her team with other general supports during the first half of the launch version. |
-| Tip | The creator notes that [Cordelia](/characters/cordelia/) is an Ignis suppressor who raises the team's Ignis damage with the Epiphanies 红舞鞋, or her own output with 奉承与真心; roll her sub-stats on 奉承与真心, because 红舞鞋 later goes to [Red Rose](/characters/red-rose/). |
+### Cinderella team with Tinsley as suppressor
 
-### Launch team for Cinderella
-
-|  | 丸子 (2026-12-14) |
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
 | --- | --- |
-| Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) |
-| Note | The fourth slot is Feys or any survival character. On the summary card: Feys: The Clever Tricks Mystery, Epiphanies 再见，骑士时代, The Pre-Argent Light; Cynthia II: The Daydream Mystery, Epiphanies 变虫记, Born With a Silver Spoon; Cordelia: The Adolescence Mystery, Epiphanies 红舞鞋, Cogs of the City, sub-stats 破势伤害, ATK%, basic attack level, All Skill Level. |
-
-|  | 丸子 (2026-12-14) |
-| --- | --- |
-| 本性 0 | Tactical Assault → Skill → Ultimate → Skill → Execution (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态); press Execution during the following Skill); Standard Attack ×3 → Charged Attack → Standard Attack ×4 → Charged Attack → Skill (Quench-state basic attacks, hits 1–3 then 1–4, each followed by an enhanced Charged Attack); Her follow-up (共燃于烬) is released by itself when the quench state ends |
-| 本性 1 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Execution → Standard Attack ×3 → Skill (Each single basic attack here is the 4th hit of the quench-state string; the Charged Attack is enhanced; hits 1–3 after Execution); Her follow-up (共燃于烬) is released by itself when the quench state ends; Charged Attack (Enhanced Charged Attack) |
-| 本性 2 | Tactical Assault → Skill → Ultimate (Short-press Skill to spend Vengeance Fire (复仇之火); the Ultimate starts the quench state (淬火状态)); Skill → Standard Attack → Charged Attack → Execution → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Charged Attack (Each basic attack here is the 4th hit of the quench-state string; each Charged Attack is enhanced); Her follow-up (共燃于烬) is released by itself when the quench state ends. Simplified by the creator: Skill, then hold Standard Attack, repeated. |
+| Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) |
+| Note | Shown by the creator as the example of Tinsley taking a team's suppressor slot. |
 
 ## How to play
 

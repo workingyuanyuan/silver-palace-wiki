@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "〈실버 팰리스〉 플레이어 공략(Bilibili 영상 31편): 티어 리스트, 초보자 조언, 캐릭터 20명의 공략."
+description: "〈실버 팰리스〉 플레이어 공략(Bilibili 영상 34편): 티어 리스트, 초보자 조언, 캐릭터 20명의 공략."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,8 +10,8 @@ aliases:
   - "白银之城攻略"
   - "白銀の城 攻略"
   - "실버 팰리스 공략"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 绝不是dd, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 缥缈群星, 树池来了, 钻石蘑菇Yume의 공략 31건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
-lastVerified: 2026-12-14
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 绝不是dd, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 缥缈群星, 树池来了, 钻石蘑菇Yume의 공략 34건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 冰糖小堃 2026-12-12, 春风满马 2026-12-12, 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 卡特亚 2026-12-12(크리에이터 체험 서버), 打游戏的老二 2026-12-12(크리에이터 체험 서버), 凉夏喵 2026-12-12, 梦轩dada 2026-12-12(크리에이터 체험 서버), 叫我棉被 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 午觉已到 2026-12-12, 小琨爱小蛊 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
@@ -60,6 +62,8 @@ sources:
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】灰姑娘攻略！开荒战神！补几命最划算？只抽一个就能组队！配队养成＋爆发连招＋抽取建议一次讲清！ 技能 实机 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV17NC1zUEYi/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】厄什栗攻略！火队T0大C 开荒战神灰姑娘 养成/配队/技能详解 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1M8CmzgEPQ/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -74,6 +78,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城灰姑娘攻略 丨 最硬核手法拉表教学.伤害断档领先！【白银之城】厄什栗攻略.角色技能.配装.配队全解析 (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
+  - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
@@ -125,11 +131,13 @@ sources:
 | 在下油甘 | [【白银之城】新手开荒配队必看攻略！全场景组队思路＋免费四星战神推荐！含大世界/材料本/周本操作轴](https://www.bilibili.com/video/BV1PDCdzZEfB/) | 2026-12-12 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [신데렐라 공략](/ko/community/cinderella/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [코델리아 공략](/ko/community/cordelia/), [틴슬리 공략](/ko/community/tinsley/) |
 | 春风满马 | [【白银之城】包教会打出最大伤害！带你梳理全战斗流程！名词解析 养成系统介绍](https://www.bilibili.com/video/BV1wKCQzVEXh/) | 2026-12-14 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [렉스 공략](/ko/community/rex/), [틴슬리 공략](/ko/community/tinsley/) |
 | 春风满马 | [【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！](https://www.bilibili.com/video/BV1xzCQzSErW/) | 2026-12-14 | — | 1.0 버전 | [티어 리스트](/ko/community/tier-list/), [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [아르고스 공략](/ko/community/argos/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [구시아 공략](/ko/community/gucia/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
-| 黑礼服え | [【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！](https://www.bilibili.com/video/BV16gCQzzE3E/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [렉스 공략](/ko/community/rex/), [그림 공략](/ko/community/grimm/), [코델리아 공략](/ko/community/cordelia/) |
+| 黑礼服え | [【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！](https://www.bilibili.com/video/BV16gCQzzE3E/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그림 공략](/ko/community/grimm/), [코델리아 공략](/ko/community/cordelia/) |
+| 黑礼服え | [【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析](https://www.bilibili.com/video/BV11ZCDzmES1/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [신시아 2세 공략](/ko/community/cynthia-ii/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [모르가네 공략](/ko/community/morgane/), [틴슬리 공략](/ko/community/tinsley/) |
 | 卡特亚 | [【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！](https://www.bilibili.com/video/BV1oSCmzxE9r/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [탐정 공략](/ko/community/detective/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [그라티아 공략](/ko/community/gratia/), [코델리아 공략](/ko/community/cordelia/), [페시 공략](/ko/community/feys/) |
 | 老懂是我了_DongGaming | [来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？](https://www.bilibili.com/video/BV1ScC2zgECF/) | 2026-12-14 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [코델리아 공략](/ko/community/cordelia/), [페시 공략](/ko/community/feys/) |
-| 梦轩dada | [【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测](https://www.bilibili.com/video/BV1cHC2zoEMY/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [아르고스 공략](/ko/community/argos/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [구시아 공략](/ko/community/gucia/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
+| 梦轩dada | [【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测](https://www.bilibili.com/video/BV1cHC2zoEMY/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [신시아 2세 공략](/ko/community/cynthia-ii/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [모르가네 공략](/ko/community/morgane/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
 | 梦轩dada | [【白银之城】灰姑娘攻略！开荒战神！补几命最划算？只抽一个就能组队！配队养成＋爆发连招＋抽取建议一次讲清！ 技能 实机 公测](https://www.bilibili.com/video/BV17NC1zUEYi/) | 2026-12-14 | — | 1.0 버전 | [신데렐라 공략](/ko/community/cinderella/) |
+| 梦轩dada | [【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清](https://www.bilibili.com/video/BV1WQC9zJEWB/) | 2026-12-14 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [아르고스 공략](/ko/community/argos/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [구시아 공략](/ko/community/gucia/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [틴슬리 공략](/ko/community/tinsley/) |
 | 叫我棉被 | [【白银之城】厄什栗攻略！火队T0大C 开荒战神灰姑娘 养成/配队/技能详解](https://www.bilibili.com/video/BV1M8CmzgEPQ/) | 2026-12-14 | — | 1.0 버전 | [신데렐라 공략](/ko/community/cinderella/) |
 | 叫我棉被 | [【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析](https://www.bilibili.com/video/BV1DNCUzLEXD/) | 2026-12-14 | — | 1.0 버전 | [티어 리스트](/ko/community/tier-list/), [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [아르고스 공략](/ko/community/argos/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [구시아 공략](/ko/community/gucia/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
 | 棉花大哥哥 | [【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解](https://www.bilibili.com/video/BV1KhCmzzE16/) | 2026-12-14 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [탐정 공략](/ko/community/detective/), [아르고스 공략](/ko/community/argos/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [그라티아 공략](/ko/community/gratia/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
@@ -137,4 +145,5 @@ sources:
 | 树池来了 | [【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！](https://www.bilibili.com/video/BV1SnCRzbELL/) | 2026-12-14 | — | 1.0 버전 | [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [렉스 공략](/ko/community/rex/), [그림 공략](/ko/community/grimm/) |
 | 树池来了 | [【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你](https://www.bilibili.com/video/BV1skCQzmERD/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [티어 리스트](/ko/community/tier-list/), [탐정 공략](/ko/community/detective/), [알프 공략](/ko/community/alf/), [신데렐라 공략](/ko/community/cinderella/), [신시아 2세 공략](/ko/community/cynthia-ii/), [퍼소 공략](/ko/community/firtho/), [로른 공략](/ko/community/lorin/), [붉은 장미 공략](/ko/community/red-rose/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [벤담 공략](/ko/community/bentham/), [그림 공략](/ko/community/grimm/), [덜커덩 팀장 공략](/ko/community/captain-kaboom/), [구시아 공략](/ko/community/gucia/), [모르가네 공략](/ko/community/morgane/), [코델리아 공략](/ko/community/cordelia/), [수잔 공략](/ko/community/susan/), [페시 공략](/ko/community/feys/), [블루텅 공략](/ko/community/skink/), [틴슬리 공략](/ko/community/tinsley/) |
 | 丸子 | [白银之城灰姑娘攻略 丨 最硬核手法拉表教学.伤害断档领先！【白银之城】厄什栗攻略.角色技能.配装.配队全解析](https://www.bilibili.com/video/BV1MxC1zNE5a/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [신데렐라 공략](/ko/community/cinderella/) |
+| 丸子 | [白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C](https://www.bilibili.com/video/BV1i2CRzrE4f/) | 2026-12-14 | 크리에이터 체험 서버 | 1.0 버전 | [신데렐라 공략](/ko/community/cinderella/), [틴슬리 공략](/ko/community/tinsley/) |
 | 钻石蘑菇Yume | [【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！](https://www.bilibili.com/video/BV1xzCQzSEdz/) | 2026-12-14 | — | 1.0 버전 | [초보자 공략](/ko/community/beginner/), [신시아 2세 공략](/ko/community/cynthia-ii/), [그라티아 공략](/ko/community/gratia/), [렉스 공략](/ko/community/rex/), [모르가네 공략](/ko/community/morgane/), [틴슬리 공략](/ko/community/tinsley/) |

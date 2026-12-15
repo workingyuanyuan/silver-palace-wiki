@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-16: community watch, three guides
+
+- Unattended run of the guide watch: 88 candidates; 3 taken, 69 declined in `records/community/seen.json`, 16 left to wait.
+- Taken: 丸子's Tinsley guide (`wanzi-tinsley`, 23 claims), 梦轩dada's team guide (`mengxuan-teams`, 45 claims), 黑礼服え's beginner-banner five-stars (`heilifu-starter-five-stars`, 28 claims). Each was read from 1080p frames, Qwen3-ASR speech, description and creator comments. Claude Opus 5.5 subagents wrote the claims, one per video.
+- Checked by Gemini through `agy`, which got each video in 60-second chunks and judged every claim. Of 96, 65 were ok, 31 partly, none wrong. A writer settled each partly claim against the frames: 8 fixed, 23 kept, most because the missing part comes just after a chunk's end.
+- By hand, for `check_prose.py`: two sign-in clauses removed, the table-gauge clause removed from six Tinsley gain bases ("does not say"), and three hedge words reworded.
+- Not run: the prose reader, because the run's sandbox refuses `node scripts/prose-review.mjs run`. `pnpm verify` fails only on the 76 pages whose new units the ledger lacks.
+
 ## 2026-12-15: character progression, talents and the passive skill
 
 - Design reviewed by Fable, Codex (`gpt-6.3-astra`) and Gemini (`gemini-4-carbon-medium`): all three put base stats, level-up EXP and 盎司, ascension and skill level-up costs in this release and skill multipliers later. Talents went in with sp.csxylic.com's talents pages as the second source, and the shared tables went on two Systems pages (owner, 2026-12-15). Gemini found the passive skill missing from last release's Skills sections; it is added.

@@ -1,12 +1,12 @@
 ---
 title: "Rex guide"
-description: "Player advice on Rex from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Rex from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "雷可司攻略"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -27,10 +27,12 @@ sources:
     url: https://www.bilibili.com/video/BV1wKCQzVEXh/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
@@ -84,6 +86,11 @@ sources:
 | --- | --- |
 | Reason | Rated T0 because, with the Resonance breaker [Tinsley](/characters/tinsley/) added at launch and [Morgane](/characters/morgane/) or [Grimm](/characters/grimm/) beside him, the whole Resonance team got stronger. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator calls [Rex](/characters/rex/) the only proper main damage dealer of the standard banner: pulled, he can play main damage dealer at once, and his teammates are easy to gather. |
+| Tip | In the creator's own few test runs with unenhanced gear, the electric team felt average: it cleared the Abyss (深渊) about as fast as the 4-star [Alf](/characters/alf/), sometimes slower, because its gauge is hard to fill; the creator stresses this is no detailed strength test. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator classes him, too, as a damage dealer template. |
@@ -102,6 +109,10 @@ sources:
 | Tip | The creator calls [Rex](/characters/rex/) the only pure damage dealer among the standard characters: his Standard Attack feels very good, attacks quickly and is easy to pick up. |
 
 ## Pulls
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Advice | The creator says you can still raise [Rex](/characters/rex/) without worry if you pull him: this is an early-game guide, and with his team assembled, early stages stay easy. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -177,13 +188,14 @@ sources:
 | Epiphanies | 魔犬的诅咒 |
 | Note | The Hatching Fledgling Mystery and The Stolen Silver Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、电激伤害. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Ordinance Mystery, The Hunted Hunter Mystery |
 | Gear set | To Serve and Protect |
-| Catalyst | Nightshine Pearl, Tourmaline, Refined Tourmaline |
-| Epiphanies | 雷霆之击 |
-| Note | For the suppression or healing character of his team the creator names Galena, Wolframite and Lotus Agate. |
+| Catalyst | Tourmaline, Refined Tourmaline |
+| Epiphanies | 魔犬的诅咒 |
+| Substats | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
+| Note | The creator says to take To Serve and Protect without a second thought, since it works together with the Epiphanies 魔犬的诅咒. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -271,18 +283,23 @@ sources:
 | --- | --- |
 | Rotation | Skill → Standard Attack (Mostly Skill chained into Standard Attack (E–A); basic attacks build Rage (怒意)); hold Skill (Hold the Skill once Rage is full) |
 
-### Once you have Rex
+### Electric Resonance team
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) + [Firtho](/characters/firtho/) |
+| Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) + [Firtho](/characters/firtho/) or [Morgane](/characters/morgane/) or [Cynthia II](/characters/cynthia-ii/) or [Gratia](/characters/gratia/) |
+| Note | Lorin, given in the main story, is the breaker and Grimm the electric support; the creator fills slot 4 flexibly with a healer, a survival or a damage-buff support: Firtho if the team lacks healing, Morgane for more damage, once you have her; the video also shows Cynthia II and Gratia there. |
 
-### Recommended team for Rex
+### Rex team
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Members | [Rex](/characters/rex/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Morgane](/characters/morgane/) or [Grimm](/characters/grimm/) or [Gucia](/characters/gucia/) or [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
-| Note | Slots on the card: sub-DPS one of four; support any one of four (任意一位); survival one of three. |
+| Members | [Rex](/characters/rex/) + [Tinsley](/characters/tinsley/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) or [Captain Kaboom](/characters/captain-kaboom/) + [Morgane](/characters/morgane/) or [Cynthia II](/characters/cynthia-ii/) or [Gucia](/characters/gucia/) or [Argos](/characters/argos/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | The only main damage dealer among the standard 5-stars, an Fulmen Resonance damage dealer. Sub-DPS Tinsley for the fastest Stun, then Lorin (same element), Cordelia (higher total damage), Captain Kaboom; support Morgane (Resonance specialist), then Cynthia II, Gucia, Argos. The Reactor card lines up Gratia, Morgane, Tinsley, Rex, switched in that order, with Aurum Sand; Asphaltnium and Fluorescent Uranium; Wolframite, Green Vitriol and Lotus Agate; Tourmaline and Refined Tourmaline. |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| Rotation | Skill (When the white progress bar shows at the bottom); Standard Attack ×3 (Refills the energy bar); Skill → Standard Attack ×3 (Repeat this EAAA loop; each Ultimate adds a red dot on the white bar); Skill (With three red dots, for the enhanced Skill); Ultimate (Whenever it is ready) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -326,6 +343,10 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | Tip | His parry deals good damage and builds Resonance well, so the creator says to use it actively in combat. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's pinned chart: [Grimm](/characters/grimm/) enters with Tactical Assault and presses Skill twice, then [Lorin](/characters/lorin/) breaks; switch to [Rex](/characters/rex/) to attack continuously and fill his electric Resonance value, and keep attacking after Superconduct (超导) triggers. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |

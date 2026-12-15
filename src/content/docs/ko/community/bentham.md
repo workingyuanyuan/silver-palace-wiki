@@ -1,13 +1,13 @@
 ---
 title: "벤담 공략"
-description: "Bilibili 플레이어 공략 9건의 벤담 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 10건의 벤담 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Bentham guide"
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 梦轩dada, 叫我棉被, 树池来了의 공략 9건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
-lastVerified: 2026-12-14
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 梦轩dada, 叫我棉被, 树池来了의 공략 10건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
@@ -139,13 +141,13 @@ sources:
 | 깨달음 | 杀死汝爱 |
 | 비고 | 카드의 스킬 강화 순서: 일반적인 공격 > 스킬 > 필살기 = 기습기. 카드의 깨달음 칸에는 네 가지 능력치도 적혀 있다: 谐振暴伤、谐振暴击、攻击力%、凝结伤害. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 동기 | 사무실 수수께끼 |
 | 세트 | 생명 시뮬라크르 |
-| 촉매제 | 루미너스 큐브, 우라니나이트 |
+| 촉매제 | 루미너스 큐브, 진한 질산 |
 | 깨달음 | 杀死汝爱 |
-| 비고 | 카드에는 그 둘 사이에 浓硫酸로 적힌 리액터도 있다. 카드의 장비 칸은 초반에 공명 치명타 확률을 맞추려고 雷霆之击, 후반에는 상한을 올리려고 생명 시뮬라크르. 팀의 제압 또는 치유 캐릭터에게는 방연광, 압축 텅스텐, 홍련옥을 든다. |
+| 부 능력치 | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -216,12 +218,16 @@ sources:
 | --- | --- |
 | 스킬 순서 | 기습기로 등장 → 스킬 → 일반적인 공격 → 일반 공격 길게 누르기(기습기로 등장한 뒤 2단 스킬(二段E)를 쓰고 일반적인 공격에 이어 일반적인 공격을 길게 누른다); 필살기 → 일반 공격 길게 누르기 |
 
-### 벤담 추천 편성
+### 벤담 파티
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 멤버 | [벤담](/ko/characters/bentham/) + [틴슬리](/ko/characters/tinsley/) 또는 [덜커덩 팀장](/ko/characters/captain-kaboom/) 또는 [로른](/ko/characters/lorin/) 또는 [코델리아](/ko/characters/cordelia/) + [모르가네](/ko/characters/morgane/) 또는 [구시아](/ko/characters/gucia/) 또는 [신시아 2세](/ko/characters/cynthia-ii/) 또는 [아르고스](/ko/characters/argos/) |
-| 비고 | 카드상의 자리: 서브 딜러는 넷 중 하나, 서포터는 넷 중 가진 캐릭터(有谁带谁). |
+| 멤버 | [벤담](/ko/characters/bentham/) + [틴슬리](/ko/characters/tinsley/) 또는 [로른](/ko/characters/lorin/) 또는 [코델리아](/ko/characters/cordelia/) 또는 [덜커덩 팀장](/ko/characters/captain-kaboom/) + [신시아 2세](/ko/characters/cynthia-ii/) 또는 [수잔](/ko/characters/susan/) + [그라티아](/ko/characters/gratia/) 또는 [퍼소](/ko/characters/firtho/) 또는 [페시](/ko/characters/feys/) |
+| 비고 | 4성 응결 속성 공명 딜러. 서브 딜러는 5성이라 수치가 높은 틴슬리가 우선이다. 本性가 같다면 생존 자리는 조작이 쉬운 퍼소. 한 장 요약과 리액터 카드는 그라티아, 모르가네, 틴슬리, 벤담 순서로 편성해 그 순서대로 교체하며, 방연광; 우라니나이트, 형광 우라늄; 압축 텅스텐, 녹반, 홍련옥; 루미너스 큐브, 진한 질산을 든다. |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 스킬 순서 | 스킬(준비되면 쓴다); 길게 눌러 파생 상태(派生状态)에 들어간다. 체력 바 위 동전 표시가 켜져 있으면 오른쪽 버튼, 아니면 왼쪽 버튼; 필살기(준비되면 쓴다) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

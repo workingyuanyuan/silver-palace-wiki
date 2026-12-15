@@ -1,12 +1,12 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 10 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 11 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
@@ -144,12 +146,13 @@ sources:
 | Epiphanies | 直到死亡分离我们 |
 | Note | The Curiosity Mystery and The Hatching Fledgling Mystery are equal second choices. Skill priority on the card: Standard Attack > Skill > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 谐振暴伤、谐振暴击、攻击力%、燃烧伤害. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Gear set | Flora and Fate |
-| Catalyst | Blaze Salts, Galmei |
+| Motive | The Curiosity Mystery, The Stolen Silver Mystery, The Hunted Hunter Mystery |
+| Gear set | Illusion of Life |
+| Catalyst | Nightshine Pearl, Concentrated Nitric Acid |
 | Epiphanies | 直到死亡分离我们 |
-| Note | The card's third catalyst for her reads 浓硫酸. The Implements row also shows 复返的时序; for the suppression or healing character of her team the creator names Galena, Wolframite and Lotus Agate. |
+| Substats | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -216,12 +219,16 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry; Skill (A short press enters the shooting state); Standard Attack (Tap until the bullets are spent); Charged Attack (Once the bullets are spent, a Charged Attack fires an enhanced shot); Ultimate; hold basic attack (After the Ultimate ends, another enhanced shot completes the burst) |
 
-### Recommended team for Alf
+### Alf team
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Members | [Alf](/characters/alf/) + [Tinsley](/characters/tinsley/) or [Captain Kaboom](/characters/captain-kaboom/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Morgane](/characters/morgane/) or [Gucia](/characters/gucia/) or [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
-| Note | Slots on the card: sub-DPS one of four; support any one of three (任选一位); survival one of three. |
+| Members | [Alf](/characters/alf/) + [Tinsley](/characters/tinsley/) or [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) or [Captain Kaboom](/characters/captain-kaboom/) + [Cynthia II](/characters/cynthia-ii/) or [Susan](/characters/susan/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | A 4-star Ignis Resonance damage dealer. Sub-DPS Tinsley, the fastest suppressor in this version; Susan is the 4-star support stand-in. The one-picture summary and the Reactor card line up Gratia, Morgane, Tinsley, Alf, switched in that order, with Galena; Asphaltnium and Fluorescent Uranium; Wolframite, Green Vitriol and Lotus Agate; Nightshine Pearl and Concentrated Nitric Acid. |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → hold basic attack (Hold for seven shots in all); Ultimate → hold basic attack (One more shot); Standard Attack (After the Skill, keep attacking: each shot banks a pink bean (粉豆) above the HP bar); hold basic attack (With six beans) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

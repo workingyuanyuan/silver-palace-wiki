@@ -6,8 +6,8 @@ aliases:
   - "劳伦攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -22,8 +22,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -127,12 +127,13 @@ sources:
 | Epiphanies | 雷霆之击 |
 | Note | Skill priority on the card: Skill > Ultimate > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、绝技准备、攻击力%. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Formalism Mystery |
-| Gear set | Hey, Jack |
-| Epiphanies | 人间悲剧, 雷霆之击 |
-| Note | Reactor: Galena, Wolframite and Fluorescent Uranium in Rex's team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
+| Substats | 破势伤害、攻击力、全技能等级、提升绝技准备效率 |
+| Note | The creator places him as an Fulmen suppressor in the sub-DPS slot. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -180,9 +181,9 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry; Skill (A rising punch (升龙拳)); Standard Attack (To land); Ultimate; hold Skill (The Ultimate and Skill fill the beans (豆子) of his passive gauge and unlock the enhanced Skill; held, it throws punches that go on hands-off); switch (Switch out the moment the punches start) |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Reason | The creator says that below 本性 5 he performs about the same in [Cinderella](/characters/cinderella/)'s, [Detective (The Raven's Claws)](/characters/detective/)'s and [Rex](/characters/rex/)'s teams, and from 本性 5 he suits [Rex](/characters/rex/)'s team better. |
+| Rotation | Standard Attack (Fill the energy bar); Skill (Turn the bar into small yellow dots); hold Skill (With two yellow dots, for the enhanced Skill; the Ultimate gives one dot directly) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
