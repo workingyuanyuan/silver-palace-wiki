@@ -1,0 +1,6178 @@
+{
+ "_about": "Written by pipeline/build_progression.py; do not edit. Character progression of game data 1.0.0.25: base stats, level-up EXP and 盎司, ascension, skill and talent costs (sp.csxylic.com, global client data, and the pinned Silver Palace Lab data, cross-checked), and the names of materials and stats in each page language (sp's client strings). Rows: stats [level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, cumulative EXP from level 1, 盎司 to the next level]. `sp`: the page a fact or name was read from.",
+ "gameVersion": "1.0.0.25",
+ "commit": "79cfe5bbc92520315759ca2f9b821cf533d58589",
+ "read": "2026-12-15",
+ "labels": {
+  "hp": {
+   "en": "HP",
+   "zh-TW": "生命值",
+   "zh-CN": "生命值",
+   "ja": "HP",
+   "ko": "HP"
+  },
+  "atk": {
+   "en": "ATK",
+   "zh-TW": "攻擊力",
+   "zh-CN": "攻击力",
+   "ja": "攻撃力",
+   "ko": "공격력"
+  },
+  "def": {
+   "en": "DEF",
+   "zh-TW": "防禦力",
+   "zh-CN": "防御力",
+   "ja": "防御力",
+   "ko": "방어력"
+  },
+  "critRate": {
+   "en": "CRIT Rate",
+   "zh-TW": "暴擊率",
+   "zh-CN": "暴击率",
+   "ja": "会心率",
+   "ko": "치명타 확률"
+  },
+  "critDmg": {
+   "en": "CRIT DMG",
+   "zh-TW": "暴擊傷害",
+   "zh-CN": "暴击伤害",
+   "ja": "会心ダメージ",
+   "ko": "치명타 피해"
+  },
+  "ampRate": {
+   "en": "Resonance CRIT",
+   "zh-TW": "諧振暴擊",
+   "zh-CN": "谐振暴击",
+   "ja": "共振会心",
+   "ko": "공명 치명타 확률"
+  },
+  "ampMult": {
+   "en": "Resonance CRIT Multiplier",
+   "zh-TW": "諧振暴擊倍率",
+   "zh-CN": "谐振暴击倍率",
+   "ja": "共振会心倍率",
+   "ko": "공명 치명타 배율"
+  },
+  "ultChargeEff": {
+   "en": "Ultimate Charge Efficiency",
+   "zh-TW": "提升絕技準備效率",
+   "zh-CN": "提升绝技准备效率",
+   "ja": "必殺チャージ効率",
+   "ko": "필살기 충전 효율 증가"
+  },
+  "breakBoost": {
+   "en": "Break Exploit",
+   "zh-TW": "擊破增勢",
+   "zh-CN": "击破增势",
+   "ja": "撃破モメンタム",
+   "ko": "격파 강화"
+  },
+  "ounce": {
+   "en": "Ounce",
+   "zh-TW": "盎司",
+   "zh-CN": "盎司",
+   "ja": "オンス",
+   "ko": "온스"
+  }
+ },
+ "talentStats": {
+  "ampRate": {
+   "en": "Resonance CRIT",
+   "zh-TW": "諧振暴擊",
+   "zh-CN": "谐振暴击",
+   "ja": "共振会心",
+   "ko": "공명 치명타 확률"
+  },
+  "atkPct": {
+   "en": "ATK %",
+   "zh-TW": "攻擊力百分比",
+   "zh-CN": "攻击力百分比",
+   "ja": "攻撃力",
+   "ko": "공격력 비율"
+  },
+  "breakBoost": {
+   "en": "Break Exploit",
+   "zh-TW": "擊破增勢",
+   "zh-CN": "击破增势",
+   "ja": "撃破モメンタム",
+   "ko": "격파 강화"
+  },
+  "critRate": {
+   "en": "CRIT Rate",
+   "zh-TW": "暴擊率",
+   "zh-CN": "暴击率",
+   "ja": "会心率",
+   "ko": "치명타 확률"
+  },
+  "defPct": {
+   "en": "DEF %",
+   "zh-TW": "防禦力百分比",
+   "zh-CN": "防御力百分比",
+   "ja": "防御力",
+   "ko": "방어력 비율"
+  },
+  "elemDmg_凝结": {
+   "en": "Glacies DMG Bonus",
+   "zh-TW": "凝結傷害加成",
+   "zh-CN": "凝结伤害加成",
+   "ja": "凍結ダメージ上昇",
+   "ko": "응결 피해 보너스"
+  },
+  "elemDmg_燃烧": {
+   "en": "Ignis DMG Bonus",
+   "zh-TW": "燃燒傷害加成",
+   "zh-CN": "燃烧伤害加成",
+   "ja": "燃焼ダメージ上昇",
+   "ko": "연소 피해 보너스"
+  },
+  "elemDmg_电激": {
+   "en": "Fulmen DMG Bonus",
+   "zh-TW": "電激傷害加成",
+   "zh-CN": "电激伤害加成",
+   "ja": "電撃ダメージ上昇",
+   "ko": "전격 피해 보너스"
+  },
+  "elemDmg_纯化": {
+   "en": "Alba DMG Bonus",
+   "zh-TW": "純化傷害加成",
+   "zh-CN": "纯化伤害加成",
+   "ja": "純化ダメージ上昇",
+   "ko": "정화 피해 보너스"
+  },
+  "elemDmg_辐射": {
+   "en": "Radiatio DMG Bonus",
+   "zh-TW": "輻射傷害加成",
+   "zh-CN": "辐射伤害加成",
+   "ja": "輝核ダメージ上昇",
+   "ko": "방사 피해 보너스"
+  },
+  "elemDmg_重力": {
+   "en": "Gravitas DMG Bonus",
+   "zh-TW": "重力傷害加成",
+   "zh-CN": "重力伤害加成",
+   "ja": "重力ダメージ上昇",
+   "ko": "중력 피해 보너스"
+  },
+  "healBonus": {
+   "en": "Healing Bonus",
+   "zh-TW": "治療效果加成",
+   "zh-CN": "治疗效果加成",
+   "ja": "与える回復量上昇",
+   "ko": "치료 효과 보너스"
+  },
+  "hpPct": {
+   "en": "HP %",
+   "zh-TW": "生命值百分比",
+   "zh-CN": "生命值百分比",
+   "ja": "HP",
+   "ko": "HP 비율"
+  },
+  "stunDmgBonus": {
+   "en": "Break DMG",
+   "zh-TW": "破勢傷害",
+   "zh-CN": "破势伤害",
+   "ja": "制圧ダメージ",
+   "ko": "격파 피해"
+  },
+  "ultChargeEff": {
+   "en": "Ultimate Charge Efficiency",
+   "zh-TW": "提升絕技準備效率",
+   "zh-CN": "提升绝技准备效率",
+   "ja": "必殺チャージ効率",
+   "ko": "필살기 충전 효율 증가"
+  }
+ },
+ "materials": {
+  "11300000": {
+   "name": {
+    "en": "Twin Argent Strands",
+    "zh-TW": "孿生銀河",
+    "zh-CN": "孪生银河",
+    "ja": "双子のシルバーストリーム",
+    "ko": "쌍둥이 실버 스트림"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "shared",
+   "characters": [
+    "detective",
+    "alf",
+    "argos",
+    "cinderella",
+    "cynthia-ii",
+    "firtho",
+    "lorin",
+    "red-rose",
+    "gratia",
+    "rex",
+    "bentham",
+    "grimm",
+    "captain-kaboom",
+    "gucia",
+    "morgane",
+    "cordelia",
+    "susan",
+    "feys",
+    "skink",
+    "tinsley"
+   ]
+  },
+  "11300001": {
+   "name": {
+    "en": "Everburning Chainsword",
+    "zh-TW": "不滅的淬火鏈劍",
+    "zh-CN": "不灭的淬火链剑",
+    "ja": "不滅チェーンソード",
+    "ko": "불멸의 담금질 체인소드"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "item",
+   "characters": [
+    "detective",
+    "alf",
+    "cinderella",
+    "firtho",
+    "lorin",
+    "gratia",
+    "rex",
+    "bentham",
+    "susan",
+    "feys",
+    "skink",
+    "tinsley"
+   ]
+  },
+  "11300002": {
+   "name": {
+    "en": "Embryo in a Bottle",
+    "zh-TW": "瓶中小人胚胎",
+    "zh-CN": "瓶中小人胚胎",
+    "ja": "ホムンクルスの胚",
+    "ko": "병 속의 호문쿨루스 배아"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "kind": "item",
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "captain-kaboom",
+    "gucia",
+    "morgane",
+    "cordelia"
+   ]
+  },
+  "11401001": {
+   "name": {
+    "en": "Hero's Instinct",
+    "zh-TW": "英雄的本能",
+    "zh-CN": "英雄的本能",
+    "ja": "英雄の本能",
+    "ko": "히어로의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "detective",
+    "alf",
+    "rex"
+   ]
+  },
+  "11401002": {
+   "name": {
+    "en": "Hero's Insight",
+    "zh-TW": "英雄的心得",
+    "zh-CN": "英雄的心得",
+    "ja": "英雄の心得",
+    "ko": "히어로의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "detective",
+    "alf",
+    "rex"
+   ]
+  },
+  "11401003": {
+   "name": {
+    "en": "Hero's Gauntlet",
+    "zh-TW": "英雄的歷練",
+    "zh-CN": "英雄的历练",
+    "ja": "英雄の試練",
+    "ko": "히어로의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "detective",
+    "alf",
+    "rex"
+   ]
+  },
+  "11401004": {
+   "name": {
+    "en": "Hero's Legacy",
+    "zh-TW": "英雄的傳承",
+    "zh-CN": "英雄的传承",
+    "ja": "英雄の伝承",
+    "ko": "히어로의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "detective",
+    "alf",
+    "rex"
+   ]
+  },
+  "11402001": {
+   "name": {
+    "en": "Guardian's Instinct",
+    "zh-TW": "護衛的本能",
+    "zh-CN": "护卫的本能",
+    "ja": "守護者の本能",
+    "ko": "가디언의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "firtho",
+    "lorin",
+    "gratia",
+    "susan",
+    "feys",
+    "tinsley"
+   ]
+  },
+  "11402002": {
+   "name": {
+    "en": "Guardian's Insight",
+    "zh-TW": "護衛的心得",
+    "zh-CN": "护卫的心得",
+    "ja": "守護者の心得",
+    "ko": "가디언의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "firtho",
+    "lorin",
+    "gratia",
+    "susan",
+    "feys",
+    "tinsley"
+   ]
+  },
+  "11402003": {
+   "name": {
+    "en": "Guardian's Gauntlet",
+    "zh-TW": "護衛的歷練",
+    "zh-CN": "护卫的历练",
+    "ja": "守護者の試練",
+    "ko": "가디언의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "firtho",
+    "lorin",
+    "gratia",
+    "susan",
+    "feys",
+    "tinsley"
+   ]
+  },
+  "11402004": {
+   "name": {
+    "en": "Guardian's Legacy",
+    "zh-TW": "護衛的傳承",
+    "zh-CN": "护卫的传承",
+    "ja": "守護者の伝承",
+    "ko": "가디언의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "firtho",
+    "lorin",
+    "gratia",
+    "susan",
+    "feys",
+    "tinsley"
+   ]
+  },
+  "11403001": {
+   "name": {
+    "en": "Outlaw's Instinct",
+    "zh-TW": "兇手的本能",
+    "zh-CN": "凶手的本能",
+    "ja": "無法者の本能",
+    "ko": "아웃로의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "cinderella",
+    "bentham",
+    "skink"
+   ]
+  },
+  "11403002": {
+   "name": {
+    "en": "Outlaw's Insight",
+    "zh-TW": "兇手的心得",
+    "zh-CN": "凶手的心得",
+    "ja": "無法者の心得",
+    "ko": "아웃로의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "cinderella",
+    "bentham",
+    "skink"
+   ]
+  },
+  "11403003": {
+   "name": {
+    "en": "Outlaw's Gauntlet",
+    "zh-TW": "兇手的歷練",
+    "zh-CN": "凶手的历练",
+    "ja": "無法者の試練",
+    "ko": "아웃로의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "cinderella",
+    "bentham",
+    "skink"
+   ]
+  },
+  "11403004": {
+   "name": {
+    "en": "Outlaw's Legacy",
+    "zh-TW": "兇手的傳承",
+    "zh-CN": "凶手的传承",
+    "ja": "無法者の伝承",
+    "ko": "아웃로의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "cinderella",
+    "bentham",
+    "skink"
+   ]
+  },
+  "11404001": {
+   "name": {
+    "en": "Victim's Instinct",
+    "zh-TW": "亡者的本能",
+    "zh-CN": "亡者的本能",
+    "ja": "亡者の本能",
+    "ko": "빅팀의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "morgane",
+    "cordelia"
+   ]
+  },
+  "11404002": {
+   "name": {
+    "en": "Victim's Insight",
+    "zh-TW": "亡者的心得",
+    "zh-CN": "亡者的心得",
+    "ja": "亡者の心得",
+    "ko": "빅팀의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "morgane",
+    "cordelia"
+   ]
+  },
+  "11404003": {
+   "name": {
+    "en": "Victim's Gauntlet",
+    "zh-TW": "亡者的歷練",
+    "zh-CN": "亡者的历练",
+    "ja": "亡者の試練",
+    "ko": "빅팀의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "morgane",
+    "cordelia"
+   ]
+  },
+  "11404004": {
+   "name": {
+    "en": "Victim's Legacy",
+    "zh-TW": "亡者的傳承",
+    "zh-CN": "亡者的传承",
+    "ja": "亡者の伝承",
+    "ko": "빅팀의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "morgane",
+    "cordelia"
+   ]
+  },
+  "11405001": {
+   "name": {
+    "en": "Saviour's Instinct",
+    "zh-TW": "救星的本能",
+    "zh-CN": "救星的本能",
+    "ja": "救世者の本能",
+    "ko": "세이비어의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "red-rose",
+    "captain-kaboom",
+    "gucia"
+   ]
+  },
+  "11405002": {
+   "name": {
+    "en": "Saviour's Insight",
+    "zh-TW": "救星的心得",
+    "zh-CN": "救星的心得",
+    "ja": "救世者の心得",
+    "ko": "세이비어의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "red-rose",
+    "captain-kaboom",
+    "gucia"
+   ]
+  },
+  "11405003": {
+   "name": {
+    "en": "Saviour's Gauntlet",
+    "zh-TW": "救星的歷練",
+    "zh-CN": "救星的历练",
+    "ja": "救世者の試練",
+    "ko": "세이비어의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "red-rose",
+    "captain-kaboom",
+    "gucia"
+   ]
+  },
+  "11405004": {
+   "name": {
+    "en": "Saviour's Legacy",
+    "zh-TW": "救星的傳承",
+    "zh-CN": "救星的传承",
+    "ja": "救世者の伝承",
+    "ko": "세이비어의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "red-rose",
+    "captain-kaboom",
+    "gucia"
+   ]
+  },
+  "11406001": {
+   "name": {
+    "en": "Witness's Instinct",
+    "zh-TW": "證人的本能",
+    "zh-CN": "证人的本能",
+    "ja": "証人の本能",
+    "ko": "윗니스의 본능"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "kind": "skill",
+   "rank": 1,
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "grimm"
+   ]
+  },
+  "11406002": {
+   "name": {
+    "en": "Witness's Insight",
+    "zh-TW": "證人的心得",
+    "zh-CN": "证人的心得",
+    "ja": "証人の心得",
+    "ko": "윗니스의 깨달음"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "kind": "skill",
+   "rank": 2,
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "grimm"
+   ]
+  },
+  "11406003": {
+   "name": {
+    "en": "Witness's Gauntlet",
+    "zh-TW": "證人的歷練",
+    "zh-CN": "证人的历练",
+    "ja": "証人の試練",
+    "ko": "윗니스의 챌린지"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "kind": "skill",
+   "rank": 3,
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "grimm"
+   ]
+  },
+  "11406004": {
+   "name": {
+    "en": "Witness's Legacy",
+    "zh-TW": "證人的傳承",
+    "zh-CN": "证人的传承",
+    "ja": "証人の伝承",
+    "ko": "윗니스의 계승"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "kind": "skill",
+   "rank": 4,
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "grimm"
+   ]
+  },
+  "11740001": {
+   "name": {
+    "en": "Rectified High-Temp Concentrate",
+    "zh-TW": "精餾高溫原液",
+    "zh-CN": "精馏高温原液",
+    "ja": "蒸留した高温原液",
+    "ko": "정제 고온 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1004/",
+   "kind": "concentrate",
+   "characters": [
+    "alf",
+    "cinderella",
+    "red-rose",
+    "cordelia"
+   ],
+   "element": "燃烧"
+  },
+  "11740002": {
+   "name": {
+    "en": "Rectified Condensate Concentrate",
+    "zh-TW": "精餾冷凝原液",
+    "zh-CN": "精馏冷凝原液",
+    "ja": "蒸留した冷却原液",
+    "ko": "정제 응축 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "concentrate",
+   "characters": [
+    "argos",
+    "gratia",
+    "bentham"
+   ],
+   "element": "凝结"
+  },
+  "11740003": {
+   "name": {
+    "en": "Rectified Conductive Concentrate",
+    "zh-TW": "精餾電導原液",
+    "zh-CN": "精馏电导原液",
+    "ja": "蒸留した導電原液",
+    "ko": "정제 전도 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "concentrate",
+   "characters": [
+    "lorin",
+    "rex",
+    "grimm"
+   ],
+   "element": "电激"
+  },
+  "11740004": {
+   "name": {
+    "en": "Rectified Darkmatter Concentrate",
+    "zh-TW": "精餾暗質原液",
+    "zh-CN": "精馏暗质原液",
+    "ja": "蒸留した闇質原液",
+    "ko": "정제 암질 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "concentrate",
+   "characters": [
+    "detective",
+    "susan",
+    "feys"
+   ],
+   "element": "重力"
+  },
+  "11740005": {
+   "name": {
+    "en": "Rectified Decay Concentrate",
+    "zh-TW": "精餾衰變原液",
+    "zh-CN": "精馏衰变原液",
+    "ja": "蒸留した崩壊原液",
+    "ko": "정제 붕괴 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "kind": "concentrate",
+   "characters": [
+    "firtho",
+    "captain-kaboom",
+    "skink"
+   ],
+   "element": "辐射"
+  },
+  "11740006": {
+   "name": {
+    "en": "Rectified Essence Concentrate",
+    "zh-TW": "精餾純質原液",
+    "zh-CN": "精馏纯质原液",
+    "ja": "蒸留した純粋原液",
+    "ko": "정제 순질 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "kind": "concentrate",
+   "characters": [
+    "cynthia-ii",
+    "gucia",
+    "tinsley"
+   ],
+   "element": "纯化"
+  },
+  "11740007": {
+   "name": {
+    "en": "Rectified Ferrugo Concentrate",
+    "zh-TW": "精餾腐化原液",
+    "zh-CN": "精馏腐化原液",
+    "ja": "蒸留した腐食原液",
+    "ko": "정제 부식 원액"
+   },
+   "sp": "https://sp.csxylic.com/characters/1507/",
+   "kind": "concentrate",
+   "characters": [
+    "morgane"
+   ],
+   "element": "腐化"
+  },
+  "14020001": {
+   "name": {
+    "en": "Crude Metal-Blooded Claw",
+    "zh-TW": "劣質的鐵血爪牙",
+    "zh-CN": "劣质的铁血爪牙",
+    "ja": "粗製・血鉄の爪牙",
+    "ko": "조잡한 메탈 블러드 이빨과 발톱"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "third",
+   "rank": 1,
+   "characters": [
+    "detective",
+    "alf",
+    "cinderella",
+    "rex",
+    "bentham"
+   ]
+  },
+  "14020002": {
+   "name": {
+    "en": "Intern Maid Name Tag",
+    "zh-TW": "見習女僕的銘牌",
+    "zh-CN": "见习女仆的铭牌",
+    "ja": "見習いメイドの名札",
+    "ko": "견습 메이드의 명찰"
+   },
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "kind": "third",
+   "rank": 1,
+   "characters": [
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "morgane",
+    "skink"
+   ]
+  },
+  "14020003": {
+   "name": {
+    "en": "Broken Signal Receiver",
+    "zh-TW": "損壞的收訊器",
+    "zh-CN": "损坏的接信器",
+    "ja": "壊れた受信機",
+    "ko": "파손된 수신기"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "third",
+   "rank": 1,
+   "characters": [
+    "lorin",
+    "cordelia",
+    "tinsley"
+   ]
+  },
+  "14020004": {
+   "name": {
+    "en": "Old Chains",
+    "zh-TW": "老舊鎖鏈",
+    "zh-CN": "老旧锁链",
+    "ja": "古びた鎖",
+    "ko": "낡은 쇠사슬"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "kind": "third",
+   "rank": 1,
+   "characters": [
+    "firtho",
+    "gratia",
+    "captain-kaboom",
+    "susan",
+    "feys"
+   ]
+  },
+  "14020005": {
+   "name": {
+    "en": "Damaged Power Core",
+    "zh-TW": "損毀的電力核心",
+    "zh-CN": "损毁的电力核心",
+    "ja": "壊れた電力コア",
+    "ko": "손상된 전력 코어"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "third",
+   "rank": 1,
+   "characters": [
+    "argos",
+    "gucia"
+   ]
+  },
+  "14030001": {
+   "name": {
+    "en": "Intact Metal-Blooded Claw",
+    "zh-TW": "完整的鐵血爪牙",
+    "zh-CN": "完整的铁血爪牙",
+    "ja": "精製・血鉄の爪牙",
+    "ko": "완전한 메탈 블러드 이빨과 발톱"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "third",
+   "rank": 2,
+   "characters": [
+    "detective",
+    "alf",
+    "cinderella",
+    "rex",
+    "bentham"
+   ]
+  },
+  "14030002": {
+   "name": {
+    "en": "Official Maid Name Tag",
+    "zh-TW": "正式女僕的銘牌",
+    "zh-CN": "正式女仆的铭牌",
+    "ja": "正式なメイドの名札",
+    "ko": "정식 메이드의 명찰"
+   },
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "kind": "third",
+   "rank": 2,
+   "characters": [
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "morgane",
+    "skink"
+   ]
+  },
+  "14030003": {
+   "name": {
+    "en": "Intact Signal Receiver",
+    "zh-TW": "完好的收訊器",
+    "zh-CN": "完好的接信器",
+    "ja": "正常な受信機",
+    "ko": "정상 작동하는 수신기"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "third",
+   "rank": 2,
+   "characters": [
+    "lorin",
+    "cordelia",
+    "tinsley"
+   ]
+  },
+  "14030004": {
+   "name": {
+    "en": "Mass-Produced Chains",
+    "zh-TW": "量產鎖鏈",
+    "zh-CN": "量产锁链",
+    "ja": "量産型の鎖",
+    "ko": "양산형 쇠사슬"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "kind": "third",
+   "rank": 2,
+   "characters": [
+    "firtho",
+    "gratia",
+    "captain-kaboom",
+    "susan",
+    "feys"
+   ]
+  },
+  "14030005": {
+   "name": {
+    "en": "Short-Circuited Power Core",
+    "zh-TW": "短路的電力核心",
+    "zh-CN": "短路的电力核心",
+    "ja": "短絡した電力コア",
+    "ko": "합선된 전력 코어"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "third",
+   "rank": 2,
+   "characters": [
+    "argos",
+    "gucia"
+   ]
+  },
+  "14040001": {
+   "name": {
+    "en": "Rare Metal-Blooded Claw",
+    "zh-TW": "珍稀的鐵血爪牙",
+    "zh-CN": "珍稀的铁血爪牙",
+    "ja": "希少・血鉄の爪牙",
+    "ko": "희귀한 메탈 블러드 이빨과 발톱"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "third",
+   "rank": 3,
+   "characters": [
+    "detective",
+    "alf",
+    "cinderella",
+    "rex",
+    "bentham"
+   ]
+  },
+  "14040002": {
+   "name": {
+    "en": "Advanced Maid Name Tag",
+    "zh-TW": "高級女僕的名牌",
+    "zh-CN": "高级女仆的铭牌",
+    "ja": "ベテランメイドの名札",
+    "ko": "고급 메이드의 명찰"
+   },
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "kind": "third",
+   "rank": 3,
+   "characters": [
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "morgane",
+    "skink"
+   ]
+  },
+  "14040003": {
+   "name": {
+    "en": "Special Signal Receiver",
+    "zh-TW": "特製的收訊器",
+    "zh-CN": "特制的接信器",
+    "ja": "特製の受信機",
+    "ko": "특제 수신기"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "third",
+   "rank": 3,
+   "characters": [
+    "lorin",
+    "cordelia",
+    "tinsley"
+   ]
+  },
+  "14040004": {
+   "name": {
+    "en": "Newly-Forged Chains",
+    "zh-TW": "新鑄鎖鏈",
+    "zh-CN": "新铸锁链",
+    "ja": "新しい鎖",
+    "ko": "새로 주조한 사슬"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "kind": "third",
+   "rank": 3,
+   "characters": [
+    "firtho",
+    "gratia",
+    "captain-kaboom",
+    "susan",
+    "feys"
+   ]
+  },
+  "14040005": {
+   "name": {
+    "en": "Complete Power Core",
+    "zh-TW": "完好的電力核心",
+    "zh-CN": "完好的电力核心",
+    "ja": "完全な電力コア",
+    "ko": "온전한 전력 코어"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "third",
+   "rank": 3,
+   "characters": [
+    "argos",
+    "gucia"
+   ]
+  },
+  "14050001": {
+   "name": {
+    "en": "Heirloom Metal-Blooded Claw",
+    "zh-TW": "傳承的鐵血爪牙",
+    "zh-CN": "传承的铁血爪牙",
+    "ja": "伝説・血鉄の爪牙",
+    "ko": "계승된 메탈 블러드 이빨과 발톱"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "third",
+   "rank": 4,
+   "characters": [
+    "detective",
+    "alf",
+    "cinderella",
+    "rex",
+    "bentham"
+   ]
+  },
+  "14050002": {
+   "name": {
+    "en": "Royal Maid Name Tag",
+    "zh-TW": "王室女僕的銘牌",
+    "zh-CN": "王室女仆的铭牌",
+    "ja": "王室メイドの名札",
+    "ko": "왕실 메이드의 명찰"
+   },
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "kind": "third",
+   "rank": 4,
+   "characters": [
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "morgane",
+    "skink"
+   ]
+  },
+  "14050003": {
+   "name": {
+    "en": "Customised Signal Receiver",
+    "zh-TW": "訂製的收訊器",
+    "zh-CN": "定制的接信器",
+    "ja": "特注の受信機",
+    "ko": "맞춤 제작 수신기"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "third",
+   "rank": 4,
+   "characters": [
+    "lorin",
+    "cordelia",
+    "tinsley"
+   ]
+  },
+  "14050004": {
+   "name": {
+    "en": "Artificed Chains",
+    "zh-TW": "精工鎖鏈",
+    "zh-CN": "精工锁链",
+    "ja": "精巧な鎖",
+    "ko": "정교한 쇠사슬"
+   },
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "kind": "third",
+   "rank": 4,
+   "characters": [
+    "firtho",
+    "gratia",
+    "captain-kaboom",
+    "susan",
+    "feys"
+   ]
+  },
+  "14050005": {
+   "name": {
+    "en": "Custom Power Core",
+    "zh-TW": "特製的電力核心",
+    "zh-CN": "特制的电力核心",
+    "ja": "特製の電力コア",
+    "ko": "특제 전력 코어"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "third",
+   "rank": 4,
+   "characters": [
+    "argos",
+    "gucia"
+   ]
+  },
+  "41030001": {
+   "name": {
+    "en": "Golden Bough Mistletoe",
+    "zh-TW": "金枝槲寄生",
+    "zh-CN": "金枝槲寄生",
+    "ja": "氷銀のヤドリギ",
+    "ko": "금빛 겨우살이"
+   },
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "kind": "second",
+   "characters": [
+    "detective",
+    "cinderella",
+    "rex"
+   ]
+  },
+  "41030002": {
+   "name": {
+    "en": "Recyclable Whitesand",
+    "zh-TW": "可回收白砂",
+    "zh-CN": "可回收白砂",
+    "ja": "回収可能な白砂",
+    "ko": "재활용 백사"
+   },
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "kind": "second",
+   "characters": [
+    "lorin",
+    "captain-kaboom",
+    "cordelia",
+    "tinsley"
+   ]
+  },
+  "41030003": {
+   "name": {
+    "en": "Ephemeral Electrified Core",
+    "zh-TW": "短效電激核心",
+    "zh-CN": "短效电激核心",
+    "ja": "低残量電気コア",
+    "ko": "가용 전격 코어"
+   },
+   "sp": "https://sp.csxylic.com/characters/1004/",
+   "kind": "second",
+   "characters": [
+    "alf",
+    "firtho",
+    "gratia",
+    "bentham",
+    "susan",
+    "feys"
+   ]
+  },
+  "41030004": {
+   "name": {
+    "en": "Can Conch",
+    "zh-TW": "小罐螺",
+    "zh-CN": "小罐螺",
+    "ja": "缶つむり",
+    "ko": "캔뱅이"
+   },
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "kind": "second",
+   "characters": [
+    "argos",
+    "cynthia-ii",
+    "red-rose",
+    "grimm",
+    "gucia",
+    "morgane",
+    "skink"
+   ]
+  }
+ },
+ "exp": [
+  [
+   1,
+   1000,
+   0,
+   240
+  ],
+  [
+   2,
+   1400,
+   1000,
+   340
+  ],
+  [
+   3,
+   1800,
+   2400,
+   440
+  ],
+  [
+   4,
+   2200,
+   4200,
+   520
+  ],
+  [
+   5,
+   2600,
+   6400,
+   620
+  ],
+  [
+   6,
+   3000,
+   9000,
+   720
+  ],
+  [
+   7,
+   3400,
+   12000,
+   820
+  ],
+  [
+   8,
+   3800,
+   15400,
+   920
+  ],
+  [
+   9,
+   4200,
+   19200,
+   1000
+  ],
+  [
+   10,
+   5000,
+   23400,
+   1200
+  ],
+  [
+   11,
+   5450,
+   28400,
+   1300
+  ],
+  [
+   12,
+   5900,
+   33850,
+   1420
+  ],
+  [
+   13,
+   6350,
+   39750,
+   1520
+  ],
+  [
+   14,
+   6800,
+   46100,
+   1640
+  ],
+  [
+   15,
+   7250,
+   52900,
+   1740
+  ],
+  [
+   16,
+   7700,
+   60150,
+   1840
+  ],
+  [
+   17,
+   8150,
+   67850,
+   1960
+  ],
+  [
+   18,
+   8600,
+   76000,
+   2060
+  ],
+  [
+   19,
+   9050,
+   84600,
+   2180
+  ],
+  [
+   20,
+   10000,
+   93650,
+   2400
+  ],
+  [
+   21,
+   10900,
+   103650,
+   2620
+  ],
+  [
+   22,
+   11800,
+   114550,
+   2840
+  ],
+  [
+   23,
+   12700,
+   126350,
+   3040
+  ],
+  [
+   24,
+   13600,
+   139050,
+   3260
+  ],
+  [
+   25,
+   14500,
+   152650,
+   3480
+  ],
+  [
+   26,
+   15400,
+   167150,
+   3700
+  ],
+  [
+   27,
+   16300,
+   182550,
+   3920
+  ],
+  [
+   28,
+   17200,
+   198850,
+   4120
+  ],
+  [
+   29,
+   18100,
+   216050,
+   4340
+  ],
+  [
+   30,
+   20000,
+   234150,
+   4800
+  ],
+  [
+   31,
+   22800,
+   254150,
+   5480
+  ],
+  [
+   32,
+   25600,
+   276950,
+   6140
+  ],
+  [
+   33,
+   28400,
+   302550,
+   6820
+  ],
+  [
+   34,
+   31200,
+   330950,
+   7480
+  ],
+  [
+   35,
+   34000,
+   362150,
+   8160
+  ],
+  [
+   36,
+   36800,
+   396150,
+   8840
+  ],
+  [
+   37,
+   39600,
+   432950,
+   9500
+  ],
+  [
+   38,
+   42400,
+   472550,
+   10180
+  ],
+  [
+   39,
+   45200,
+   514950,
+   10840
+  ],
+  [
+   40,
+   50000,
+   560150,
+   12000
+  ],
+  [
+   41,
+   52000,
+   610150,
+   12480
+  ],
+  [
+   42,
+   54000,
+   662150,
+   12960
+  ],
+  [
+   43,
+   56000,
+   716150,
+   13440
+  ],
+  [
+   44,
+   58000,
+   772150,
+   13920
+  ],
+  [
+   45,
+   60000,
+   830150,
+   14400
+  ],
+  [
+   46,
+   62000,
+   890150,
+   14880
+  ],
+  [
+   47,
+   64000,
+   952150,
+   15360
+  ],
+  [
+   48,
+   66000,
+   1016150,
+   15840
+  ],
+  [
+   49,
+   68000,
+   1082150,
+   16320
+  ],
+  [
+   50,
+   75000,
+   1150150,
+   18000
+  ],
+  [
+   51,
+   76750,
+   1225150,
+   18420
+  ],
+  [
+   52,
+   78500,
+   1301900,
+   18840
+  ],
+  [
+   53,
+   80250,
+   1380400,
+   19260
+  ],
+  [
+   54,
+   82000,
+   1460650,
+   19680
+  ],
+  [
+   55,
+   83750,
+   1542650,
+   20100
+  ],
+  [
+   56,
+   85500,
+   1626400,
+   20520
+  ],
+  [
+   57,
+   87250,
+   1711900,
+   20940
+  ],
+  [
+   58,
+   89000,
+   1799150,
+   21360
+  ],
+  [
+   59,
+   90750,
+   1888150,
+   21780
+  ],
+  [
+   60,
+   100000,
+   1978900,
+   24000
+  ],
+  [
+   61,
+   103500,
+   2078900,
+   24840
+  ],
+  [
+   62,
+   107000,
+   2182400,
+   25680
+  ],
+  [
+   63,
+   110500,
+   2289400,
+   26520
+  ],
+  [
+   64,
+   114000,
+   2399900,
+   27360
+  ],
+  [
+   65,
+   117500,
+   2513900,
+   28200
+  ],
+  [
+   66,
+   121000,
+   2631400,
+   29040
+  ],
+  [
+   67,
+   124500,
+   2752400,
+   29880
+  ],
+  [
+   68,
+   128000,
+   2876900,
+   30720
+  ],
+  [
+   69,
+   131500,
+   3004900,
+   31560
+  ],
+  [
+   70,
+   150000,
+   3136400,
+   36000
+  ],
+  [
+   71,
+   153000,
+   3286400,
+   36720
+  ],
+  [
+   72,
+   156000,
+   3439400,
+   37440
+  ],
+  [
+   73,
+   159000,
+   3595400,
+   38160
+  ],
+  [
+   74,
+   162000,
+   3754400,
+   38880
+  ],
+  [
+   75,
+   165000,
+   3916400,
+   39600
+  ],
+  [
+   76,
+   168000,
+   4081400,
+   40320
+  ],
+  [
+   77,
+   171000,
+   4249400,
+   41040
+  ],
+  [
+   78,
+   174000,
+   4420400,
+   41760
+  ],
+  [
+   79,
+   177000,
+   4594400,
+   42480
+  ],
+  [
+   80,
+   0,
+   4771400,
+   0
+  ]
+ ],
+ "expTotal": 4771400,
+ "ounceTotal": 1145140,
+ "ascension": [
+  {
+   "level": 20,
+   "tier": 1,
+   "capBefore": 20,
+   "capAfter": 30,
+   "counts": [
+    1,
+    3,
+    3
+   ],
+   "third": 1,
+   "ounce": 6000
+  },
+  {
+   "level": 30,
+   "tier": 2,
+   "capBefore": 30,
+   "capAfter": 40,
+   "counts": [
+    2,
+    5,
+    3
+   ],
+   "third": 2,
+   "ounce": 18000
+  },
+  {
+   "level": 40,
+   "tier": 3,
+   "capBefore": 40,
+   "capAfter": 50,
+   "counts": [
+    4,
+    10,
+    5
+   ],
+   "third": 2,
+   "ounce": 30000
+  },
+  {
+   "level": 50,
+   "tier": 4,
+   "capBefore": 50,
+   "capAfter": 60,
+   "counts": [
+    8,
+    15,
+    5
+   ],
+   "third": 3,
+   "ounce": 60000
+  },
+  {
+   "level": 60,
+   "tier": 5,
+   "capBefore": 60,
+   "capAfter": 70,
+   "counts": [
+    12,
+    25,
+    8
+   ],
+   "third": 3,
+   "ounce": 96000
+  },
+  {
+   "level": 70,
+   "tier": 6,
+   "capBefore": 70,
+   "capAfter": 80,
+   "counts": [
+    20,
+    35,
+    5
+   ],
+   "third": 4,
+   "ounce": 144000
+  }
+ ],
+ "skill": [
+  {
+   "level": 1,
+   "ascension": 2,
+   "ounce": 3750,
+   "counts": {
+    "1": 3
+   }
+  },
+  {
+   "level": 2,
+   "ascension": 2,
+   "ounce": 7500,
+   "counts": {
+    "1": 5
+   }
+  },
+  {
+   "level": 3,
+   "ascension": 3,
+   "ounce": 14000,
+   "counts": {
+    "2": 3
+   }
+  },
+  {
+   "level": 4,
+   "ascension": 3,
+   "ounce": 20000,
+   "counts": {
+    "2": 5
+   }
+  },
+  {
+   "level": 5,
+   "ascension": 4,
+   "ounce": 30000,
+   "counts": {
+    "3": 3,
+    "item": 1
+   }
+  },
+  {
+   "level": 6,
+   "ascension": 4,
+   "ounce": 37500,
+   "counts": {
+    "3": 5,
+    "item": 1
+   }
+  },
+  {
+   "level": 7,
+   "ascension": 5,
+   "ounce": 47500,
+   "counts": {
+    "4": 3,
+    "item": 2
+   }
+  },
+  {
+   "level": 8,
+   "ascension": 5,
+   "ounce": 65000,
+   "counts": {
+    "4": 4,
+    "item": 2
+   }
+  },
+  {
+   "level": 9,
+   "ascension": 6,
+   "ounce": 75000,
+   "counts": {
+    "4": 6,
+    "item": 3,
+    "shared": 1
+   }
+  }
+ ],
+ "passiveUnlock": {
+  "ascension": 0,
+  "ounce": 3750,
+  "counts": {
+   "1": 3
+  },
+  "node": 5,
+  "level": 1
+ },
+ "talentNodes": [
+  {
+   "node": 6,
+   "level": 1,
+   "requires": [],
+   "ounce": 4500,
+   "counts": {
+    "1": 2
+   }
+  },
+  {
+   "node": 7,
+   "level": 10,
+   "requires": [],
+   "ounce": 6750,
+   "counts": {
+    "1": 4
+   }
+  },
+  {
+   "node": 8,
+   "level": 20,
+   "requires": [],
+   "ounce": 9000,
+   "counts": {
+    "2": 2
+   }
+  },
+  {
+   "node": 9,
+   "level": 30,
+   "requires": [],
+   "ounce": 12500,
+   "counts": {
+    "2": 4
+   }
+  },
+  {
+   "node": 10,
+   "level": 40,
+   "requires": [
+    5
+   ],
+   "ounce": 16000,
+   "counts": {
+    "3": 2,
+    "item": 1
+   }
+  },
+  {
+   "node": 11,
+   "level": 50,
+   "requires": [
+    6
+   ],
+   "ounce": 21500,
+   "counts": {
+    "3": 3,
+    "item": 1
+   }
+  },
+  {
+   "node": 12,
+   "level": 55,
+   "requires": [
+    7
+   ],
+   "ounce": 27000,
+   "counts": {
+    "3": 4,
+    "item": 1
+   }
+  },
+  {
+   "node": 13,
+   "level": 60,
+   "requires": [
+    8
+   ],
+   "ounce": 33500,
+   "counts": {
+    "3": 5,
+    "item": 1
+   }
+  },
+  {
+   "node": 14,
+   "level": 65,
+   "requires": [
+    9
+   ],
+   "ounce": 40000,
+   "counts": {
+    "4": 2,
+    "item": 2
+   }
+  },
+  {
+   "node": 15,
+   "level": 70,
+   "requires": [
+    10
+   ],
+   "ounce": 47500,
+   "counts": {
+    "4": 3,
+    "item": 2
+   }
+  },
+  {
+   "node": 16,
+   "level": 75,
+   "requires": [
+    12
+   ],
+   "ounce": 55000,
+   "counts": {
+    "4": 4,
+    "item": 3
+   }
+  },
+  {
+   "node": 17,
+   "level": 80,
+   "requires": [
+    14
+   ],
+   "ounce": 62500,
+   "counts": {
+    "4": 5,
+    "item": 3
+   }
+  }
+ ],
+ "classes": {
+  "亡者": {
+   "family": [
+    11404001,
+    11404002,
+    11404003,
+    11404004
+   ],
+   "item": 11300002
+  },
+  "凶手": {
+   "family": [
+    11403001,
+    11403002,
+    11403003,
+    11403004
+   ],
+   "item": 11300001
+  },
+  "护卫": {
+   "family": [
+    11402001,
+    11402002,
+    11402003,
+    11402004
+   ],
+   "item": 11300001
+  },
+  "救星": {
+   "family": [
+    11405001,
+    11405002,
+    11405003,
+    11405004
+   ],
+   "item": 11300002
+  },
+  "英雄": {
+   "family": [
+    11401001,
+    11401002,
+    11401003,
+    11401004
+   ],
+   "item": 11300001
+  },
+  "证人": {
+   "family": [
+    11406001,
+    11406002,
+    11406003,
+    11406004
+   ],
+   "item": 11300002
+  }
+ },
+ "characters": {
+  "detective": {
+   "ids": [
+    "1001",
+    "1002"
+   ],
+   "formsCompared": true,
+   "element": "重力",
+   "class": "英雄",
+   "stats": [
+    [
+     1,
+     0,
+     706,
+     43,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1370,
+     117,
+     134,
+     true
+    ],
+    [
+     20,
+     1,
+     1649,
+     148,
+     175,
+     false
+    ],
+    [
+     30,
+     1,
+     1999,
+     186,
+     227,
+     true
+    ],
+    [
+     30,
+     2,
+     2278,
+     217,
+     283,
+     false
+    ],
+    [
+     40,
+     2,
+     2628,
+     256,
+     335,
+     true
+    ],
+    [
+     40,
+     3,
+     2908,
+     287,
+     390,
+     false
+    ],
+    [
+     50,
+     3,
+     3257,
+     326,
+     442,
+     true
+    ],
+    [
+     50,
+     4,
+     3536,
+     357,
+     498,
+     false
+    ],
+    [
+     60,
+     4,
+     3886,
+     396,
+     550,
+     true
+    ],
+    [
+     60,
+     5,
+     4166,
+     427,
+     606,
+     false
+    ],
+    [
+     70,
+     5,
+     4515,
+     466,
+     658,
+     true
+    ],
+    [
+     70,
+     6,
+     4795,
+     497,
+     713,
+     false
+    ],
+    [
+     80,
+     6,
+     5145,
+     535,
+     765,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740004,
+    "second": 41030001,
+    "third": [
+     14020001,
+     14030001,
+     14040001,
+     14050001
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "elemDmg_重力",
+     "value": "2.00%"
+    },
+    {
+     "node": 12,
+     "stat": "elemDmg_重力",
+     "value": "2.00%"
+    },
+    {
+     "node": 13,
+     "stat": "elemDmg_重力",
+     "value": "2.00%"
+    },
+    {
+     "node": 14,
+     "stat": "elemDmg_重力",
+     "value": "2.00%"
+    },
+    {
+     "node": 15,
+     "stat": "elemDmg_重力",
+     "value": "2.00%"
+    },
+    {
+     "node": 16,
+     "stat": "critRate",
+     "value": "3.60%"
+    },
+    {
+     "node": 17,
+     "stat": "critRate",
+     "value": "3.60%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1001/",
+   "spTalents": "https://sp.csxylic.com/characters/1001/talents/"
+  },
+  "alf": {
+   "ids": [
+    "1004"
+   ],
+   "formsCompared": false,
+   "element": "燃烧",
+   "class": "英雄",
+   "stats": [
+    [
+     1,
+     0,
+     691,
+     35,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1342,
+     95,
+     136,
+     true
+    ],
+    [
+     20,
+     1,
+     1615,
+     120,
+     179,
+     false
+    ],
+    [
+     30,
+     1,
+     1958,
+     152,
+     232,
+     true
+    ],
+    [
+     30,
+     2,
+     2232,
+     177,
+     289,
+     false
+    ],
+    [
+     40,
+     2,
+     2574,
+     209,
+     342,
+     true
+    ],
+    [
+     40,
+     3,
+     2848,
+     234,
+     398,
+     false
+    ],
+    [
+     50,
+     3,
+     3191,
+     266,
+     451,
+     true
+    ],
+    [
+     50,
+     4,
+     3464,
+     291,
+     508,
+     false
+    ],
+    [
+     60,
+     4,
+     3807,
+     323,
+     561,
+     true
+    ],
+    [
+     60,
+     5,
+     4081,
+     348,
+     618,
+     false
+    ],
+    [
+     70,
+     5,
+     4423,
+     380,
+     671,
+     true
+    ],
+    [
+     70,
+     6,
+     4697,
+     405,
+     728,
+     false
+    ],
+    [
+     80,
+     6,
+     5040,
+     436,
+     781,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740001,
+    "second": 41030003,
+    "third": [
+     14020001,
+     14030001,
+     14040001,
+     14050001
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 12,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 13,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 14,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 15,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 16,
+     "stat": "ampRate",
+     "value": "3.60%"
+    },
+    {
+     "node": 17,
+     "stat": "ampRate",
+     "value": "3.60%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1004/",
+   "spTalents": "https://sp.csxylic.com/characters/1004/talents/"
+  },
+  "argos": {
+   "ids": [
+    "1007"
+   ],
+   "formsCompared": false,
+   "element": "凝结",
+   "class": "证人",
+   "stats": [
+    [
+     1,
+     0,
+     749,
+     22,
+     33,
+     false
+    ],
+    [
+     20,
+     0,
+     1453,
+     61,
+     126,
+     true
+    ],
+    [
+     20,
+     1,
+     1750,
+     77,
+     165,
+     false
+    ],
+    [
+     30,
+     1,
+     2121,
+     97,
+     214,
+     true
+    ],
+    [
+     30,
+     2,
+     2418,
+     113,
+     267,
+     false
+    ],
+    [
+     40,
+     2,
+     2789,
+     133,
+     316,
+     true
+    ],
+    [
+     40,
+     3,
+     3086,
+     150,
+     368,
+     false
+    ],
+    [
+     50,
+     3,
+     3456,
+     170,
+     417,
+     true
+    ],
+    [
+     50,
+     4,
+     3753,
+     186,
+     469,
+     false
+    ],
+    [
+     60,
+     4,
+     4124,
+     206,
+     518,
+     true
+    ],
+    [
+     60,
+     5,
+     4421,
+     222,
+     571,
+     false
+    ],
+    [
+     70,
+     5,
+     4792,
+     243,
+     620,
+     true
+    ],
+    [
+     70,
+     6,
+     5089,
+     259,
+     672,
+     false
+    ],
+    [
+     80,
+     6,
+     5460,
+     279,
+     721,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740002,
+    "second": 41030004,
+    "third": [
+     14020005,
+     14030005,
+     14040005,
+     14050005
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "defPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "defPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1007/",
+   "spTalents": "https://sp.csxylic.com/characters/1007/talents/"
+  },
+  "cinderella": {
+   "ids": [
+    "1501"
+   ],
+   "formsCompared": false,
+   "element": "燃烧",
+   "class": "凶手",
+   "stats": [
+    [
+     1,
+     0,
+     662,
+     45,
+     37,
+     false
+    ],
+    [
+     20,
+     0,
+     1286,
+     123,
+     142,
+     true
+    ],
+    [
+     20,
+     1,
+     1548,
+     156,
+     186,
+     false
+    ],
+    [
+     30,
+     1,
+     1877,
+     197,
+     241,
+     true
+    ],
+    [
+     30,
+     2,
+     2139,
+     230,
+     300,
+     false
+    ],
+    [
+     40,
+     2,
+     2467,
+     271,
+     355,
+     true
+    ],
+    [
+     40,
+     3,
+     2730,
+     304,
+     414,
+     false
+    ],
+    [
+     50,
+     3,
+     3058,
+     345,
+     469,
+     true
+    ],
+    [
+     50,
+     4,
+     3320,
+     378,
+     528,
+     false
+    ],
+    [
+     60,
+     4,
+     3648,
+     419,
+     583,
+     true
+    ],
+    [
+     60,
+     5,
+     3911,
+     452,
+     642,
+     false
+    ],
+    [
+     70,
+     5,
+     4239,
+     493,
+     697,
+     true
+    ],
+    [
+     70,
+     6,
+     4502,
+     526,
+     756,
+     false
+    ],
+    [
+     80,
+     6,
+     4830,
+     566,
+     812,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740001,
+    "second": 41030001,
+    "third": [
+     14020001,
+     14030001,
+     14040001,
+     14050001
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 12,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 13,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 14,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 15,
+     "stat": "elemDmg_燃烧",
+     "value": "2.00%"
+    },
+    {
+     "node": 16,
+     "stat": "critRate",
+     "value": "3.60%"
+    },
+    {
+     "node": 17,
+     "stat": "critRate",
+     "value": "3.60%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1501/",
+   "spTalents": "https://sp.csxylic.com/characters/1501/talents/"
+  },
+  "cynthia-ii": {
+   "ids": [
+    "1505"
+   ],
+   "formsCompared": false,
+   "element": "纯化",
+   "class": "证人",
+   "stats": [
+    [
+     1,
+     0,
+     734,
+     31,
+     33,
+     false
+    ],
+    [
+     20,
+     0,
+     1425,
+     85,
+     129,
+     true
+    ],
+    [
+     20,
+     1,
+     1716,
+     108,
+     169,
+     false
+    ],
+    [
+     30,
+     1,
+     2081,
+     136,
+     219,
+     true
+    ],
+    [
+     30,
+     2,
+     2371,
+     158,
+     272,
+     false
+    ],
+    [
+     40,
+     2,
+     2735,
+     187,
+     322,
+     true
+    ],
+    [
+     40,
+     3,
+     3026,
+     209,
+     376,
+     false
+    ],
+    [
+     50,
+     3,
+     3390,
+     238,
+     426,
+     true
+    ],
+    [
+     50,
+     4,
+     3681,
+     260,
+     479,
+     false
+    ],
+    [
+     60,
+     4,
+     4045,
+     289,
+     529,
+     true
+    ],
+    [
+     60,
+     5,
+     4336,
+     311,
+     583,
+     false
+    ],
+    [
+     70,
+     5,
+     4699,
+     340,
+     633,
+     true
+    ],
+    [
+     70,
+     6,
+     4991,
+     362,
+     686,
+     false
+    ],
+    [
+     80,
+     6,
+     5355,
+     390,
+     737,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740006,
+    "second": 41030004,
+    "third": [
+     14020002,
+     14030002,
+     14040002,
+     14050002
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "hpPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "hpPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1505/",
+   "spTalents": "https://sp.csxylic.com/characters/1505/talents/"
+  },
+  "firtho": {
+   "ids": [
+    "1003"
+   ],
+   "formsCompared": false,
+   "element": "辐射",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     756,
+     22,
+     32,
+     false
+    ],
+    [
+     20,
+     0,
+     1467,
+     60,
+     125,
+     true
+    ],
+    [
+     20,
+     1,
+     1767,
+     76,
+     164,
+     false
+    ],
+    [
+     30,
+     1,
+     2142,
+     96,
+     212,
+     true
+    ],
+    [
+     30,
+     2,
+     2441,
+     112,
+     264,
+     false
+    ],
+    [
+     40,
+     2,
+     2815,
+     132,
+     313,
+     true
+    ],
+    [
+     40,
+     3,
+     3115,
+     148,
+     365,
+     false
+    ],
+    [
+     50,
+     3,
+     3490,
+     168,
+     413,
+     true
+    ],
+    [
+     50,
+     4,
+     3789,
+     184,
+     465,
+     false
+    ],
+    [
+     60,
+     4,
+     4164,
+     204,
+     514,
+     true
+    ],
+    [
+     60,
+     5,
+     4463,
+     219,
+     565,
+     false
+    ],
+    [
+     70,
+     5,
+     4838,
+     239,
+     614,
+     true
+    ],
+    [
+     70,
+     6,
+     5138,
+     255,
+     666,
+     false
+    ],
+    [
+     80,
+     6,
+     5513,
+     275,
+     715,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740005,
+    "second": 41030003,
+    "third": [
+     14020004,
+     14030004,
+     14040004,
+     14050004
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "healBonus",
+     "value": "2.40%"
+    },
+    {
+     "node": 17,
+     "stat": "healBonus",
+     "value": "2.40%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1003/",
+   "spTalents": "https://sp.csxylic.com/characters/1003/talents/"
+  },
+  "lorin": {
+   "ids": [
+    "1006"
+   ],
+   "formsCompared": false,
+   "element": "电激",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     691,
+     35,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1342,
+     95,
+     136,
+     true
+    ],
+    [
+     20,
+     1,
+     1615,
+     120,
+     179,
+     false
+    ],
+    [
+     30,
+     1,
+     1958,
+     152,
+     232,
+     true
+    ],
+    [
+     30,
+     2,
+     2232,
+     177,
+     289,
+     false
+    ],
+    [
+     40,
+     2,
+     2574,
+     209,
+     342,
+     true
+    ],
+    [
+     40,
+     3,
+     2848,
+     234,
+     398,
+     false
+    ],
+    [
+     50,
+     3,
+     3191,
+     266,
+     451,
+     true
+    ],
+    [
+     50,
+     4,
+     3464,
+     291,
+     508,
+     false
+    ],
+    [
+     60,
+     4,
+     3807,
+     323,
+     561,
+     true
+    ],
+    [
+     60,
+     5,
+     4081,
+     348,
+     618,
+     false
+    ],
+    [
+     70,
+     5,
+     4423,
+     380,
+     671,
+     true
+    ],
+    [
+     70,
+     6,
+     4697,
+     405,
+     728,
+     false
+    ],
+    [
+     80,
+     6,
+     5040,
+     436,
+     781,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "300"
+   },
+   "ascension": {
+    "concentrate": 11740003,
+    "second": 41030002,
+    "third": [
+     14020003,
+     14030003,
+     14040003,
+     14050003
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 7,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 8,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 9,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 10,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 11,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 12,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 13,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 14,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 15,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 16,
+     "stat": "elemDmg_电激",
+     "value": "4.00%"
+    },
+    {
+     "node": 17,
+     "stat": "elemDmg_电激",
+     "value": "4.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1006/",
+   "spTalents": "https://sp.csxylic.com/characters/1006/talents/"
+  },
+  "red-rose": {
+   "ids": [
+    "1504"
+   ],
+   "formsCompared": false,
+   "element": "燃烧",
+   "class": "救星",
+   "stats": [
+    [
+     1,
+     0,
+     734,
+     31,
+     33,
+     false
+    ],
+    [
+     20,
+     0,
+     1425,
+     85,
+     129,
+     true
+    ],
+    [
+     20,
+     1,
+     1716,
+     108,
+     169,
+     false
+    ],
+    [
+     30,
+     1,
+     2081,
+     136,
+     219,
+     true
+    ],
+    [
+     30,
+     2,
+     2371,
+     158,
+     272,
+     false
+    ],
+    [
+     40,
+     2,
+     2735,
+     187,
+     322,
+     true
+    ],
+    [
+     40,
+     3,
+     3026,
+     209,
+     376,
+     false
+    ],
+    [
+     50,
+     3,
+     3390,
+     238,
+     426,
+     true
+    ],
+    [
+     50,
+     4,
+     3681,
+     260,
+     479,
+     false
+    ],
+    [
+     60,
+     4,
+     4045,
+     289,
+     529,
+     true
+    ],
+    [
+     60,
+     5,
+     4336,
+     311,
+     583,
+     false
+    ],
+    [
+     70,
+     5,
+     4699,
+     340,
+     633,
+     true
+    ],
+    [
+     70,
+     6,
+     4991,
+     362,
+     686,
+     false
+    ],
+    [
+     80,
+     6,
+     5355,
+     390,
+     737,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740001,
+    "second": 41030004,
+    "third": [
+     14020002,
+     14030002,
+     14040002,
+     14050002
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "atkPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "atkPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1504/",
+   "spTalents": "https://sp.csxylic.com/characters/1504/talents/"
+  },
+  "gratia": {
+   "ids": [
+    "1502"
+   ],
+   "formsCompared": false,
+   "element": "凝结",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     684,
+     34,
+     36,
+     false
+    ],
+    [
+     20,
+     0,
+     1328,
+     93,
+     138,
+     true
+    ],
+    [
+     20,
+     1,
+     1599,
+     118,
+     181,
+     false
+    ],
+    [
+     30,
+     1,
+     1938,
+     148,
+     234,
+     true
+    ],
+    [
+     30,
+     2,
+     2209,
+     173,
+     292,
+     false
+    ],
+    [
+     40,
+     2,
+     2547,
+     204,
+     346,
+     true
+    ],
+    [
+     40,
+     3,
+     2819,
+     229,
+     403,
+     false
+    ],
+    [
+     50,
+     3,
+     3157,
+     260,
+     456,
+     true
+    ],
+    [
+     50,
+     4,
+     3428,
+     285,
+     514,
+     false
+    ],
+    [
+     60,
+     4,
+     3767,
+     315,
+     567,
+     true
+    ],
+    [
+     60,
+     5,
+     4038,
+     340,
+     625,
+     false
+    ],
+    [
+     70,
+     5,
+     4377,
+     371,
+     678,
+     true
+    ],
+    [
+     70,
+     6,
+     4648,
+     396,
+     736,
+     false
+    ],
+    [
+     80,
+     6,
+     4988,
+     426,
+     789,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740002,
+    "second": 41030003,
+    "third": [
+     14020004,
+     14030004,
+     14040004,
+     14050004
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "hpPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "hpPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1502/",
+   "spTalents": "https://sp.csxylic.com/characters/1502/talents/"
+  },
+  "rex": {
+   "ids": [
+    "1503"
+   ],
+   "formsCompared": false,
+   "element": "电激",
+   "class": "英雄",
+   "stats": [
+    [
+     1,
+     0,
+     677,
+     45,
+     36,
+     false
+    ],
+    [
+     20,
+     0,
+     1314,
+     121,
+     139,
+     true
+    ],
+    [
+     20,
+     1,
+     1582,
+     153,
+     182,
+     false
+    ],
+    [
+     30,
+     1,
+     1917,
+     194,
+     236,
+     true
+    ],
+    [
+     30,
+     2,
+     2185,
+     226,
+     294,
+     false
+    ],
+    [
+     40,
+     2,
+     2520,
+     266,
+     348,
+     true
+    ],
+    [
+     40,
+     3,
+     2789,
+     299,
+     406,
+     false
+    ],
+    [
+     50,
+     3,
+     3124,
+     339,
+     460,
+     true
+    ],
+    [
+     50,
+     4,
+     3392,
+     371,
+     518,
+     false
+    ],
+    [
+     60,
+     4,
+     3728,
+     412,
+     572,
+     true
+    ],
+    [
+     60,
+     5,
+     3996,
+     444,
+     630,
+     false
+    ],
+    [
+     70,
+     5,
+     4331,
+     484,
+     684,
+     true
+    ],
+    [
+     70,
+     6,
+     4600,
+     517,
+     742,
+     false
+    ],
+    [
+     80,
+     6,
+     4935,
+     556,
+     796,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740003,
+    "second": 41030001,
+    "third": [
+     14020001,
+     14030001,
+     14040001,
+     14050001
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "elemDmg_电激",
+     "value": "2.00%"
+    },
+    {
+     "node": 12,
+     "stat": "elemDmg_电激",
+     "value": "2.00%"
+    },
+    {
+     "node": 13,
+     "stat": "elemDmg_电激",
+     "value": "2.00%"
+    },
+    {
+     "node": 14,
+     "stat": "elemDmg_电激",
+     "value": "2.00%"
+    },
+    {
+     "node": 15,
+     "stat": "elemDmg_电激",
+     "value": "2.00%"
+    },
+    {
+     "node": 16,
+     "stat": "ampRate",
+     "value": "3.60%"
+    },
+    {
+     "node": 17,
+     "stat": "ampRate",
+     "value": "3.60%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1503/",
+   "spTalents": "https://sp.csxylic.com/characters/1503/talents/"
+  },
+  "bentham": {
+   "ids": [
+    "1008"
+   ],
+   "formsCompared": false,
+   "element": "凝结",
+   "class": "凶手",
+   "stats": [
+    [
+     1,
+     0,
+     691,
+     35,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1342,
+     95,
+     136,
+     true
+    ],
+    [
+     20,
+     1,
+     1615,
+     120,
+     179,
+     false
+    ],
+    [
+     30,
+     1,
+     1958,
+     152,
+     232,
+     true
+    ],
+    [
+     30,
+     2,
+     2232,
+     177,
+     289,
+     false
+    ],
+    [
+     40,
+     2,
+     2574,
+     209,
+     342,
+     true
+    ],
+    [
+     40,
+     3,
+     2848,
+     234,
+     398,
+     false
+    ],
+    [
+     50,
+     3,
+     3191,
+     266,
+     451,
+     true
+    ],
+    [
+     50,
+     4,
+     3464,
+     291,
+     508,
+     false
+    ],
+    [
+     60,
+     4,
+     3807,
+     323,
+     561,
+     true
+    ],
+    [
+     60,
+     5,
+     4081,
+     348,
+     618,
+     false
+    ],
+    [
+     70,
+     5,
+     4423,
+     380,
+     671,
+     true
+    ],
+    [
+     70,
+     6,
+     4697,
+     405,
+     728,
+     false
+    ],
+    [
+     80,
+     6,
+     5040,
+     436,
+     781,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740002,
+    "second": 41030003,
+    "third": [
+     14020001,
+     14030001,
+     14040001,
+     14050001
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "elemDmg_凝结",
+     "value": "2.00%"
+    },
+    {
+     "node": 12,
+     "stat": "elemDmg_凝结",
+     "value": "2.00%"
+    },
+    {
+     "node": 13,
+     "stat": "elemDmg_凝结",
+     "value": "2.00%"
+    },
+    {
+     "node": 14,
+     "stat": "elemDmg_凝结",
+     "value": "2.00%"
+    },
+    {
+     "node": 15,
+     "stat": "elemDmg_凝结",
+     "value": "2.00%"
+    },
+    {
+     "node": 16,
+     "stat": "ampRate",
+     "value": "3.60%"
+    },
+    {
+     "node": 17,
+     "stat": "ampRate",
+     "value": "3.60%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1008/",
+   "spTalents": "https://sp.csxylic.com/characters/1008/talents/"
+  },
+  "grimm": {
+   "ids": [
+    "1005"
+   ],
+   "formsCompared": false,
+   "element": "电激",
+   "class": "证人",
+   "stats": [
+    [
+     1,
+     0,
+     763,
+     22,
+     32,
+     false
+    ],
+    [
+     20,
+     0,
+     1481,
+     59,
+     124,
+     true
+    ],
+    [
+     20,
+     1,
+     1784,
+     74,
+     162,
+     false
+    ],
+    [
+     30,
+     1,
+     2162,
+     94,
+     210,
+     true
+    ],
+    [
+     30,
+     2,
+     2464,
+     110,
+     262,
+     false
+    ],
+    [
+     40,
+     2,
+     2842,
+     129,
+     310,
+     true
+    ],
+    [
+     40,
+     3,
+     3145,
+     145,
+     361,
+     false
+    ],
+    [
+     50,
+     3,
+     3523,
+     165,
+     409,
+     true
+    ],
+    [
+     50,
+     4,
+     3825,
+     180,
+     461,
+     false
+    ],
+    [
+     60,
+     4,
+     4204,
+     200,
+     509,
+     true
+    ],
+    [
+     60,
+     5,
+     4506,
+     215,
+     560,
+     false
+    ],
+    [
+     70,
+     5,
+     4884,
+     235,
+     608,
+     true
+    ],
+    [
+     70,
+     6,
+     5187,
+     251,
+     660,
+     false
+    ],
+    [
+     80,
+     6,
+     5565,
+     270,
+     708,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740003,
+    "second": 41030004,
+    "third": [
+     14020002,
+     14030002,
+     14040002,
+     14050002
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "hpPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "hpPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1005/",
+   "spTalents": "https://sp.csxylic.com/characters/1005/talents/"
+  },
+  "captain-kaboom": {
+   "ids": [
+    "1009"
+   ],
+   "formsCompared": false,
+   "element": "辐射",
+   "class": "救星",
+   "stats": [
+    [
+     1,
+     0,
+     706,
+     34,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1370,
+     93,
+     134,
+     true
+    ],
+    [
+     20,
+     1,
+     1649,
+     118,
+     175,
+     false
+    ],
+    [
+     30,
+     1,
+     1999,
+     149,
+     227,
+     true
+    ],
+    [
+     30,
+     2,
+     2278,
+     174,
+     283,
+     false
+    ],
+    [
+     40,
+     2,
+     2628,
+     205,
+     335,
+     true
+    ],
+    [
+     40,
+     3,
+     2908,
+     230,
+     390,
+     false
+    ],
+    [
+     50,
+     3,
+     3257,
+     261,
+     442,
+     true
+    ],
+    [
+     50,
+     4,
+     3536,
+     285,
+     498,
+     false
+    ],
+    [
+     60,
+     4,
+     3886,
+     316,
+     550,
+     true
+    ],
+    [
+     60,
+     5,
+     4166,
+     341,
+     606,
+     false
+    ],
+    [
+     70,
+     5,
+     4515,
+     372,
+     658,
+     true
+    ],
+    [
+     70,
+     6,
+     4795,
+     397,
+     713,
+     false
+    ],
+    [
+     80,
+     6,
+     5145,
+     428,
+     765,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "300"
+   },
+   "ascension": {
+    "concentrate": 11740005,
+    "second": 41030002,
+    "third": [
+     14020004,
+     14030004,
+     14040004,
+     14050004
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 7,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 8,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 9,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 10,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 11,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 12,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 13,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 14,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 15,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 16,
+     "stat": "elemDmg_辐射",
+     "value": "4.00%"
+    },
+    {
+     "node": 17,
+     "stat": "elemDmg_辐射",
+     "value": "4.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1009/",
+   "spTalents": "https://sp.csxylic.com/characters/1009/talents/"
+  },
+  "gucia": {
+   "ids": [
+    "1016"
+   ],
+   "formsCompared": false,
+   "element": "纯化",
+   "class": "救星",
+   "stats": [
+    [
+     1,
+     0,
+     756,
+     22,
+     32,
+     false
+    ],
+    [
+     20,
+     0,
+     1467,
+     60,
+     125,
+     true
+    ],
+    [
+     20,
+     1,
+     1767,
+     76,
+     164,
+     false
+    ],
+    [
+     30,
+     1,
+     2142,
+     96,
+     212,
+     true
+    ],
+    [
+     30,
+     2,
+     2441,
+     112,
+     264,
+     false
+    ],
+    [
+     40,
+     2,
+     2815,
+     132,
+     313,
+     true
+    ],
+    [
+     40,
+     3,
+     3115,
+     148,
+     365,
+     false
+    ],
+    [
+     50,
+     3,
+     3490,
+     168,
+     413,
+     true
+    ],
+    [
+     50,
+     4,
+     3789,
+     184,
+     465,
+     false
+    ],
+    [
+     60,
+     4,
+     4164,
+     204,
+     514,
+     true
+    ],
+    [
+     60,
+     5,
+     4463,
+     219,
+     565,
+     false
+    ],
+    [
+     70,
+     5,
+     4838,
+     239,
+     614,
+     true
+    ],
+    [
+     70,
+     6,
+     5138,
+     255,
+     666,
+     false
+    ],
+    [
+     80,
+     6,
+     5513,
+     275,
+     715,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740006,
+    "second": 41030004,
+    "third": [
+     14020005,
+     14030005,
+     14040005,
+     14050005
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "atkPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "atkPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1016/",
+   "spTalents": "https://sp.csxylic.com/characters/1016/talents/"
+  },
+  "morgane": {
+   "ids": [
+    "1507"
+   ],
+   "formsCompared": false,
+   "element": "腐化",
+   "class": "亡者",
+   "stats": [
+    [
+     1,
+     0,
+     749,
+     30,
+     33,
+     false
+    ],
+    [
+     20,
+     0,
+     1453,
+     83,
+     126,
+     true
+    ],
+    [
+     20,
+     1,
+     1750,
+     105,
+     165,
+     false
+    ],
+    [
+     30,
+     1,
+     2121,
+     132,
+     214,
+     true
+    ],
+    [
+     30,
+     2,
+     2418,
+     154,
+     267,
+     false
+    ],
+    [
+     40,
+     2,
+     2789,
+     182,
+     316,
+     true
+    ],
+    [
+     40,
+     3,
+     3086,
+     204,
+     368,
+     false
+    ],
+    [
+     50,
+     3,
+     3456,
+     232,
+     417,
+     true
+    ],
+    [
+     50,
+     4,
+     3753,
+     254,
+     469,
+     false
+    ],
+    [
+     60,
+     4,
+     4124,
+     281,
+     518,
+     true
+    ],
+    [
+     60,
+     5,
+     4421,
+     303,
+     571,
+     false
+    ],
+    [
+     70,
+     5,
+     4792,
+     331,
+     620,
+     true
+    ],
+    [
+     70,
+     6,
+     5089,
+     353,
+     672,
+     false
+    ],
+    [
+     80,
+     6,
+     5460,
+     380,
+     721,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740007,
+    "second": 41030004,
+    "third": [
+     14020002,
+     14030002,
+     14040002,
+     14050002
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "hpPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "defPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "defPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1507/",
+   "spTalents": "https://sp.csxylic.com/characters/1507/talents/"
+  },
+  "cordelia": {
+   "ids": [
+    "1011"
+   ],
+   "formsCompared": false,
+   "element": "燃烧",
+   "class": "亡者",
+   "stats": [
+    [
+     1,
+     0,
+     691,
+     35,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1342,
+     95,
+     136,
+     true
+    ],
+    [
+     20,
+     1,
+     1615,
+     120,
+     179,
+     false
+    ],
+    [
+     30,
+     1,
+     1958,
+     152,
+     232,
+     true
+    ],
+    [
+     30,
+     2,
+     2232,
+     177,
+     289,
+     false
+    ],
+    [
+     40,
+     2,
+     2574,
+     209,
+     342,
+     true
+    ],
+    [
+     40,
+     3,
+     2848,
+     234,
+     398,
+     false
+    ],
+    [
+     50,
+     3,
+     3191,
+     266,
+     451,
+     true
+    ],
+    [
+     50,
+     4,
+     3464,
+     291,
+     508,
+     false
+    ],
+    [
+     60,
+     4,
+     3807,
+     323,
+     561,
+     true
+    ],
+    [
+     60,
+     5,
+     4081,
+     348,
+     618,
+     false
+    ],
+    [
+     70,
+     5,
+     4423,
+     380,
+     671,
+     true
+    ],
+    [
+     70,
+     6,
+     4697,
+     405,
+     728,
+     false
+    ],
+    [
+     80,
+     6,
+     5040,
+     436,
+     781,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "300"
+   },
+   "ascension": {
+    "concentrate": 11740001,
+    "second": 41030002,
+    "third": [
+     14020003,
+     14030003,
+     14040003,
+     14050003
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 7,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 8,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 9,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 10,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 11,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 12,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 13,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 14,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 15,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 16,
+     "stat": "elemDmg_燃烧",
+     "value": "4.00%"
+    },
+    {
+     "node": 17,
+     "stat": "elemDmg_燃烧",
+     "value": "4.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1011/",
+   "spTalents": "https://sp.csxylic.com/characters/1011/talents/"
+  },
+  "susan": {
+   "ids": [
+    "1013"
+   ],
+   "formsCompared": false,
+   "element": "重力",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     763,
+     22,
+     32,
+     false
+    ],
+    [
+     20,
+     0,
+     1481,
+     59,
+     124,
+     true
+    ],
+    [
+     20,
+     1,
+     1784,
+     74,
+     162,
+     false
+    ],
+    [
+     30,
+     1,
+     2162,
+     94,
+     210,
+     true
+    ],
+    [
+     30,
+     2,
+     2464,
+     110,
+     262,
+     false
+    ],
+    [
+     40,
+     2,
+     2842,
+     129,
+     310,
+     true
+    ],
+    [
+     40,
+     3,
+     3145,
+     145,
+     361,
+     false
+    ],
+    [
+     50,
+     3,
+     3523,
+     165,
+     409,
+     true
+    ],
+    [
+     50,
+     4,
+     3825,
+     180,
+     461,
+     false
+    ],
+    [
+     60,
+     4,
+     4204,
+     200,
+     509,
+     true
+    ],
+    [
+     60,
+     5,
+     4506,
+     215,
+     560,
+     false
+    ],
+    [
+     70,
+     5,
+     4884,
+     235,
+     608,
+     true
+    ],
+    [
+     70,
+     6,
+     5187,
+     251,
+     660,
+     false
+    ],
+    [
+     80,
+     6,
+     5565,
+     270,
+     708,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740004,
+    "second": 41030003,
+    "third": [
+     14020004,
+     14030004,
+     14040004,
+     14050004
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "atkPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "atkPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1013/",
+   "spTalents": "https://sp.csxylic.com/characters/1013/talents/"
+  },
+  "feys": {
+   "ids": [
+    "1014"
+   ],
+   "formsCompared": false,
+   "element": "重力",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     778,
+     21,
+     31,
+     false
+    ],
+    [
+     20,
+     0,
+     1509,
+     57,
+     121,
+     true
+    ],
+    [
+     20,
+     1,
+     1817,
+     72,
+     159,
+     false
+    ],
+    [
+     30,
+     1,
+     2203,
+     91,
+     206,
+     true
+    ],
+    [
+     30,
+     2,
+     2511,
+     107,
+     256,
+     false
+    ],
+    [
+     40,
+     2,
+     2896,
+     126,
+     303,
+     true
+    ],
+    [
+     40,
+     3,
+     3204,
+     141,
+     353,
+     false
+    ],
+    [
+     50,
+     3,
+     3589,
+     160,
+     400,
+     true
+    ],
+    [
+     50,
+     4,
+     3897,
+     175,
+     451,
+     false
+    ],
+    [
+     60,
+     4,
+     4283,
+     194,
+     498,
+     true
+    ],
+    [
+     60,
+     5,
+     4591,
+     209,
+     548,
+     false
+    ],
+    [
+     70,
+     5,
+     4976,
+     229,
+     595,
+     true
+    ],
+    [
+     70,
+     6,
+     5285,
+     244,
+     645,
+     false
+    ],
+    [
+     80,
+     6,
+     5670,
+     263,
+     692,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740004,
+    "second": 41030003,
+    "third": [
+     14020004,
+     14030004,
+     14040004,
+     14050004
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "defPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "defPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "defPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "defPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "defPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "defPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "defPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1014/",
+   "spTalents": "https://sp.csxylic.com/characters/1014/talents/"
+  },
+  "skink": {
+   "ids": [
+    "1010"
+   ],
+   "formsCompared": false,
+   "element": "辐射",
+   "class": "凶手",
+   "stats": [
+    [
+     1,
+     0,
+     734,
+     23,
+     33,
+     false
+    ],
+    [
+     20,
+     0,
+     1425,
+     63,
+     129,
+     true
+    ],
+    [
+     20,
+     1,
+     1716,
+     79,
+     169,
+     false
+    ],
+    [
+     30,
+     1,
+     2081,
+     100,
+     219,
+     true
+    ],
+    [
+     30,
+     2,
+     2371,
+     117,
+     272,
+     false
+    ],
+    [
+     40,
+     2,
+     2735,
+     138,
+     322,
+     true
+    ],
+    [
+     40,
+     3,
+     3026,
+     154,
+     376,
+     false
+    ],
+    [
+     50,
+     3,
+     3390,
+     175,
+     426,
+     true
+    ],
+    [
+     50,
+     4,
+     3681,
+     192,
+     479,
+     false
+    ],
+    [
+     60,
+     4,
+     4045,
+     213,
+     529,
+     true
+    ],
+    [
+     60,
+     5,
+     4336,
+     229,
+     583,
+     false
+    ],
+    [
+     70,
+     5,
+     4699,
+     250,
+     633,
+     true
+    ],
+    [
+     70,
+     6,
+     4991,
+     267,
+     686,
+     false
+    ],
+    [
+     80,
+     6,
+     5355,
+     288,
+     737,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "100"
+   },
+   "ascension": {
+    "concentrate": 11740005,
+    "second": 41030004,
+    "third": [
+     14020002,
+     14030002,
+     14040002,
+     14050002
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 7,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 8,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 9,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 10,
+     "stat": "atkPct",
+     "value": "1.60%"
+    },
+    {
+     "node": 11,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 12,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 13,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 14,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 15,
+     "stat": "ultChargeEff",
+     "value": "3.00%"
+    },
+    {
+     "node": 16,
+     "stat": "hpPct",
+     "value": "3.00%"
+    },
+    {
+     "node": 17,
+     "stat": "hpPct",
+     "value": "3.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1010/",
+   "spTalents": "https://sp.csxylic.com/characters/1010/talents/"
+  },
+  "tinsley": {
+   "ids": [
+    "1509"
+   ],
+   "formsCompared": false,
+   "element": "纯化",
+   "class": "护卫",
+   "stats": [
+    [
+     1,
+     0,
+     691,
+     44,
+     35,
+     false
+    ],
+    [
+     20,
+     0,
+     1342,
+     119,
+     136,
+     true
+    ],
+    [
+     20,
+     1,
+     1615,
+     150,
+     179,
+     false
+    ],
+    [
+     30,
+     1,
+     1958,
+     190,
+     232,
+     true
+    ],
+    [
+     30,
+     2,
+     2232,
+     221,
+     289,
+     false
+    ],
+    [
+     40,
+     2,
+     2574,
+     261,
+     342,
+     true
+    ],
+    [
+     40,
+     3,
+     2848,
+     293,
+     398,
+     false
+    ],
+    [
+     50,
+     3,
+     3191,
+     332,
+     451,
+     true
+    ],
+    [
+     50,
+     4,
+     3464,
+     364,
+     508,
+     false
+    ],
+    [
+     60,
+     4,
+     3807,
+     403,
+     561,
+     true
+    ],
+    [
+     60,
+     5,
+     4081,
+     435,
+     618,
+     false
+    ],
+    [
+     70,
+     5,
+     4423,
+     474,
+     671,
+     true
+    ],
+    [
+     70,
+     6,
+     4697,
+     506,
+     728,
+     false
+    ],
+    [
+     80,
+     6,
+     5040,
+     545,
+     781,
+     false
+    ]
+   ],
+   "constants": {
+    "critRate": "5.00%",
+    "critDmg": "50.00%",
+    "ampRate": "5.00%",
+    "ampMult": "50.00%",
+    "ultChargeEff": "100.00%",
+    "breakBoost": "300"
+   },
+   "ascension": {
+    "concentrate": 11740006,
+    "second": 41030002,
+    "third": [
+     14020003,
+     14030003,
+     14040003,
+     14050003
+    ]
+   },
+   "talents": [
+    {
+     "node": 6,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 7,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 8,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 9,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 10,
+     "stat": "breakBoost",
+     "value": "50",
+     "sp": "0.50%"
+    },
+    {
+     "node": 11,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 12,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 13,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 14,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 15,
+     "stat": "stunDmgBonus",
+     "value": "2.80%"
+    },
+    {
+     "node": 16,
+     "stat": "elemDmg_纯化",
+     "value": "4.00%"
+    },
+    {
+     "node": 17,
+     "stat": "elemDmg_纯化",
+     "value": "4.00%"
+    }
+   ],
+   "sp": "https://sp.csxylic.com/characters/1509/",
+   "spTalents": "https://sp.csxylic.com/characters/1509/talents/"
+  }
+ }
+}

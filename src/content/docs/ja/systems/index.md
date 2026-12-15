@@ -1,6 +1,6 @@
 ---
 title: "システム"
-description: "『白銀の城』バージョン1.0のシステム：戦闘、属性、ガチャ、探偵パス、サーバー、動作環境、モーティヴ、装備セット、触媒。"
+description: "『白銀の城』バージョン1.0のシステム：戦闘、属性、ガチャ、探偵パス、サーバー、動作環境、モーティヴ、装備セット、触媒、育成、育成素材。"
 appliesTo: "バージョン1.0"
 caveat: "ガチャの期間と「探偵パス」の「行動記録」の更新時刻はサーバー時間で、4つのサーバーで異なる。"
 lastVerified: 2026-12-15
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+  - title: "AmicBeam/silver_palace_lab：release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
 ---
 
 | システム | 概要 |
@@ -34,7 +36,10 @@ sources:
 | [モーティヴ](/ja/systems/motives/) | ★3〜★5のモーティヴ72種。パッシブは5段階[^1] |
 | [装備セット](/ja/systems/gear-sets/) | セット効果16種。うち6種は効果の一部に能力値のしきい値がある[^2] |
 | [触媒](/ja/systems/catalysts/) | 触媒21種：燃焼6種、電撃5種、重力4種、共通6種[^3] |
+| [キャラクター育成](/ja/systems/character-progression/) | キャラクターごとに突破6回、スキルレベル10まで、天賦ノード12個[^4] |
+| [育成素材](/ja/systems/upgrade-materials/) | クラス別のスキル・天賦素材27種と、各キャラクターの突破素材[^4] |
 
 [^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
 [^2]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
 [^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^4]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)

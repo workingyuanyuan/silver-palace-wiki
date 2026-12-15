@@ -1,6 +1,6 @@
 ---
 title: "시스템"
-description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양, 동기, 장비 세트, 촉매제."
+description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양, 동기, 장비 세트, 촉매제, 육성, 육성 재료."
 appliesTo: "1.0 버전"
 caveat: "공연·독백 기간과 「탐정의 지령」 수행 기록의 초기화 시각은 서버 시간이며, 네 서버마다 다르다."
 lastVerified: 2026-12-15
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+  - title: "AmicBeam/silver_palace_lab: release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
 ---
 
 | 시스템 | 요약 |
@@ -34,7 +36,10 @@ sources:
 | [동기](/ko/systems/motives/) | 3성~5성 동기 72종. 패시브는 5단계[^1] |
 | [장비 세트](/ko/systems/gear-sets/) | 세트 효과 16종. 그중 6종은 효과 일부에 능력치 기준이 있다[^2] |
 | [촉매제](/ko/systems/catalysts/) | 촉매제 21종: 연소 6종, 전격 5종, 중력 4종, 공통 6종[^3] |
+| [캐릭터 육성](/ko/systems/character-progression/) | 캐릭터마다 돌파 6회, 스킬 레벨 10까지, 특성 노드 12개[^4] |
+| [육성 재료](/ko/systems/upgrade-materials/) | 클래스별 스킬·특성 재료 27종과 캐릭터별 돌파 재료[^4] |
 
 [^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
 [^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)

@@ -5,8 +5,14 @@ fetches cache/lab/: the ids to fetch come from the pinned game data)
 
 From https://sp.csxylic.com/ (global client text, data version 1.0.0.25; en, zh-TW, ja, ko and the
 zh-CN text in the HTML, the other languages in the page's `<script id="page-i18n">` arrays):
-  - /characters/<id>/ for each id of release-roster.json (21): skills, 本性, profession
+  - /characters/<id>/ for each id of release-roster.json (21): skills, 本性, profession, the stat
+    table by level, the level-up EXP and 盎司 table and the 潜质突破 (ascension) materials
     -> cache/gametext/sp/characters/<id>.html
+  - /characters/<id>/talents/ for the same 21 ids (2026-12-15): the talent nodes, their stats, unlock
+    levels and costs, and the skill level-up costs -> cache/gametext/sp/talents/<id>.html
+  - /items/11300000/, /items/11300001/, /items/11300002/ (2026-12-15): the three weekly-boss skill
+    materials, whose names no other cached page holds -> cache/gametext/sp/items/<id>.html
+    (the other 24 skill and talent material names are read from the Motive pages that link them)
   - /motives/<id>/ for each Motive of release-motives.json (72): name, profession, passive name
     -> cache/gametext/sp/motives/<id>.html
   - /equipment/suit/<id>/ for the gear sets 1-13, /items/720000<id>/ for 14-16 (no suit page):
@@ -29,7 +35,7 @@ robots.txt, read 2026-12-15:
   sp.csxylic.com: `User-agent: *` / `Content-Signal: search=yes,ai-train=no,use=reference` /
     `Allow: /` (Cloudflare-managed; named training crawlers are disallowed, Claude-User is not named).
   silverpalacearchive.com: `User-Agent: *` / `Disallow:` (empty); no Content-Signal.
-Only the named pages above are fetched (no crawling), one at a time, at least 1 s apart, with a
+Only the named pages above are fetched (no crawling), one at a time, at least 1.2 s apart, with a
 browser User-Agent. Files already in cache/ are kept unless --refresh is given.
 """
 import json
@@ -47,6 +53,7 @@ ARCHIVE = 'https://silverpalacearchive.com'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 REFRESH = '--refresh' in sys.argv
 GAP = 1.2
+WEEKLY = (11300000, 11300001, 11300002)  # skill materials named on no other fetched page
 _last = [0.0]
 count = {'sp': 0, 'archive': 0}
 
@@ -81,6 +88,10 @@ def sp():
     fetch('sp', f'{SP}/robots.txt', OUT / 'sp' / 'robots.txt')
     for r in load('release-roster.json'):
         fetch('sp', f"{SP}/characters/{r['id']}/", OUT / 'sp' / 'characters' / f"{r['id']}.html")
+    for r in load('release-roster.json'):
+        fetch('sp', f"{SP}/characters/{r['id']}/talents/", OUT / 'sp' / 'talents' / f"{r['id']}.html")
+    for i in WEEKLY:
+        fetch('sp', f'{SP}/items/{i}/', OUT / 'sp' / 'items' / f'{i}.html')
     for m in load('release-motives.json')['items']:
         fetch('sp', f"{SP}/motives/{m['id']}/", OUT / 'sp' / 'motives' / f"{m['id']}.html")
     for s in load('release-suits.json'):

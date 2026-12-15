@@ -11,8 +11,12 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "Limited-Time Repertoire \"The Ant's Revenge\" Now Open (2026-12-14)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Firtho"
     url: https://sp.csxylic.com/characters/1003/
+  - title: "sp.csxylic.com, Firtho, talents"
+    url: https://sp.csxylic.com/characters/1003/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -44,6 +48,34 @@ art:
 > She was stricken with a congenital heart condition throughout her youth. Yet the mechanical heart that now beats within her allows her a new lease of life.
 > She fixed me with a somewhat resentful gaze upon my return to Silvernia, perhaps disgruntled that I left for three years without so much as a goodbye.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 756 | 22 | 32 |
+| 20[^3] | 0 | 1,467 | 60 | 125 |
+| 20 | 1 | 1,767 | 76 | 164 |
+| 30[^3] | 1 | 2,142 | 96 | 212 |
+| 30 | 2 | 2,441 | 112 | 264 |
+| 40[^3] | 2 | 2,815 | 132 | 313 |
+| 40 | 3 | 3,115 | 148 | 365 |
+| 50[^3] | 3 | 3,490 | 168 | 413 |
+| 50 | 4 | 3,789 | 184 | 465 |
+| 60[^3] | 4 | 4,164 | 204 | 514 |
+| 60 | 5 | 4,463 | 219 | 565 |
+| 70[^3] | 5 | 4,838 | 239 | 614 |
+| 70 | 6 | 5,138 | 255 | 666 |
+| 80 | 6 | 5,513 | 275 | 715 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -52,6 +84,7 @@ art:
 | Skill | 「Second Heart」 |
 | Ultimate | 「Visage of Death」 |
 | Tactical Assault | 「Law of Exchange」 |
+| Passive Skill | 「Pain Management」 |
 
 ### Standard Attack
 
@@ -104,6 +137,13 @@ art:
 >
 > "When two objects make contact, there is bound to be a transfer of energy between them."
 
+### Passive Skill
+
+> Passive\
+> While Serum Effect lasts, the character takes 15% less DMG. After entering battle, all characters in the team gain 30% increased Ultimate Charge Efficiency. Basic Attack hits grant additional 4 Reactor Energy. CD: 0.5s.
+>
+> Rely on pharmaceuticals and others with caution.
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -115,5 +155,51 @@ art:
 | 5 | 「Detective and Doctor」 | 「Increases the Radiatio DMG for all characters in the team by 10% for 50s when Firtho uses her Ultimate.」 |
 | 6 | 「Shared Days」 | 「Increases Firtho's Hold Skill DMG by 26%. For every 1 enemies her Hold Skill hits, the DMG of her next Ultimate is increased by 25%, up to a maximum of 75%.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | ATK % | 1.60% | 4,500 | 「Guardian's Instinct」 ×2 |
+| 7 | 10 | ATK % | 1.60% | 6,750 | 「Guardian's Instinct」 ×4 |
+| 8 | 20 | ATK % | 1.60% | 9,000 | 「Guardian's Insight」 ×2 |
+| 9 | 30 | ATK % | 1.60% | 12,500 | 「Guardian's Insight」 ×4 |
+| 10 | 40 | ATK % | 1.60% | 16,000 | 「Guardian's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Guardian's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Guardian's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Guardian's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Guardian's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Guardian's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | Healing Bonus | 2.40% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | Healing Bonus | 2.40% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Decay Concentrate」 ×1, 「Ephemeral Electrified Core」 ×3, 「Old Chains」 ×3 | 6,000 |
+| 30 | 「Rectified Decay Concentrate」 ×2, 「Ephemeral Electrified Core」 ×5, 「Mass-Produced Chains」 ×3 | 18,000 |
+| 40 | 「Rectified Decay Concentrate」 ×4, 「Ephemeral Electrified Core」 ×10, 「Mass-Produced Chains」 ×5 | 30,000 |
+| 50 | 「Rectified Decay Concentrate」 ×8, 「Ephemeral Electrified Core」 ×15, 「Newly-Forged Chains」 ×5 | 60,000 |
+| 60 | 「Rectified Decay Concentrate」 ×12, 「Ephemeral Electrified Core」 ×25, 「Newly-Forged Chains」 ×8 | 96,000 |
+| 70 | 「Rectified Decay Concentrate」 ×20, 「Ephemeral Electrified Core」 ×35, 「Artificed Chains」 ×5 | 144,000 |
+| Total | 「Rectified Decay Concentrate」 ×47, 「Ephemeral Electrified Core」 ×93, 「Old Chains」 ×3, 「Mass-Produced Chains」 ×8, 「Newly-Forged Chains」 ×13, 「Artificed Chains」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Guardian's Instinct」 |
+| Grade 2 | 「Guardian's Insight」 |
+| Grade 3 | 「Guardian's Gauntlet」 |
+| Grade 4 | 「Guardian's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Firtho](https://sp.csxylic.com/characters/1003/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Firtho](https://sp.csxylic.com/characters/1003/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Firtho, talents](https://sp.csxylic.com/characters/1003/talents/)

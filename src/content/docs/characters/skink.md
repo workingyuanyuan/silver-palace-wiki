@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Skink"
     url: https://sp.csxylic.com/characters/1010/
+  - title: "sp.csxylic.com, Skink, talents"
+    url: https://sp.csxylic.com/characters/1010/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -37,6 +41,34 @@ art:
 > A lizardkin lurking in Shadow's End on Middensea, employed by the Crag Edgers in a role akin to a strategist.
 > His appearance and position keep him out of the public eye, but he is said to be behind many of the gang's decisions and operations.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 734 | 23 | 33 |
+| 20[^3] | 0 | 1,425 | 63 | 129 |
+| 20 | 1 | 1,716 | 79 | 169 |
+| 30[^3] | 1 | 2,081 | 100 | 219 |
+| 30 | 2 | 2,371 | 117 | 272 |
+| 40[^3] | 2 | 2,735 | 138 | 322 |
+| 40 | 3 | 3,026 | 154 | 376 |
+| 50[^3] | 3 | 3,390 | 175 | 426 |
+| 50 | 4 | 3,681 | 192 | 479 |
+| 60[^3] | 4 | 4,045 | 213 | 529 |
+| 60 | 5 | 4,336 | 229 | 583 |
+| 70[^3] | 5 | 4,699 | 250 | 633 |
+| 70 | 6 | 4,991 | 267 | 686 |
+| 80 | 6 | 5,355 | 288 | 737 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -45,6 +77,7 @@ art:
 | Skill | 「Chilling Malice」 |
 | Ultimate | 「From the Abyss」 |
 | Tactical Assault | 「Erasure」 |
+| Passive Skill | 「Shadow Gaze」 |
 
 ### Standard Attack
 
@@ -92,6 +125,13 @@ art:
 >
 > "An adviser should always have a few modest tricks up his sleeve."
 
+### Passive Skill
+
+> Passive\
+> When using a Hold Skill, amplify DMG dealt by all characters in the team by 8% for 50s.
+>
+> "Waiting in the shadows... It has been so long."
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -103,5 +143,51 @@ art:
 | 5 | 「The Call of Home」 | 「Skink's Ultimate reduces the Radiatio RES of enemies by 15%.」 |
 | 6 | 「Golden Wish」 | 「Grants Skink 1 stack of Envenom each time he obtains 1 Short Darts. Each stack of Envenom increases Skink's DMG by 1% for 16s. Effect stacks up to 12 times.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | ATK % | 1.60% | 4,500 | 「Outlaw's Instinct」 ×2 |
+| 7 | 10 | ATK % | 1.60% | 6,750 | 「Outlaw's Instinct」 ×4 |
+| 8 | 20 | ATK % | 1.60% | 9,000 | 「Outlaw's Insight」 ×2 |
+| 9 | 30 | ATK % | 1.60% | 12,500 | 「Outlaw's Insight」 ×4 |
+| 10 | 40 | ATK % | 1.60% | 16,000 | 「Outlaw's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Outlaw's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Outlaw's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Outlaw's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Outlaw's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Outlaw's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | HP % | 3.00% | 55,000 | 「Outlaw's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | HP % | 3.00% | 62,500 | 「Outlaw's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Decay Concentrate」 ×1, 「Can Conch」 ×3, 「Intern Maid Name Tag」 ×3 | 6,000 |
+| 30 | 「Rectified Decay Concentrate」 ×2, 「Can Conch」 ×5, 「Official Maid Name Tag」 ×3 | 18,000 |
+| 40 | 「Rectified Decay Concentrate」 ×4, 「Can Conch」 ×10, 「Official Maid Name Tag」 ×5 | 30,000 |
+| 50 | 「Rectified Decay Concentrate」 ×8, 「Can Conch」 ×15, 「Advanced Maid Name Tag」 ×5 | 60,000 |
+| 60 | 「Rectified Decay Concentrate」 ×12, 「Can Conch」 ×25, 「Advanced Maid Name Tag」 ×8 | 96,000 |
+| 70 | 「Rectified Decay Concentrate」 ×20, 「Can Conch」 ×35, 「Royal Maid Name Tag」 ×5 | 144,000 |
+| Total | 「Rectified Decay Concentrate」 ×47, 「Can Conch」 ×93, 「Intern Maid Name Tag」 ×3, 「Official Maid Name Tag」 ×8, 「Advanced Maid Name Tag」 ×13, 「Royal Maid Name Tag」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Outlaw's Instinct」 |
+| Grade 2 | 「Outlaw's Insight」 |
+| Grade 3 | 「Outlaw's Gauntlet」 |
+| Grade 4 | 「Outlaw's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Skink](https://sp.csxylic.com/characters/1010/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Skink](https://sp.csxylic.com/characters/1010/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Skink, talents](https://sp.csxylic.com/characters/1010/talents/)

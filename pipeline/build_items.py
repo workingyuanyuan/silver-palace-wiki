@@ -1,11 +1,20 @@
-"""Write the Motive, gear set and catalyst pages in every language from records/gametext.json.
+"""Write the Motive, gear set, catalyst, character progression and upgrade material pages in every
+language from records/gametext.json and records/progression.json.
 
-Usage: python3 -I pipeline/build_items.py   (after pipeline/build_gametext.py)
+Usage: python3 -I pipeline/build_items.py   (after pipeline/build_gametext.py and pipeline/build_progression.py)
 
-Reads records/gametext.json, records/terms.json and records/pins.json;
-writes src/content/docs/[<lang>/]systems/{motives,gear-sets,catalysts}.md. Never edit those pages
-by hand: change a record or a template (T) and run this again. The Systems index and the other
-Systems pages are hand-written; src/sidebar.json `systems` is kept by hand.
+Reads records/gametext.json, records/progression.json, records/characters.json, records/community-names.json,
+records/terms.json and records/pins.json; writes src/content/docs/[<lang>/]systems/{motives,gear-sets,catalysts,
+character-progression,upgrade-materials}.md. Never edit those pages by hand: change a record or a template
+(T, P) and run this again. The Systems index and the other Systems pages are hand-written; src/sidebar.json
+`systems` is kept by hand.
+
+Character progression (design review, 2026-12-15): the schedules every character shares: the level-up
+EXP and 盎司 (a row: from that level to the next), the ascensions with their level caps,
+the skill level-up costs with each class's materials, and the talent nodes' unlock levels and costs.
+Upgrade materials: each ascension, skill and talent material, its names in the five languages and the
+characters that use it. Material, stat and 盎司 names are the client's strings (sp.csxylic.com), in 「」;
+the words of the tables are the site's own (SOURCES.md).
 
 Game text is shown as given (AGENTS.md, Decisions): names and effects in 「」, on one line in a
 table cell. Motives under their rarity, catalysts under their element (one table each: a single
@@ -191,6 +200,316 @@ def catalysts(g, lang, lab, elements):
     write(lang, 'catalysts', frontmatter(t['c_title'], desc, lang, t['c_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
+# Character progression and upgrade materials: the site's words in each language.
+P = {
+    'en': {
+        'applies': 'Version 1.0', 'total': 'Total', 'lvl': 'Level', 'oz_next': '{oz} to the next level',
+        'p_title': 'Character progression',
+        'p_desc': 'Silver Palace 1.0 character progression: levels 1 to 80, six ascensions, skill levels to 10, 12 talent nodes.',
+        'p_caveat': 'Level-up costs count from the level a character is at: level 1 to 2 takes 1,000 EXP and 240 Ounce.',
+        'levelup': 'Level-up', 'exp_next': 'EXP to the next level', 'exp_cum': 'EXP from level 1',
+        'asc_h': 'Ascension', 'asc': 'Ascension', 'at': 'At level', 'cap': 'Level cap after',
+        'conc': 'Concentrate', 'second': 'Second material', 'third': 'Third material', 'grade': 'grade {n}', 'grade_h': 'Grade {n}', 'grade_col': 'Grade',
+        'asc_list': ['Second material: one of four, by character.', 'Third material: one of five families of four grades, by character.'],
+        'skill_h': 'Skill level-up', 'by_class': 'Materials by class', 'costs': 'Costs of each skill', 'cls': 'Class',
+        'skill_lvl': 'Skill level', 'asc_need': 'Ascension needed', 'cls_mat': 'Class material', 'shared_mat': 'Shared material',
+        'same': 'The four skills, {slots}, each cost the same.', 'and': ' and ', 'comma': ', ',
+        'tal_h': 'Talents', 'node': 'Node', 'unlock': 'Unlock level', 'requires': 'Requires node',
+        'tal_note': 'Nodes 1 to 4 are the four skills and node 5 the passive skill. The stat and value of nodes 6 to 17 depend on the character: its page.',
+        'm_title': 'Upgrade materials',
+        'm_desc': 'The {n} ascension, skill and talent materials of Silver Palace 1.0 and the characters that use each.',
+        'm_caveat': "Ascension materials depend on the character; skill and talent materials depend on the character's class.",
+        'm_asc': 'Ascension materials', 'm_conc': 'Concentrates', 'm_second': 'Second materials', 'm_third': 'Third materials',
+        'm_skill': 'Skill and talent materials', 'm_items': 'Class and shared materials',
+        'mat': 'Material', 'el': 'Element', 'other': 'Other names', 'chars': 'Characters', 'classes': 'Classes', 'all': 'All classes',
+        'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
+        'fn_sp': 'Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it',
+        'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'sp.csxylic.com, {name}', 'talents_of': '{name}, talents',
+    },
+    'zh-TW': {
+        'applies': '1.0 版本', 'total': '合計', 'lvl': '等級', 'oz_next': '升至下一級的{oz}',
+        'p_title': '角色養成',
+        'p_desc': '《白銀之城》1.0 版本的角色養成：等級 1 至 80、六次突破、技能等級 1 至 10 與 12 個天賦節點。',
+        'p_caveat': '升級消耗按目前等級計算：1 級升到 2 級需要 1,000 經驗值與 240 盎司。',
+        'levelup': '升級', 'exp_next': '升至下一級的經驗值', 'exp_cum': '自 1 級起的累計經驗值',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破時等級', 'cap': '突破後等級上限',
+        'conc': '原液', 'second': '第二種材料', 'third': '第三種材料', 'grade': '{n} 階', 'grade_h': '{n} 階', 'grade_col': '品階',
+        'asc_list': ['第二種材料：共四種，依角色而定。', '第三種材料：共五個系列，各分四階，依角色而定。'],
+        'skill_h': '技能升級', 'by_class': '各身分的材料', 'costs': '每個技能的消耗', 'cls': '身分',
+        'skill_lvl': '技能等級', 'asc_need': '所需突破', 'cls_mat': '身分材料', 'shared_mat': '共通材料',
+        'same': '四個技能（{slots}）的消耗相同。', 'and': '、', 'comma': '、',
+        'tal_h': '天賦', 'node': '節點', 'unlock': '解鎖等級', 'requires': '前置節點',
+        'tal_note': '節點 1 至 4 是四個技能，節點 5 是被動技能。節點 6 至 17 的項目與數值依角色而定，見各角色頁面。',
+        'm_title': '養成材料',
+        'm_desc': '《白銀之城》1.0 版本的 {n} 種突破、技能與天賦材料，以及使用各材料的角色。',
+        'm_caveat': '突破材料依角色而定；技能與天賦材料依角色的身分而定。',
+        'm_asc': '突破材料', 'm_conc': '原液', 'm_second': '第二種材料', 'm_third': '第三種材料',
+        'm_skill': '技能與天賦材料', 'm_items': '身分材料與共通材料',
+        'mat': '材料', 'el': '屬性', 'other': '其他語言名稱', 'chars': '角色', 'classes': '身分', 'all': '所有身分',
+        'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
+        'fn_sp': '1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天賦',
+    },
+    'zh-CN': {
+        'applies': '1.0 版本', 'total': '合计', 'lvl': '等级', 'oz_next': '升至下一级的{oz}',
+        'p_title': '角色养成',
+        'p_desc': '《白银之城》1.0 版本的角色养成：等级 1 至 80、六次突破、技能等级 1 至 10 与 12 个天赋节点。',
+        'p_caveat': '升级消耗按当前等级计算：1 级升到 2 级需要 1,000 经验值与 240 盎司。',
+        'levelup': '升级', 'exp_next': '升至下一级的经验值', 'exp_cum': '自 1 级起的累计经验值',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破时等级', 'cap': '突破后等级上限',
+        'conc': '原液', 'second': '第二种材料', 'third': '第三种材料', 'grade': '{n} 阶', 'grade_h': '{n} 阶', 'grade_col': '品阶',
+        'asc_list': ['第二种材料：共四种，依角色而定。', '第三种材料：共五个系列，各分四阶，依角色而定。'],
+        'skill_h': '技能升级', 'by_class': '各身份的材料', 'costs': '每个技能的消耗', 'cls': '身份',
+        'skill_lvl': '技能等级', 'asc_need': '所需突破', 'cls_mat': '身份材料', 'shared_mat': '通用材料',
+        'same': '四个技能（{slots}）的消耗相同。', 'and': '、', 'comma': '、',
+        'tal_h': '天赋', 'node': '节点', 'unlock': '解锁等级', 'requires': '前置节点',
+        'tal_note': '节点 1 至 4 是四个技能，节点 5 是被动技能。节点 6 至 17 的项目与数值依角色而定，见各角色页面。',
+        'm_title': '养成材料',
+        'm_desc': '《白银之城》1.0 版本的 {n} 种突破、技能与天赋材料，以及使用各材料的角色。',
+        'm_caveat': '突破材料依角色而定；技能与天赋材料依角色的身份而定。',
+        'm_asc': '突破材料', 'm_conc': '原液', 'm_second': '第二种材料', 'm_third': '第三种材料',
+        'm_skill': '技能与天赋材料', 'm_items': '身份材料与通用材料',
+        'mat': '材料', 'el': '属性', 'other': '其他语言名称', 'chars': '角色', 'classes': '身份', 'all': '所有身份',
+        'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开',
+        'fn_sp': '1.0.0.25 版游戏客户端数据与文字，由 sp.csxylic.com 公开',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天赋',
+    },
+    'ja': {
+        'applies': 'バージョン1.0', 'total': '合計', 'lvl': 'レベル', 'oz_next': '次のレベルまでの{oz}',
+        'p_title': 'キャラクター育成',
+        'p_desc': '『白銀の城』バージョン1.0のキャラクター育成。レベル1〜80、突破6回、スキルレベル1〜10、天賦ノード12個。',
+        'p_caveat': 'レベルアップの消費は今のレベルで数える。レベル1から2には経験値1,000とオンス240が必要。',
+        'levelup': 'レベルアップ', 'exp_next': '次のレベルまでの経験値', 'exp_cum': 'レベル1からの累計経験値',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破時レベル', 'cap': '突破後のレベル上限',
+        'conc': '原液', 'second': '2つ目の素材', 'third': '3つ目の素材', 'grade': '{n}段階', 'grade_h': '{n}段階', 'grade_col': '段階',
+        'asc_list': ['2つ目の素材：4種のうち1種で、キャラクターごとに異なる。', '3つ目の素材：4段階ずつの5系統のうち1系統で、キャラクターごとに異なる。'],
+        'skill_h': 'スキルレベルアップ', 'by_class': 'クラス別の素材', 'costs': 'スキル1つあたりの消費', 'cls': 'クラス',
+        'skill_lvl': 'スキルレベル', 'asc_need': '必要な突破', 'cls_mat': 'クラス素材', 'shared_mat': '共通素材',
+        'same': '4つのスキル（{slots}）の消費は同じ。', 'and': '、', 'comma': '、',
+        'tal_h': '天賦', 'node': 'ノード', 'unlock': '解放レベル', 'requires': '前提ノード',
+        'tal_note': 'ノード1〜4は4つのスキル、ノード5はパッシブ。ノード6〜17のステータスと数値はキャラクターごとに異なり、各キャラクターのページにある。',
+        'm_title': '育成素材',
+        'm_desc': '『白銀の城』バージョン1.0の突破・スキル・天賦素材{n}種と、各素材を使うキャラクター。',
+        'm_caveat': '突破素材はキャラクターごとに、スキル・天賦素材はキャラクターのクラスごとに決まる。',
+        'm_asc': '突破素材', 'm_conc': '原液', 'm_second': '2つ目の素材', 'm_third': '3つ目の素材',
+        'm_skill': 'スキル・天賦素材', 'm_items': 'クラス素材と共通素材',
+        'mat': '素材', 'el': '属性', 'other': '他の言語での名前', 'chars': 'キャラクター', 'classes': 'クラス', 'all': '全クラス',
+        'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
+        'fn_sp': 'バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天賦',
+    },
+    'ko': {
+        'applies': '1.0 버전', 'total': '합계', 'lvl': '레벨', 'oz_next': '다음 레벨까지의 {oz}',
+        'p_title': '캐릭터 육성',
+        'p_desc': '〈실버 팰리스〉 1.0 버전의 캐릭터 육성. 레벨 1~80, 돌파 6회, 스킬 레벨 1~10, 특성 노드 12개.',
+        'p_caveat': '레벨업 비용은 현재 레벨 기준이다. 레벨 1에서 2로 올리려면 경험치 1,000과 온스 240이 필요하다.',
+        'levelup': '레벨업', 'exp_next': '다음 레벨까지의 경험치', 'exp_cum': '레벨 1부터의 누적 경험치',
+        'asc_h': '돌파', 'asc': '돌파', 'at': '돌파 레벨', 'cap': '돌파 후 레벨 상한',
+        'conc': '원액', 'second': '두 번째 재료', 'third': '세 번째 재료', 'grade': '{n}단계', 'grade_h': '{n}단계', 'grade_col': '단계',
+        'asc_list': ['두 번째 재료: 네 종류 중 하나로, 캐릭터마다 다르다.', '세 번째 재료: 4단계씩인 다섯 계열 중 하나로, 캐릭터마다 다르다.'],
+        'skill_h': '스킬 레벨업', 'by_class': '클래스별 재료', 'costs': '스킬 하나의 소모량', 'cls': '클래스',
+        'skill_lvl': '스킬 레벨', 'asc_need': '필요 돌파', 'cls_mat': '클래스 재료', 'shared_mat': '공통 재료',
+        'same': '네 스킬({slots})의 소모량은 같다.', 'and': ', ', 'comma': ', ',
+        'tal_h': '특성', 'node': '노드', 'unlock': '해제 레벨', 'requires': '선행 노드',
+        'tal_note': '노드 1~4는 네 스킬, 노드 5는 패시브 스킬이다. 노드 6~17의 능력치와 수치는 캐릭터마다 다르며, 각 캐릭터 페이지에 있다.',
+        'm_title': '육성 재료',
+        'm_desc': '〈실버 팰리스〉 1.0 버전의 돌파·스킬·특성 재료 {n}종과 각 재료를 쓰는 캐릭터.',
+        'm_caveat': '돌파 재료는 캐릭터마다, 스킬·특성 재료는 캐릭터의 클래스마다 정해진다.',
+        'm_asc': '돌파 재료', 'm_conc': '원액', 'm_second': '두 번째 재료', 'm_third': '세 번째 재료',
+        'm_skill': '스킬·특성 재료', 'm_items': '클래스 재료와 공통 재료',
+        'mat': '재료', 'el': '속성', 'other': '다른 언어 이름', 'chars': '캐릭터', 'classes': '클래스', 'all': '모든 클래스',
+        'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
+        'fn_sp': '1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개)',
+        'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'sp.csxylic.com: {name}', 'talents_of': '{name}: 특성',
+    },
+}
+LANG_ORDER = ('en', 'zh-TW', 'zh-CN', 'ja', 'ko')
+SHARED = '11300000'
+PASSIVE = '被动技能'
+SKILL_SLOTS = ('普攻', '技能', '绝技', '奇袭技')
+
+
+def page_link(lang, path):
+    d = DIRS[lang]
+    return f'/{d}/{path}/' if d else f'/{path}/'
+
+
+class SourceNotes:
+    """Footnotes, one per source document, numbered in the order the page first cites them."""
+
+    def __init__(self, lang):
+        self.p = P[lang]
+        self.by, self.lines, self.sources = {}, [], []
+
+    def cite(self, url, note, source):
+        if url not in self.by:
+            self.by[url] = len(self.by) + 1
+            self.lines.append(f"[^{self.by[url]}]: {note}: [{source[0]}]({url})")
+            self.sources.append((source[1], url))
+        return f'[^{self.by[url]}]'
+
+    def lab(self, file, url):
+        return self.cite(url, self.p['fn_lab'], (file, self.p['src_lab'].format(file=file)))
+
+    def sp(self, name, url):
+        return self.cite(url, self.p['fn_sp'], (name, self.p['src_sp'].format(name=name)))
+
+
+def fmt(n):
+    return f'{n:,}'
+
+
+def char_names(lang):
+    recs = json.loads((ROOT / 'records' / 'characters.json').read_text())
+    return {r['slug']: r['name'][lang].strip('『』“”"\'') for r in recs}
+
+
+def sp_page_name(prog, url, lang, names, g):
+    """The name of the character whose sp page (or talents page) `url` is."""
+    for slug, c in prog['characters'].items():
+        for rid in c['ids']:
+            if url == f'https://sp.csxylic.com/characters/{rid}/':
+                return names[slug]
+            if url == f'https://sp.csxylic.com/characters/{rid}/talents/':
+                return P[lang]['talents_of'].format(name=names[slug])
+    raise SystemExit(f'no character for {url}')
+
+
+def mat(prog, i, lang):
+    return f"「{inline(prog['materials'][str(i)]['name'][lang])}」"
+
+
+def progression(prog, g, lang, lab, hand):
+    t = P[lang]
+    names = char_names(lang)
+    notes = SourceNotes(lang)
+    oz = prog['labels']['ounce'][lang]
+    first = next(iter(prog['characters'].values()))
+    lab_t = notes.lab('release-talents.json', lab('release-talents.json'))
+    sp1 = notes.sp(sp_page_name(prog, first['sp'], lang, names, g), first['sp'])
+    out = [f"## {t['levelup']}\n",
+           f"| {t['lvl']}{sp1} | {t['exp_next']} | {t['exp_cum']} | {t['oz_next'].format(oz=oz)} |", '| --- | --- | --- | --- |']
+    for lv, exp, cum, o in prog['exp']:
+        out.append(f"| {lv} | {fmt(exp) if lv < 80 else '—'} | {fmt(cum)} | {fmt(o) if lv < 80 else '—'} |")
+    out.append(f"| {t['total']} | {fmt(prog['expTotal'])} | — | {fmt(prog['ounceTotal'])} |")
+    # Ascension
+    out += ['', f"## {t['asc_h']}\n",
+            f"| {t['asc']}{sp1} | {t['at']} | {t['cap']} | {t['conc']} | {t['second']} | {t['third']} | {oz} |",
+            '| --- | --- | --- | --- | --- | --- | --- |']
+    tot = [0, 0, {}, 0]
+    for a in prog['ascension']:
+        c = a['counts']
+        tot[0] += c[0]
+        tot[1] += c[1]
+        tot[2][a['third']] = tot[2].get(a['third'], 0) + c[2]
+        tot[3] += a['ounce']
+        out.append(f"| {a['tier']} | {a['level']} | {a['capAfter']} | {c[0]} | {c[1]} | {c[2]} ({t['grade'].format(n=a['third'])}) | {fmt(a['ounce'])} |")
+    third = t['comma'].join(f"{n} ({t['grade'].format(n=k)})" for k, n in sorted(tot[2].items()))
+    out.append(f"| {t['total']} | — | — | {tot[0]} | {tot[1]} | {third} | {fmt(tot[3])} |")
+    out += [''] + ['- ' + x.format(title=P[lang]['m_title'], link=page_link(lang, 'systems/upgrade-materials')) for x in t['asc_list']]
+    # Skill level-up
+    cls_names = g['professions']
+    lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
+    out += ['', f"## {t['skill_h']}\n", f"### {t['by_class']}\n"]
+    grades = [t['grade_h'].format(n=n) for n in range(1, 5)]
+    out += [f"| {t['cls']} | {' | '.join(grades)} | {t['cls_mat']} | {t['shared_mat']} |", '| --- | --- | --- | --- | --- | --- | --- |']
+    def cell(i):
+        url = prog['materials'][str(i)]['sp']
+        return mat(prog, i, lang) + notes.sp(sp_page_name(prog, url, lang, names, g), url)
+    for cls, x in prog['classes'].items():
+        out.append(f"| {cls_names[cls][lang]}{lab_r}{lab_t} | " + ' | '.join(cell(i) for i in [*x['family'], x['item'], SHARED]) + ' |')
+    cols = ['1', '2', '3', '4', 'item', 'shared']
+    head = f"| {t['skill_lvl']} | {t['asc_need']} | {oz} | {' | '.join(grades)} | {t['cls_mat']} | {t['shared_mat']} |"
+    out += ['', f"### {t['costs']}\n", head.replace(f"| {t['skill_lvl']} |", f"| {t['skill_lvl']}{lab_t} |", 1), '|' + ' --- |' * 9]
+    sums = {k: 0 for k in cols}
+    total_oz = 0
+    for r in prog['skill']:
+        for k in cols:
+            sums[k] += r['counts'].get(k, 0)
+        total_oz += r['ounce']
+        out.append(f"| {r['level']} → {r['level'] + 1} | {r['ascension']} | {fmt(r['ounce'])} | " + ' | '.join(str(r['counts'].get(k, '—')) for k in cols) + ' |')
+    out.append(f"| {t['total']} (1 → 10) | — | {fmt(total_oz)} | " + ' | '.join(str(sums[k] or '—') for k in cols) + ' |')
+    pu = prog['passiveUnlock']
+    out.append(f"| {hand['words'][PASSIVE][lang]} 0 → 1 | {pu['ascension']} | {fmt(pu['ounce'])} | " + ' | '.join(str(pu['counts'].get(k, '—')) for k in cols) + ' |')
+    slots = [hand['words'][s][lang] for s in SKILL_SLOTS]
+    out += ['', t['same'].format(slots=t['comma'].join(slots[:-1]) + t['and'] + slots[-1])]
+    # Talents
+    out += ['', f"## {t['tal_h']}\n",
+            f"| {t['node']}{lab_t} | {t['unlock']} | {t['requires']} | {oz} | {' | '.join(grades)} | {t['cls_mat']} |", '|' + ' --- |' * 9]
+    sums = {k: 0 for k in cols[:5]}
+    total_oz = 0
+    for x in prog['talentNodes']:
+        for k in cols[:5]:
+            sums[k] += x['counts'].get(k, 0)
+        total_oz += x['ounce']
+        req = t['comma'].join(str(n) for n in x['requires']) or '—'
+        out.append(f"| {x['node']} | {x['level']} | {req} | {fmt(x['ounce'])} | " + ' | '.join(str(x['counts'].get(k, '—')) for k in cols[:5]) + ' |')
+    out.append(f"| {t['total']} | — | — | {fmt(total_oz)} | " + ' | '.join(str(sums[k] or '—') for k in cols[:5]) + ' |')
+    out += ['', t['tal_note'], '']
+    desc = t['p_desc']
+    write(lang, 'character-progression', frontmatter(t['p_title'], desc, lang, t['p_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
+
+
+def upgrade_materials(prog, g, lang, lab, elements):
+    t = P[lang]
+    names = char_names(lang)
+    notes = SourceNotes(lang)
+    lab_t = notes.lab('release-talents.json', lab('release-talents.json'))
+    lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
+    lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
+    M = prog['materials']
+    sp_char = {slug: c['sp'] for slug, c in prog['characters'].items()}
+
+    def other(i):
+        n = M[str(i)]['name']
+        seen, xs = {n[lang]}, []
+        for k in LANG_ORDER:
+            if n[k] not in seen:
+                seen.add(n[k])
+                xs.append(inline(n[k]))
+        return ' / '.join(xs)
+
+    def who(slugs, cite):
+        out = []
+        for s in slugs:
+            mark = notes.sp(sp_page_name(prog, sp_char[s], lang, names, g), sp_char[s]) if cite else ''
+            out.append(f"[{names[s]}]({page_link(lang, 'characters/' + s)}){mark}")
+        return t['comma'].join(out)
+
+    def name_cell(i):
+        url = M[str(i)]['sp']
+        return mat(prog, i, lang) + notes.sp(sp_page_name(prog, url, lang, names, g), url)
+    ids = sorted(M, key=int)
+    out = [f"## {t['m_asc']}\n", f"### {t['m_conc']}\n", f"| {t['mat']} | {t['el']}{lab_r} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+    order = list(elements)
+    for i in sorted((i for i in ids if M[i]['kind'] == 'concentrate'), key=lambda i: order.index(M[i]['element'])):
+        out.append(f"| {name_cell(i)} | {elements[M[i]['element']][lang]} | {other(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"### {t['m_second']}\n", f"| {t['mat']} | {t['other']} | {t['chars']} |", '| --- | --- | --- |']
+    for i in (i for i in ids if M[i]['kind'] == 'second'):
+        out.append(f"| {name_cell(i)} | {other(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"### {t['m_third']}\n", f"| {t['mat']} | {t['grade_col']} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+    # Third materials: by family (the grade-1 material's id order), then grade.
+    fams = []
+    for i in ids:
+        if M[i]['kind'] == 'third' and M[i]['rank'] == 1:
+            fams.append(M[i]['characters'])
+    for f in fams:
+        members = sorted((i for i in ids if M[i]['kind'] == 'third' and M[i]['characters'] == f), key=lambda i: M[i]['rank'])
+        for i in members:
+            out.append(f"| {name_cell(i)} | {M[i]['rank']} | {other(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"## {t['m_skill']}\n", f"| {t['mat']} | {t['cls']}{lab_r}{lab_t} | {t['grade_col']} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- | --- |']
+    for cls, x in prog['classes'].items():
+        for n, i in enumerate(x['family'], 1):
+            out.append(f"| {name_cell(i)} | {g['professions'][cls][lang]} | {n} | {other(i)} | {who(M[str(i)]['characters'], False)} |")
+    out += ['', f"### {t['m_items']}\n", f"| {t['mat']} | {t['classes']}{lab_r}{lab_t} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+    for i in sorted({x['item'] for x in prog['classes'].values()}) + [int(SHARED)]:
+        classes = [g['professions'][c][lang] for c, x in prog['classes'].items() if x['item'] == i]
+        out.append(f"| {name_cell(i)} | {t['comma'].join(classes) if str(i) != SHARED else t['all']} | {other(i)} | {who(M[str(i)]['characters'], False)} |")
+    out.append('')
+    desc = t['m_desc'].format(n=len(M))
+    write(lang, 'upgrade-materials', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
+
+
 def main():
     g = json.loads((ROOT / 'records' / 'gametext.json').read_text())
     pins = json.loads((ROOT / 'records' / 'pins.json').read_text())['lab']
@@ -199,11 +518,16 @@ def main():
 
     def lab(file):
         return LAB.format(file=file, **pins)
+    prog = json.loads((ROOT / 'records' / 'progression.json').read_text())
+    hand = json.loads((ROOT / 'records' / 'community-names.json').read_text())
     for lang in T:
         motives(g, lang, lab)
         gear_sets(g, lang, lab)
         catalysts(g, lang, lab, elements)
-    print(f"{len(g['motives'])} Motives, {len(g['suits'])} gear sets, {len(g['catalysts'])} catalysts, in {len(T)} languages")
+        progression(prog, g, lang, lab, hand)
+        upgrade_materials(prog, g, lang, lab, terms['element'])
+    print(f"{len(g['motives'])} Motives, {len(g['suits'])} gear sets, {len(g['catalysts'])} catalysts, "
+          f"character progression, {len(prog['materials'])} upgrade materials, in {len(T)} languages")
 
 
 if __name__ == '__main__':

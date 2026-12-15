@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Cordelia"
     url: https://sp.csxylic.com/characters/1011/
+  - title: "sp.csxylic.com, Cordelia, talents"
+    url: https://sp.csxylic.com/characters/1011/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -38,6 +42,34 @@ art:
 > Formerly the leader of the Unruly Trio, she is apparently rather irked that her little hooligans have sworn allegiance to someone else.
 > She always shows up spoiling for a fight, though she is, in certain respects, remarkably easy to fool.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 691 | 35 | 35 |
+| 20[^3] | 0 | 1,342 | 95 | 136 |
+| 20 | 1 | 1,615 | 120 | 179 |
+| 30[^3] | 1 | 1,958 | 152 | 232 |
+| 30 | 2 | 2,232 | 177 | 289 |
+| 40[^3] | 2 | 2,574 | 209 | 342 |
+| 40 | 3 | 2,848 | 234 | 398 |
+| 50[^3] | 3 | 3,191 | 266 | 451 |
+| 50 | 4 | 3,464 | 291 | 508 |
+| 60[^3] | 4 | 3,807 | 323 | 561 |
+| 60 | 5 | 4,081 | 348 | 618 |
+| 70[^3] | 5 | 4,423 | 380 | 671 |
+| 70 | 6 | 4,697 | 405 | 728 |
+| 80 | 6 | 5,040 | 436 | 781 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 300 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -46,6 +78,7 @@ art:
 | Skill | 「Lesson Served」 |
 | Ultimate | 「Operation Mischief」 |
 | Tactical Assault | 「Break Time」 |
+| Passive Skill | 「Hatching Schemes」 |
 
 ### Standard Attack
 
@@ -101,6 +134,14 @@ art:
 >
 > "Oh my\~ Looks like I'll have to handle this myself after all!"
 
+### Passive Skill
+
+> Passive\
+> When Chainsaw Speed is at least 40, Basic Attacks trigger an additional attack on hit, dealing Ignis DMG.\
+> Stunning an enemy grants 20 Reactor Energy. CD: 24s.
+>
+> "...I've got it! This time, I'll make everyone sit up and take notice!"
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -112,5 +153,53 @@ art:
 | 5 | 「Leader Of Idiots」 | 「Increases Ignis DMG for all characters in the team by 15% for the next 50s when Cordelia uses a Tactical Assault.」 |
 | 6 | 「Beyond Campus Walls」 | 「Increases Cordelia's Ultimate Final DMG by 50%.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | Break Exploit | 50 | 4,500 | 「Victim's Instinct」 ×2 |
+| 7 | 10 | Break Exploit | 50 | 6,750 | 「Victim's Instinct」 ×4 |
+| 8 | 20 | Break Exploit | 50 | 9,000 | 「Victim's Insight」 ×2 |
+| 9 | 30 | Break Exploit | 50 | 12,500 | 「Victim's Insight」 ×4 |
+| 10 | 40 | Break Exploit | 50 | 16,000 | 「Victim's Gauntlet」 ×2, 「Embryo in a Bottle」 ×1 |
+| 11 | 50 | Break DMG | 2.80% | 21,500 | 「Victim's Gauntlet」 ×3, 「Embryo in a Bottle」 ×1 |
+| 12 | 55 | Break DMG | 2.80% | 27,000 | 「Victim's Gauntlet」 ×4, 「Embryo in a Bottle」 ×1 |
+| 13 | 60 | Break DMG | 2.80% | 33,500 | 「Victim's Gauntlet」 ×5, 「Embryo in a Bottle」 ×1 |
+| 14 | 65 | Break DMG | 2.80% | 40,000 | 「Victim's Legacy」 ×2, 「Embryo in a Bottle」 ×2 |
+| 15 | 70 | Break DMG | 2.80% | 47,500 | 「Victim's Legacy」 ×3, 「Embryo in a Bottle」 ×2 |
+| 16 | 75 | Ignis DMG Bonus | 4.00% | 55,000 | 「Victim's Legacy」 ×4, 「Embryo in a Bottle」 ×3 |
+| 17 | 80 | Ignis DMG Bonus | 4.00% | 62,500 | 「Victim's Legacy」 ×5, 「Embryo in a Bottle」 ×3 |
+
+sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified High-Temp Concentrate」 ×1, 「Recyclable Whitesand」 ×3, 「Broken Signal Receiver」 ×3 | 6,000 |
+| 30 | 「Rectified High-Temp Concentrate」 ×2, 「Recyclable Whitesand」 ×5, 「Intact Signal Receiver」 ×3 | 18,000 |
+| 40 | 「Rectified High-Temp Concentrate」 ×4, 「Recyclable Whitesand」 ×10, 「Intact Signal Receiver」 ×5 | 30,000 |
+| 50 | 「Rectified High-Temp Concentrate」 ×8, 「Recyclable Whitesand」 ×15, 「Special Signal Receiver」 ×5 | 60,000 |
+| 60 | 「Rectified High-Temp Concentrate」 ×12, 「Recyclable Whitesand」 ×25, 「Special Signal Receiver」 ×8 | 96,000 |
+| 70 | 「Rectified High-Temp Concentrate」 ×20, 「Recyclable Whitesand」 ×35, 「Customised Signal Receiver」 ×5 | 144,000 |
+| Total | 「Rectified High-Temp Concentrate」 ×47, 「Recyclable Whitesand」 ×93, 「Broken Signal Receiver」 ×3, 「Intact Signal Receiver」 ×8, 「Special Signal Receiver」 ×13, 「Customised Signal Receiver」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Victim's Instinct」 |
+| Grade 2 | 「Victim's Insight」 |
+| Grade 3 | 「Victim's Gauntlet」 |
+| Grade 4 | 「Victim's Legacy」 |
+| Class material | 「Embryo in a Bottle」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Cordelia](https://sp.csxylic.com/characters/1011/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Cordelia](https://sp.csxylic.com/characters/1011/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Cordelia, talents](https://sp.csxylic.com/characters/1011/talents/)

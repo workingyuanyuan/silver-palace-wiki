@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Detective"
     url: https://sp.csxylic.com/characters/1001/
+  - title: "sp.csxylic.com, Detective, talents"
+    url: https://sp.csxylic.com/characters/1001/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -41,6 +45,34 @@ art:
 > Conspiracies fester beneath the facade of peace. A fragile justice system and opaque noble politics have set the stage for those who seek the truth. This is the golden age of detectives.
 >
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 706 | 43 | 35 |
+| 20[^3] | 0 | 1,370 | 117 | 134 |
+| 20 | 1 | 1,649 | 148 | 175 |
+| 30[^3] | 1 | 1,999 | 186 | 227 |
+| 30 | 2 | 2,278 | 217 | 283 |
+| 40[^3] | 2 | 2,628 | 256 | 335 |
+| 40 | 3 | 2,908 | 287 | 390 |
+| 50[^3] | 3 | 3,257 | 326 | 442 |
+| 50 | 4 | 3,536 | 357 | 498 |
+| 60[^3] | 4 | 3,886 | 396 | 550 |
+| 60 | 5 | 4,166 | 427 | 606 |
+| 70[^3] | 5 | 4,515 | 466 | 658 |
+| 70 | 6 | 4,795 | 497 | 713 |
+| 80 | 6 | 5,145 | 535 | 765 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -49,6 +81,7 @@ art:
 | Skill | 「Raven Slayer」 |
 | Ultimate | 「"One-Half" of a Retaliation」 |
 | Tactical Assault | 「Thus Spake the Raven」 |
+| Passive Skill | 「Occam's Razor」 |
 
 ### Standard Attack
 
@@ -106,6 +139,13 @@ art:
 >
 > "Reset the board! Nevermore!"
 
+### Passive Skill
+
+> Passive\
+> Hitting an enemy with a Hold Skill increases ATK by 6% for 10s. Effect stacks up to 2 times.
+>
+> "Entities should not be multiplied beyond necessity."
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -117,5 +157,51 @@ art:
 | 5 | 「True Reflections」 | 「Using a Tactical Assault increases the ATK of all characters in the team by 15% for 50s.」 |
 | 6 | 「Thought and Memory」 | 「Causes the first target hit by the Hold Skill to take 50% increased Final DMG.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | ATK % | 1.60% | 4,500 | 「Hero's Instinct」 ×2 |
+| 7 | 10 | ATK % | 1.60% | 6,750 | 「Hero's Instinct」 ×4 |
+| 8 | 20 | ATK % | 1.60% | 9,000 | 「Hero's Insight」 ×2 |
+| 9 | 30 | ATK % | 1.60% | 12,500 | 「Hero's Insight」 ×4 |
+| 10 | 40 | ATK % | 1.60% | 16,000 | 「Hero's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Gravitas DMG Bonus | 2.00% | 21,500 | 「Hero's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Gravitas DMG Bonus | 2.00% | 27,000 | 「Hero's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Gravitas DMG Bonus | 2.00% | 33,500 | 「Hero's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Gravitas DMG Bonus | 2.00% | 40,000 | 「Hero's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Gravitas DMG Bonus | 2.00% | 47,500 | 「Hero's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | CRIT Rate | 3.60% | 55,000 | 「Hero's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | CRIT Rate | 3.60% | 62,500 | 「Hero's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Darkmatter Concentrate」 ×1, 「Golden Bough Mistletoe」 ×3, 「Crude Metal-Blooded Claw」 ×3 | 6,000 |
+| 30 | 「Rectified Darkmatter Concentrate」 ×2, 「Golden Bough Mistletoe」 ×5, 「Intact Metal-Blooded Claw」 ×3 | 18,000 |
+| 40 | 「Rectified Darkmatter Concentrate」 ×4, 「Golden Bough Mistletoe」 ×10, 「Intact Metal-Blooded Claw」 ×5 | 30,000 |
+| 50 | 「Rectified Darkmatter Concentrate」 ×8, 「Golden Bough Mistletoe」 ×15, 「Rare Metal-Blooded Claw」 ×5 | 60,000 |
+| 60 | 「Rectified Darkmatter Concentrate」 ×12, 「Golden Bough Mistletoe」 ×25, 「Rare Metal-Blooded Claw」 ×8 | 96,000 |
+| 70 | 「Rectified Darkmatter Concentrate」 ×20, 「Golden Bough Mistletoe」 ×35, 「Heirloom Metal-Blooded Claw」 ×5 | 144,000 |
+| Total | 「Rectified Darkmatter Concentrate」 ×47, 「Golden Bough Mistletoe」 ×93, 「Crude Metal-Blooded Claw」 ×3, 「Intact Metal-Blooded Claw」 ×8, 「Rare Metal-Blooded Claw」 ×13, 「Heirloom Metal-Blooded Claw」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Hero's Instinct」 |
+| Grade 2 | 「Hero's Insight」 |
+| Grade 3 | 「Hero's Gauntlet」 |
+| Grade 4 | 「Hero's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective](https://sp.csxylic.com/characters/1001/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective](https://sp.csxylic.com/characters/1001/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective, talents](https://sp.csxylic.com/characters/1001/talents/)

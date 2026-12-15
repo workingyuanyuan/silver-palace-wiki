@@ -11,8 +11,12 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "Limited-Time Repertoire \"The Ant's Revenge\" Now Open (2026-12-14)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Argos"
     url: https://sp.csxylic.com/characters/1007/
+  - title: "sp.csxylic.com, Argos, talents"
+    url: https://sp.csxylic.com/characters/1007/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -44,6 +48,34 @@ art:
 > A rather fine conversationalist, and a jack of all trades—apparently, he has considerable experience from working all kinds of jobs around High Peers.
 > A master of the cocktail shaker... I might just go and order a little nightcap from him tonight.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 749 | 22 | 33 |
+| 20[^3] | 0 | 1,453 | 61 | 126 |
+| 20 | 1 | 1,750 | 77 | 165 |
+| 30[^3] | 1 | 2,121 | 97 | 214 |
+| 30 | 2 | 2,418 | 113 | 267 |
+| 40[^3] | 2 | 2,789 | 133 | 316 |
+| 40 | 3 | 3,086 | 150 | 368 |
+| 50[^3] | 3 | 3,456 | 170 | 417 |
+| 50 | 4 | 3,753 | 186 | 469 |
+| 60[^3] | 4 | 4,124 | 206 | 518 |
+| 60 | 5 | 4,421 | 222 | 571 |
+| 70[^3] | 5 | 4,792 | 243 | 620 |
+| 70 | 6 | 5,089 | 259 | 672 |
+| 80 | 6 | 5,460 | 279 | 721 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -52,6 +84,7 @@ art:
 | Skill | 「Celebratory Champagne」 |
 | Ultimate | 「The Eye of Argos」 |
 | Tactical Assault | 「Screwdriver」 |
+| Passive Skill | 「Bartending Insight」 |
 
 ### Standard Attack
 
@@ -104,6 +137,13 @@ art:
 > Expend Reactor Energy to launch an attack, dealing Glacies DMG and gaining 3 Champagne Bubbles.\
 > When Tactical Assault ends, press Basic Attack to perform the 3rd strike of the Basic Attack.
 
+### Passive Skill
+
+> Passive\
+> After using an Ultimate, DMG dealt by all characters in the team is amplified by 8% for 50s.
+>
+> "At your service, any time, anywhere."
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -115,5 +155,51 @@ art:
 | 5 | 「Old Reserves」 | 「Increases Glacies DMG for all characters in the team by 15% for the next 50s when Argos uses his Ultimate.」 |
 | 6 | 「All-Seeing Eye」 | 「Increases Argos's Final DMG by 10% while he is in the Tipsy state.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | HP % | 1.60% | 4,500 | 「Witness's Instinct」 ×2 |
+| 7 | 10 | HP % | 1.60% | 6,750 | 「Witness's Instinct」 ×4 |
+| 8 | 20 | HP % | 1.60% | 9,000 | 「Witness's Insight」 ×2 |
+| 9 | 30 | HP % | 1.60% | 12,500 | 「Witness's Insight」 ×4 |
+| 10 | 40 | HP % | 1.60% | 16,000 | 「Witness's Gauntlet」 ×2, 「Embryo in a Bottle」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Witness's Gauntlet」 ×3, 「Embryo in a Bottle」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Witness's Gauntlet」 ×4, 「Embryo in a Bottle」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Witness's Gauntlet」 ×5, 「Embryo in a Bottle」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Witness's Legacy」 ×2, 「Embryo in a Bottle」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Witness's Legacy」 ×3, 「Embryo in a Bottle」 ×2 |
+| 16 | 75 | DEF % | 3.00% | 55,000 | 「Witness's Legacy」 ×4, 「Embryo in a Bottle」 ×3 |
+| 17 | 80 | DEF % | 3.00% | 62,500 | 「Witness's Legacy」 ×5, 「Embryo in a Bottle」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Condensate Concentrate」 ×1, 「Can Conch」 ×3, 「Damaged Power Core」 ×3 | 6,000 |
+| 30 | 「Rectified Condensate Concentrate」 ×2, 「Can Conch」 ×5, 「Short-Circuited Power Core」 ×3 | 18,000 |
+| 40 | 「Rectified Condensate Concentrate」 ×4, 「Can Conch」 ×10, 「Short-Circuited Power Core」 ×5 | 30,000 |
+| 50 | 「Rectified Condensate Concentrate」 ×8, 「Can Conch」 ×15, 「Complete Power Core」 ×5 | 60,000 |
+| 60 | 「Rectified Condensate Concentrate」 ×12, 「Can Conch」 ×25, 「Complete Power Core」 ×8 | 96,000 |
+| 70 | 「Rectified Condensate Concentrate」 ×20, 「Can Conch」 ×35, 「Custom Power Core」 ×5 | 144,000 |
+| Total | 「Rectified Condensate Concentrate」 ×47, 「Can Conch」 ×93, 「Damaged Power Core」 ×3, 「Short-Circuited Power Core」 ×8, 「Complete Power Core」 ×13, 「Custom Power Core」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Witness's Instinct」 |
+| Grade 2 | 「Witness's Insight」 |
+| Grade 3 | 「Witness's Gauntlet」 |
+| Grade 4 | 「Witness's Legacy」 |
+| Class material | 「Embryo in a Bottle」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos](https://sp.csxylic.com/characters/1007/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos](https://sp.csxylic.com/characters/1007/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos, talents](https://sp.csxylic.com/characters/1007/talents/)

@@ -8,6 +8,8 @@ Reads cache/lab/ (the pinned game data, records/pins.json), cache/gametext/sp/ (
 global client text of version 1.0.0.25) and cache/gametext/archive/ (silverpalacearchive.com).
 Per language (AGENTS.md, Decisions; owner, 2026-12-15):
   - zh-CN: the lab's Simplified text, everywhere.
+  - Skills: the four slots and the passive skill (sp's fifth tab, 被动技能; its zh-CN text from the
+    lab's release-talents.json `passives`, 2026-12-15).
   - en, zh-TW, ja, ko: sp.csxylic.com's string of that language for skill, 本性, gear set and
     catalyst names and text, Motive names, passive names and professions (`page-i18n`; 0 = the
     zh-CN string). Where sp has no string: the Simplified name, on zh-TW its OpenCC s2tw conversion.
@@ -31,7 +33,7 @@ Checks; the script reports every failure and exits 1 (nothing written) on any of
 Reported without failing (the text stays as given; never fix it by hand):
   - `NUMBERS`: a text whose numbers (as a multiset) differ from the zh-CN text's.
   - `NAME`: an official name in records/community-names.json (`motives`; `words` 普攻 技能 绝技 奇袭技
-    against the skill tabs, 动机 催化剂 against item type tags, 行装 启示 against the /equipment/ tabs) that
+    被动技能 against the skill tabs, 动机 催化剂 against item type tags, 行装 启示 against the /equipment/ tabs) that
     differs from sp's string.
   - `FALLBACK`: a name with no string in a language (the Simplified name is used).
 """
@@ -53,6 +55,7 @@ OUT = ROOT / 'records' / 'gametext.json'
 LANGS = ('en', 'zh-TW', 'zh-CN', 'ja', 'ko')
 SP_KEY = {'en': 'en', 'zh-TW': 'zhtw', 'ja': 'ja', 'ko': 'ko'}
 SLOTS = ('普攻', '技能', '绝技', '奇袭技')
+PASSIVE = '被动技能'  # the fifth skill tab: its key in records/community-names.json `words` and in a record's `slot`
 SP_URL = 'https://sp.csxylic.com'
 PLURAL = re.compile(r'(\d+(?:\.\d+)?)\|plural\(one=([^,()]*),other=([^()]*)\)')
 
@@ -62,7 +65,8 @@ plurals = Counter()
 
 
 def cc(config):
-    """OpenCC s2tw; without the module, run this script again under uv with it."""
+    """OpenCC s2tw; without the module, run the running script (this one, or one that imports it)
+    again under uv with it."""
     if config not in _CC:
         try:
             from opencc import OpenCC
@@ -73,7 +77,7 @@ def cc(config):
             if not uv:
                 sys.exit('needs the opencc module: uv run --with opencc-python-reimplemented python3 pipeline/build_gametext.py')
             r = subprocess.run([uv, 'run', '--quiet', '--no-project', '--with', 'opencc-python-reimplemented',
-                                'python3', '-I', str(pathlib.Path(__file__).resolve()), *sys.argv[1:]],
+                                'python3', '-I', str(pathlib.Path(sys.argv[0]).resolve()), *sys.argv[1:]],
                                env={**os.environ, 'BUILD_GAMETEXT_UV': '1'})
             sys.exit(r.returncode)
         _CC[config] = OpenCC(config)
@@ -262,7 +266,7 @@ def check_numbers(where, texts):
                 ([f'+{" ".join(sorted(extra.elements()))}'] if extra else []) + ([f'-{" ".join(sorted(lack.elements()))}'] if lack else [])))
 
 
-def character(rid, lab):
+def character(rid, lab, passive):
     page = Page(SP / 'characters' / f'{rid}.html')
     where = f'character {rid} {lab["name"]}'
     same(f'{where} h1', from_html(page.zh[page.h1()]), lab['name'])
@@ -270,7 +274,8 @@ def character(rid, lab):
     if prof is None:
         fails.append(f'MISSING {where}: no element with the profession {lab["profession"]}')
     profession = name_of(page.text(prof, where), lab['profession'], f'{where} profession') if prof is not None else None
-    # Skills: the tab panels 0-3 in the order 普攻, 技能, 绝技, 奇袭技 (4 is the passive).
+    # Skills: the tab panels 0-3 in the order 普攻, 技能, 绝技, 奇袭技; 4 is the passive skill, whose
+    # zh-CN name and text are in the lab's release-talents.json `passives`.
     skills = []
     lab_skills = {s['category']: s for s in lab['skills']}
     if set(lab_skills) != set(SLOTS):
@@ -287,6 +292,21 @@ def character(rid, lab):
         skills.append({'slot': slot,
                        'name': name_of(page.text(name_i, w + ' name'), lab_skills[slot]['name'], w),
                        'text': text_of(page.text(text_i, w), lab_skills[slot]['description'], w)})
+    if len(panels) != 5 or not panels[4].startswith('4"'):
+        fails.append(f'MISSING {where}: skill panel 4 (the passive skill)')
+    elif passive is None:
+        fails.append(f'MISSING {where}: no passive in release-talents.json')
+    else:
+        p = panels[4]
+        badge = int(re.search(r'class="skill-panel-type-badge" data-th?="(\d+)"', p).group(1))
+        if from_html(page.zh[badge]) != PASSIVE:
+            fails.append(f'MISMATCH {where}: skill panel 4 is {from_html(page.zh[badge])!r}, not {PASSIVE}')
+        name_i = int(re.search(r'class="skill-panel-name" data-th?="(\d+)"', p).group(1))
+        text_i = int(re.search(r'<p class="prose" data-th?="(\d+)"', p).group(1))
+        w = f'{where} {PASSIVE}'
+        skills.append({'slot': PASSIVE,
+                       'name': name_of(page.text(name_i, w + ' name'), passive['name'], w),
+                       'text': text_of(page.text(text_i, w), passive['description'], w)})
     # 本性: the cards after the h2 personaLabel, I to VI.
     sec = page.h.split('data-i18n="personaLabel">本性</h2>', 1)
     if len(sec) != 2:
@@ -310,6 +330,7 @@ def main():
     roster = {r['id']: r for r in json.loads((LAB / 'release-roster.json').read_text())}
     recs = json.loads((ROOT / 'records' / 'characters.json').read_text())
     hand = json.loads((ROOT / 'records' / 'community-names.json').read_text())
+    passives = json.loads((LAB / 'release-talents.json').read_text())['passives']
     forms = {k: v for k, v in hand['detective_forms'].items() if not k.startswith('_')}
     out = {
         '_about': 'Written by pipeline/build_gametext.py; do not edit. Game text in every page language (en, zh-TW, zh-CN, ja, ko): '
@@ -333,7 +354,7 @@ def main():
         ids = [rec['id']] if len(rec['forms']) == 1 else sorted((i for i in forms), key=lambda i: forms[i])
         entry = {'ids': ids, 'profession': None, 'skills': None, 'forms': [], 'sp': []}
         for rid in ids:
-            profession, skills, dupes = character(rid, roster[rid])
+            profession, skills, dupes = character(rid, roster[rid], passives.get(rid))
             prof_add(roster[rid]['profession'], profession, f'character {rid}')
             entry['profession'] = roster[rid]['profession']
             if entry['skills'] is None:
@@ -414,7 +435,7 @@ def main():
                 notes.append(f'NAME    motive {mid} {lang}: community-names.json {names[lang]!r}, sp {by_id[mid]["name"][lang]!r}')
     rex = Page(SP / 'characters' / f"{recs[0]['id']}.html")
     panels = re.split(r'<div class="skill-panel-card\b[^"]*" id="skill-panel-', rex.h)[1:]
-    for n, slot in enumerate(SLOTS):
+    for n, slot in enumerate((*SLOTS, PASSIVE)):
         i = int(re.search(r'class="skill-panel-type-badge" data-th?="(\d+)"', panels[n]).group(1))
         label = rex.text(i, 'slot label')
         for lang in ('zh-CN', *SP_KEY):

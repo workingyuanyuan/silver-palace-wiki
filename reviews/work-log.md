@@ -2,6 +2,15 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-15: character progression, talents and the passive skill
+
+- Design reviewed by Fable, Codex (`gpt-6.3-astra`) and Gemini (`gemini-4-carbon-medium`): all three put base stats, level-up EXP and 盎司, ascension and skill level-up costs in this release and skill multipliers later. Talents went in with sp.csxylic.com's talents pages as the second source, and the shared tables went on two Systems pages (owner, 2026-12-15). Gemini found the passive skill missing from last release's Skills sections; it is added.
+- Built by a Claude Opus 5.5 subagent (effort high): `pipeline/build_progression.py`, `records/progression.json`, `scripts/check-progression.mjs`; on the 20 character pages Base stats, the passive skill, Talents, and Ascension and skill materials; Systems pages `character-progression` and `upgrade-materials`; five languages. New fetches: 24 to sp.csxylic.com (21 talents pages, 3 items), 1 to GitHub (`release-talents.json` at the pin). The build stops on any difference between the sources: HP, ATK and DEF at all 80 levels of all 21 forms equal the lab's `rawBase` × `characterGrowth`, rounded half up; the pre-ascension rows are computed that way and footnoted.
+- By hand: the lab's world level per ascension removed (no source says which ascension it belongs to); "one concentrate for each element" and two pointer sentences removed; the class columns cite release-roster.json; the progression caveat rewritten; a Total row with one cell too many fixed.
+- Sources disagree once: Break Exploit talent nodes 6–10 of Lorin, Captain Kaboom, Cordelia and Tinsley are 50 in the lab and 0.50% on sp; the pages show 50 and say so.
+- Independent check (Claude Opus 5.5, effort high, own scripts, 15 fresh sp requests): 6 forms in five languages and both Systems pages in full. No wrong number; findings above fixed. Not checked: 12 material names and the Victim and Witness class materials, whose sp pages were outside the sample.
+- Prose reader (Sonnet): 246 then 15 units; 7 rewritten, 4 Systems index descriptions accepted. `pnpm verify` passes (295 pages). Rex in English and Traditional Chinese, the progression page and the zh-tw materials page checked in a browser.
+
 ## 2026-12-15: skills, 本性, Motives, gear sets and catalysts
 
 - Text from the game client 1.0.0.25: en, zh-tw, ja and ko as sp.csxylic.com publishes each language's edition, zh-cn from the lab's Simplified data at 79cfe5b; English Motive effects from silverpalacearchive.com; zh-tw Motive effects are the lab's Simplified text in OpenCC s2tw characters. Sources surveyed and rejected are in `SOURCES.md`. Fetches: 139 to sp.csxylic.com, 76 to the archive, at least 1.3 s apart.

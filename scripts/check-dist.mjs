@@ -30,7 +30,10 @@
 // 13. Game text: every skill, 本性, Motive, gear set and catalyst name and text on a page equals
 //     records/gametext.json for its language, and its sources are the pages it was read from
 //     (scripts/check-gametext.mjs).
-// 14. Prose ledger: every unit of the site's own prose has been read against
+// 14. Progression data: base stats, talents, ascension and skill materials on each character page,
+//     and the tables of systems/character-progression and systems/upgrade-materials, equal
+//     records/progression.json in every language (scripts/check-progression.mjs).
+// 15. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 //
@@ -51,6 +54,7 @@ import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes
 import { checkProse } from './prose-review.mjs';
 import { checkHeadings } from './check-headings.mjs';
 import { checkGametext, GAME_TEXT_SOURCE } from './check-gametext.mjs';
+import { checkProgression } from './check-progression.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -555,7 +559,10 @@ async function main() {
 	// 13. Game text equals records/gametext.json (scripts/check-gametext.mjs).
 	checkGametext(fail);
 
-	// 14. Prose ledger: text the site writes itself, read once by a reader.
+	// 14. Progression data equals records/progression.json (scripts/check-progression.mjs).
+	checkProgression(fail);
+
+	// 15. Prose ledger: text the site writes itself, read once by a reader.
 	const proseError = await proseDone;
 	if (proseError) throw proseError;
 	failures.push(...prose);

@@ -11,8 +11,12 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "Limited-Time Repertoire \"The Ant's Revenge\" Now Open (2026-12-14)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Bentham"
     url: https://sp.csxylic.com/characters/1008/
+  - title: "sp.csxylic.com, Bentham, talents"
+    url: https://sp.csxylic.com/characters/1008/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -42,6 +46,34 @@ art:
 >
 > A professional with a gentle, humble, and polite air. Though she is technically the UMI Board Office secretary, it is entirely possible she may be the one holding the actual power at this stage.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 691 | 35 | 35 |
+| 20[^3] | 0 | 1,342 | 95 | 136 |
+| 20 | 1 | 1,615 | 120 | 179 |
+| 30[^3] | 1 | 1,958 | 152 | 232 |
+| 30 | 2 | 2,232 | 177 | 289 |
+| 40[^3] | 2 | 2,574 | 209 | 342 |
+| 40 | 3 | 2,848 | 234 | 398 |
+| 50[^3] | 3 | 3,191 | 266 | 451 |
+| 50 | 4 | 3,464 | 291 | 508 |
+| 60[^3] | 4 | 3,807 | 323 | 561 |
+| 60 | 5 | 4,081 | 348 | 618 |
+| 70[^3] | 5 | 4,423 | 380 | 671 |
+| 70 | 6 | 4,697 | 405 | 728 |
+| 80 | 6 | 5,040 | 436 | 781 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -50,6 +82,7 @@ art:
 | Skill | 「Spot Check」 |
 | Ultimate | 「Unflinching Order」 |
 | Tactical Assault | 「Emergency Meeting」 |
+| Passive Skill | 「Set Schedule」 |
 
 ### Standard Attack
 
@@ -105,6 +138,14 @@ art:
 >
 > I shall do all in my power to assist. Business must continue.
 
+### Passive Skill
+
+> Passive\
+> Using a Tactical Assault increases ATK by 6%. Using a Skill increases ATK by an additional 2% for 16s, up to a maximum additional increase of 6%.\
+> Glacies Resonance Effects deal 2 additional instances of Glacies Resonance DMG.
+>
+> A secretary's basic routine.
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -116,5 +157,51 @@ art:
 | 5 | 「The Invisible Hand」 | 「Increases Glacies DMG for all characters in the team by 15% for 50s when Bentham triggers a Resonance Effect.」 |
 | 6 | 「Aloof Balance」 | 「Increases the Final DMG of Bentham's Ultimate, and Charged Attack: Signature Move Basic Attack, by 10%.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | ATK % | 1.60% | 4,500 | 「Outlaw's Instinct」 ×2 |
+| 7 | 10 | ATK % | 1.60% | 6,750 | 「Outlaw's Instinct」 ×4 |
+| 8 | 20 | ATK % | 1.60% | 9,000 | 「Outlaw's Insight」 ×2 |
+| 9 | 30 | ATK % | 1.60% | 12,500 | 「Outlaw's Insight」 ×4 |
+| 10 | 40 | ATK % | 1.60% | 16,000 | 「Outlaw's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Glacies DMG Bonus | 2.00% | 21,500 | 「Outlaw's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Glacies DMG Bonus | 2.00% | 27,000 | 「Outlaw's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Glacies DMG Bonus | 2.00% | 33,500 | 「Outlaw's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Glacies DMG Bonus | 2.00% | 40,000 | 「Outlaw's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Glacies DMG Bonus | 2.00% | 47,500 | 「Outlaw's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | Resonance CRIT | 3.60% | 55,000 | 「Outlaw's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | Resonance CRIT | 3.60% | 62,500 | 「Outlaw's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Condensate Concentrate」 ×1, 「Ephemeral Electrified Core」 ×3, 「Crude Metal-Blooded Claw」 ×3 | 6,000 |
+| 30 | 「Rectified Condensate Concentrate」 ×2, 「Ephemeral Electrified Core」 ×5, 「Intact Metal-Blooded Claw」 ×3 | 18,000 |
+| 40 | 「Rectified Condensate Concentrate」 ×4, 「Ephemeral Electrified Core」 ×10, 「Intact Metal-Blooded Claw」 ×5 | 30,000 |
+| 50 | 「Rectified Condensate Concentrate」 ×8, 「Ephemeral Electrified Core」 ×15, 「Rare Metal-Blooded Claw」 ×5 | 60,000 |
+| 60 | 「Rectified Condensate Concentrate」 ×12, 「Ephemeral Electrified Core」 ×25, 「Rare Metal-Blooded Claw」 ×8 | 96,000 |
+| 70 | 「Rectified Condensate Concentrate」 ×20, 「Ephemeral Electrified Core」 ×35, 「Heirloom Metal-Blooded Claw」 ×5 | 144,000 |
+| Total | 「Rectified Condensate Concentrate」 ×47, 「Ephemeral Electrified Core」 ×93, 「Crude Metal-Blooded Claw」 ×3, 「Intact Metal-Blooded Claw」 ×8, 「Rare Metal-Blooded Claw」 ×13, 「Heirloom Metal-Blooded Claw」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Outlaw's Instinct」 |
+| Grade 2 | 「Outlaw's Insight」 |
+| Grade 3 | 「Outlaw's Gauntlet」 |
+| Grade 4 | 「Outlaw's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham](https://sp.csxylic.com/characters/1008/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham](https://sp.csxylic.com/characters/1008/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham, talents](https://sp.csxylic.com/characters/1008/talents/)

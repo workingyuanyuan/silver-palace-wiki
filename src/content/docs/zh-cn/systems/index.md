@@ -1,6 +1,6 @@
 ---
 title: "系统"
-description: "《白银之城》1.0 版本的系统：战斗、属性、卡池、侦探行令、服务器、配置要求、动机、套装与催化剂。"
+description: "《白银之城》1.0 版本的系统：战斗、属性、卡池、侦探行令、服务器、配置要求、动机、套装、催化剂、角色养成与养成材料。"
 appliesTo: "1.0 版本"
 caveat: "卡池期间与「侦探行令」行录纪事的更新时间都是服务器时间，四个服务器各不相同。"
 lastVerified: 2026-12-15
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+  - title: "AmicBeam/silver_palace_lab：release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
 ---
 
 | 系统 | 简述 |
@@ -34,7 +36,10 @@ sources:
 | [动机](/zh-cn/systems/motives/) | 72 种动机，三星至五星，被动分五个共感阶段[^1] |
 | [套装](/zh-cn/systems/gear-sets/) | 16 种套装效果，其中 6 种有部分效果须某项数值达到门槛[^2] |
 | [催化剂](/zh-cn/systems/catalysts/) | 21 种催化剂：燃烧 6 种、电激 5 种、重力 4 种、通用 6 种[^3] |
+| [角色养成](/zh-cn/systems/character-progression/) | 每名角色六次突破、技能等级上限 10 与 12 个天赋节点[^4] |
+| [养成材料](/zh-cn/systems/upgrade-materials/) | 依身份区分的 27 种技能与天赋材料，以及各角色的突破材料[^4] |
 
 [^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
 [^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)

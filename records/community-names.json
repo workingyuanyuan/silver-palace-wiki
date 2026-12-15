@@ -26,6 +26,7 @@
   "技能": {"en": "Skill", "zh-TW": "技能", "zh-CN": "技能", "ja": "スキル", "ko": "스킬", "notice": "field-manual-1"},
   "绝技": {"en": "Ultimate", "zh-TW": "絕技", "zh-CN": "绝技", "ja": "必殺技", "ko": "필살기", "notice": "field-manual-1"},
   "奇袭技": {"en": "Tactical Assault", "zh-TW": "奇襲技", "zh-CN": "奇袭技", "ja": "奇襲", "ko": "기습기", "notice": "field-manual-1"},
+  "被动技能": {"en": "Passive Skill", "zh-TW": "被動技能", "zh-CN": "被动技能", "ja": "パッシブ", "ko": "패시브 스킬", "notice": "sp.csxylic.com", "_why": "The client's name of the fifth skill tab, the passive skill (each character page on sp.csxylic.com, data 1.0.0.25); pipeline/build_gametext.py checks it."},
   "处决": {"en": "Execution", "zh-TW": "處決", "zh-CN": "处决", "ja": "致命攻撃", "ko": "처형", "notice": "field-manual-1"},
   "蓄力攻击": {"en": "Charged Attack", "zh-TW": "蓄力攻擊", "zh-CN": "蓄力攻击", "ja": "チャージ攻撃", "ko": "차지 공격", "notice": "combat-edition"},
   "主属性": {"en": "Main stats", "zh-TW": "主屬性", "zh-CN": "主属性", "ja": "メインステータス", "ko": "주 능력치", "notice": "plain"},

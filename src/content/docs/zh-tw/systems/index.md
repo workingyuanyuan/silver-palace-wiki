@@ -1,6 +1,6 @@
 ---
 title: "系統"
-description: "《白銀之城》1.0 版本的系統：戰鬥、屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝與催化劑。"
+description: "《白銀之城》1.0 版本的系統：戰鬥、屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝、催化劑、角色養成與養成材料。"
 appliesTo: "1.0 版本"
 caveat: "卡池期間與「偵探行令」行錄紀事的更新時間都是伺服器時間，四個伺服器各不相同。"
 lastVerified: 2026-12-15
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+  - title: "AmicBeam/silver_palace_lab：release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
 ---
 
 | 系統 | 簡述 |
@@ -34,7 +36,10 @@ sources:
 | [動機](/zh-tw/systems/motives/) | 72 種動機，三星至五星，被動分五個共感階段[^1] |
 | [套裝](/zh-tw/systems/gear-sets/) | 16 種套裝效果，其中 6 種有部分效果須某項數值達到門檻[^2] |
 | [催化劑](/zh-tw/systems/catalysts/) | 21 種催化劑：燃燒 6 種、電激 5 種、重力 4 種、通用 6 種[^3] |
+| [角色養成](/zh-tw/systems/character-progression/) | 每名角色六次突破、技能等級上限 10 與 12 個天賦節點[^4] |
+| [養成材料](/zh-tw/systems/upgrade-materials/) | 依身分區分的 27 種技能與天賦材料，以及各角色的突破材料[^4] |
 
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
 [^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)

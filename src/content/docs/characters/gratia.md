@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Gratia"
     url: https://sp.csxylic.com/characters/1502/
+  - title: "sp.csxylic.com, Gratia, talents"
+    url: https://sp.csxylic.com/characters/1502/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -38,6 +42,34 @@ art:
 > Pure of heart and loyal to the bone, always quick to step up to help Her Majesty with any matter, big or small.
 > Though her clumsy, soft-hearted nature may at first seem unbecoming of a knight, it's actually that which makes her so remarkable.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 684 | 34 | 36 |
+| 20[^3] | 0 | 1,328 | 93 | 138 |
+| 20 | 1 | 1,599 | 118 | 181 |
+| 30[^3] | 1 | 1,938 | 148 | 234 |
+| 30 | 2 | 2,209 | 173 | 292 |
+| 40[^3] | 2 | 2,547 | 204 | 346 |
+| 40 | 3 | 2,819 | 229 | 403 |
+| 50[^3] | 3 | 3,157 | 260 | 456 |
+| 50 | 4 | 3,428 | 285 | 514 |
+| 60[^3] | 4 | 3,767 | 315 | 567 |
+| 60 | 5 | 4,038 | 340 | 625 |
+| 70[^3] | 5 | 4,377 | 371 | 678 |
+| 70 | 6 | 4,648 | 396 | 736 |
+| 80 | 6 | 4,988 | 426 | 789 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -46,6 +78,7 @@ art:
 | Skill | 「Flowing Shield」 |
 | Ultimate | 「Spear of Glory」 |
 | Tactical Assault | 「Severe Deterrent」 |
+| Passive Skill | 「Silverium Blessing」 |
 
 ### Standard Attack
 
@@ -102,6 +135,14 @@ art:
 >
 > A strike that combines both power and technique, using the enemy's force against them.
 
+### Passive Skill
+
+> Passive\
+> When using a Tactical Assault, Gratia's Max HP is increased by 12% for 50s.\
+> After entering battle, Ultimate Charge Efficiency is increased by 45% for all characters in the team. Basic Attack hits grant 4 Reactor Energy. CD: 0.5s.
+>
+> Armour forged from high-purity Silverium: a most luxurious, wearable fortress indeed.
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -113,5 +154,51 @@ art:
 | 5 | 「Under Your Guidance」 | 「Increases Gratia's Ultimate Charge Efficiency by 25%. Also increases the ATK of all characters in the team by 20% for the next 50s when her Ultimate is used.」 |
 | 6 | 「Throneside Honour」 | 「Increases Flowing Shield DMG by 20%. Hitting an enemy with Flowing Shield increases Ultimate DMG by 24% for 10s.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | HP % | 1.60% | 4,500 | 「Guardian's Instinct」 ×2 |
+| 7 | 10 | HP % | 1.60% | 6,750 | 「Guardian's Instinct」 ×4 |
+| 8 | 20 | HP % | 1.60% | 9,000 | 「Guardian's Insight」 ×2 |
+| 9 | 30 | HP % | 1.60% | 12,500 | 「Guardian's Insight」 ×4 |
+| 10 | 40 | HP % | 1.60% | 16,000 | 「Guardian's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Guardian's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Guardian's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Guardian's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Guardian's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Guardian's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | HP % | 3.00% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | HP % | 3.00% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Condensate Concentrate」 ×1, 「Ephemeral Electrified Core」 ×3, 「Old Chains」 ×3 | 6,000 |
+| 30 | 「Rectified Condensate Concentrate」 ×2, 「Ephemeral Electrified Core」 ×5, 「Mass-Produced Chains」 ×3 | 18,000 |
+| 40 | 「Rectified Condensate Concentrate」 ×4, 「Ephemeral Electrified Core」 ×10, 「Mass-Produced Chains」 ×5 | 30,000 |
+| 50 | 「Rectified Condensate Concentrate」 ×8, 「Ephemeral Electrified Core」 ×15, 「Newly-Forged Chains」 ×5 | 60,000 |
+| 60 | 「Rectified Condensate Concentrate」 ×12, 「Ephemeral Electrified Core」 ×25, 「Newly-Forged Chains」 ×8 | 96,000 |
+| 70 | 「Rectified Condensate Concentrate」 ×20, 「Ephemeral Electrified Core」 ×35, 「Artificed Chains」 ×5 | 144,000 |
+| Total | 「Rectified Condensate Concentrate」 ×47, 「Ephemeral Electrified Core」 ×93, 「Old Chains」 ×3, 「Mass-Produced Chains」 ×8, 「Newly-Forged Chains」 ×13, 「Artificed Chains」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Guardian's Instinct」 |
+| Grade 2 | 「Guardian's Insight」 |
+| Grade 3 | 「Guardian's Gauntlet」 |
+| Grade 4 | 「Guardian's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Gratia](https://sp.csxylic.com/characters/1502/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Gratia](https://sp.csxylic.com/characters/1502/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Gratia, talents](https://sp.csxylic.com/characters/1502/talents/)

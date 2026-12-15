@@ -27,5 +27,5 @@ sources:
 | 平台 | PC（官方啟動器、Epic Games Store）、iOS、Android、PlayStation 5 |
 | [可操作角色](/zh-tw/characters/) | 1.0 版本共 20 名，其中 8 名為五星 |
 | [版本](/zh-tw/versions/) | 1.0，限定角色卡池與限定動機卡池各一 |
-| [系統](/zh-tw/systems/) | 戰鬥、七種屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝與催化劑 |
+| [系統](/zh-tw/systems/) | 戰鬥、七種屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝、催化劑、角色養成與養成材料 |
 | [社群攻略](/zh-tw/community/) | 玩家的強度榜、新手建議與 20 名角色的攻略，出自 31 部 Bilibili 影片 |

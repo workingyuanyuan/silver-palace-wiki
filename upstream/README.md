@@ -1,6 +1,6 @@
 # Following the sources of this site
 
-The pages are written by the pipeline (`pipeline/`) from the official notices (`records/notices.json`), the official site's character text, and the game data at a pinned commit (`records/pins.json`). `pnpm upstream` compares those sources with what the pages were written from.
+The pages are written by the pipeline (`pipeline/`) from the official notices (`records/notices.json`), the official site's character text, the game data at a pinned commit (`records/pins.json`), and the client text and data that `sp.csxylic.com` publishes for that game version. `pnpm upstream` compares those sources with what the pages were written from.
 
 ```
 pnpm upstream            # report. Exit 0: no difference. 1: differences. 2: the check could not be made
@@ -16,9 +16,10 @@ It changes no page. `GITHUB_TOKEN`, when set, is sent to the GitHub API for its 
 | The official notice list in English (`/server/index.php/home/news_list?lang=en-us`), every page | The notices `records/notices.json` cites and those seen at the last `--write` | `records/notices.json`, `manifest.json` (`notices.known`) |
 | The title and text of every cited notice, in all five languages (`news_detail`) | Their hash at the last `--write` | `manifest.json` (`noticeHash`) |
 | The official site's character text (`latest.json`, keys `characters.<n>.*`), in all five languages | Its hash per character at the last `--write` | `manifest.json` (`charHash`) |
-| The game data: the newest commit of `AmicBeam/silver_palace_lab` that touches `packages/engine/src/data` | The last commit that touched it at the pin, and the head seen at the last `--write` | `records/pins.json`, `manifest.json` (`dataHead`) |
+| The game data: the newest commit of `AmicBeam/silver_palace_lab` that touches `packages/engine/src/data` (every file there, `release-talents.json` of the progression pages included) | The last commit that touched it at the pin, and the head seen at the last `--write` | `records/pins.json`, `manifest.json` (`dataHead`) |
+| The client data version `sp.csxylic.com` gives in the footer of the first character's page | `gameVersion` in `records/pins.json` | `records/pins.json` |
 
-Not watched: the character art on the roles page (a new character also changes the character text), the mainland site `silverpalace.leyuansu.com`, store pages, and the game text sources `sp.csxylic.com` and `silverpalacearchive.com` (skills, 本性, Motives, gear sets, catalysts: a new lab pin is the signal to run `python3 -I pipeline/fetch_gametext.py --refresh` and `pipeline/build_gametext.py`, whose cross-check against the lab fails on any difference; `pipeline/README.md`).
+Not watched: the character art on the roles page (a new character also changes the character text), the mainland site `silverpalace.leyuansu.com`, store pages, the content of each `sp.csxylic.com` page (only its data version is read) and `silverpalacearchive.com`. A new sp data version or a new lab pin is the signal to run `python3 -I pipeline/fetch_gametext.py --refresh`, `pipeline/build_gametext.py` and `pipeline/build_progression.py`, whose cross-checks against the lab fail on any difference (`pipeline/README.md`).
 
 ## The report
 
@@ -34,6 +35,8 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | `new official character` | The official site added a character index in one language | Read the roles page. The character gets a page when the game data has it too (`pipeline/build_records.py`) |
 | `official character text changed` | A character's name, epithet, quote or introduction changed | Run `python3 -I pipeline/fetch_official.py --refresh` and the pipeline; the introduction is shown as given |
 | `new game data` | The data files changed after the pin | Read the diff of the data path between the two commits; see "Moving the pin" |
+| `game text source moved` | `sp.csxylic.com` publishes another client data version than the pages were written from | Move the pin once the lab has the version, then `python3 -I pipeline/fetch_gametext.py --refresh`, `build_gametext.py`, `build_progression.py`, `build_pages.py`, `build_items.py`; until then the line stays |
+| `game text source not read` | The version could not be read from `sp.csxylic.com` (an error, a refusal, or no version in the footer); the other sources were compared | Run again; if it persists, open the page in a browser and read the footer's data version |
 | `note: new notice` | Any other notice: events, guides, statements | Nothing is due. `--write` records it as known |
 
 `check not made` with exit 2 is not a report: fix the cause it names and run again.

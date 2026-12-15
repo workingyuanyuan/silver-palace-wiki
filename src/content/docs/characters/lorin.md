@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Lorin"
     url: https://sp.csxylic.com/characters/1006/
+  - title: "sp.csxylic.com, Lorin, talents"
+    url: https://sp.csxylic.com/characters/1006/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -37,6 +41,34 @@ art:
 > A mature and capable chief inspector of the River Constabulary, tasked with upholding order in High Peers.
 > Dedicated to his duty and kind at heart, with a drive for justice and genuine concern for the citizens he tirelessly serves. Seems to constantly have bags under his eyes.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 691 | 35 | 35 |
+| 20[^3] | 0 | 1,342 | 95 | 136 |
+| 20 | 1 | 1,615 | 120 | 179 |
+| 30[^3] | 1 | 1,958 | 152 | 232 |
+| 30 | 2 | 2,232 | 177 | 289 |
+| 40[^3] | 2 | 2,574 | 209 | 342 |
+| 40 | 3 | 2,848 | 234 | 398 |
+| 50[^3] | 3 | 3,191 | 266 | 451 |
+| 50 | 4 | 3,464 | 291 | 508 |
+| 60[^3] | 4 | 3,807 | 323 | 561 |
+| 60 | 5 | 4,081 | 348 | 618 |
+| 70[^3] | 5 | 4,423 | 380 | 671 |
+| 70 | 6 | 4,697 | 405 | 728 |
+| 80 | 6 | 5,040 | 436 | 781 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 300 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -45,6 +77,7 @@ art:
 | Skill | 「Strategic Retreat」 |
 | Ultimate | 「Non-Lethal Current」 |
 | Tactical Assault | 「Conflict Interception」 |
+| Passive Skill | 「Judgemental Intuition」 |
 
 ### Standard Attack
 
@@ -95,6 +128,14 @@ art:
 >
 > A quick and accurate jab will stop aggressors right in their tracks.
 
+### Passive Skill
+
+> Passive\
+> After entering battle, gain 250 Break Exploit. Resonance RES Penetration is also increased by 35%. Stunning an enemy grants 20 Reactor Energy. CD: 24s.\
+> After using a Skill, Break DMG is increased by 12% for 5s.
+>
+> He's seen it all, from the alleys to the office.
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -106,5 +147,53 @@ art:
 | 5 | 「Fist of the Rising Dawn」 | 「Using an Ultimate increases Fulmen DMG for all characters in the team by 10% for the next 50s.」 |
 | 6 | 「Sound Sleeper」 | 「Ultimate Charge Efficiency +15%, Ultimate DMG +145%.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | Break Exploit | 50 | 4,500 | 「Guardian's Instinct」 ×2 |
+| 7 | 10 | Break Exploit | 50 | 6,750 | 「Guardian's Instinct」 ×4 |
+| 8 | 20 | Break Exploit | 50 | 9,000 | 「Guardian's Insight」 ×2 |
+| 9 | 30 | Break Exploit | 50 | 12,500 | 「Guardian's Insight」 ×4 |
+| 10 | 40 | Break Exploit | 50 | 16,000 | 「Guardian's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Break DMG | 2.80% | 21,500 | 「Guardian's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Break DMG | 2.80% | 27,000 | 「Guardian's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Break DMG | 2.80% | 33,500 | 「Guardian's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Break DMG | 2.80% | 40,000 | 「Guardian's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Break DMG | 2.80% | 47,500 | 「Guardian's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | Fulmen DMG Bonus | 4.00% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | Fulmen DMG Bonus | 4.00% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Conductive Concentrate」 ×1, 「Recyclable Whitesand」 ×3, 「Broken Signal Receiver」 ×3 | 6,000 |
+| 30 | 「Rectified Conductive Concentrate」 ×2, 「Recyclable Whitesand」 ×5, 「Intact Signal Receiver」 ×3 | 18,000 |
+| 40 | 「Rectified Conductive Concentrate」 ×4, 「Recyclable Whitesand」 ×10, 「Intact Signal Receiver」 ×5 | 30,000 |
+| 50 | 「Rectified Conductive Concentrate」 ×8, 「Recyclable Whitesand」 ×15, 「Special Signal Receiver」 ×5 | 60,000 |
+| 60 | 「Rectified Conductive Concentrate」 ×12, 「Recyclable Whitesand」 ×25, 「Special Signal Receiver」 ×8 | 96,000 |
+| 70 | 「Rectified Conductive Concentrate」 ×20, 「Recyclable Whitesand」 ×35, 「Customised Signal Receiver」 ×5 | 144,000 |
+| Total | 「Rectified Conductive Concentrate」 ×47, 「Recyclable Whitesand」 ×93, 「Broken Signal Receiver」 ×3, 「Intact Signal Receiver」 ×8, 「Special Signal Receiver」 ×13, 「Customised Signal Receiver」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Guardian's Instinct」 |
+| Grade 2 | 「Guardian's Insight」 |
+| Grade 3 | 「Guardian's Gauntlet」 |
+| Grade 4 | 「Guardian's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Lorin](https://sp.csxylic.com/characters/1006/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Lorin](https://sp.csxylic.com/characters/1006/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Lorin, talents](https://sp.csxylic.com/characters/1006/talents/)

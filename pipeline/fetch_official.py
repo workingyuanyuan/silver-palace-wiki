@@ -1,6 +1,6 @@
 """Fetch the sources the records are built from into cache/ (not committed).
 
-Usage: python3 -I pipeline/fetch_official.py [--refresh]
+Usage: python3 -I pipeline/fetch_official.py [--refresh] [--lab]   (--lab: the pinned game data only)
 
 Reads, from the global official site (robots.txt allows every path; SOURCES.md):
   - the notice list and every notice in five languages: cache/news/<lang>/list.json and
@@ -11,7 +11,9 @@ Reads, from the global official site (robots.txt allows every path; SOURCES.md):
     portrait-format file of each pair): cache/art/<n>.png, with cache/art/index.json naming
     the file each one came from.
 And, from GitHub, the data files of `AmicBeam/silver_palace_lab` at the commit in
-records/pins.json: cache/lab/<file>.
+records/pins.json: cache/lab/<file> (the files the pin lists, release-talents.json included: the
+progression data of the character pages and the Systems pages character-progression and
+upgrade-materials, pipeline/build_progression.py).
 
 Files already in cache/ are kept unless --refresh is given.
 """
@@ -29,6 +31,7 @@ UI = 'https://s.elementagames.com/uploads/activity_text/83abc9c8a39261d6eb9e15a2
 LANGS = ['en-us', 'zh-tw', 'zh-cn', 'ja-jp', 'ko-kr']
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 REFRESH = '--refresh' in sys.argv
+LAB_ONLY = '--lab' in sys.argv
 
 
 def get(url):
@@ -109,7 +112,8 @@ def fetch_lab():
 
 
 if __name__ == '__main__':
-    fetch_news()
-    fetch_ui()
-    fetch_art()
+    if not LAB_ONLY:
+        fetch_news()
+        fetch_ui()
+        fetch_art()
     fetch_lab()

@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Morgane"
     url: https://sp.csxylic.com/characters/1507/
+  - title: "sp.csxylic.com, Morgane, talents"
+    url: https://sp.csxylic.com/characters/1507/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -38,6 +42,34 @@ art:
 > So much remains unknown: her true identity, how she really makes a living, even where she lives. However, I can at least be certain that she harbours no ill intentions.
 > It seems she's endeavouring to keep something hidden, but... what could it be?
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 749 | 30 | 33 |
+| 20[^3] | 0 | 1,453 | 83 | 126 |
+| 20 | 1 | 1,750 | 105 | 165 |
+| 30[^3] | 1 | 2,121 | 132 | 214 |
+| 30 | 2 | 2,418 | 154 | 267 |
+| 40[^3] | 2 | 2,789 | 182 | 316 |
+| 40 | 3 | 3,086 | 204 | 368 |
+| 50[^3] | 3 | 3,456 | 232 | 417 |
+| 50 | 4 | 3,753 | 254 | 469 |
+| 60[^3] | 4 | 4,124 | 281 | 518 |
+| 60 | 5 | 4,421 | 303 | 571 |
+| 70[^3] | 5 | 4,792 | 331 | 620 |
+| 70 | 6 | 5,089 | 353 | 672 |
+| 80 | 6 | 5,460 | 380 | 721 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -46,6 +78,7 @@ art:
 | Skill | 「Reality Revealed」 |
 | Ultimate | 「The End Draws Nigh」 |
 | Tactical Assault | 「Soul Projection」 |
+| Passive Skill | 「Mind in Flood」 |
 
 ### Standard Attack
 
@@ -98,6 +131,13 @@ art:
 >
 > "The soul is torn free in agony, as it ever was."
 
+### Passive Skill
+
+> Passive\
+> When a Charged Attack successfully triggers Torment, the Resonance CRIT of all characters in the team is increased by 18% for 50s.
+>
+> "Guidance imprecise... to be traced once more in the flood of thought."
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -109,5 +149,51 @@ art:
 | 5 | 「From Darkness and Depths」 | 「Increases the Resonance CRIT Multiplier of all characters in the team by 36% for the next 50s when Morgane unleashes a Charged Attack.」 |
 | 6 | 「Entwined by Life and Death」 | 「Increases Morgane's Ultimate Final DMG by 47%.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | HP % | 1.60% | 4,500 | 「Victim's Instinct」 ×2 |
+| 7 | 10 | HP % | 1.60% | 6,750 | 「Victim's Instinct」 ×4 |
+| 8 | 20 | HP % | 1.60% | 9,000 | 「Victim's Insight」 ×2 |
+| 9 | 30 | HP % | 1.60% | 12,500 | 「Victim's Insight」 ×4 |
+| 10 | 40 | HP % | 1.60% | 16,000 | 「Victim's Gauntlet」 ×2, 「Embryo in a Bottle」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Victim's Gauntlet」 ×3, 「Embryo in a Bottle」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Victim's Gauntlet」 ×4, 「Embryo in a Bottle」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Victim's Gauntlet」 ×5, 「Embryo in a Bottle」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Victim's Legacy」 ×2, 「Embryo in a Bottle」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Victim's Legacy」 ×3, 「Embryo in a Bottle」 ×2 |
+| 16 | 75 | DEF % | 3.00% | 55,000 | 「Victim's Legacy」 ×4, 「Embryo in a Bottle」 ×3 |
+| 17 | 80 | DEF % | 3.00% | 62,500 | 「Victim's Legacy」 ×5, 「Embryo in a Bottle」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Ferrugo Concentrate」 ×1, 「Can Conch」 ×3, 「Intern Maid Name Tag」 ×3 | 6,000 |
+| 30 | 「Rectified Ferrugo Concentrate」 ×2, 「Can Conch」 ×5, 「Official Maid Name Tag」 ×3 | 18,000 |
+| 40 | 「Rectified Ferrugo Concentrate」 ×4, 「Can Conch」 ×10, 「Official Maid Name Tag」 ×5 | 30,000 |
+| 50 | 「Rectified Ferrugo Concentrate」 ×8, 「Can Conch」 ×15, 「Advanced Maid Name Tag」 ×5 | 60,000 |
+| 60 | 「Rectified Ferrugo Concentrate」 ×12, 「Can Conch」 ×25, 「Advanced Maid Name Tag」 ×8 | 96,000 |
+| 70 | 「Rectified Ferrugo Concentrate」 ×20, 「Can Conch」 ×35, 「Royal Maid Name Tag」 ×5 | 144,000 |
+| Total | 「Rectified Ferrugo Concentrate」 ×47, 「Can Conch」 ×93, 「Intern Maid Name Tag」 ×3, 「Official Maid Name Tag」 ×8, 「Advanced Maid Name Tag」 ×13, 「Royal Maid Name Tag」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Victim's Instinct」 |
+| Grade 2 | 「Victim's Insight」 |
+| Grade 3 | 「Victim's Gauntlet」 |
+| Grade 4 | 「Victim's Legacy」 |
+| Class material | 「Embryo in a Bottle」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Morgane](https://sp.csxylic.com/characters/1507/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Morgane](https://sp.csxylic.com/characters/1507/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Morgane, talents](https://sp.csxylic.com/characters/1507/talents/)

@@ -2,7 +2,8 @@
 // edit of a generated page or a template bug fails `pnpm verify` (run from scripts/check-dist.mjs).
 //
 // Reads the Markdown sources in src/content/docs/ of every language: each character page (its Class
-// row, the names of its skills table, each skill's block quote, the rows of its 本性 table) and
+// row, the names of its skills table, each skill's block quote with the passive skill's, the rows of
+// its 本性 table) and
 // systems/motives, systems/gear-sets and systems/catalysts (every name, passive, profession and
 // effect, in the order the pipeline writes them). Every text in 「」 or a block quote must equal the
 // record for the page's language, with Markdown escapes removed and line breaks of a table cell as
@@ -131,7 +132,10 @@ export function checkGametext(fail) {
 			const want = shown.flatMap((f) => f.dupes.map((d) => [String(d.level), d.name[lang], cell(d.text[lang])]));
 			const got = du ? rows(du.lines).filter((r) => /^\d+$/.test(r[0])).map((r) => [r[0], quoted(r[1]), quoted(r[2])]) : null;
 			same(page, '本性', got, want);
-			sourcesOf(page, p.sources, lang === 'zh-CN' ? [] : shown.map((f) => c.sp[c.ids.indexOf(f.id)]));
+			// The sp pages of the game text, and (records/progression.json) the talents page; zh-CN takes its
+			// game text from the lab, and the stats and materials from the same sp pages.
+			const prog = existsSync(new URL('records/progression.json', ROOT)) ? json('records/progression.json').characters[rec.slug] : null;
+			sourcesOf(page, p.sources, [...shown.map((f) => c.sp[c.ids.indexOf(f.id)]), ...(prog ? [prog.spTalents] : [])]);
 			if (shown.length > 1) {
 				const heads = sections(du.lines, 3).map((s) => s.head);
 				same(page, '本性 forms', heads, shown.map((f) => rec.forms[formOf[f.id]].epithet[lang]));

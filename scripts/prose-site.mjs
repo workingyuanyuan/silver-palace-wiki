@@ -11,6 +11,9 @@
 //   On a character page and on systems/motives, systems/gear-sets and systems/catalysts also the game
 //   text of records/gametext.json: profession, skill, 本性, Motive, passive, gear set and catalyst
 //   names and texts, each line and each text joined on one line as a table cell shows it.
+//   On a character page and on systems/character-progression and systems/upgrade-materials also the
+//   client's names of records/progression.json: stats, 盎司, materials (and their other-language
+//   names) and classes.
 
 import { readFileSync, existsSync } from 'node:fs';
 
@@ -45,6 +48,23 @@ function gametext(bare, key) {
 	return out;
 }
 
+/** The client's names of records/progression.json that a page shows (pipeline/build_pages.py, build_items.py). */
+function progression(bare, key) {
+	if (!existsSync(new URL('../records/progression.json', import.meta.url))) return [];
+	const p = json('records/progression.json');
+	const g = existsSync(new URL('../records/gametext.json', import.meta.url)) ? json('records/gametext.json') : { professions: {} };
+	const out = [];
+	if (/^characters\/[a-z0-9-]+\/$/.test(bare) || bare === 'systems/character-progression/') {
+		for (const x of [...Object.values(p.labels), ...Object.values(p.talentStats)]) out.push(x[key]);
+		for (const m of Object.values(p.materials)) out.push(m.name[key]);
+		if (bare === 'systems/character-progression/') for (const x of Object.values(g.professions)) out.push(x[key]);
+	} else if (bare === 'systems/upgrade-materials/') {
+		for (const m of Object.values(p.materials)) out.push(...Object.values(m.name));
+		for (const x of Object.values(g.professions)) out.push(x[key]);
+	}
+	return out.filter(Boolean);
+}
+
 export default {
 	derived: ['zh-cn/community'],
 	skip(path, lang) {
@@ -74,9 +94,10 @@ export default {
 		const one = /^characters\/([a-z0-9-]+)\/$/.exec(bare);
 		if (one) {
 			const c = chars.find((x) => x.slug === one[1]);
-			return c ? [...lines([...names(c), c.quote[key], c.intro[key]]), ...gametext(bare, key).map((t) => t.trim()).filter(Boolean)] : [];
+			return c ? [...lines([...names(c), c.quote[key], c.intro[key]]), ...gametext(bare, key).map((t) => t.trim()).filter(Boolean), ...progression(bare, key)] : [];
 		}
 		if (/^systems\/(motives|gear-sets|catalysts)\/$/.test(bare)) return gametext(bare, key).map((t) => t.trim()).filter(Boolean);
+		if (/^systems\/(character-progression|upgrade-materials)\/$/.test(bare)) return progression(bare, key);
 		if (/^versions\//.test(bare)) {
 			const b = json('records/banners.json');
 			const texts = [b.standard[key]];

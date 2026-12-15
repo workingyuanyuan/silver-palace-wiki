@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Susan"
     url: https://sp.csxylic.com/characters/1013/
+  - title: "sp.csxylic.com, Susan, talents"
+    url: https://sp.csxylic.com/characters/1013/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -38,6 +42,34 @@ art:
 > Conveying one's true meaning is a challenge for most people, and especially so for Susan. Long stretches of silence have dulled her ability to express herself.
 > She is now working hard to recover, but still relies on her automavian for assistance. Do be patient with her.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 763 | 22 | 32 |
+| 20[^3] | 0 | 1,481 | 59 | 124 |
+| 20 | 1 | 1,784 | 74 | 162 |
+| 30[^3] | 1 | 2,162 | 94 | 210 |
+| 30 | 2 | 2,464 | 110 | 262 |
+| 40[^3] | 2 | 2,842 | 129 | 310 |
+| 40 | 3 | 3,145 | 145 | 361 |
+| 50[^3] | 3 | 3,523 | 165 | 409 |
+| 50 | 4 | 3,825 | 180 | 461 |
+| 60[^3] | 4 | 4,204 | 200 | 509 |
+| 60 | 5 | 4,506 | 215 | 560 |
+| 70[^3] | 5 | 4,884 | 235 | 608 |
+| 70 | 6 | 5,187 | 251 | 660 |
+| 80 | 6 | 5,565 | 270 | 708 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -46,6 +78,7 @@ art:
 | Skill | 「Receipt Confirmed」 |
 | Ultimate | 「Final Delivery」 |
 | Tactical Assault | 「Urgent Delivery」 |
+| Passive Skill | 「Map Marker」 |
 
 ### Standard Attack
 
@@ -98,6 +131,13 @@ art:
 >
 > "Hello... an unscheduled delivery."
 
+### Passive Skill
+
+> Passive\
+> When applying a pull effect to an enemy, gain Route Planning, which increases the character's DMG by 12% for 5s.
+>
+> Leave a marker, and may you never lose your way.
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -109,5 +149,51 @@ art:
 | 5 | 「Leader's Ballad」 | 「Increases Gravitas DMG for all characters in the team by 15% for the next 50s when Susan releases her Hidden-Pattern Missive.」 |
 | 6 | 「Winged Bringer of Fortune」 | 「Increases Susan's ATK by 15% for the next 16s when she releases her Hidden-Pattern Missive.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | ATK % | 1.60% | 4,500 | 「Guardian's Instinct」 ×2 |
+| 7 | 10 | ATK % | 1.60% | 6,750 | 「Guardian's Instinct」 ×4 |
+| 8 | 20 | ATK % | 1.60% | 9,000 | 「Guardian's Insight」 ×2 |
+| 9 | 30 | ATK % | 1.60% | 12,500 | 「Guardian's Insight」 ×4 |
+| 10 | 40 | ATK % | 1.60% | 16,000 | 「Guardian's Gauntlet」 ×2, 「Everburning Chainsword」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Guardian's Gauntlet」 ×3, 「Everburning Chainsword」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Guardian's Gauntlet」 ×4, 「Everburning Chainsword」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Guardian's Gauntlet」 ×5, 「Everburning Chainsword」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Guardian's Legacy」 ×2, 「Everburning Chainsword」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Guardian's Legacy」 ×3, 「Everburning Chainsword」 ×2 |
+| 16 | 75 | ATK % | 3.00% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
+| 17 | 80 | ATK % | 3.00% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified Darkmatter Concentrate」 ×1, 「Ephemeral Electrified Core」 ×3, 「Old Chains」 ×3 | 6,000 |
+| 30 | 「Rectified Darkmatter Concentrate」 ×2, 「Ephemeral Electrified Core」 ×5, 「Mass-Produced Chains」 ×3 | 18,000 |
+| 40 | 「Rectified Darkmatter Concentrate」 ×4, 「Ephemeral Electrified Core」 ×10, 「Mass-Produced Chains」 ×5 | 30,000 |
+| 50 | 「Rectified Darkmatter Concentrate」 ×8, 「Ephemeral Electrified Core」 ×15, 「Newly-Forged Chains」 ×5 | 60,000 |
+| 60 | 「Rectified Darkmatter Concentrate」 ×12, 「Ephemeral Electrified Core」 ×25, 「Newly-Forged Chains」 ×8 | 96,000 |
+| 70 | 「Rectified Darkmatter Concentrate」 ×20, 「Ephemeral Electrified Core」 ×35, 「Artificed Chains」 ×5 | 144,000 |
+| Total | 「Rectified Darkmatter Concentrate」 ×47, 「Ephemeral Electrified Core」 ×93, 「Old Chains」 ×3, 「Mass-Produced Chains」 ×8, 「Newly-Forged Chains」 ×13, 「Artificed Chains」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Guardian's Instinct」 |
+| Grade 2 | 「Guardian's Insight」 |
+| Grade 3 | 「Guardian's Gauntlet」 |
+| Grade 4 | 「Guardian's Legacy」 |
+| Class material | 「Everburning Chainsword」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Susan](https://sp.csxylic.com/characters/1013/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Susan](https://sp.csxylic.com/characters/1013/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Susan, talents](https://sp.csxylic.com/characters/1013/talents/)

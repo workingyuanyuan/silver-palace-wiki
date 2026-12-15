@@ -9,8 +9,12 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+  - title: "AmicBeam/silver_palace_lab, release-talents.json"
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Red Rose"
     url: https://sp.csxylic.com/characters/1504/
+  - title: "sp.csxylic.com, Red Rose, talents"
+    url: https://sp.csxylic.com/characters/1504/talents/
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -37,6 +41,34 @@ art:
 > A most mysterious noble who can usually be found in the Midsummer Night's Ballroom. A star dancer of some renown under the spotlight, but also the one pulling the strings behind the scenes...
 > Appears to run some kind of assassination business, and has close ties with House Flora.
 
+## Base stats
+
+| Level | Ascension | HP[^2] | ATK | DEF |
+| --- | --- | --- | --- | --- |
+| 1 | 0 | 734 | 31 | 33 |
+| 20[^3] | 0 | 1,425 | 85 | 129 |
+| 20 | 1 | 1,716 | 108 | 169 |
+| 30[^3] | 1 | 2,081 | 136 | 219 |
+| 30 | 2 | 2,371 | 158 | 272 |
+| 40[^3] | 2 | 2,735 | 187 | 322 |
+| 40 | 3 | 3,026 | 209 | 376 |
+| 50[^3] | 3 | 3,390 | 238 | 426 |
+| 50 | 4 | 3,681 | 260 | 479 |
+| 60[^3] | 4 | 4,045 | 289 | 529 |
+| 60 | 5 | 4,336 | 311 | 583 |
+| 70[^3] | 5 | 4,699 | 340 | 633 |
+| 70 | 6 | 4,991 | 362 | 686 |
+| 80 | 6 | 5,355 | 390 | 737 |
+
+| Stat | Value[^2] |
+| --- | --- |
+| CRIT Rate | 5.00% |
+| CRIT DMG | 50.00% |
+| Resonance CRIT | 5.00% |
+| Resonance CRIT Multiplier | 50.00% |
+| Ultimate Charge Efficiency | 100.00% |
+| Break Exploit | 100 |
+
 ## Skills
 
 | Slot | Name[^2] |
@@ -45,6 +77,7 @@ art:
 | Skill | 「War of the Roses」 |
 | Ultimate | 「Grand Finale」 |
 | Tactical Assault | 「Epic Debut」 |
+| Passive Skill | 「Onstage Preparation」 |
 
 ### Standard Attack
 
@@ -99,6 +132,13 @@ art:
 >
 > A beautiful dancer always knows how to capture everyone's attention.
 
+### Passive Skill
+
+> Passive\
+> When a Rose Bloom explosion hits an enemy, Ignis DMG dealt by all characters in the team increases by 2% for 50s. Effect stacks up to 5 times.
+>
+> "Shhh... Behold the secret behind every flawless performance."
+
 ## 本性
 
 | 本性 | Name[^2] | Effect |
@@ -110,5 +150,51 @@ art:
 | 5 | 「Death's Malediction」 | 「Increases the CRIT Rate of all characters in the team by 18% for the next 50s when Red Rose uses her Skill.」 |
 | 6 | 「A Blooming Finale」 | 「Allows all of Red Rose's attacks to ignore 40% of the enemy's DEF. Using her Ultimate amplifies Ignis DMG for all characters in the team by 18% for the next 50s.」 |
 
+## Talents
+
+| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| --- | --- | --- | --- | --- | --- |
+| 6 | 1 | HP % | 1.60% | 4,500 | 「Saviour's Instinct」 ×2 |
+| 7 | 10 | HP % | 1.60% | 6,750 | 「Saviour's Instinct」 ×4 |
+| 8 | 20 | HP % | 1.60% | 9,000 | 「Saviour's Insight」 ×2 |
+| 9 | 30 | HP % | 1.60% | 12,500 | 「Saviour's Insight」 ×4 |
+| 10 | 40 | HP % | 1.60% | 16,000 | 「Saviour's Gauntlet」 ×2, 「Embryo in a Bottle」 ×1 |
+| 11 | 50 | Ultimate Charge Efficiency | 3.00% | 21,500 | 「Saviour's Gauntlet」 ×3, 「Embryo in a Bottle」 ×1 |
+| 12 | 55 | Ultimate Charge Efficiency | 3.00% | 27,000 | 「Saviour's Gauntlet」 ×4, 「Embryo in a Bottle」 ×1 |
+| 13 | 60 | Ultimate Charge Efficiency | 3.00% | 33,500 | 「Saviour's Gauntlet」 ×5, 「Embryo in a Bottle」 ×1 |
+| 14 | 65 | Ultimate Charge Efficiency | 3.00% | 40,000 | 「Saviour's Legacy」 ×2, 「Embryo in a Bottle」 ×2 |
+| 15 | 70 | Ultimate Charge Efficiency | 3.00% | 47,500 | 「Saviour's Legacy」 ×3, 「Embryo in a Bottle」 ×2 |
+| 16 | 75 | ATK % | 3.00% | 55,000 | 「Saviour's Legacy」 ×4, 「Embryo in a Bottle」 ×3 |
+| 17 | 80 | ATK % | 3.00% | 62,500 | 「Saviour's Legacy」 ×5, 「Embryo in a Bottle」 ×3 |
+
+## Ascension and skill materials
+
+### Ascension
+
+| Level | Materials[^2] | Ounce |
+| --- | --- | --- |
+| 20 | 「Rectified High-Temp Concentrate」 ×1, 「Can Conch」 ×3, 「Intern Maid Name Tag」 ×3 | 6,000 |
+| 30 | 「Rectified High-Temp Concentrate」 ×2, 「Can Conch」 ×5, 「Official Maid Name Tag」 ×3 | 18,000 |
+| 40 | 「Rectified High-Temp Concentrate」 ×4, 「Can Conch」 ×10, 「Official Maid Name Tag」 ×5 | 30,000 |
+| 50 | 「Rectified High-Temp Concentrate」 ×8, 「Can Conch」 ×15, 「Advanced Maid Name Tag」 ×5 | 60,000 |
+| 60 | 「Rectified High-Temp Concentrate」 ×12, 「Can Conch」 ×25, 「Advanced Maid Name Tag」 ×8 | 96,000 |
+| 70 | 「Rectified High-Temp Concentrate」 ×20, 「Can Conch」 ×35, 「Royal Maid Name Tag」 ×5 | 144,000 |
+| Total | 「Rectified High-Temp Concentrate」 ×47, 「Can Conch」 ×93, 「Intern Maid Name Tag」 ×3, 「Official Maid Name Tag」 ×8, 「Advanced Maid Name Tag」 ×13, 「Royal Maid Name Tag」 ×5 | 354,000 |
+
+### Skill level-up
+
+| Kind | Material[^4] |
+| --- | --- |
+| Grade 1 | 「Saviour's Instinct」 |
+| Grade 2 | 「Saviour's Insight」 |
+| Grade 3 | 「Saviour's Gauntlet」 |
+| Grade 4 | 「Saviour's Legacy」 |
+| Class material | 「Embryo in a Bottle」 |
+| Shared material | 「Twin Argent Strands」 |
+
+The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Red Rose](https://sp.csxylic.com/characters/1504/)
+[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Red Rose](https://sp.csxylic.com/characters/1504/)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Red Rose, talents](https://sp.csxylic.com/characters/1504/talents/)
