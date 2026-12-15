@@ -8,7 +8,7 @@ sources:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
@@ -35,4 +35,4 @@ art:
 > 粗中有細的孩子王，強勢而護短，小咯噔們都很崇拜且依賴她。​
 > 相比同歲的孩子來說更有主見、更成熟，但本質還是個直爽、外向、有活力的小朋友。
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

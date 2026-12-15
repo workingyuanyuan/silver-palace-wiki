@@ -8,7 +8,7 @@ sources:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
@@ -35,4 +35,4 @@ art:
 > 傳遞真意對大部分人來說都是個難題，對梭閃來說尤其如此，長時間的沉默鈍化了她的表達能力。
 > 如今她正在努力恢復，但仍需依賴機械鳥的輔助。多給她一些耐心吧。
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

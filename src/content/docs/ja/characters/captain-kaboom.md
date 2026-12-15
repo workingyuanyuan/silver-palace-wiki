@@ -8,7 +8,7 @@ sources:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
@@ -35,4 +35,4 @@ art:
 > 大ざっぱに見えて気が利く姉御肌、気が強く身内にはとことん甘い。隊の仲間たちからも慕われ、頼りにされている。
 > 同年代の子たちよりもしっかり者で、大人びている。本質は裏表がなく、元気いっぱいの女の子だ。
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

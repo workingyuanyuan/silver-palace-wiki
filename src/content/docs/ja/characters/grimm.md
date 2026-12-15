@@ -8,7 +8,7 @@ sources:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
@@ -35,4 +35,4 @@ art:
 > 傲慢な性格で、スクープのためなら手段を選ばない。だが、その胸には熱い理想と正義感を秘めている。
 > 情報を探り出す腕は確かではあるが……人の怒りを買うことにかけては、彼の右に出る者はいない。
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

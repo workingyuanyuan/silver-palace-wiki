@@ -8,7 +8,7 @@ sources:
   - title: "공식 사이트: 캐릭터 소개(텍스트 표)"
     url: https://silverpalace.elementagames.com/ko-kr/roles
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "「개미의 복수」 기간 한정 공연 오프닝 (2026-12-14)"
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=258
 art:
@@ -43,4 +43,4 @@ art:
 > 지금의 그녀는 남은 생을 태워 마지막 일격을 준비하고 있다.
 > 오랜 억압 끝에 터져 나온 용암, 돌처럼 부서지지 않는 육체——⟪신데렐라⟫
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

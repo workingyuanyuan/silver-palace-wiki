@@ -8,7 +8,7 @@ sources:
   - title: "공식 사이트: 캐릭터 소개(텍스트 표)"
     url: https://silverpalace.elementagames.com/ko-kr/roles
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "「개미의 복수」 기간 한정 공연 오프닝 (2026-12-14)"
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=258
 art:
@@ -43,4 +43,4 @@ art:
 > 실버니아로 돌아온 뒤 나를 바라보는 눈빛에 원망이 살짝 서려 있다. 3년 전 
 > 아무 말 없이 떠난 일을 아직도 마음에 두고 있는 듯하다.
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

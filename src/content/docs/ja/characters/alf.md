@@ -8,7 +8,7 @@ sources:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
@@ -34,4 +34,4 @@ art:
 > メイド協会のNo.49メイドを自称する、純真で不器用な少女。
 > 世間知らずで家事は苦手、人の言葉の裏も読めず、何をするにも本能任せ。だが、戦いの場では意外と頼りになる……ただし、キッチンではあの技を使わないよう、念を押しておかなくては。
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

@@ -8,7 +8,7 @@ sources:
   - title: "공식 사이트: 캐릭터 소개(텍스트 표)"
     url: https://silverpalace.elementagames.com/ko-kr/roles
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 ---
 
 | 캐릭터 | 직업 | 등급 | 속성[^1] |
@@ -34,4 +34,4 @@ sources:
 | [블루텅](/ko/characters/skink/) | 참모 | 4성 | 방사 |
 | [틴슬리](/ko/characters/tinsley/) | 우등생 | 5성 | 정화 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

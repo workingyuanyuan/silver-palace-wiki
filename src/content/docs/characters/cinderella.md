@@ -8,7 +8,7 @@ sources:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "Limited-Time Repertoire \"The Ant's Revenge\" Now Open (2026-12-14)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
 art:
@@ -41,4 +41,4 @@ art:
 > She approached the Detective for a common goal, only to drift away once their goals no longer aligned. Now, she is burning away the last vestiges of her life for a final showdown.
 > A fiery burst of magma long suppressed, a body as enduring as stone. — Recorded in "Cinderella".
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

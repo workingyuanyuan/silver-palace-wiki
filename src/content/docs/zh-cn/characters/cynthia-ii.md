@@ -8,7 +8,7 @@ sources:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
 art:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
@@ -34,4 +34,4 @@ art:
 > 被朔那家族过度宠爱的金枝玉叶，却意外地是个正直善良的好孩子。
 > 众星捧月的高贵外表下藏着细腻敏感的内心。拥有与这个年纪的女孩相符的贪玩、机灵、善良和天真，同时有一点点孤独，渴望朋友、希望与人亲近的小女孩。
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)

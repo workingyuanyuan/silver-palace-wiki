@@ -8,7 +8,7 @@ sources:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
   - title: "「蝼蚁的复仇」限时剧目开场 (2026-12-14)"
     url: https://silverpalace.elementagames.com/zh-cn/newsDetail?id=254
 art:
@@ -41,4 +41,4 @@ art:
 > 因目标相同而接近侦探，又因目标改变而分离。如今，她展现出燃尽生命最后一搏的姿态。
 > 长久压抑后迸发的岩浆，石头一般不灭的躯体——记为《灰姑娘》。
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/cbfad6c06fa0f4c338ecf0116c8d5c760e2c1ca8/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
