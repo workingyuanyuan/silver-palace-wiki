@@ -3,10 +3,6 @@ name: Check the sources
 # Compares the official notices of Silver Palace with what the pages were written from
 # (scripts/upstream.mjs, upstream/README.md). It changes no page: a difference opens or
 # updates one issue, and the issue closes when a later run finds none.
-#
-# TODO: scripts/upstream.mjs, upstream/README.md and the `upstream` script in package.json are
-# not written yet (../../../START.md, Following the sources). Until they are, the check step
-# below stops with exit 2, the code for a check that could not be made.
 
 on:
   schedule:
@@ -42,7 +38,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set +e
-          if [ ! -f scripts/upstream.mjs ]; then echo 'scripts/upstream.mjs is not written yet'; exit 2; fi
           node scripts/upstream.mjs > report.txt 2>&1
           code=$?
           cat report.txt
