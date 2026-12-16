@@ -6,7 +6,7 @@ caveat: "催化劑的名稱與效果引自 1.0.0.25 版遊戲用戶端。"
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "sp.csxylic.com：金虎眼"
     url: https://sp.csxylic.com/items/21501018/
   - title: "sp.csxylic.com：重黑鉛"
@@ -92,7 +92,7 @@ sources:
 | 「瀝青鈾」 | 「施放奇襲技命中目標時，對目標施加【創傷】。【創傷】：承受的傷害增加3%，持續20秒。」[^21] |
 | 「螢光鈾」 | 「與【創傷】一同攜帶時，【創傷】的持續時間增加至50秒。」[^22] |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^2]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [金虎眼](https://sp.csxylic.com/items/21501018/)
 [^3]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [重黑鉛](https://sp.csxylic.com/items/21501022/)
 [^4]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [方鉛礦](https://sp.csxylic.com/items/21501024/)

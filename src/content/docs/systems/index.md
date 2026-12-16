@@ -16,13 +16,13 @@ sources:
   - title: "\"Truthfinder's Warrant\" Details (2026-12-11)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=280
   - title: "AmicBeam/silver_palace_lab, release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "AmicBeam/silver_palace_lab, release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab, release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
 ---
 
 | System | In short |
@@ -39,7 +39,7 @@ sources:
 | [Character progression](/systems/character-progression/) | Six ascensions, skill levels up to 10 and 12 talent nodes per character[^4] |
 | [Upgrade materials](/systems/upgrade-materials/) | 27 skill and talent materials by class, and each character's ascension materials[^4] |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
-[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
-[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
-[^4]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
+[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
+[^4]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

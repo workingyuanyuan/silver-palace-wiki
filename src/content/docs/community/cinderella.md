@@ -709,7 +709,6 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) |
-| Note | Shown by the creator as the example of Tinsley taking a team's suppressor slot. |
 
 ## How to play
 

@@ -145,12 +145,12 @@ sources:
 | 本性 4 | +27.3% · +5.2% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
 | 本性 5 | +29.0% · +1.4% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
 | 本性 6 | +48.4% · +15.0% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
-| Measured against | First figure against 本性 0, second against the level below, as in the creator's table. |  |
+| Measured against | First figure against 本性 0, second against the level below. |  |
 
 |  | 丸子 (2026-12-14) |
 | --- | --- |
 | Tip | The creator's skill-level order is Skill first, then Ultimate as a sub-DPS or Standard Attack as main damage dealer (for Execution damage and the Standard Attack share), and Tactical Assault last. In the creator's figures, as a suppressor her damage is 25.1% Resonance and 74.9% skill damage (Skill 56.4%, Standard Attack 10.7%, Ultimate 23.2%, Tactical Assault 9.7%); as main damage dealer 30.7% Resonance, 65.8% skill damage without Execution and 3.5% Execution (Skill 61.9%, Standard Attack with Execution 23.5%, Ultimate 13.1%, Tactical Assault 1.5%). |
-| Tip | In the pinned comment the creator notes that enemy Alba and Ferrugo resistance counted as 0% in the creator experience server tests, while at launch all seven element resistances are 10%, so the actual damage of [Tinsley](/characters/tinsley/), [Morgane](/characters/morgane/), [Cynthia II](/characters/cynthia-ii/) and [Gucia](/characters/gucia/) at launch is somewhat lower. |
+| Tip | Per the creator's pinned comment, the 10% launch resistances also make the actual damage of [Morgane](/characters/morgane/), [Cynthia II](/characters/cynthia-ii/) and [Gucia](/characters/gucia/) somewhat lower than in the creator experience server tests. |
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |

@@ -8,7 +8,7 @@ sources:
   - title: "偵探實戰手冊・一 (2026-12-11)"
     url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=219
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
 ---
 
 ## 谐振效应
@@ -47,4 +47,4 @@ sources:
 | Alba | 純化 | 纯化 | 純化 | 정화 |
 | Ferrugo | 腐化 | 腐化 | 腐食 | 부식 |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)

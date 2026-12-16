@@ -16,13 +16,13 @@ sources:
   - title: "「侦探行令」说明 (2026-12-11)"
     url: https://silverpalace.elementagames.com/zh-cn/newsDetail?id=278
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
 ---
 
 | 系统 | 简述 |
@@ -39,7 +39,7 @@ sources:
 | [角色养成](/zh-cn/systems/character-progression/) | 每名角色六次突破、技能等级上限 10 与 12 个天赋节点[^4] |
 | [养成材料](/zh-cn/systems/upgrade-materials/) | 依身份区分的 27 种技能与天赋材料，以及各角色的突破材料[^4] |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
-[^2]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
-[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
-[^4]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
+[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

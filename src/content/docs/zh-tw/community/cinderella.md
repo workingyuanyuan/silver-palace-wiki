@@ -709,7 +709,6 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
 | --- | --- |
 | 成員 | [灰姑娘](/zh-tw/characters/cinderella/) + [汀思黎](/zh-tw/characters/tinsley/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [菲斯](/zh-tw/characters/feys/) |
-| 備註 | 創作者以此示範汀思黎替代隊伍裡的壓制位。 |
 
 ## 操作
 

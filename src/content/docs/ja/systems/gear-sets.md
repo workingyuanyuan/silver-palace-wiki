@@ -6,7 +6,7 @@ caveat: "セットの名前と効果はゲームクライアント1.0.0.25版の
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "sp.csxylic.com：天より授かりし王権"
     url: https://sp.csxylic.com/equipment/suit/1/
   - title: "sp.csxylic.com：奉仕と保護"
@@ -60,7 +60,7 @@ sources:
 | 「生まれながらの銀の匙」 | 「装着者の必殺技エネルギーのチャージ効率が18%上昇する。装着者が必殺技を発動すると、チーム全員の攻撃力が12%上昇する（50秒間持続）。」[^16] |
 | 「花々と運命」 | 「燃焼ダメージを与えると、装着者と同じ属性のチームメンバーの攻撃力が12%上昇する（50秒間持続）。」[^17] |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [天より授かりし王権](https://sp.csxylic.com/equipment/suit/1/)
 [^3]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [奉仕と保護](https://sp.csxylic.com/equipment/suit/2/)
 [^4]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [従者の心得](https://sp.csxylic.com/equipment/suit/3/)

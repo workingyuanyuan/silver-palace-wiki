@@ -709,7 +709,6 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
 | --- | --- |
 | メンバー | [シンデレラ](/ja/characters/cinderella/) + [ティンズリー](/ja/characters/tinsley/) + [シンシア2世](/ja/characters/cynthia-ii/) + [フェイス](/ja/characters/feys/) |
-| 注記 | ティンズリーが編成の制圧枠に入る例として制作者が示したもの。 |
 
 ## 操作
 

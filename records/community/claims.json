@@ -26509,8 +26509,8 @@
    "basis": {
     "en": "The creator's value pick: her damage with this {term:动机} at full refinement (满阶) as a share of her damage with the signature {motive:隐秘齿轮之谜}, for suppressor play and for damage-dealer play.",
     "zh-tw": "創作者純從性價比考慮的選擇：滿階時她的傷害相當於專屬{motive:隐秘齿轮之谜}的百分比，分別為壓制和輸出玩法。",
-    "ja": "制作者がコスパで選ぶ{term:动机}。完凸（满阶）時のダメージが専用{motive:隐秘齿轮之谜}の何%に当たるかを、制圧役と火力役それぞれで示したもの。",
-    "ko": "제작자가 가성비로 고른 {term:动机}. 풀 재련(满阶) 시 피해가 전용 {motive:隐秘齿轮之谜} 대비 몇 %인지를 제압 플레이와 딜러 플레이로 각각 나타낸 것."
+    "ja": "制作者がコスパで選ぶ{term:动机}。完凸（满阶）時のダメージを、専用{motive:隐秘齿轮之谜}でのダメージに対する割合で、制圧役と火力役それぞれについて。",
+    "ko": "제작자가 가성비로 고른 {term:动机}. 풀 재련(满阶) 시 피해를 전용 {motive:隐秘齿轮之谜} 착용 시 피해 대비 비율로, 제압 플레이와 딜러 플레이 각각."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26570,13 +26570,7 @@
     [
      "{chr:菲斯}"
     ]
-   ],
-   "note": {
-    "en": "Shown by the creator as the example of {chr:汀思黎} taking a team's suppressor slot.",
-    "zh-tw": "創作者以此示範{chr:汀思黎}替代隊伍裡的壓制位。",
-    "ja": "{chr:汀思黎}が編成の制圧枠に入る例として制作者が示したもの。",
-    "ko": "{chr:汀思黎}가 파티의 제압 자리를 대신하는 예로 제작자가 보여 준 편성."
-   }
+   ]
   },
   {
    "source": "wanzi-tinsley",
@@ -26671,10 +26665,10 @@
    "item": "{dupe:1}",
    "value": "+6.2% · +6.2%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26691,10 +26685,10 @@
    "item": "{dupe:2}",
    "value": "+14.3% · +7.6%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26711,10 +26705,10 @@
    "item": "{dupe:3}",
    "value": "+21.0% · +5.8%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26731,10 +26725,10 @@
    "item": "{dupe:4}",
    "value": "+27.3% · +5.2%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26751,10 +26745,10 @@
    "item": "{dupe:5}",
    "value": "+29.0% · +1.4%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26771,10 +26765,10 @@
    "item": "{dupe:6}",
    "value": "+48.4% · +15.0%",
    "basis": {
-    "en": "First figure against {dupe:0}, second against the level below, as in the creator's table.",
-    "zh-tw": "前者對比{dupe:0}，後者對比上一階，照創作者的表。",
-    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較（制作者の表のとおり）。",
-    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비(제작자 표 그대로)."
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
    },
    "cond": {
     "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
@@ -26790,10 +26784,10 @@
    "reply": "323171169633",
    "topic": "build",
    "text": {
-    "en": "In the pinned comment the creator notes that enemy {el:纯化} and {el:腐化} resistance counted as 0% in the creator experience server tests, while at launch all seven element resistances are 10%, so the actual damage of {chr:汀思黎}, {chr:摩戈}, {chr:馨西亚二世} and {chr:古科} at launch is somewhat lower.",
-    "zh-tw": "置頂留言中創作者提到，創作者體驗服實測時敵人{el:纯化}和{el:腐化}抗性在計算時按0%，公測7屬性抗性均為10%，所以{chr:汀思黎}、{chr:摩戈}、{chr:馨西亚二世}和{chr:古科}在公測的實際傷害會低一些。",
-    "ja": "固定コメントで制作者は、制作者体験サーバーでの実測では敵の{el:纯化}・{el:腐化}耐性が0%として計算されていたが、正式サービスでは7属性の耐性がすべて10%なので、{chr:汀思黎}・{chr:摩戈}・{chr:馨西亚二世}・{chr:古科}の実ダメージはやや低くなると述べている。",
-    "ko": "고정 댓글에서 제작자는 크리에이터 체험 서버 실측 때 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었지만 정식 서비스에서는 7속성 저항이 모두 10%이므로, {chr:汀思黎}·{chr:摩戈}·{chr:馨西亚二世}·{chr:古科}의 실제 피해는 조금 낮아진다고 밝혔다."
+    "en": "Per the creator's pinned comment, the 10% launch resistances also make the actual damage of {chr:摩戈}, {chr:馨西亚二世} and {chr:古科} somewhat lower than in the creator experience server tests.",
+    "zh-tw": "創作者置頂留言說，公測10%的屬性抗性也讓{chr:摩戈}、{chr:馨西亚二世}和{chr:古科}的實際傷害比創作者體驗服實測低一些。",
+    "ja": "制作者の固定コメントによれば、正式サービスの属性耐性10%により、{chr:摩戈}・{chr:馨西亚二世}・{chr:古科}の実ダメージも制作者体験サーバーでの実測よりやや低くなる。",
+    "ko": "제작자의 고정 댓글에 따르면 정식 서비스의 속성 저항 10%로 인해 {chr:摩戈}·{chr:馨西亚二世}·{chr:古科}의 실제 피해도 크리에이터 체험 서버 실측보다 조금 낮아진다."
    }
   },
   {

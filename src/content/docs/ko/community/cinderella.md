@@ -709,7 +709,6 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
 | --- | --- |
 | 멤버 | [신데렐라](/ko/characters/cinderella/) + [틴슬리](/ko/characters/tinsley/) + [신시아 2세](/ko/characters/cynthia-ii/) + [페시](/ko/characters/feys/) |
-| 비고 | 틴슬리가 파티의 제압 자리를 대신하는 예로 제작자가 보여 준 편성. |
 
 ## 조작
 

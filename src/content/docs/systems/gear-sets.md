@@ -6,7 +6,7 @@ caveat: "The gear set names and effects are quoted from game client version 1.0.
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab, release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "sp.csxylic.com, Queen's Divine Right"
     url: https://sp.csxylic.com/equipment/suit/1/
   - title: "sp.csxylic.com, To Serve and Protect"
@@ -60,7 +60,7 @@ sources:
 | 「Born With a Silver Spoon」 | 「Increases the holder's Ultimate Charge Efficiency by 18%. When the holder unleashes their Ultimate, increases the ATK of all characters in the team by 12% for 50s.」[^16] |
 | 「Flora and Fate」 | 「When the holder deals Ignis DMG, increases the ATK of all other characters in the team who share the same Reactor Attribute by 12% for 50s.」[^17] |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Queen's Divine Right](https://sp.csxylic.com/equipment/suit/1/)
 [^3]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [To Serve and Protect](https://sp.csxylic.com/equipment/suit/2/)
 [^4]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Retainer's Code](https://sp.csxylic.com/equipment/suit/3/)

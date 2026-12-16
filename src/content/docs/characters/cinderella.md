@@ -8,11 +8,11 @@ sources:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "Limited-Time Repertoire \"The Ant's Revenge\" Now Open (2026-12-14)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Cinderella"
     url: https://sp.csxylic.com/characters/1501/
   - title: "sp.csxylic.com, Cinderella, talents"
@@ -220,7 +220,7 @@ art:
 
 The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Cinderella](https://sp.csxylic.com/characters/1501/)
-[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Cinderella, talents](https://sp.csxylic.com/characters/1501/talents/)

@@ -6,9 +6,9 @@ caveat: "突破素材はキャラクターごとに、スキル・天賦素材�
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com：アーガス"
     url: https://sp.csxylic.com/characters/1007/
   - title: "sp.csxylic.com：クラティ"
@@ -148,8 +148,8 @@ sources:
 | 「ホムンクルスの胚」[^28] | 亡者、救世者、証人 | Embryo in a Bottle / 瓶中小人胚胎 / 병 속의 호문쿨루스 배아 | [アーガス](/ja/characters/argos/)、[シンシア2世](/ja/characters/cynthia-ii/)、[レッドローズ](/ja/characters/red-rose/)、[グリム](/ja/characters/grimm/)、[クランク隊長](/ja/characters/captain-kaboom/)、[グシア](/ja/characters/gucia/)、[モルガーヌ](/ja/characters/morgane/)、[コーディリア](/ja/characters/cordelia/) |
 | 「双子のシルバーストリーム」[^27] | 全クラス | Twin Argent Strands / 孿生銀河 / 孪生银河 / 쌍둥이 실버 스트림 | [探偵](/ja/characters/detective/)、[フウ](/ja/characters/alf/)、[アーガス](/ja/characters/argos/)、[シンデレラ](/ja/characters/cinderella/)、[シンシア2世](/ja/characters/cynthia-ii/)、[ファソ](/ja/characters/firtho/)、[ローレン](/ja/characters/lorin/)、[レッドローズ](/ja/characters/red-rose/)、[クラティ](/ja/characters/gratia/)、[レックス](/ja/characters/rex/)、[ベリンダ](/ja/characters/bentham/)、[グリム](/ja/characters/grimm/)、[クランク隊長](/ja/characters/captain-kaboom/)、[グシア](/ja/characters/gucia/)、[モルガーヌ](/ja/characters/morgane/)、[コーディリア](/ja/characters/cordelia/)、[スーザン](/ja/characters/susan/)、[フェイス](/ja/characters/feys/)、[ブルータング](/ja/characters/skink/)、[ティンズリー](/ja/characters/tinsley/) |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
-[^2]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^2]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^3]: バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）: [アーガス](https://sp.csxylic.com/characters/1007/)
 [^4]: バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）: [クラティ](https://sp.csxylic.com/characters/1502/)
 [^5]: バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）: [ベリンダ](https://sp.csxylic.com/characters/1008/)

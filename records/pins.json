@@ -1,7 +1,7 @@
 {
  "lab": {
   "repo": "AmicBeam/silver_palace_lab",
-  "commit": "79cfe5bbc92520315759ca2f9b821cf533d58589",
+  "commit": "c363fb4df588f95ec4259b55fb92a135dc12196b",
   "path": "packages/engine/src/data",
   "gameVersion": "1.0.0.25",
   "files": ["meta.json", "release-roster.json", "characters.json", "characterBanners.json", "release-motives.json", "release-suits.json", "release-catalysts.json", "release-talents.json"]

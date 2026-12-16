@@ -6,7 +6,7 @@ caveat: "Each refinement level gives the passive its own numbers; the passive's 
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab, release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "sp.csxylic.com, The Doppelganger Mystery"
     url: https://sp.csxylic.com/motives/12051001/
   - title: "silverpalacearchive.com, The Doppelganger Mystery"
@@ -1383,7 +1383,7 @@ sources:
 | 4 | 「The character using this Motive gains 14% ATK and deals 17.5% more Ferrugo DMG.」 |
 | 5 | 「The character using this Motive gains 16% ATK and deals 20% more Ferrugo DMG.」 |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Doppelganger Mystery](https://sp.csxylic.com/motives/12051001/)
 [^3]: English game text, as silverpalacearchive.com publishes it: [The Doppelganger Mystery](https://silverpalacearchive.com/motives/riddle-of-the-other-half-001)
 [^4]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Ordinance Mystery](https://sp.csxylic.com/motives/12051002/)

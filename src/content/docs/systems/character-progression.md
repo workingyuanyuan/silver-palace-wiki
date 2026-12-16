@@ -6,11 +6,11 @@ caveat: "Level-up costs count from the level a character is at: level 1 to 2 tak
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com, Detective"
     url: https://sp.csxylic.com/characters/1001/
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com, Morgane, talents"
     url: https://sp.csxylic.com/characters/1507/talents/
   - title: "sp.csxylic.com, Argos, talents"
@@ -177,9 +177,9 @@ The four skills, Standard Attack, Skill, Ultimate and Tactical Assault, each cos
 
 Nodes 1 to 4 are the four skills and node 5 the passive skill. The stat and value of nodes 6 to 17 depend on the character: its page.
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective](https://sp.csxylic.com/characters/1001/)
-[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^4]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Morgane, talents](https://sp.csxylic.com/characters/1507/talents/)
 [^5]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos, talents](https://sp.csxylic.com/characters/1007/talents/)
 [^6]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective, talents](https://sp.csxylic.com/characters/1001/talents/)

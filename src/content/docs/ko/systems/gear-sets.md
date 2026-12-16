@@ -6,7 +6,7 @@ caveat: "세트의 이름과 효과는 게임 클라이언트 1.0.0.25 버전의
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab: release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "sp.csxylic.com: 왕권신수설"
     url: https://sp.csxylic.com/equipment/suit/1/
   - title: "sp.csxylic.com: 봉사와 보호"
@@ -60,7 +60,7 @@ sources:
 | 「타고난 은수저」 | 「착용 캐릭터의 필살기 충전 효율이 18% 증가한다. 캐릭터가 필살기를 발동하면 파티 내 모든 캐릭터의 공격력이 12% 증가한다, 지속시간: 50초.」[^16] |
 | 「꽃들과 운명」 | 「연소 속성 피해를 주면 착용 캐릭터가 파티 내 자신과 속성이 같은 다른 캐릭터의 공격력을 12% 증가시킨다, 지속시간: 50초.」[^17] |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [왕권신수설](https://sp.csxylic.com/equipment/suit/1/)
 [^3]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [봉사와 보호](https://sp.csxylic.com/equipment/suit/2/)
 [^4]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [시종의 규범](https://sp.csxylic.com/equipment/suit/3/)

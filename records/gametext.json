@@ -1,7 +1,7 @@
 {
  "_about": "Written by pipeline/build_gametext.py; do not edit. Game text in every page language (en, zh-TW, zh-CN, ja, ko): zh-CN the pinned game data (records/pins.json), en/zh-TW/ja/ko the global client text as sp.csxylic.com publishes it (data version 1.0.0.25), Motive effects en from silverpalacearchive.com, zh-TW the OpenCC s2tw conversion of the Simplified text, ja and ko the Simplified text (AGENTS.md, Decisions). Names with no string in a language: the Simplified name, zh-TW its s2tw conversion. `sp`/`archive`: the page each record was read from.",
  "gameVersion": "1.0.0.25",
- "commit": "79cfe5bbc92520315759ca2f9b821cf533d58589",
+ "commit": "c363fb4df588f95ec4259b55fb92a135dc12196b",
  "read": "2026-12-15",
  "professions": {
   "亡者": {

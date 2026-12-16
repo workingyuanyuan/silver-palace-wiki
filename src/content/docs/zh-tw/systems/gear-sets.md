@@ -6,7 +6,7 @@ caveat: "套裝的名稱與效果引自 1.0.0.25 版遊戲用戶端。"
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "sp.csxylic.com：天授君權"
     url: https://sp.csxylic.com/equipment/suit/1/
   - title: "sp.csxylic.com：服務與保護"
@@ -60,7 +60,7 @@ sources:
 | 「天生銀湯匙」 | 「使裝備角色絕技準備效率增加18%。當角色施放絕技時，全隊攻擊力提升12%，持續50秒。」[^16] |
 | 「群花與命運」 | 「造成燃燒屬性傷害時，裝備角色會使全隊與自身屬性相同的其他角色攻擊力提升12%，持續50秒。」[^17] |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [天授君權](https://sp.csxylic.com/equipment/suit/1/)
 [^3]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [服務與保護](https://sp.csxylic.com/equipment/suit/2/)
 [^4]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [侍從的準則](https://sp.csxylic.com/equipment/suit/3/)

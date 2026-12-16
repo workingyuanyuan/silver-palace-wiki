@@ -2,6 +2,11 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-16: main merged into the community watch branch
+
+- Claude Opus 5.5 merged `main` (game data pin c363fb4) into `scout/community`. Only this log conflicted; both entries kept. `build_community.py` rerun on the merged records: the home pages' community row now counts 34 videos.
+- Prose reader (Sonnet): 371 units, 7 flagged, all in the new Tinsley and Cinderella claims; fixed in the records, none accepted. The note on the Cinderella team with Tinsley as suppressor removed (it repeated the label); "as in the creator's table" dropped from the six Tinsley 本性 bases; the ja and ko basis of the value Motive pick reworded; the pinned-comment tip now names only the three other characters it adds, since every gain row already gives the 0% and 10% resistances. Second pass: 10 units, none flagged. `pnpm verify` passes.
+
 ## 2026-12-16: community watch, three guides
 
 - Unattended run of the guide watch: 88 candidates; 3 taken, 69 declined in `records/community/seen.json`, 16 left to wait.
@@ -9,6 +14,13 @@ Who wrote and checked what. Newest first.
 - Checked by Gemini through `agy`, which got each video in 60-second chunks and judged every claim. Of 96, 65 were ok, 31 partly, none wrong. A writer settled each partly claim against the frames: 8 fixed, 23 kept, most because the missing part comes just after a chunk's end.
 - By hand, for `check_prose.py`: two sign-in clauses removed, the table-gauge clause removed from six Tinsley gain bases ("does not say"), and three hedge words reworded.
 - Not run: the prose reader, because the run's sandbox refuses `node scripts/prose-review.mjs run`. `pnpm verify` fails only on the 76 pages whose new units the ledger lacks.
+
+## 2026-12-16: game data pin moved to c363fb4
+
+- `pnpm upstream` reported new game data (c363fb4df5, pinned 79cfe5bbc9) and the PlayStation 5 FAQ notice changed in five languages.
+- The FAQ notice: title and text equal, in every language, to the copy the Systems pages were written from (cached 2026-12-14); only its server time differs. The manifest had no hash for it, so the line was the missing record, not a change.
+- The pin: none of the eight data files the pages read changed between the two commits (the lab changed only a character's combo data, which no page uses); `meta.json` still gives 1.0.0.25. The pipeline, rerun at the new pin, changed nothing but the commit in the source links; the hand-written Systems index and elements pages got the same link change.
+- `pnpm verify` passes.
 
 ## 2026-12-15: character progression, talents and the passive skill
 

@@ -8,11 +8,11 @@ sources:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "「蝼蚁的复仇」限时剧目开场 (2026-12-14)"
     url: https://silverpalace.elementagames.com/zh-cn/newsDetail?id=254
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com：边沁"
     url: https://sp.csxylic.com/characters/1008/
   - title: "sp.csxylic.com：边沁：天赋"
@@ -201,7 +201,7 @@ art:
 
 各技能等级、被动技能与各天赋节点所需的数量与盎司：[角色养成](/zh-cn/systems/character-progression/)。
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: 1.0.0.25 版游戏客户端数据与文字，由 sp.csxylic.com 公开: [边沁](https://sp.csxylic.com/characters/1008/)
-[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^4]: 1.0.0.25 版游戏客户端数据，由 sp.csxylic.com 公开: [边沁：天赋](https://sp.csxylic.com/characters/1008/talents/)

@@ -84,7 +84,12 @@
   "zh-tw/106": "d449aaa0ea6c6c5f",
   "zh-cn/105": "b8437cbf48debc83",
   "ja-jp/108": "8a854c5deb89fe27",
-  "ko-kr/109": "751d04cf9ea47f05"
+  "ko-kr/109": "751d04cf9ea47f05",
+  "en-us/196": "6559b7b0bfa13cc1",
+  "zh-tw/195": "9fbe261562f6e5c4",
+  "zh-cn/194": "c4f732620c812b16",
+  "ja-jp/197": "21de58f317dec540",
+  "ko-kr/198": "44d0e797b4425889"
  },
  "charHash": {
   "en-us/0": "2c0f7014ca64c1ba",
@@ -198,5 +203,5 @@
   "ko-kr/20": "b8e623c33a9a1010",
   "ko-kr/21": "594382bc17f06648"
  },
- "dataHead": "79cfe5bbc92520315759ca2f9b821cf533d58589"
+ "dataHead": "c363fb4df588f95ec4259b55fb92a135dc12196b"
 }

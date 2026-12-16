@@ -6,7 +6,7 @@ caveat: "효과 텍스트는 1.0.0.25 버전 게임 데이터의 간체 중국�
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab: release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "sp.csxylic.com: 거울 속 너와 나의 수수께끼"
     url: https://sp.csxylic.com/motives/12051001/
   - title: "sp.csxylic.com: 질서와 형벌의 수수께끼"
@@ -1239,7 +1239,7 @@ sources:
 | 4 | 「启用该动机的角色攻击力提升14%。启用该动机的角色腐化伤害增加17.5%。」 |
 | 5 | 「启用该动机的角色攻击力提升16%。启用该动机的角色腐化伤害增加20%。」 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [거울 속 너와 나의 수수께끼](https://sp.csxylic.com/motives/12051001/)
 [^3]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [질서와 형벌의 수수께끼](https://sp.csxylic.com/motives/12051002/)
 [^4]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [피터팬 수수께끼](https://sp.csxylic.com/motives/12051003/)
