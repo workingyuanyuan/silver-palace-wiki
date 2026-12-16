@@ -1,12 +1,12 @@
 ---
 title: "尔阁攻略"
-description: "8 份 Bilibili 玩家攻略对尔阁的建议：评价、养成、动机与装备、配队、操作。"
+description: "9 份 Bilibili 玩家攻略对尔阁的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥的 9 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
 lastVerified: 2026-12-16
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
@@ -140,6 +142,13 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | 成员 | [尔阁](/zh-cn/characters/argos/) + [边沁](/zh-cn/characters/bentham/) + [汀思黎](/zh-cn/characters/tinsley/) + [库拉蒂](/zh-cn/characters/gratia/) |
+
+### 尔阁队
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 成员 | [尔阁](/zh-cn/characters/argos/) + [咯噔队长](/zh-cn/characters/captain-kaboom/) + [边沁](/zh-cn/characters/bentham/) |
+| 备注 | 创作者说四星凝结属性辅助尔阁在1.0版本配队就业有限；第四位放任意生存位。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

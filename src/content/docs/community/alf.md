@@ -1,11 +1,11 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 11 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 12 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -23,6 +23,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -67,6 +69,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | Reason | In the creator's test, [Alf](/characters/alf/) at level 70 with unenhanced gear beat a level-110 final boss in two and a half minutes. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Alf](/characters/alf/) as a 4-star Ignis Resonance damage dealer. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |

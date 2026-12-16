@@ -1,11 +1,11 @@
 ---
 title: "法索攻略"
-description: "14 份 Bilibili 玩家攻略對法索的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "16 份 Bilibili 玩家攻略對法索的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Firtho guide"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、叫我棉被、棉花大哥哥、缥缈群星、树池来了的 14 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到的 16 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
 lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）。"
 sources:
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！（Bilibili，卡特亚，2026-12-14）"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
@@ -37,6 +39,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## 定位與評價
@@ -83,6 +87,10 @@ sources:
 | --- | --- |
 | 理由 | 創作者把她定位為可以提升全隊攻擊力以及全隊回能的生存位，簡單好用。 |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把開服主線就能獲得的四星輻射屬性治療[法索](/zh-tw/characters/firtho/)，當作沒有[庫拉蒂](/zh-tw/characters/gratia/)時不錯的下位選擇：長按技能給全隊加攻和持續治療。 |
+
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者稱她是4星生存位：開荒期如果沒有[庫拉蒂](/zh-tw/characters/gratia/)又缺生存位，直接帶[法索](/zh-tw/characters/firtho/)就行。 |
@@ -93,6 +101,17 @@ sources:
 | 理由 | 創作者指出她的技能和絕技強擊飛，自身減傷、增傷和回血一體。 |
 | 理由 | 在一則談生存位的留言下，創作者回覆說這遊戲唯一能用的就是[法索](/zh-tw/characters/firtho/)。 |
 | 理由 | 被問到別人多把她排T2或T3、這裡卻排夯是否確定，創作者回覆說百分百確定：在創作者體驗服用高難本測過通關時長，[法索](/zh-tw/characters/firtho/)進隊提升很大。 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者說[法索](/zh-tw/characters/firtho/)是能增加全隊絕技積攢效率的支援角色，自身的增益機制非常優秀。 |
+
+## 抽取
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 四星輻射屬性的生存位角色，遊戲主線就能免費獲取；創作者說如果開荒期沒有抽到[庫拉蒂](/zh-tw/characters/gratia/)且缺乏生存位，[法索](/zh-tw/characters/firtho/)就是最泛用的生存位角色。 |
+| 技巧 | 創作者說[法索](/zh-tw/characters/firtho/)和[菲斯](/zh-tw/characters/feys/)都屬於增益機制很不錯的角色，開荒階段新手完全可以依自己的喜好選擇，哪個練度高就練誰。 |
 
 ## 等級、技能與本性
 
@@ -208,6 +227,10 @@ sources:
 | --- | --- |
 | 技巧 | 創作者說這角色內測主線會送，如果公測還送的話，直接鎖死在4號位。 |
 
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 出招順序 | 長按技能（入場長按E消耗針劑）；絕技 → 常規攻擊 ×5（期間還能減傷）；切人 |
+
 ## 操作
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -229,3 +252,7 @@ sources:
 |  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者在這隊裡把[法索](/zh-tw/characters/firtho/)的基礎打法當成掛件，偶爾用奇襲技續上增益就行。 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者說[法索](/zh-tw/characters/firtho/)的操作對手殘黨玩家非常友好。 |

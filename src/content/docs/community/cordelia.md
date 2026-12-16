@@ -1,14 +1,14 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 18 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 19 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1G1ywzxEYy/
@@ -18,8 +18,6 @@ sources:
     url: https://www.bilibili.com/video/BV1zQC4zeEwu/
   - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
-  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
-    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
   - title: "【白银之城】入坑必看！超详细战斗机制讲解！如何成为白银高手？战斗系统从入门到精通攻略！谐振效果＋派生攻击＋反应釜催化剂一次讲清 (Bilibili, 梦轩dada, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1sryczgEmk/
   - title: "【白银之城】公测开荒如何最速变强？全面解析：战斗/配队/养成/玩法/肉鸽黑科技构筑 (Bilibili, 叫我棉被, 2026-12-12)"
@@ -36,6 +34,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -46,6 +46,8 @@ sources:
     url: https://www.bilibili.com/video/BV1THCRzfEGB/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## Role and rating
@@ -73,10 +75,6 @@ sources:
 |  | 绝不是dd (2026-12-12) |
 | --- | --- |
 | Tip | She can fill in if you did not pull [Cinderella](/characters/cinderella/); once you have an Ignis main DPS, she is no longer needed. |
-
-|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
-| --- | --- |
-| Reason | In the creator's demonstration team she is the sub-DPS, who stays on the field until the enemy's stun bar breaks. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
 | --- | --- |
@@ -106,6 +104,10 @@ sources:
 | --- | --- |
 | Reason | For the second slot the creator calls [Cordelia](/characters/cordelia/) the obvious sub-DPS in 1.0: she breaks toughness fast and applies stun vulnerability. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Cordelia](/characters/cordelia/) as a 4-star Ignis suppression sub-DPS, the core sub-DPS of [Cinderella](/characters/cinderella/) and a very handy breaker in direct-damage teams. |
+
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates her, a pre-registration reward, as the suppressor with the shortest field time (about 7 seconds standing alone) and excellent swap timing, the best suppressor for Ignis teams; her high Ultimate charge needs make early open-world play less comfortable. |
@@ -117,6 +119,10 @@ sources:
 |  | 树池来了 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her an Ignis break damage dealer who is slow to start her attacks, has no invincibility on her skills and is easily interrupted by bosses. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | A 4-star Ignis Skill breaker (战技压制): the creator says the continuous damage of her chainsaw Stuns enemies fairly fast and speeds up the team's attack rhythm. |
 
 ## Level, skills and copies
 
@@ -254,6 +260,10 @@ sources:
 | Combo 1 (连段手法一) | Skill → Skill → Standard Attack → Parry → Standard Attack → Charged Attack (From the card: the first Skill starts the saw for about three seconds, the second cancels it; hold Standard Attack at the end for the two-stage chainsaw) |
 | Combo 2 (连段手法二), against enemies that attack often | Parry → Standard Attack → Standard Attack → Parry → Standard Attack → Charged Attack (A successful right-click parry, a Standard Attack counter, Standard Attack, parry, Standard Attack; with two chainsaw bars hold for the two-stage chainsaw, otherwise start over). The card's note: the combo that opens with two Skill presses is easily interrupted by targets that attack often, so this one suits them better. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Rotation | Skill → basic attack string → hold basic attack (the Skill puts her on her vehicle to build its speed (转速); after a round of basic attacks, hold the basic attack for a charged attack that breaks); Ultimate → Standard Attack → hold basic attack (the Ultimate gives speed and leads into the fourth basic attack; then hold again to break) |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Rotation | Ultimate → Skill (Fill the energy bar quickly); Standard Attack (When the bar is full, the derived attack of Standard Attack spends it for an enhanced Charged Attack) |
@@ -270,6 +280,11 @@ sources:
 | --- | --- |
 | Skill combo (技能连) | Skill (In a real fight she is left on the field to finish it on her own); switch; Standard Attack → Parry → Standard Attack → Charged Attack (Back on the field: Standard Attack, then a parry (化解) that cancels the third hit at once, then the fourth hit and the heavy attack; after the fourth hit you may switch out or not, as you choose) |
 | Ultimate combo (绝技连) | Ultimate → Standard Attack → Charged Attack (Ultimate, then the fourth hit of Standard Attack, then the heavy attack). When the Ultimate is ready, use it and follow up; there is no strict requirement. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says [Cordelia](/characters/cordelia/) is especially good if you happen to have [Cinderella](/characters/cinderella/) (jokingly: her pumpkin carriage becomes a truck). |
+| Tip | Without [Cinderella](/characters/cinderella/) that is fine too: the creator says [Cordelia](/characters/cordelia/) is a strong breaker in her own right and easily makes a finished team (毕业) with the Detective. |
 
 ## How to play
 
@@ -302,3 +317,11 @@ sources:
 | --- | --- |
 | Tip | To get the most out of her toughness damage, aim for her two-stage chainsaw Charged Attack: it needs two full chainsaw bars (the little gear left of the bar spins) and must follow her fourth Standard Attack hit; holding in place does not release it. |
 | Tip | The creator wants this in muscle memory: between her third and fourth Standard Attack hits, right-click for the special parry, which earns a whole chainsaw bar; never go straight from the third hit to the fourth. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator advises against using her Ultimate as soon as she enters: finish one set first, then use the Ultimate and chain basic attacks to break. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Tip | Bring her in, break the enemy with one full combo, then switch to the main DPS for the burst. |

@@ -1,12 +1,12 @@
 ---
 title: "アーガス攻略"
-description: "Bilibiliのプレイヤー攻略 8 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 9 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "尔阁攻略"
   - "아르고스 공략"
-appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥の攻略 8 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14、2026-12-16 確認）"
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥の攻略 9 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14、2026-12-16 確認）"
 lastVerified: 2026-12-16
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili、春风满马、2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili、凉夏喵、2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili、梦轩dada、2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili、叫我棉被、2026-12-14）"
@@ -140,6 +142,13 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | メンバー | [アーガス](/ja/characters/argos/) + [ベリンダ](/ja/characters/bentham/) + [ティンズリー](/ja/characters/tinsley/) + [クラティ](/ja/characters/gratia/) |
+
+### アーガス編成
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| メンバー | [アーガス](/ja/characters/argos/) + [クランク隊長](/ja/characters/captain-kaboom/) + [ベリンダ](/ja/characters/bentham/) |
+| 注記 | 制作者いわく、星4の凍結属性サポートアーガスは1.0では使える編成が限られる。4人目は任意の生存役。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

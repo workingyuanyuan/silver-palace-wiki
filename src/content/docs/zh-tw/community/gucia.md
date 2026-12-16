@@ -1,11 +1,11 @@
 ---
 title: "古科攻略"
-description: "8 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "9 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Gucia guide"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、树池来了的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了的 9 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
 lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
@@ -19,6 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
@@ -151,6 +153,13 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | 出招順序 | 長按技能（透過各種行為累積【學術熱忱】，攢滿後長按技能，為敵方施加純化傷害易傷） |
+
+### 偵探隊
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 成員 | [古科](/zh-tw/characters/gucia/) + [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [汀思黎](/zh-tw/characters/tinsley/) |
+| 備註 | 創作者把古科定位為四星純化屬性的諧振支援輔助，認為她在1.0版本暫時沒有合適的就業環境，建議以這套作為一種選擇，第四位放任意生存位。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

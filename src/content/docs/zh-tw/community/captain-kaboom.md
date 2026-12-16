@@ -1,12 +1,12 @@
 ---
 title: "咯噔隊長攻略"
-description: "12 份 Bilibili 玩家攻略對咯噔隊長的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "13 份 Bilibili 玩家攻略對咯噔隊長的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Captain Kaboom guide"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
   - "덜커덩 팀장 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、叫我棉被、丸子、在下油甘、春风满马、梦轩dada、棉花大哥哥、树池来了的 12 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、叫我棉被、丸子、在下油甘、春风满马、凉夏喵、梦轩dada、棉花大哥哥、树池来了的 13 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
 lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、叫我棉被 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV1PDCdzZEfB/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
@@ -66,6 +68,10 @@ sources:
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
 | 理由 | 創作者認為解鎖本性 2及以上的她，前期開荒綜合體驗僅次於[灰姑娘](/zh-tw/characters/cinderella/)。 |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把[咯噔隊長](/zh-tw/characters/captain-kaboom/)定位為輻射屬性的壓制副C，靠長按A轉圈打傷害和破盾，不太剛需技能去破盾。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -203,6 +209,10 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | 出招順序 | 技能 → 蓄力攻擊（用技能配合蓄力攻擊持續削減敵人） |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者認為[咯噔隊長](/zh-tw/characters/captain-kaboom/)在機制上比較契合異常C的[邊沁](/zh-tw/characters/bentham/)和直傷C的[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

@@ -1,11 +1,11 @@
 ---
 title: "모르가네 공략"
-description: "Bilibili 플레이어 공략 13건의 모르가네 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 14건의 모르가네 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Morgane guide"
   - "摩戈攻略"
   - "モルガーヌ攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume의 공략 13건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume의 공략 14건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
 lastVerified: 2026-12-16
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
@@ -23,6 +23,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV11ZCDzmES1/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -78,6 +80,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
 | 이유 | 제작자는 [모르가네](/ko/characters/morgane/)를 공명 체계의 서포터로 본다. 제작자의 정리로는 [렉스](/ko/characters/rex/), [알프](/ko/characters/alf/), [벤담](/ko/characters/bentham/) 같은 공명 캐릭터에게 치명 18% 증폭을, 팀 전체에 피해 심화 12%를 주므로 어느 파티의 4번 자리에도 들어갈 수 있다. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 [모르가네](/ko/characters/morgane/)를 5성 부식 속성 공명 서포터로 보며, 1.0에서 유일한 5성 공명 서포터라고 한다. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -192,6 +198,11 @@ sources:
 |  | 黑礼服え (2026-12-14) |
 | --- | --- |
 | 스킬 순서 | 스킬(적에게 고통(苦痛)을 쌓는다. 적 HP 바 아래의 중첩 수를 본다); 차지 공격(10중첩이면 특수 강공격이 해제된다. 길게 눌러 팀에 공명 치명 18%를 준다); 필살기(준비됐으면) |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 팁 | [모르가네](/ko/characters/morgane/)는 마지막에 필살기로 파티를 강화하면 자동으로 다음 팀원에게 교체되므로, 제작자는 파티 순서를 [모르가네](/ko/characters/morgane/) 다음에 브레이크용 서브 딜러를 두라고 한다. |
+| 팁 | 제작자에 따르면 [모르가네](/ko/characters/morgane/)는 이상(异常) 딜러 [렉스](/ko/characters/rex/)와 함께 쓰면 성능이 아주 좋고, 둘을 다 뽑으면 이상 파티가 확 살아난다. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

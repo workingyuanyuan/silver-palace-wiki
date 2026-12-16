@@ -1,11 +1,11 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 12 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Feys from 14 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -33,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## Role and rating
@@ -70,6 +74,10 @@ sources:
 | Reason | For the fourth, sustain slot the creator picks [Feys](/characters/feys/): she shields the team, raises its Ultimate charge and adds team ATK, a good all-rounder. |
 | Reason | The creator's card adds up her buffs to 28% team ATK and 54.5% team Ultimate charge efficiency, each lasting 50 s. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Feys](/characters/feys/), a 4-star Gravitas survival character, as another fallback without [Gratia](/characters/gratia/): after her Skill, a held basic attack spends all her bullets to shield the team, and her Ultimate raises the team's ATK. |
+
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls her a 4-star survival character who also gives the team shields and charge efficiency, a good choice early on without [Gratia](/characters/gratia/). |
@@ -82,11 +90,24 @@ sources:
 | --- | --- |
 | Reason | The creator places her in NPC because the game has many invincibility frames, so survival characters are little needed; the creator expects her standing to rise once harder survival stages come. |
 
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says she gives the whole team shields and skill charge efficiency (技能积攒效率). |
+
 ## Pulls
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
 | Advice | She is featured together with [Cinderella](/characters/cinderella/) in version 1.0, so the creator expects that pulling for [Cinderella](/characters/cinderella/) will most likely bring her too. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Advice | Since the Abyss (深渊) calls for several teams, the creator says [Feys](/characters/feys/) is worth raising if you pull her. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Tip | A 4-star Gravitas survival character; the creator says that early on without [Gratia](/characters/gratia/), the usual choice is between [Feys](/characters/feys/) and [Firtho](/characters/firtho/). |
+| Tip | The creator says [Firtho](/characters/firtho/) and [Feys](/characters/feys/) both have very good buffing kits; in early progression new players can pick by their own taste and raise whichever is better invested. |
 
 ## Level, skills and copies
 
@@ -202,6 +223,10 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls her the best transitional survival character for the first team, since [Firtho](/characters/firtho/) goes to support the second team. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Rotation | basic attack string; Ultimate → Skill (She enters her aiming state); hold basic attack (Hold basic attack until every bullet is spent); Standard Attack → switch (One more basic attack and you can switch straight out) |
 
 ## How to play
 

@@ -1,11 +1,11 @@
 ---
 title: "菲斯攻略"
-description: "12 份 Bilibili 玩家攻略对菲斯的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "14 份 Bilibili 玩家攻略对菲斯的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Feys guide"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 12 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到的 14 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
 lastVerified: 2026-12-16
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？（Bilibili，老懂是我了_DongGaming，2026-12-14）"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
@@ -33,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## 定位与评价
@@ -70,6 +74,10 @@ sources:
 | 理由 | 四号位生存位，创作者选[菲斯](/zh-cn/characters/feys/)：能套盾，提高全队大招回能，还能加一波全队攻击力，是相当不错的全面手。 |
 | 理由 | 创作者的卡片把她的增益加总为全队28%攻击力与54.5%大招回能，持续时间都是50秒。 |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者把四星重力属性生存位[菲斯](/zh-cn/characters/feys/)也当作没有[库拉蒂](/zh-cn/characters/gratia/)时的下位选择：放技能后长按A消耗所有子弹给全队套盾，有大开大还能给全队加攻。 |
+
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 技巧 | 创作者称她是4星生存位，也能为全队提供护盾和充能效率提升，开荒期如果没有[库拉蒂](/zh-cn/characters/gratia/)，她也是个不错的选择。 |
@@ -82,11 +90,24 @@ sources:
 | --- | --- |
 | 理由 | 创作者把她放在NPC，是因为这游戏有很多无敌帧，导致生存位需求不大；后面出了高压生存本，她的地位就能上升。 |
 
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者说[菲斯](/zh-cn/characters/feys/)能为全队提供护盾和技能积攒效率。 |
+
 ## 抽取
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
 | 建议 | 她在1.0版本与[灰姑娘](/zh-cn/characters/cinderella/)同池UP，创作者认为抽[灰姑娘](/zh-cn/characters/cinderella/)大概率能抽出她。 |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 建议 | 创作者说考虑到深渊需要培养多队，抽到[菲斯](/zh-cn/characters/feys/)后可以去培养一下。 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 四星重力属性的生存位角色；创作者说开荒期如果没有[库拉蒂](/zh-cn/characters/gratia/)，一般都是在[菲斯](/zh-cn/characters/feys/)和[法索](/zh-cn/characters/firtho/)之间做选择。 |
+| 技巧 | 创作者说[法索](/zh-cn/characters/firtho/)和[菲斯](/zh-cn/characters/feys/)都属于增益机制很不错的角色，开荒阶段新手完全可以依自己的喜好选择，哪个练度高就练谁。 |
 
 ## 等级、技能与本性
 
@@ -202,6 +223,10 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 创作者认为她是一队最适合的过渡生存位，毕竟[法索](/zh-cn/characters/firtho/)要去二队支援。 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 出招顺序 | 一套普攻；绝技 → 技能（进入瞄准状态）；长按普攻（常规攻击按住不放，直到消耗完全部子弹）；常规攻击 → 切人（再按一次常规攻击就能直接切走） |
 
 ## 操作
 

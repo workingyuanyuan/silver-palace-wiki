@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-16: community watch, two guides
+
+- Unattended run of the guide watch: 19 candidates; 2 taken, 5 declined in `records/community/seen.json`, 12 left to wait.
+- Taken: 午觉已到's five low-cost characters (`wujiaoyidao-free-characters`, 23 claims) and 凉夏喵's Cinderella guide with a role note on every character (`liangxiamiao-cinderella`, 44 claims). Each was read from 1080p frames every 3 s, Qwen3-ASR speech, description and creator comments; names and numbers from the burned-in subtitles and game screens. Claude Opus 5.5 subagents (effort high) wrote the claims, one per video.
+- Checked by Gemini through `agy`, which got each video in 60-second chunks and judged every claim: of 67, 51 ok and 16 partly, none wrong. Claude Opus 5.5 settled each partly claim: 4 reworded (the Detective's combo named as the one on screen, 馨西亚二世's bar filled by Skill or Ultimate, 摩戈's "easy to play" dropped as a pun on her wheelchair, 格林's fourth slot a survival character and an unconfirmed "performs well" dropped); 12 kept, because the missing part lies across a chunk boundary and the neighbouring chunk confirms it.
+- Not run: the prose reader, because the run's sandbox refuses `node scripts/prose-review.mjs run`. `pnpm verify` fails only on the 80 pages whose new units the ledger lacks. The home pages' community row (34 videos, now 36) is left for an attended session, since an unattended run may not change it.
+
 ## 2026-12-16: main merged into the community watch branch
 
 - Claude Opus 5.5 merged `main` (game data pin c363fb4) into `scout/community`. Only this log conflicted; both entries kept. `build_community.py` rerun on the merged records: the home pages' community row now counts 34 videos.
