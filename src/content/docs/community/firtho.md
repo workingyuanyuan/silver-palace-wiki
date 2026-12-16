@@ -5,8 +5,8 @@ aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -25,8 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -139,11 +139,12 @@ sources:
 | Gear set | Hippocratic Oath |
 | Epiphanies | 亡者归途 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Heart Rate Mystery |
 | Gear set | Hippocratic Oath |
-| Epiphanies | 亡者归途, 通行的代价 |
+| Epiphanies | 亡者归途 |
+| Substats | 绝技准备效率、生命值、技能等级、全技能等级 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -190,9 +191,9 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry; hold Skill (Spends her own HP to heal the team and raise its ATK by 12%); Ultimate (If it is ready); switch |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Reason | The creator says her extra Reactor energy recovery gives her wider use, so she fits most teams, though the Reactor catalysts still go to the main damage dealer or the suppression character. |
+| Rotation | Standard Attack (Fill the energy bar); hold Skill (When full, it buffs the whole team); Ultimate |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

@@ -1,12 +1,12 @@
 ---
 title: "阿芙攻略"
-description: "10 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "11 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Alf guide"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了的 11 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
@@ -144,12 +146,13 @@ sources:
 | 啟示 | 直到死亡分離我們 |
 | 備註 | 求知欲之謎與雛鳥破殼之謎並列次選。卡上的加點順序：常規攻擊 > 技能 > 絕技 = 奇襲技。卡片的啟示欄另列四項屬性：諧振暴傷、諧振暴擊、攻擊力%、燃燒傷害。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 套裝 | 群花與命運 |
-| 催化劑 | 異火鹽、異火礦 |
+| 動機 | 求知欲之謎、白銀失竊之謎、圍獵者之謎 |
+| 套裝 | 生命偽像 |
+| 催化劑 | 夜明方、濃硝酸 |
 | 啟示 | 直到死亡分離我們 |
-| 備註 | 卡上她的第三個反應釜寫作濃硫酸。行裝欄還列出復返的時序；隊內壓制或治療角色帶方鉛礦、壓縮鎢、紅蓮玉。 |
+| 副屬性 | 諧振暴擊、諧振爆傷、攻擊力、絕技準備效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -216,12 +219,16 @@ sources:
 | --- | --- |
 | 出招順序 | 奇襲技入場；技能（短按進入射擊狀態）；常規攻擊（連點打空子彈）；蓄力攻擊（子彈打完後用蓄力攻擊打出強化射擊）；絕技；長按普攻（絕技結束後再打出一次強化射擊，完成爆發） |
 
-### 阿芙的推薦配隊
+### 阿芙隊
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 成員 | [阿芙](/zh-tw/characters/alf/) + [汀思黎](/zh-tw/characters/tinsley/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/) + [摩戈](/zh-tw/characters/morgane/)或[古科](/zh-tw/characters/gucia/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
-| 備註 | 卡上欄位：副C四選一；輔助三人任選一位；生存位三選一。 |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/)或[梭閃](/zh-tw/characters/susan/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 四星燃燒屬性的諧振C。副C選當前版本壓制最快的汀思黎；支援位也可以替換為四星的梭閃。一圖流與反應釜卡按庫拉蒂、摩戈、汀思黎、阿芙的順序編隊並依次切人，分別帶方鉛礦；瀝青鈾、螢光鈾；壓縮鎢、綠硫礬、紅蓮玉；夜明方、濃硝酸。 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 出招順序 | 奇襲技入場 → 技能 → 長按普攻（長按左鍵一共發射七發）；絕技 → 長按普攻（再長按左鍵射一發）；常規攻擊（技能開完後一直保持平A，每射一發都能攢一個血條上的粉豆）；長按普攻（粉豆有六個之後） |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

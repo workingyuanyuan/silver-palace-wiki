@@ -1,12 +1,12 @@
 ---
 title: "Tinsley guide"
-description: "Player advice on Tinsley from 13 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Tinsley from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "汀思黎攻略"
   - "ティンズリー攻略"
   - "틴슬리 공략"
-appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -25,14 +25,20 @@ sources:
     url: https://www.bilibili.com/video/BV1wKCQzVEXh/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
@@ -61,11 +67,6 @@ sources:
 | --- | --- |
 | Tip | The creator introduces [Tinsley](/characters/tinsley/), the other new 5-star, as a sub-DPS. |
 
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Reason | The creator rates her as the standard 5-star sub-DPS: she raises team damage in any team, deals damage close to the main damage dealer's, and her damage depends only on how fast the enemy is stunned. |
-| Reason | Pinned comment: she is T0 and [Cordelia](/characters/cordelia/) T2 because as a breaker her own numbers are very high, while [Cordelia](/characters/cordelia/)'s damage is lower. |
-
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
 | Reason | In material stages the creator rates this break character very well: her Ultimate hits almost the whole screen. |
@@ -73,6 +74,12 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her the strongest breaker in 1.0: she is a Alba Resonance breaker, but a breaker only needs efficiency, not a damage type, as long as she breaks toughness and depletes the stun bar faster. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator rates [Tinsley](/characters/tinsley/)'s break efficiency the highest of any character the creator has played: entering with Tactical Assault, one set of Standard Attack, her Skill and Ultimate complete a break, with some damage besides. |
+| Tip | The creator's drawbacks: [Tinsley](/characters/tinsley/) brings no support ability, and her heavy feel and long attack recovery leave her open to staggers from enemies, which slows her passive stacking and her break. |
+| Tip | The creator's path for [Tinsley](/characters/tinsley/): use her first as main damage dealer for the early game, then move her to breaker sub damage dealer, raising the team's break efficiency and adding damage. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -91,16 +98,18 @@ sources:
 | Reason | The creator names [Tinsley](/characters/tinsley/) the game's top damage dealer: an Alba Resonance break damage dealer. |
 | Reason | In the creator's tests on a hard abyss stage (高压深渊本), [Tinsley](/characters/tinsley/)'s clear time, as a standard-banner 5-star damage dealer, beat a fully built [Cinderella](/characters/cinderella/) Ignis team by about 20 seconds. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator's reason for rating her T0: she slots seamlessly into every mainstream team, leads all suppression characters of the launch version in numbers and multipliers with no pressure on the player, and raises any team once built; the creator calls her the strongest suppressor of the launch version. |
+| Reason | The only thing the creator sees limiting her is enemies being stunned too fast, so that she misses the damage bonus of 击破增势. |
+| Tip | The creator notes that at launch the suppression characters differ little in function, apart from [Captain Kaboom](/characters/captain-kaboom/) gathering enemies from 本性 2, so a suppressor adds to a team mostly by its own damage. With each one's damage-maximised build, the creator's rotation of hers deals 366,428 in 14.35 s (25,535 per second), against 265,378 for [Captain Kaboom](/characters/captain-kaboom/), 259,409 for [Lorin](/characters/lorin/) and 221,114 for [Cordelia](/characters/cordelia/) (14,743, 14,091 and 13,193 per second); measured on the creator experience server, with launch damage somewhat lower per the pinned comment. |
+
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator presents [Tinsley](/characters/tinsley/) as a Resonance suppression character: her huge weapon feels like a greatsword and is less fluid, but her toughness damage (削韧) is very high. |
 | Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her Standard Attack is interrupted. |
 
 ## Level, skills and copies
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Skill priority | Skill > Ultimate > Standard Attack |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -124,6 +133,25 @@ sources:
 | Tip | Skill and Ultimate take the largest damage shares; to save resources early, raise only those two. |
 | Tip | Her first five dupes add evenly, with no standout, so there is no need to chase them. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
+
+| Item | Gain: 丸子 (2026-12-14) | Conditions |
+| --- | --- | --- |
+| 本性 1 | +6.2% · +6.2% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| 本性 2 | +14.3% · +7.6% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| 本性 3 | +21.0% · +5.8% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| 本性 4 | +27.3% · +5.2% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| 本性 5 | +29.0% · +1.4% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| 本性 6 | +48.4% · +15.0% | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| Measured against | First figure against 本性 0, second against the level below. |  |
+
+|  | 丸子 (2026-12-14) |
+| --- | --- |
+| Tip | The creator's skill-level order is Skill first, then Ultimate as a sub-DPS or Standard Attack as main damage dealer (for Execution damage and the Standard Attack share), and Tactical Assault last. In the creator's figures, as a suppressor her damage is 25.1% Resonance and 74.9% skill damage (Skill 56.4%, Standard Attack 10.7%, Ultimate 23.2%, Tactical Assault 9.7%); as main damage dealer 30.7% Resonance, 65.8% skill damage without Execution and 3.5% Execution (Skill 61.9%, Standard Attack with Execution 23.5%, Ultimate 13.1%, Tactical Assault 1.5%). |
+| Tip | Per the creator's pinned comment, the 10% launch resistances also make the actual damage of [Morgane](/characters/morgane/), [Cynthia II](/characters/cynthia-ii/) and [Gucia](/characters/gucia/) somewhat lower than in the creator experience server tests. |
+
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | Overall the creator finds [Tinsley](/characters/tinsley/) very good both at breaking toughness and at dealing damage, and well worth raising. |
@@ -141,17 +169,6 @@ sources:
 | Gear set | Centuries of Wisdom |
 | Epiphanies | 圣骑士之歌 |
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery |
-| Gear set | Centuries of Wisdom |
-| Epiphanies | 圣骑士之歌 |
-| Substats | 攻击力百分比、破势伤害、全技能等级、战技等级 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Tip | The creator says to take the gear shown: this Epiphanies and set are made for her, and she gets all their buffs automatically. |
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | Motive | The Unrecognised Gear Mystery, The Formalism Mystery, The Cinderella Mystery |
@@ -159,16 +176,12 @@ sources:
 | Epiphanies | 圣骑士之歌 |
 | Note | The Formalism Mystery and The Cinderella Mystery are equal second choices. Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、暴击率、绝技准备. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery, The Formalism Mystery |
-| Gear set | Centuries of Wisdom, Elitism |
-| Epiphanies | 圣骑士之歌, 血海深仇 |
-| Note | The Formalism Mystery is for a player who wants faster Stun. The Implements row also shows 城市的扳手. |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Tip | The creator picks her Reactor catalysts by role: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team; the main damage dealer's catalysts depend on that character. |
+| Motive | The Unrecognised Gear Mystery, The Formalism Mystery, The Entwined Fates Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
+| Substats | 破势伤害、攻击力、全技能等级、提升绝技准备效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -190,6 +203,23 @@ sources:
 | --- | --- |
 | Tip | Next after The Unrecognised Gear Mystery is The Cinderella Mystery: 88.8% against enemies below half HP, where its damage bonus triggers, and 80.2% above; other Motives are early-game stopgaps. Keep Skill DMG substats on the Epiphanies too. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
+| --- | --- |
+| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
+| Substats | 攻击力百分比、破势伤害、全技能等级、战技等级 |
+| Note | On the card The Entwined Fates Mystery is marked as the lower substitute for her signature The Unrecognised Gear Mystery, and no set other than Centuries of Wisdom is recommended. Skill order: Skill > Ultimate as a sub-DPS, or Standard Attack as main damage dealer > Tactical Assault. |
+
+| Item | Gain: 丸子 (2026-12-14) | Conditions |
+| --- | --- | --- |
+| The Entwined Fates Mystery | 满阶 · 95%（压制）· 91%（输出） | Creator experience server data, where enemy Alba and Ferrugo resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower. |
+| Measured against | The creator's value pick: her damage with this Motive at full refinement (满阶) as a share of her damage with the signature The Unrecognised Gear Mystery, for suppressor play and for damage-dealer play. |  |
+
+|  | 丸子 (2026-12-14) |
+| --- | --- |
+| Tip | The creator says she gets every bonus of the Epiphanies 圣骑士之歌 and the set Centuries of Wisdom, which makes them almost hers alone, and calls them a must-farm if you build her. |
+
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -204,17 +234,6 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry → Charged Attack (Hold the Charged Attack to load enhanced bullets until full); Skill → Standard Attack (Skill enters gun mode; spend all bullets with basic attacks); Ultimate (If the enemy is not broken yet, load bullets again and repeat) |
 
-### Teammates for Tinsley
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Tinsley](/characters/tinsley/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Cynthia II](/characters/cynthia-ii/) |
-| Note | On the card: Morgane: The Love and Death Mystery, Séance Whispers; Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Cynthia II: The Daydream Mystery, The Pre-Argent Light. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Charged Attack → Skill (Tactical Assault gives one round; a full three-stage Charged Attack gives two more); Three steel shots (三发钢弹) ×3, then the heavy alloy shot (多合金重弹), stacking weak-point break layers quickly; Ultimate (Finish with the Ultimate once stacked) |
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | Tip | Breakers are few in 1.0: with her as team one's breaker, the creator says team two can take the breaker that fits its main DPS. |
@@ -228,6 +247,18 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Rotation | Charged Attack → Skill (Deal damage and break toughness mainly with the Charged Attack and the Skill's three-hit string) |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says [Tinsley](/characters/tinsley/) can go in any team as its breaker, raising the boss's vulnerability while downed and downing it faster. |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Standard Attack (Gains one bullet); basic attack string (Or a held Charged Attack; the third hit of either restores a bullet. Two full rounds bring three bullets, which merge into an alloy warhead); Skill (Enters the shooting state); Standard Attack (Tap repeatedly to stack weak-point break on the enemy until the bullets are spent); Ultimate (Settles the weak-point break) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Rotation | hold basic attack (On entry, hold for the three-stage Charged Attack); Skill (Enter gun mode); hold basic attack (Hold until every bullet is fired); Ultimate → switch (Then she leaves the field) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -249,6 +280,24 @@ sources:
 | Members | [Tinsley](/characters/tinsley/) + [Morgane](/characters/morgane/) + [Cynthia II](/characters/cynthia-ii/) + [Gucia](/characters/gucia/) |
 | Note | The creator's reply names these three as the best; fill any one missing with a survival character. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says she can even lead a team of three supports with herself as the main damage dealer, and that its damage is higher than that of the 1.0 [Alf](/characters/alf/) and [Bentham](/characters/bentham/) teams. |
+| Tip | Used purely as a suppressor, the creator puts her straight into any team in place of its previous suppression character. |
+
+### Tinsley as main damage dealer with three supports
+
+|  | 丸子 (2026-12-14) |
+| --- | --- |
+| Members | [Tinsley](/characters/tinsley/) + [Morgane](/characters/morgane/) or [Argos](/characters/argos/) + [Gucia](/characters/gucia/) + [Cynthia II](/characters/cynthia-ii/) |
+| Note | Because her rotation keeps her on the field for over 30 seconds, the creator brings no survival character to speed up charging: her Ultimate cycles by itself. Without Morgane, Argos fills in; he builds less Stun, and the creator suggests the Epiphanies 丰草区的理发师 for him. On the summary card: Morgane: The Love and Death Mystery, Epiphanies 枯朽之屋的倒塌, Séance Whispers; Gucia: The Ivory Tower Mystery, Epiphanies 银中剑, Born With a Silver Spoon; Cynthia II: The Daydream Mystery, Epiphanies 变虫记, The Pre-Argent Light; sub-stat Ultimate charge efficiency for all three. |
+| Rotation | Morgane: Uses all her skills; Gucia: Uses all her skills; Cynthia II: Uses all her skills; Switch to her and deal damage. The supports enter in this order, each using all their skills, before the switch to Tinsley. |
+
+|  | 丸子 (2026-12-14) |
+| --- | --- |
+| As suppressor | Tactical Assault → Charged Attack (Hold basic attack from the Tactical Assault animation on and do not let go until the third charged stage and its follow-up are done); Skill (Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹)); Ultimate (Finish with the Ultimate). On the card: Skill can already be pressed when the third charged stage hits, to build less Stun. |
+| As main damage dealer | Standard Attack → Charged Attack (Tap basic attack, then hold through charged stages 2 and 3 and the follow-up); Skill (Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹)); Ultimate → Execution. Instead of switching in a main damage dealer, she stays on the field herself through the whole Stun phase down to the Execution, so the bullet from a Tactical Assault entry is missing; Execution can be used at any time as the situation allows. |
+
 ## How to play
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -262,3 +311,12 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | Tip | Her Charged Attack combo is very long but grants damage reduction while it runs, so the creator says tanking enemy hits to finish it and gain its resources may be the better choice. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator gathers three bullets before Skill for the best break, but if the boss's shield bar is fragile, or one bullet and the Ultimate can break it, use Skill and the Ultimate straight away: the goal is to down the enemy. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1i2CRzrE4f/) (2026-12-14) |
+| --- | --- |
+| Tip | Since her own share of the team's damage is large, the creator notes you can press Skill as soon as the third charged stage hits, cutting off the follow-up, to enter her gun form (枪炮形态) with the least Stun built up; the creator's reason is that her 破势伤害 raises damage only against enemies not yet stunned. |
+| Tip | In a team the creator brings her in with her Tactical Assault, which gives one bullet; after the animation a tap of Standard Attack goes straight to the third hit and holding it goes to the third charged stage, and holding on into its follow-up collects all three bullets. |

@@ -1,12 +1,12 @@
 ---
 title: "レックス攻略"
-description: "Bilibiliのプレイヤー攻略 15 件によるレックスへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 16 件によるレックスへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Rex guide"
   - "雷可司攻略"
   - "렉스 공략"
-appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yumeの攻略 15 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14 確認）"
-lastVerified: 2026-12-14
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yumeの攻略 16 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14、2026-12-16 確認）"
+lastVerified: 2026-12-16
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -27,10 +27,12 @@ sources:
     url: https://www.bilibili.com/video/BV1wKCQzVEXh/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili、春风满马、2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili、黑礼服え、2026-12-14）"
-    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析（Bilibili、黑礼服え、2026-12-14）"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili、梦轩dada、2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili、梦轩dada、2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili、叫我棉被、2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！（Bilibili、树池来了、2026-12-14）"
@@ -84,6 +86,11 @@ sources:
 | --- | --- |
 | 理由 | T0の理由は、サービス開始時に共振抑制役の[ティンズリー](/ja/characters/tinsley/)が加わり、[モルガーヌ](/ja/characters/morgane/)か[グリム](/ja/characters/grimm/)と組むことで共振編成全体が強くなったため。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| コツ | 制作者は[レックス](/ja/characters/rex/)を恒常ガチャで唯一のまともなメインアタッカーとし、引けばすぐメインアタッカーとして使え、味方も揃えやすいという。 |
+| コツ | 制作者が強化なしの装備で数回試したところ、電気編成の手応えは平凡で、深淵（深渊）のクリア速度は星4の[フウ](/ja/characters/alf/)と同程度、時には及ばなかった。ゲージが溜めにくいためだという。詳しい性能検証ではないと制作者は念を押している。 |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | 理由 | 制作者は彼もアタッカー型に分類する。 |
@@ -102,6 +109,10 @@ sources:
 | コツ | 制作者によれば[レックス](/ja/characters/rex/)は恒常キャラで唯一の純アタッカーで、通常攻撃の操作感がとても良く、攻撃頻度が高く、扱いやすい。 |
 
 ## ガチャ
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 推奨 | 制作者によれば、[レックス](/ja/characters/rex/)を引いたら安心して育ててよい。これは序盤攻略で、編成さえ整えば序盤のステージは楽に進められる。 |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -177,13 +188,14 @@ sources:
 | 啓示 | 魔犬的诅咒 |
 | 注記 | 雛鳥の孵化の謎と盗まれた銀貨の謎は同列の次点。カード上のスキル強化順：スキル > 通常攻撃 > 必殺技 = 奇襲。カードの啓示欄には4つのステータスも記載：谐振暴伤、谐振暴击、攻击力%、电激伤害。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | モーティヴ | 秩序と罰の謎、包囲者の謎 |
 | セット | 奉仕と保護 |
-| 触媒 | 夜明方、電気石、電錫石 |
-| 啓示 | 雷霆之击 |
-| 注記 | 編成内の制圧・回復キャラにはガレナ・タングステン・紅蓮玉。 |
+| 触媒 | 電気石、電錫石 |
+| 啓示 | 魔犬的诅咒 |
+| サブステータス | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
+| 注記 | 制作者によると奉仕と保護は啓示「魔犬的诅咒」と連動するので、迷わず付けてよい。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -271,18 +283,23 @@ sources:
 | --- | --- |
 | スキル回し | スキル → 通常攻撃（主にスキルから通常攻撃へつなぐ（E→A）。通常攻撃で怒り（怒意）を溜める）；スキル長押し（怒意が満タンになったらスキルを長押し） |
 
-### レックス入手後
+### 電激共振編成
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| メンバー | [レックス](/ja/characters/rex/) + [ローレン](/ja/characters/lorin/) + [グリム](/ja/characters/grimm/) + [ファソ](/ja/characters/firtho/) |
+| メンバー | [レックス](/ja/characters/rex/) + [ローレン](/ja/characters/lorin/) + [グリム](/ja/characters/grimm/) + [ファソ](/ja/characters/firtho/)または[モルガーヌ](/ja/characters/morgane/)または[シンシア2世](/ja/characters/cynthia-ii/)または[クラティ](/ja/characters/gratia/) |
+| 注記 | メインストーリーでもらえるローレンがブレイク役、グリムが電激サポーター。4番枠は回復・生存・強化役から柔軟に選ぶ：回復が足りなければファソ、モルガーヌを入手したら強化のために彼女。動画ではシンシア2世やクラティもこの枠に入れている。 |
 
-### レックスのおすすめ編成
+### レックス編成
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| メンバー | [レックス](/ja/characters/rex/) + [ティンズリー](/ja/characters/tinsley/)または[クランク隊長](/ja/characters/captain-kaboom/)または[ローレン](/ja/characters/lorin/)または[コーディリア](/ja/characters/cordelia/) + [モルガーヌ](/ja/characters/morgane/)または[グリム](/ja/characters/grimm/)または[グシア](/ja/characters/gucia/)または[シンシア2世](/ja/characters/cynthia-ii/) + [クラティ](/ja/characters/gratia/)または[ファソ](/ja/characters/firtho/)または[フェイス](/ja/characters/feys/) |
-| 注記 | カード上の枠：サブアタッカーは4人から1人、サポートは4人から誰でも1人、生存枠は3人から1人。 |
+| メンバー | [レックス](/ja/characters/rex/) + [ティンズリー](/ja/characters/tinsley/)または[ローレン](/ja/characters/lorin/)または[コーディリア](/ja/characters/cordelia/)または[クランク隊長](/ja/characters/captain-kaboom/) + [モルガーヌ](/ja/characters/morgane/)または[シンシア2世](/ja/characters/cynthia-ii/)または[グシア](/ja/characters/gucia/)または[アーガス](/ja/characters/argos/) + [クラティ](/ja/characters/gratia/)または[ファソ](/ja/characters/firtho/)または[フェイス](/ja/characters/feys/) |
+| 注記 | 恒常星5で唯一のメインアタッカー、電撃の共振アタッカー。サブアタッカーは気絶が最も速いティンズリー、次に同属性のローレン、総火力が高いコーディリア、クランク隊長。サポートは共振専用サポートのモルガーヌ、次にシンシア2世、グシア、アーガス。リアクターカードはクラティ、モルガーヌ、ティンズリー、レックスの順に並べてその順に交代し、金川砂、ウラニナイトと蛍光ウラン、タングステン・緑硫ミョウバン・紅蓮玉、電気石と電錫石。 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| スキル回し | スキル（下に白い進行ゲージが出たら）；通常攻撃 ×3（3回でゲージが戻る）；スキル → 通常攻撃 ×3（このEAAAを繰り返す。必殺技のたびに白いゲージに赤い点が1つ付く）；スキル（赤い点が3つで強化スキル）；必殺技（使えるときに使う） |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -326,6 +343,10 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | コツ | 彼のパリィはダメージも共振の蓄積も優秀なので、実戦で積極的に使うよう制作者は言う。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| コツ | 制作者の固定コメントのまとめ：[グリム](/ja/characters/grimm/)が奇襲で出場してスキルを2回押し、[ローレン](/ja/characters/lorin/)でブレイク。[レックス](/ja/characters/rex/)に交代して攻撃を続け、電激の共振値を溜め、超伝導（超导）発動後も攻撃を続ける。 |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |

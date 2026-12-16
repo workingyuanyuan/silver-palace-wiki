@@ -6,8 +6,8 @@ aliases:
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、梦轩dada、叫我棉被、棉花大哥哥的 8 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -20,8 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！（Bilibili，春风满马，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
@@ -100,11 +100,12 @@ sources:
 | 啟示 | 風草區的理髮師 |
 | 備註 | 睡美人之謎與假真心之謎並列次選。卡上的加點順序：技能 > 絕技 > 常規攻擊 = 奇襲技。卡片的啟示欄另列四項屬性：絕技準備、攻擊力%、凝結傷害、防禦力%。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 動機 | 假真心之謎 |
 | 套裝 | 天生銀湯匙、降靈的私語 |
-| 啟示 | 人間悲劇、神父與麵包賊 |
+| 啟示 | 人間悲劇、豐草區的理髮師 |
+| 副屬性 | 絕技準備效率即可；其他三條可以帶點生命/防禦增加生存 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -140,9 +141,9 @@ sources:
 | --- | --- |
 | 成員 | [爾閣](/zh-tw/characters/argos/) + [邊沁](/zh-tw/characters/bentham/) + [汀思黎](/zh-tw/characters/tinsley/) + [庫拉蒂](/zh-tw/characters/gratia/) |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 理由 | 創作者說因為他有凝結拐力，所以適合跟凝結屬性角色組隊，也就是[邊沁](/zh-tw/characters/bentham/)。 |
+| 出招順序 | 技能（底下的能量條打滿後直接開一次技能）；絕技（開大會充滿能量條）；技能 → 切人 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

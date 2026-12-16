@@ -1,6 +1,6 @@
 ---
 title: "Beginner guide"
-description: "Silver Palace beginner advice from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear."
+description: "Silver Palace beginner advice from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear."
 aliases:
   - "新手攻略"
   - "初心者攻略"
@@ -11,8 +11,8 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 卡特亚, 2026-12-12 (creator preview server), 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -47,8 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -68,10 +72,9 @@ sources:
 | Reason | By the creator's tests, the strong damage dealers in small open-world fights are [Cinderella](/characters/cinderella/), [Detective (The Raven's Claws)](/characters/detective/) and [Alf](/characters/alf/); the others are only average there. |
 | Tip | For overall early-game experience the creator puts [Cinderella](/characters/cinderella/) clearly first, then [Captain Kaboom](/characters/captain-kaboom/) at 本性 2 or above, then [Detective (The Raven's Claws)](/characters/detective/), [Alf](/characters/alf/), [Cordelia](/characters/cordelia/) and [Tinsley](/characters/tinsley/) as very good value. |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| Tip | Asked whether to build [Detective (The Raven's Claws)](/characters/detective/) or [Alf](/characters/alf/), the two damage dealers given at the start, the creator says both: neither is clearly the main or the sub damage dealer, and they can go in one team together. |
-| Reason | By the creator's own test, [Detective (The Raven's Claws)](/characters/detective/) and [Alf](/characters/alf/) can both handle mid- and late-game content up to the high floors of the Abyss (深渊). |
+| Tip | The creator's summary of the five 5-stars of the beginner banner (新手池): [Cynthia II](/characters/cynthia-ii/) a universal support, [Rex](/characters/rex/) a Resonance main damage dealer, [Morgane](/characters/morgane/) a Resonance support, [Gratia](/characters/gratia/) a survival shield support and [Tinsley](/characters/tinsley/) a breaker sub damage dealer. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -166,11 +169,6 @@ sources:
 | Tip | The creator says the Epiphanies's base lines are fixed, but one line can be rerolled by spending an item from dismantling gear, and to confirm once a good line comes up. |
 | Tip | The creator suggests the 破势伤害 stat mainly for sub-DPS characters, because it adds damage before the enemy is stunned. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
-| --- | --- |
-| Tip | The main damage dealer need not carry the most Catalyst: in the creator's team the sub-DPS carries three and the main damage dealer two. |
-| Tip | The creator's Reactor combination is only one of many; try combinations that feel comfortable to you. |
-
 |  | [叫我棉被](https://www.bilibili.com/video/BV19nyczXEyd/) (2026-12-12) |
 | --- | --- |
 | Tip | When rerolling an Epiphanies's extra lines (附记), first roll the four starting lines you want, then stack them to the maximum; the creator's reason is that replacing a line loses its stacks. |
@@ -187,6 +185,10 @@ sources:
 | Tip | The creator sees no need to worry about the 125% 绝技准备效率 that the 4-piece Séance Whispers requires: the passives of the survival healers in 1.0 give some, so unlock the passive and field the character and the set triggers. |
 | Tip | Without a fitting Motive, the creator says to pick a substitute that suits the character's play style, and to check before equipping that the Motive's identity (身份) requirement matches the character, or its effect will not apply. |
 | Tip | The creator says to complete the Implements set for its set effect first, then improve the ending effects (结局效果) of the Epiphanies step by step. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator's Catalyst picks fill the late-game Reactor cap; early on, without that many Catalyst or that high a cap, bring whatever you have. |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
@@ -270,17 +272,15 @@ sources:
 | Tip | The creator brings a survival character mainly for its Passive, which raises the team's 绝技充能效率; this helps the team's energy cycle a lot early on, while gear and weapons are short. |
 | Tip | Without [Gratia](/characters/gratia/), the creator sees no choice but [Feys](/characters/feys/) and [Firtho](/characters/firtho/) as the survival characters of the two teams, which also saves resources for damage dealers and breakers. |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| Tip | The creator says both breakers last beyond the early game: build [Cordelia](/characters/cordelia/) for Ignis teams such as [Cinderella](/characters/cinderella/) and [Alf](/characters/alf/), and [Lorin](/characters/lorin/) for an electric team once you pull [Rex](/characters/rex/). |
-| Tip | The creator's advice: until you have [Cynthia II](/characters/cynthia-ii/), play [Detective (The Raven's Claws)](/characters/detective/) and [Alf](/characters/alf/) together; once she joins, she can replace one of them, or replace [Firtho](/characters/firtho/) if the team does not lack healing. |
+| Tip | In the creator's pinned comment: apart from [Rex](/characters/rex/), the standard-banner (普池) characters of this video are fairly universal, each a survival, buff or breaker character that hardly depends on the team or its system. |
 
-### Early-game team (summary chart)
-
-|  | 黑礼服え (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Alf](/characters/alf/) + [Lorin](/characters/lorin/) or [Cordelia](/characters/cordelia/) + [Firtho](/characters/firtho/) |
-| Note | The creator's slots: 1 direct-damage dealer, 2 Resonance damage dealer, 3 suppression, either of the two, 4 healing support. It is for players without a 5-star from the beginner banner (新手池); fill an empty slot with a character of the same role. |
+| Tip | The creator builds a team from four slots: a main damage dealer, a sub-DPS who suppresses, a support and a survival character. |
+| Tip | The creator suggests the [Alf](/characters/alf/) team for a player who has not yet pulled a 5-star character, or who likes a 4-star main damage dealer. |
+| Tip | In the pinned comment the creator says any of these teams works; what matters is having [Cynthia II](/characters/cynthia-ii/): early on, take a damage dealer and [Cynthia II](/characters/cynthia-ii/), and invest a little in the healer so the damage does not fall flat. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

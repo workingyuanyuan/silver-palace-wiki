@@ -1,13 +1,13 @@
 ---
 title: "Captain Kaboom guide"
-description: "Player advice on Captain Kaboom from 11 Bilibili guides: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Captain Kaboom from 12 Bilibili guides: rating, level and skills, Motives and gear, teams."
 aliases:
   - "咯噔隊長攻略"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
   - "덜커덩 팀장 공략"
-appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 梦轩dada, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 梦轩dada, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -26,6 +26,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -149,12 +151,12 @@ sources:
 | Epiphanies | 荒岛生存记 |
 | Note | Skill priority on the card: Skill > Standard Attack > Ultimate = Tactical Assault. The card's Epiphanies box also lists four stats: 破势伤害、击破增势、攻击力%、暴击率. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Would-Be Adult Mystery |
 | Gear set | Cogs of the City |
 | Epiphanies | 荒岛生存记 |
-| Note | Reactor: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
+| Substats | 破势伤害、攻击力、全技能等级、提升绝技准备效率 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -201,6 +203,10 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Rotation | Skill → Charged Attack (Keep wearing enemies down with the Skill and the Charged Attack) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Rotation | Standard Attack (Fill the energy bar; spending the small battery above it with Skill also gives energy); hold basic attack (When the bar is full, for the enhanced Charged Attack); Ultimate (Whenever it is ready) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

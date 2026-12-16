@@ -26274,6 +26274,2382 @@
     "ja": "制作者は{chr:库拉蒂}を生存型サポーターとして紹介する。味方にシールドを張りつつ与ダメージ増加のバフも付け、{term:被动}で味方全体の{term:绝技准备效率}も上げる。",
     "ko": "제작자는 {chr:库拉蒂}를 생존형 서포터로 소개한다. 팀원에게 보호막을 씌우면서 피해 증폭 버프도 주고, {term:被动}으로 팀 전체의 {term:绝技准备效率}도 올린다."
    }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 6,
+   "topic": "role",
+   "text": {
+    "en": "The creator's reason for rating her T0: she slots seamlessly into every mainstream team, leads all suppression characters of the launch version in numbers and multipliers with no pressure on the player, and raises any team once built; the creator calls her the strongest suppressor of the launch version.",
+    "zh-tw": "創作者給她T0的理由：她能無縫進入所有主流配隊，在開服版本中數值倍率冠絕全壓制角色，操作也完全沒有壓力，培養後進入任何隊伍都有提升；創作者稱她就是開服版本最強壓制。",
+    "ja": "制作者がT0とする理由：主流の編成すべてにそのまま入れ、リリース版の制圧役の中で数値・倍率が群を抜き、操作の負担もなく、育てればどの編成に入れても戦力が上がる。制作者は彼女をリリース版最強の制圧役と呼ぶ。",
+    "ko": "제작자가 T0로 보는 이유: 모든 주류 파티에 그대로 들어가고, 출시 버전 제압 캐릭터 중 수치와 배율이 가장 높으며 조작 부담도 없고, 키우면 어느 파티에 넣어도 전력이 오른다. 제작자는 그녀를 출시 버전 최강의 제압 캐릭터라 부른다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 24,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says she can even lead a team of three supports with herself as the main damage dealer, and that its damage is higher than that of the 1.0 {chr:阿芙} and {chr:边沁} teams.",
+    "zh-tw": "創作者說甚至可以組三支援＋{chr:汀思黎}的三保一隊，傷害也會比1.0的{chr:阿芙}隊和{chr:边沁}隊更高。",
+    "ja": "制作者によれば、サポーター3人と彼女をメインアタッカーにした「三保一」編成も組め、そのダメージは1.0の{chr:阿芙}編成や{chr:边沁}編成より高い。",
+    "ko": "제작자에 따르면 서포터 셋에 그녀를 메인 딜러로 둔 '三保一' 파티도 꾸릴 수 있으며, 그 피해는 1.0의 {chr:阿芙} 파티나 {chr:边沁} 파티보다 높다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 30,
+   "topic": "role",
+   "text": {
+    "en": "The only thing the creator sees limiting her is enemies being stunned too fast, so that she misses the damage bonus of 击破增势.",
+    "zh-tw": "創作者認為唯一能限制她的只有敵人暈得太快，讓她吃不到擊破增勢的增傷。",
+    "ja": "制作者いわく、彼女を制限するのは敵の気絶が早すぎることだけで、そうなると击破增势のダメージアップを受けられない。",
+    "ko": "제작자는 그녀를 제한하는 것은 적이 너무 빨리 기절하는 것뿐이며, 그러면 击破增势의 피해 증가를 받지 못한다고 본다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 38,
+   "motive": [
+    "{motive:隐秘齿轮之谜}",
+    "{motive:生死相依之谜}"
+   ],
+   "suit": [
+    "{suit:百年学术积累}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "stats": {
+    "sub": "攻击力百分比、破势伤害、全技能等级、战技等级"
+   },
+   "skills": [
+    {
+     "what": "战技"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "On the card {motive:生死相依之谜} is marked as the lower substitute for her signature {motive:隐秘齿轮之谜}, and no set other than {suit:百年学术积累} is recommended. Skill order: {term:技能} > {term:绝技} as a sub-DPS, or {term:普攻} as main damage dealer > {term:奇袭技}.",
+    "zh-tw": "卡片上{motive:生死相依之谜}標為專屬{motive:隐秘齿轮之谜}的下位替代；{suit:百年学术积累}之外無其他套裝推薦。加點：{term:技能}＞{term:绝技}（副C）／{term:普攻}（主C）＞{term:奇袭技}。",
+    "ja": "カードでは{motive:生死相依之谜}が専用の{motive:隐秘齿轮之谜}の下位代替とされ、{suit:百年学术积累}以外のセットは推奨されていない。スキル強化順は{term:技能}＞{term:绝技}（サブアタッカー時）／{term:普攻}（メインアタッカー時）＞{term:奇袭技}。",
+    "ko": "카드에서 {motive:生死相依之谜}는 전용 {motive:隐秘齿轮之谜}의 하위 대체로 표시되며, {suit:百年学术积累} 외의 세트는 추천하지 않는다. 스킬 레벨 순서는 {term:技能} > {term:绝技}(서브 딜러) / {term:普攻}(메인 딜러) > {term:奇袭技}."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "rotation",
+   "at": 268,
+   "variant": {
+    "en": "As suppressor",
+    "zh-tw": "壓制",
+    "ja": "制圧役",
+    "ko": "제압"
+   },
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技 > 蓄力攻击",
+     "note": {
+      "en": "Hold basic attack from the Tactical Assault animation on and do not let go until the third charged stage and its follow-up are done.",
+      "zh-tw": "{term:奇袭技}入場，動畫期間就一直按住{term:普攻}不鬆手，打完第三段蓄力派生。",
+      "ja": "奇襲で出場し、演出中から通常攻撃を押しっぱなしにして、3段目のチャージ派生まで離さない。",
+      "ko": "기습기로 등장해 연출 중부터 일반 공격을 계속 누르고, 3단계 차지 파생이 끝날 때까지 떼지 않는다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "战技",
+     "note": {
+      "en": "Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹).",
+      "zh-tw": "短按{term:技能}，打完三發鋼彈×3和多合金重彈。",
+      "ja": "スキルを短押しし、三発鋼弾（三发钢弹）×3と多合金重弾（多合金重弹）を撃ち切る。",
+      "ko": "스킬을 짧게 누르고 삼연 강철탄(三发钢弹) ×3과 다합금 중탄(多合金重弹)을 쏜다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技",
+     "note": {
+      "en": "Finish with the Ultimate.",
+      "zh-tw": "開大收尾。",
+      "ja": "必殺技で締める。",
+      "ko": "필살기로 마무리한다."
+     }
+    }
+   ],
+   "note": {
+    "en": "On the card: Skill can already be pressed when the third charged stage hits, to build less Stun.",
+    "zh-tw": "卡片註記：第3段蓄力命中即可按{term:技能}，少攢暈眩。",
+    "ja": "カードの注記：3段目のチャージが当たったらすぐスキルを押してもよく、気絶値の蓄積を抑えられる。",
+    "ko": "카드 메모: 3단계 차지가 맞는 순간 스킬을 눌러도 되며, 기절 수치를 덜 쌓는다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 142,
+   "topic": "play",
+   "text": {
+    "en": "Since her own share of the team's damage is large, the creator notes you can press {term:技能} as soon as the third charged stage hits, cutting off the follow-up, to enter her gun form (枪炮形态) with the least Stun built up; the creator's reason is that her 破势伤害 raises damage only against enemies not yet stunned.",
+    "zh-tw": "考慮到她自身的傷害佔比在隊伍中非常有存在感，創作者提到也可以在第三段蓄力命中時直接開{term:技能}打斷後續動作，用最少的暈眩值累積進入槍炮形態；創作者的理由是破勢傷害只對未暈眩的敵人增傷。",
+    "ja": "チーム内での彼女自身のダメージ比率が大きいため、3段目のチャージが当たった瞬間に{term:技能}を押して後続動作を切り、気絶値の蓄積を最小にして銃砲形態（枪炮形态）に入ってもよいと制作者は言う。制作者の理由は、破势伤害が気絶していない敵へのダメージしか上げないこと。",
+    "ko": "팀 안에서 그녀 자신의 피해 비중이 크므로, 3단계 차지가 맞는 순간 {term:技能}을 눌러 후속 동작을 끊고 기절 수치를 최소로 쌓은 채 총포 형태(枪炮形态)에 들어가도 된다고 제작자는 말한다. 제작자의 이유는 破势伤害가 기절하지 않은 적에 대한 피해만 올린다는 것이다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 240,
+   "topic": "play",
+   "text": {
+    "en": "In a team the creator brings her in with her {term:奇袭技}, which gives one bullet; after the animation a tap of {term:普攻} goes straight to the third hit and holding it goes to the third charged stage, and holding on into its follow-up collects all three bullets.",
+    "zh-tw": "配隊中創作者讓她{term:奇袭技}入場，可以直接獲得一顆子彈；動畫結束後點按{term:普攻}可以直接銜接第三段，長按則是銜接蓄力第三段，不鬆手接上派生，即可湊齊三顆子彈。",
+    "ja": "編成では制作者は{term:奇袭技}で彼女を出場させ、弾を1発得る。演出後に{term:普攻}を短押しすれば3段目に、長押しすればチャージ3段目に直接つながり、そのまま押し続けて派生まで出せば弾3発がそろう。",
+    "ko": "파티에서 제작자는 {term:奇袭技}으로 그녀를 등장시켜 탄 1발을 얻는다. 연출 후 {term:普攻}를 짧게 누르면 바로 3타로, 길게 누르면 차지 3단계로 이어지며, 계속 눌러 파생까지 내면 탄 3발이 모인다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "rotation",
+   "at": 286,
+   "variant": {
+    "en": "As main damage dealer",
+    "zh-tw": "主C",
+    "ja": "メインアタッカー",
+    "ko": "메인 딜러"
+   },
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "普攻 > 蓄力攻击",
+     "note": {
+      "en": "Tap basic attack, then hold through charged stages 2 and 3 and the follow-up.",
+      "zh-tw": "點按{term:普攻}，接長按打完蓄力2、3段，不鬆手接派生。",
+      "ja": "通常攻撃を短押しし、続けて長押しでチャージ2・3段目と派生まで出す。",
+      "ko": "일반 공격을 짧게 누른 뒤 길게 눌러 차지 2·3단계와 파생까지 낸다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "战技",
+     "note": {
+      "en": "Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹).",
+      "zh-tw": "短按{term:技能}，打完三發鋼彈×3和多合金重彈。",
+      "ja": "スキルを短押しし、三発鋼弾（三发钢弹）×3と多合金重弾（多合金重弹）を撃ち切る。",
+      "ko": "스킬을 짧게 누르고 삼연 강철탄(三发钢弹) ×3과 다합금 중탄(多合金重弹)을 쏜다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技 > 处决"
+    }
+   ],
+   "note": {
+    "en": "Instead of switching in a main damage dealer, she stays on the field herself through the whole Stun phase down to the Execution, so the bullet from a {term:奇袭技} entry is missing; Execution can be used at any time as the situation allows.",
+    "zh-tw": "把原本切輸出上場的流程，換成她自己站場打整個暈眩階段並{term:处决}，因此少了{term:奇袭技}的子彈獲取；{term:处决}可以根據情況在任意時間使用。",
+    "ja": "本来メインアタッカーに交代する流れを、彼女自身が場に残って気絶フェーズ全体を戦い{term:处决}まで行う形に置き換えるため、{term:奇袭技}で得る弾がない。{term:处决}は状況に応じていつ使ってもよい。",
+    "ko": "원래 메인 딜러로 교체하는 흐름을 그녀가 직접 필드에 남아 기절 단계 전체를 치고 {term:处决}까지 하는 것으로 바꾸므로, {term:奇袭技}으로 얻는 탄이 없다. {term:处决}는 상황에 따라 언제든 써도 된다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 314,
+   "topic": "role",
+   "text": {
+    "en": "The creator notes that at launch the suppression characters differ little in function, apart from {chr:咯噔队长} gathering enemies from {dupe:2}, so a suppressor adds to a team mostly by its own damage. With each one's damage-maximised build, the creator's rotation of hers deals 366,428 in 14.35 s (25,535 per second), against 265,378 for {chr:咯噔队长}, 259,409 for {chr:劳伦} and 221,114 for {chr:考狄莱} (14,743, 14,091 and 13,193 per second); measured on the creator experience server, with launch damage somewhat lower per the pinned comment.",
+    "zh-tw": "創作者提到公測所有壓制角色除了{chr:咯噔队长}能在{dupe:2}點出聚怪外，功能性上都相差不大，所以壓制角色進隊後對總傷的提升基本就看自己能打多少傷害。按各自的壓制傷害最大化配置，創作者的一輪總傷：{chr:汀思黎}366,428（14.35秒，每秒25,535），{chr:咯噔队长}265,378、{chr:劳伦}259,409、{chr:考狄莱}221,114（每秒14,743、14,091、13,193）；數據來自創作者體驗服，置頂留言說公測實際傷害會低一些。",
+    "ja": "制作者によれば、リリース時の制圧役は{dupe:2}で敵を集められる{chr:咯噔队长}を除き機能面の差が小さく、編成への貢献はほぼ自身のダメージで決まる。各自のダメージ最大化構成で、制作者の1ローテーションは彼女が14.35秒で366,428（毎秒25,535）、{chr:咯噔队长}265,378、{chr:劳伦}259,409、{chr:考狄莱}221,114（毎秒14,743・14,091・13,193）。制作者体験サーバーでの計測で、固定コメントによれば正式サービスでの実ダメージはやや低い。",
+    "ko": "제작자에 따르면 출시 시점의 제압 캐릭터는 {dupe:2}에서 적을 모으는 {chr:咯噔队长}를 빼면 기능 차이가 작아, 파티 기여는 대부분 자신의 피해로 정해진다. 각자의 피해 극대화 세팅으로 제작자의 한 로테이션은 그녀가 14.35초에 366,428(초당 25,535), {chr:咯噔队长} 265,378, {chr:劳伦} 259,409, {chr:考狄莱} 221,114(초당 14,743·14,091·13,193)이다. 크리에이터 체험 서버 측정치이며, 고정 댓글에 따르면 정식 서비스의 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 350,
+   "topic": "build",
+   "text": {
+    "en": "The creator's skill-level order is {term:技能} first, then {term:绝技} as a sub-DPS or {term:普攻} as main damage dealer (for Execution damage and the {term:普攻} share), and {term:奇袭技} last. In the creator's figures, as a suppressor her damage is 25.1% {term:谐振} and 74.9% skill damage ({term:技能} 56.4%, {term:普攻} 10.7%, {term:绝技} 23.2%, {term:奇袭技} 9.7%); as main damage dealer 30.7% {term:谐振}, 65.8% skill damage without Execution and 3.5% Execution ({term:技能} 61.9%, {term:普攻} with Execution 23.5%, {term:绝技} 13.1%, {term:奇袭技} 1.5%).",
+    "zh-tw": "創作者的加點是優先點{term:技能}，之後當副C養就點{term:绝技}等級，主C玩法就點{term:普攻}提升{term:处决}傷害和{term:普攻}佔比，最後升{term:奇袭技}。按創作者的數字，壓制時總傷中{term:谐振}25.1%、技傷74.9%（{term:技能}56.4%、{term:普攻}10.7%、{term:绝技}23.2%、{term:奇袭技}9.7%）；主C時{term:谐振}30.7%、技傷（不含{term:处决}）65.8%、{term:处决}3.5%（{term:技能}61.9%、{term:普攻}（含{term:处决}）23.5%、{term:绝技}13.1%、{term:奇袭技}1.5%）。",
+    "ja": "制作者のスキル強化順は、まず{term:技能}、次にサブアタッカーなら{term:绝技}、メインアタッカーなら{term:普攻}（{term:处决}ダメージと{term:普攻}の比率のため）、最後に{term:奇袭技}。制作者の数値では、制圧役時の総ダメージは{term:谐振}25.1%・スキルダメージ74.9%（{term:技能}56.4%、{term:普攻}10.7%、{term:绝技}23.2%、{term:奇袭技}9.7%）。メインアタッカー時は{term:谐振}30.7%、{term:处决}を除くスキルダメージ65.8%、{term:处决}3.5%（{term:技能}61.9%、{term:处决}を含む{term:普攻}23.5%、{term:绝技}13.1%、{term:奇袭技}1.5%）。",
+    "ko": "제작자의 스킬 레벨 순서는 먼저 {term:技能}, 다음으로 서브 딜러면 {term:绝技}, 메인 딜러면 {term:普攻}({term:处决} 피해와 {term:普攻} 비중을 위해), 마지막이 {term:奇袭技}이다. 제작자의 수치로 제압 시 총 피해는 {term:谐振} 25.1%, 스킬 피해 74.9%({term:技能} 56.4%, {term:普攻} 10.7%, {term:绝技} 23.2%, {term:奇袭技} 9.7%)이고, 메인 딜러 시 {term:谐振} 30.7%, {term:处决}를 뺀 스킬 피해 65.8%, {term:处决} 3.5%({term:技能} 61.9%, {term:处决} 포함 {term:普攻} 23.5%, {term:绝技} 13.1%, {term:奇袭技} 1.5%)이다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 376,
+   "item": "{motive:生死相依之谜}",
+   "value": "满阶 · 95%（压制）· 91%（输出）",
+   "basis": {
+    "en": "The creator's value pick: her damage with this {term:动机} at full refinement (满阶) as a share of her damage with the signature {motive:隐秘齿轮之谜}, for suppressor play and for damage-dealer play.",
+    "zh-tw": "創作者純從性價比考慮的選擇：滿階時她的傷害相當於專屬{motive:隐秘齿轮之谜}的百分比，分別為壓制和輸出玩法。",
+    "ja": "制作者がコスパで選ぶ{term:动机}。完凸（满阶）時のダメージを、専用{motive:隐秘齿轮之谜}でのダメージに対する割合で、制圧役と火力役それぞれについて。",
+    "ko": "제작자가 가성비로 고른 {term:动机}. 풀 재련(满阶) 시 피해를 전용 {motive:隐秘齿轮之谜} 착용 시 피해 대비 비율로, 제압 플레이와 딜러 플레이 각각."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 388,
+   "topic": "gear",
+   "text": {
+    "en": "The creator says she gets every bonus of the {term:启示} 圣骑士之歌 and the set {suit:百年学术积累}, which makes them almost hers alone, and calls them a must-farm if you build her.",
+    "zh-tw": "創作者說她可以完美吃滿{term:启示}「聖騎士之歌」與{suit:百年学术积累}的所有加成，幾乎等於專屬，養她的話必刷。",
+    "ja": "制作者によれば、彼女は{term:启示}「圣骑士之歌」と{suit:百年学术积累}の効果をすべて受けられ、ほぼ専用。育てるなら必ず周回して集めるべきだという。",
+    "ko": "제작자에 따르면 그녀는 {term:启示} '圣骑士之歌'와 {suit:百年学术积累}의 효과를 모두 받아 거의 전용이나 다름없으며, 키운다면 반드시 파밍해야 한다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 400,
+   "topic": "teams",
+   "text": {
+    "en": "Used purely as a suppressor, the creator puts her straight into any team in place of its previous suppression character.",
+    "zh-tw": "純做壓制使用時，創作者讓她直接上崗所有隊伍，替代之前隊伍裡的壓制位即可。",
+    "ja": "純粋な制圧役として使うなら、制作者はどの編成にもそのまま入れ、それまでの制圧役と入れ替えるだけでよいとする。",
+    "ko": "순수 제압으로 쓸 때 제작자는 그녀를 어느 파티에든 바로 넣어 기존 제압 자리를 대신하면 된다고 한다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 404,
+   "key": "汀思黎压制替换",
+   "label": {
+    "en": "{chr:厄什栗} team with {chr:汀思黎} as suppressor",
+    "zh-tw": "{chr:厄什栗}隊（{chr:汀思黎}壓制）",
+    "ja": "{chr:厄什栗}編成（制圧役{chr:汀思黎}）",
+    "ko": "{chr:厄什栗} 파티({chr:汀思黎} 제압)"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:菲斯}"
+    ]
+   ]
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "team",
+   "at": 412,
+   "key": "汀思黎三保一",
+   "label": {
+    "en": "{chr:汀思黎} as main damage dealer with three supports",
+    "zh-tw": "{chr:汀思黎}三保一",
+    "ja": "{chr:汀思黎}メインのサポーター3人編成",
+    "ko": "{chr:汀思黎} 메인 딜러 + 서포터 3인 파티"
+   },
+   "members": [
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:摩戈}",
+     "{chr:尔阁}"
+    ],
+    [
+     "{chr:古科}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ]
+   ],
+   "note": {
+    "en": "Because her rotation keeps her on the field for over 30 seconds, the creator brings no survival character to speed up charging: her {term:绝技} cycles by itself. Without {chr:摩戈}, {chr:尔阁} fills in; he builds less Stun, and the creator suggests the {term:启示} 丰草区的理发师 for him. On the summary card: {chr:摩戈}: {motive:爱与死之谜}, {term:启示} 枯朽之屋的倒塌, {suit:降灵的私语}; {chr:古科}: {motive:象牙塔之谜}, {term:启示} 银中剑, {suit:天生银汤匙}; {chr:馨西亚二世}: {motive:午间梦之谜}, {term:启示} 变虫记, {suit:比银河更早的光}; sub-stat Ultimate charge efficiency for all three.",
+    "zh-tw": "因為手法會讓{chr:汀思黎}站場超過30秒，創作者不帶生存角色來提高充能效率，直接組三支援，{term:绝技}自己就會轉起來。沒有{chr:摩戈}時可以用{chr:尔阁}替代，{chr:尔阁}累積的暈眩值相對較少，創作者建議他攜帶{term:启示}「豐草區的理髮師」。總覽卡上：{chr:摩戈}：{motive:爱与死之谜}、{term:启示}「枯朽之屋的倒塌」、{suit:降灵的私语}；{chr:古科}：{motive:象牙塔之谜}、{term:启示}「銀中劍」、{suit:天生银汤匙}；{chr:馨西亚二世}：{motive:午间梦之谜}、{term:启示}「變蟲記」、{suit:比银河更早的光}；三人附記詞條皆為絕技充能效率。",
+    "ja": "彼女のローテーションでは場に30秒以上いるため、制作者は充填効率のための生存キャラを入れず、サポーター3人で組む。{term:绝技}は自然に回る。{chr:摩戈}がいなければ{chr:尔阁}で代用でき、彼は気絶値の蓄積が少なめで、{term:启示}「丰草区的理发师」を持たせるのを制作者は勧める。まとめカードでは、{chr:摩戈}：{motive:爱与死之谜}、{term:启示}「枯朽之屋的倒塌」、{suit:降灵的私语}。{chr:古科}：{motive:象牙塔之谜}、{term:启示}「银中剑」、{suit:天生银汤匙}。{chr:馨西亚二世}：{motive:午间梦之谜}、{term:启示}「变虫记」、{suit:比银河更早的光}。3人ともサブ効果は必殺技チャージ効率。",
+    "ko": "그녀의 로테이션은 필드에 30초 넘게 머물기 때문에, 제작자는 충전 효율을 위한 생존 캐릭터 없이 서포터 셋으로 꾸린다. {term:绝技}은 저절로 돌아간다. {chr:摩戈}가 없으면 {chr:尔阁}로 대신할 수 있는데, 그는 기절 수치를 덜 쌓으며 제작자는 그에게 {term:启示} '丰草区的理发师'를 권한다. 요약 카드: {chr:摩戈}: {motive:爱与死之谜}, {term:启示} '枯朽之屋的倒塌', {suit:降灵的私语}; {chr:古科}: {motive:象牙塔之谜}, {term:启示} '银中剑', {suit:天生银汤匙}; {chr:馨西亚二世}: {motive:午间梦之谜}, {term:启示} '变虫记', {suit:比银河更早的光}; 셋 다 부가 옵션은 필살기 충전 효율."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "rotation",
+   "at": 416,
+   "team": "汀思黎三保一",
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "note": {
+      "en": "Uses all her skills.",
+      "zh-tw": "打完所有技能。",
+      "ja": "スキルをすべて使う。",
+      "ko": "모든 스킬을 쓴다."
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "note": {
+      "en": "Uses all her skills.",
+      "zh-tw": "打完所有技能。",
+      "ja": "スキルをすべて使う。",
+      "ko": "모든 스킬을 쓴다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "note": {
+      "en": "Uses all her skills.",
+      "zh-tw": "打完所有技能。",
+      "ja": "スキルをすべて使う。",
+      "ko": "모든 스킬을 쓴다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "note": {
+      "en": "Switch to her and deal damage.",
+      "zh-tw": "切出{chr:汀思黎}輸出。",
+      "ja": "彼女に交代して火力を出す。",
+      "ko": "그녀로 교체해 딜을 넣는다."
+     }
+    }
+   ],
+   "note": {
+    "en": "The supports enter in this order, each using all their skills, before the switch to {chr:汀思黎}.",
+    "zh-tw": "按影片所示順序依次出場，打完前面三個支援角色的所有技能，再切出{chr:汀思黎}。",
+    "ja": "サポーターがこの順に出場してそれぞれスキルをすべて使い、その後{chr:汀思黎}に交代する。",
+    "ko": "서포터가 이 순서로 나와 각자 모든 스킬을 쓴 뒤 {chr:汀思黎}로 교체한다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:1}",
+   "value": "+6.2% · +6.2%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:2}",
+   "value": "+14.3% · +7.6%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:3}",
+   "value": "+21.0% · +5.8%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:4}",
+   "value": "+27.3% · +5.2%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:5}",
+   "value": "+29.0% · +1.4%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "gain",
+   "at": 434,
+   "item": "{dupe:6}",
+   "value": "+48.4% · +15.0%",
+   "basis": {
+    "en": "First figure against {dupe:0}, second against the level below.",
+    "zh-tw": "前者對比{dupe:0}，後者對比上一階。",
+    "ja": "前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Creator experience server data, where enemy {el:纯化} and {el:腐化} resistance counted as 0%; per the creator's pinned comment, all seven element resistances are 10% at launch, so her actual damage there is somewhat lower.",
+    "zh-tw": "創作者體驗服數據，敵人{el:纯化}和{el:腐化}抗性在計算時按0%；創作者置頂留言說公測7屬性抗性均為10%，所以她在公測的實際傷害會低一些。",
+    "ja": "制作者体験サーバーのデータで、敵の{el:纯化}・{el:腐化}耐性は0%として計算されていた。制作者の固定コメントによれば正式サービスでは7属性の耐性がすべて10%なので、実際のダメージはやや低い。",
+    "ko": "크리에이터 체험 서버 데이터로, 적의 {el:纯化}·{el:腐化} 저항이 0%로 계산되었다. 제작자의 고정 댓글에 따르면 정식 서비스에서는 7속성 저항이 모두 10%라 실제 피해는 조금 낮다."
+   }
+  },
+  {
+   "source": "wanzi-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "reply": "323171169633",
+   "topic": "build",
+   "text": {
+    "en": "Per the creator's pinned comment, the 10% launch resistances also make the actual damage of {chr:摩戈}, {chr:馨西亚二世} and {chr:古科} somewhat lower than in the creator experience server tests.",
+    "zh-tw": "創作者置頂留言說，公測10%的屬性抗性也讓{chr:摩戈}、{chr:馨西亚二世}和{chr:古科}的實際傷害比創作者體驗服實測低一些。",
+    "ja": "制作者の固定コメントによれば、正式サービスの属性耐性10%により、{chr:摩戈}・{chr:馨西亚二世}・{chr:古科}の実ダメージも制作者体験サーバーでの実測よりやや低くなる。",
+    "ko": "제작자의 고정 댓글에 따르면 정식 서비스의 속성 저항 10%로 인해 {chr:摩戈}·{chr:馨西亚二世}·{chr:古科}의 실제 피해도 크리에이터 체험 서버 실측보다 조금 낮아진다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 544,
+   "topic": "role",
+   "text": {
+    "en": "The creator's summary of the five 5-stars of the beginner banner (新手池): {chr:馨西亚二世} a universal support, {chr:雷可司} a {term:谐振} main damage dealer, {chr:摩戈} a {term:谐振} support, {chr:库拉蒂} a survival shield support and {chr:汀思黎} a breaker sub damage dealer.",
+    "zh-tw": "創作者對新手池五位五星的總結：{chr:馨西亚二世}是泛用輔助，{chr:雷可司}是{term:谐振}主C，{chr:摩戈}是{term:谐振}輔助，{chr:库拉蒂}是生存盾輔，{chr:汀思黎}是破韌副C。",
+    "ja": "初心者ガチャ（新手池）の星5キャラ5人についての制作者のまとめ：{chr:馨西亚二世}は汎用サポーター、{chr:雷可司}は{term:谐振}のメインアタッカー、{chr:摩戈}は{term:谐振}サポーター、{chr:库拉蒂}は生存用のシールドサポーター、{chr:汀思黎}はブレイク役のサブアタッカー。",
+    "ko": "초보자 뽑기(新手池) 5성 다섯 명에 대한 제작자의 정리: {chr:馨西亚二世}는 범용 서포터, {chr:雷可司}는 {term:谐振} 메인 딜러, {chr:摩戈}는 {term:谐振} 서포터, {chr:库拉蒂}는 생존용 보호막 서포터, {chr:汀思黎}는 브레이크 담당 서브 딜러다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "beginner",
+   "kind": "tip",
+   "reply": "326987833696",
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's pinned comment: apart from {chr:雷可司}, the standard-banner (普池) characters of this video are fairly universal, each a survival, buff or breaker character that hardly depends on the team or its system.",
+    "zh-tw": "創作者在置頂評論說：普池的幾位角色除了{chr:雷可司}，其他幾位都比較泛用，不是泛用生存位、泛用增傷輔助，就是泛用破盾位，幾乎不挑體系和配隊。",
+    "ja": "制作者の固定コメントによれば、この動画の恒常ガチャ（普池）キャラは{chr:雷可司}を除いてどれも汎用的で、生存役・強化役・ブレイク役のいずれかとして、編成や体系をほとんど選ばない。",
+    "ko": "제작자의 고정 댓글에 따르면 이 영상의 상시 뽑기(普池) 캐릭터는 {chr:雷可司}를 빼면 모두 범용적이며, 생존·버프·브레이크 중 하나를 맡아 파티나 체계를 거의 가리지 않는다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 39,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:馨西亚二世} as a universal support who fits any team and can go in the fourth slot without a second thought.",
+    "zh-tw": "創作者把{chr:馨西亚二世}定位為泛用輔助，可以插入任意隊伍體系，無腦放在隊伍4號位。",
+    "ja": "制作者は{chr:馨西亚二世}をどの編成にも入る汎用サポーターとし、迷わず4番枠に置いてよいとしている。",
+    "ko": "제작자는 {chr:馨西亚二世}를 어느 파티에나 들어가는 범용 서포터로 보고, 고민 없이 4번 자리에 넣어도 된다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "pull",
+   "at": 498,
+   "text": {
+    "en": "If {chr:馨西亚二世} comes from the beginner banner, the creator says not to be disappointed: {dupe:1} is a real gain, and she is the standard support that keeps its value best.",
+    "zh-tw": "創作者說在新手池抽出{chr:馨西亚二世}也別難過：{dupe:1}是實打實的提升，她是常駐輔助裡最保值的。",
+    "ja": "初心者ガチャで{chr:馨西亚二世}が出ても落ち込むことはないと制作者は言う。{dupe:1}は確かな強化で、恒常サポーターの中で最も価値が落ちにくい。",
+    "ko": "초보자 뽑기에서 {chr:馨西亚二世}가 나와도 실망할 필요 없다고 제작자는 말한다. {dupe:1}은 확실한 상승이고, 상시 서포터 중 가치가 가장 오래간다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "gain",
+   "at": 69,
+   "item": "{dupe:1}",
+   "value": "重击命中后的易伤 15% → 30%",
+   "basis": {
+    "en": "Her base vulnerability after a charged hit",
+    "zh-tw": "原先長按重擊的易傷",
+    "ja": "重撃命中後の被ダメージアップ（凸なし）",
+    "ko": "강공격 명중 후 받는 피해 증가(돌파 전)"
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 77,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says {chr:馨西亚二世} has no special team needs: a direct-damage team built on {term:技能} damage and a {term:谐振} team can both take her for her damage buff.",
+    "zh-tw": "創作者說{chr:馨西亚二世}在配隊上沒有特別要求：打{term:技能}傷害的直傷體系和打{term:谐振}的隊伍，都可以帶她提供增傷。",
+    "ja": "制作者によれば{chr:馨西亚二世}に特別な編成条件はなく、{term:技能}ダメージ主体の直撃編成でも{term:谐振}編成でも、ダメージ強化役として入れられる。",
+    "ko": "제작자에 따르면 {chr:馨西亚二世}는 파티 조건이 따로 없어, {term:技能} 피해 위주의 직접 피해 파티든 {term:谐振} 파티든 피해 증가용으로 넣을 수 있다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "detective",
+   "kind": "team",
+   "at": 80,
+   "key": "直伤示例",
+   "label": {
+    "en": "Direct-damage team with {chr:馨西亚二世}",
+    "zh-tw": "直傷示例（帶{chr:馨西亚二世}）",
+    "ja": "直撃ダメージ編成（{chr:馨西亚二世}入り）",
+    "ko": "직접 피해 파티({chr:馨西亚二世} 포함)"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:法索}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's roles: main damage dealer, breaker, healer, damage buff.",
+    "zh-tw": "創作者標的定位：主C、破韌、治療、增傷。",
+    "ja": "制作者の役割表示：メインアタッカー、ブレイク、回復、ダメージ強化。",
+    "ko": "제작자가 표시한 역할: 메인 딜러, 브레이크, 치유, 피해 증가."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 86,
+   "topic": "play",
+   "text": {
+    "en": "The creator says her controls take getting used to: building her damage buff needs timed presses on a wheel, but the timing is lenient and a couple of runs make it familiar.",
+    "zh-tw": "創作者說她的個人手感可能需要適應：疊增傷要按輪盤判定，比較繁瑣，但判定還算寬鬆，玩兩把就熟了。",
+    "ja": "制作者によれば、彼女の操作には慣れが要る。ダメージ強化を溜めるにはルーレットの判定に合わせて押す必要があり手間だが、判定は緩く、2、3回やれば慣れる。",
+    "ko": "제작자에 따르면 그녀의 조작은 적응이 필요하다. 피해 증가를 쌓으려면 룰렛 판정에 맞춰 눌러야 해서 번거롭지만, 판정이 넉넉해 두어 판이면 익숙해진다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "cynthia-ii",
+   "kind": "rotation",
+   "at": 123,
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能",
+     "note": {
+      "en": "Hit the wheel's judgement three times in a row; after entering with {term:奇袭技}, a single press is enough.",
+      "zh-tw": "連續命中判定3次；用{term:奇袭技}入場時，直接單按一次就能拿到增傷。",
+      "ja": "判定を3回続けて成功させる。{term:奇袭技}で出場したときは1回押すだけでよい。",
+      "ko": "판정을 3번 연속 성공시킨다. {term:奇袭技}로 등장했다면 한 번만 누르면 된다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "蓄力攻击",
+     "note": {
+      "en": "Throw the bomb onto the target.",
+      "zh-tw": "丟出炸彈命中目標。",
+      "ja": "爆弾を投げて敵に当てる。",
+      "ko": "폭탄을 던져 적에게 맞힌다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "切人",
+     "note": {
+      "en": "Once the buffs are stacked.",
+      "zh-tw": "疊滿buff就可以切走。",
+      "ja": "バフが揃ったら交代する。",
+      "ko": "버프를 다 쌓으면 교체한다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "rex",
+   "kind": "tip",
+   "at": 136,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls {chr:雷可司} the only proper main damage dealer of the standard banner: pulled, he can play main damage dealer at once, and his teammates are easy to gather.",
+    "zh-tw": "創作者說{chr:雷可司}是常駐池中唯一一位正經C位，抽出來可以直接當主C打，而且隊友非常好湊。",
+    "ja": "制作者は{chr:雷可司}を恒常ガチャで唯一のまともなメインアタッカーとし、引けばすぐメインアタッカーとして使え、味方も揃えやすいという。",
+    "ko": "제작자는 {chr:雷可司}를 상시 뽑기에서 유일하게 제대로 된 메인 딜러라고 하며, 뽑으면 바로 메인 딜러로 쓸 수 있고 팀원도 모으기 쉽다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "rex",
+   "kind": "team",
+   "at": 212,
+   "key": "电激谐振队",
+   "label": {
+    "en": "Electric {term:谐振} team",
+    "zh-tw": "電激{term:谐振}隊",
+    "ja": "電激{term:谐振}編成",
+    "ko": "전격 {term:谐振} 파티"
+   },
+   "members": [
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:格林}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:摩戈}",
+     "{chr:馨西亚二世}",
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "{chr:劳伦}, given in the main story, is the breaker and {chr:格林} the electric support; the creator fills slot 4 flexibly with a healer, a survival or a damage-buff support: {chr:法索} if the team lacks healing, {chr:摩戈} for more damage, once you have her; the video also shows {chr:馨西亚二世} and {chr:库拉蒂} there.",
+    "zh-tw": "主線贈送的{chr:劳伦}是破韌位，{chr:格林}是電激輔助；4號位創作者靈活補治療、生存或增傷輔助：缺治療選{chr:法索}，出了{chr:摩戈}可以換上她補增傷；影片中也把{chr:馨西亚二世}、{chr:库拉蒂}放在這一位。",
+    "ja": "メインストーリーでもらえる{chr:劳伦}がブレイク役、{chr:格林}が電激サポーター。4番枠は回復・生存・強化役から柔軟に選ぶ：回復が足りなければ{chr:法索}、{chr:摩戈}を入手したら強化のために彼女。動画では{chr:馨西亚二世}や{chr:库拉蒂}もこの枠に入れている。",
+    "ko": "메인 스토리에서 받는 {chr:劳伦}이 브레이크, {chr:格林}이 전격 서포터다. 4번 자리는 치유·생존·피해 증가 서포터 중에서 유연하게 고른다. 치유가 부족하면 {chr:法索}, {chr:摩戈}를 얻으면 피해 증가용으로 그녀를 넣는다. 영상에서는 {chr:馨西亚二世}와 {chr:库拉蒂}도 이 자리에 넣는다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "rex",
+   "kind": "tip",
+   "at": 175,
+   "topic": "role",
+   "text": {
+    "en": "In the creator's own few test runs with unenhanced gear, the electric team felt average: it cleared the Abyss (深渊) about as fast as the 4-star {chr:阿芙}, sometimes slower, because its gauge is hard to fill; the creator stresses this is no detailed strength test.",
+    "zh-tw": "創作者用零強化裝備實測幾輪，覺得電隊體驗下來比較一般：深淵通關速度和4星{chr:阿芙}差不多，有時還追不上，因為電隊疊條體感比較難疊；創作者強調這不是詳細的強度測試。",
+    "ja": "制作者が強化なしの装備で数回試したところ、電気編成の手応えは平凡で、深淵（深渊）のクリア速度は星4の{chr:阿芙}と同程度、時には及ばなかった。ゲージが溜めにくいためだという。詳しい性能検証ではないと制作者は念を押している。",
+    "ko": "제작자가 강화하지 않은 장비로 몇 번 시험해 보니 전기 파티의 체감은 평범했다. 심연(深渊) 클리어 속도가 4성 {chr:阿芙}와 비슷하고 때로는 더 느렸는데, 게이지가 잘 쌓이지 않기 때문이라고 한다. 제작자는 정밀한 성능 테스트가 아니라고 강조한다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "rex",
+   "kind": "pull",
+   "at": 202,
+   "text": {
+    "en": "The creator says you can still raise {chr:雷可司} without worry if you pull him: this is an early-game guide, and with his team assembled, early stages stay easy.",
+    "zh-tw": "創作者說抽出{chr:雷可司}也可以放心練：這是開荒攻略，體系搭配好，開荒打本還是輕輕鬆鬆。",
+    "ja": "制作者によれば、{chr:雷可司}を引いたら安心して育ててよい。これは序盤攻略で、編成さえ整えば序盤のステージは楽に進められる。",
+    "ko": "제작자에 따르면 {chr:雷可司}를 뽑았다면 안심하고 키워도 된다. 이건 초반 공략이고, 파티만 갖추면 초반 스테이지는 여전히 쉽다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "rex",
+   "kind": "tip",
+   "reply": "326987833696",
+   "topic": "play",
+   "text": {
+    "en": "In the creator's pinned chart: {chr:格林} enters with {term:奇袭技} and presses {term:技能} twice, then {chr:劳伦} breaks; switch to {chr:雷可司} to attack continuously and fill his electric {term:谐振} value, and keep attacking after Superconduct (超导) triggers.",
+    "zh-tw": "創作者置頂的一圖流：{chr:格林}用{term:奇袭技}進場連按兩次{term:技能}，換{chr:劳伦}破韌；再切{chr:雷可司}持續攻擊攢滿電激{term:谐振}值，觸發超導後繼續攻擊。",
+    "ja": "制作者の固定コメントのまとめ：{chr:格林}が{term:奇袭技}で出場して{term:技能}を2回押し、{chr:劳伦}でブレイク。{chr:雷可司}に交代して攻撃を続け、電激の{term:谐振}値を溜め、超伝導（超导）発動後も攻撃を続ける。",
+    "ko": "제작자의 고정 댓글 요약: {chr:格林}이 {term:奇袭技}로 등장해 {term:技能}을 두 번 누르고, {chr:劳伦}으로 브레이크한다. {chr:雷可司}로 교체해 계속 공격하며 전격 {term:谐振} 수치를 채우고, 초전도(超导)가 발동한 뒤에도 공격을 이어 간다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "morgane",
+   "kind": "reason",
+   "at": 228,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:摩戈} as a support of {term:谐振} teams, counting from her 18% {term:谐振} crit for characters such as {chr:雷可司}, {chr:阿芙} and {chr:边沁}, and 12% damage deepening for the whole team, so she can also fill slot 4 of any team.",
+    "zh-tw": "創作者把{chr:摩戈}定位為{term:谐振}體系的泛用輔助：依創作者整理，她能為{chr:雷可司}、{chr:阿芙}、{chr:边沁}這類{term:谐振}角色提供18%暴擊增幅，也能給全隊泛用的12%傷害加深，所以也能塞任意隊伍4號位。",
+    "ja": "制作者は{chr:摩戈}を{term:谐振}体系のサポーターとする。制作者のまとめでは、{chr:雷可司}・{chr:阿芙}・{chr:边沁}などの{term:谐振}キャラに会心18%アップ、全体にダメージ深化12%を付けるため、どの編成の4番枠にも入れられる。",
+    "ko": "제작자는 {chr:摩戈}를 {term:谐振} 체계의 서포터로 본다. 제작자의 정리로는 {chr:雷可司}, {chr:阿芙}, {chr:边沁} 같은 {term:谐振} 캐릭터에게 치명 18% 증폭을, 팀 전체에 피해 심화 12%를 주므로 어느 파티의 4번 자리에도 들어갈 수 있다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 248,
+   "topic": "play",
+   "text": {
+    "en": "The creator calls {chr:摩戈} very easy and fun, with skills that mostly go on hands-off: unlike most supports she can stack her buff after you switch out, so she takes almost no field time.",
+    "zh-tw": "創作者說{chr:摩戈}很好玩，操作很輕鬆，手感也不錯，招式基本都能脫手：和其他要久疊buff的輔助不同，她可以脫手疊，幾乎不佔駐場時間。",
+    "ja": "制作者によれば{chr:摩戈}はとても楽で楽しく、スキルはほぼ手を離れても続く。バフを溜めるのに時間がかかる他のサポーターと違い、交代した後も溜められるので、ほとんど場に出ている必要がない。",
+    "ko": "제작자는 {chr:摩戈}가 아주 쉽고 재미있으며 스킬 대부분이 손을 떼도 이어진다고 한다. 버프를 쌓는 데 오래 걸리는 다른 서포터와 달리 교체한 뒤에도 쌓을 수 있어 필드 시간을 거의 차지하지 않는다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 283,
+   "topic": "teams",
+   "text": {
+    "en": "Although her 12% damage deepening would fit any team, the creator would put {chr:摩戈} in a {term:谐振} team first, with a {term:谐振} main damage dealer such as {chr:雷可司}, {chr:阿芙} or {chr:边沁}.",
+    "zh-tw": "雖然她{term:绝技}的12%泛用傷害加深按理可以塞入任意隊伍，創作者還是建議{chr:摩戈}優先放進{term:谐振}體系隊伍，搭配{chr:雷可司}、{chr:阿芙}、{chr:边沁}這類{term:谐振}主C。",
+    "ja": "{term:绝技}のダメージ深化12%はどの編成にも合うはずだが、制作者は{chr:摩戈}をまず{term:谐振}編成に入れ、{chr:雷可司}・{chr:阿芙}・{chr:边沁}のような{term:谐振}メインアタッカーと組ませるとしている。",
+    "ko": "{term:绝技}의 피해 심화 12%는 어느 파티에나 맞겠지만, 제작자는 {chr:摩戈}를 우선 {term:谐振} 파티에 넣어 {chr:雷可司}, {chr:阿芙}, {chr:边沁} 같은 {term:谐振} 메인 딜러와 쓰라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "morgane",
+   "kind": "rotation",
+   "at": 298,
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能",
+     "note": {
+      "en": "Stacks 苦痛 on the enemy; watch the count below its HP bar.",
+      "zh-tw": "給怪疊苦痛，注意看血條下方的層數。",
+      "ja": "敵に苦痛（苦痛）を重ねる。敵のHPバー下の層数を見る。",
+      "ko": "적에게 고통(苦痛)을 쌓는다. 적 HP 바 아래의 중첩 수를 본다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "蓄力攻击",
+     "note": {
+      "en": "At 10 stacks a special charged attack unlocks; hold it to give the team 18% {term:谐振} crit.",
+      "zh-tw": "到10層解鎖特殊重擊，長按重擊結算buff，為全隊提供18%{term:谐振}暴擊。",
+      "ja": "10層で特殊な重撃が解放される。長押しで全体に{term:谐振}会心18%を付ける。",
+      "ko": "10중첩이면 특수 강공격이 해제된다. 길게 눌러 팀에 {term:谐振} 치명 18%를 준다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "绝技",
+     "note": {
+      "en": "If it is ready.",
+      "zh-tw": "有{term:绝技}就開。",
+      "ja": "使えるなら。",
+      "ko": "준비됐으면."
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 329,
+   "topic": "play",
+   "text": {
+    "en": "The creator says her {term:绝技} gives the team its 12% only when the flower bursts, on switching back to her or after 15 seconds: so switch back to {chr:摩戈} at once after the game switches out, then to the main damage dealer; or open with her {term:绝技} and switch back to her just before the main damage dealer's burst.",
+    "zh-tw": "創作者說她的{term:绝技}要等巨花炸開才有全隊12%傷害加深，也就是切回{chr:摩戈}或等15秒：所以開大自動切下一位後，手動秒切回{chr:摩戈}，再切主C輸出；或把{chr:摩戈}安排在一號位先開大，等主C要爆發前再切回她拿增傷。",
+    "ja": "制作者によれば、彼女の{term:绝技}による全体ダメージ深化12%は、花が弾けたとき（彼女に交代し直すか15秒後）に付く。そのため{term:绝技}で自動交代したらすぐ{chr:摩戈}に戻し、それからメインアタッカーへ。あるいは最初に{term:绝技}を使い、メインアタッカーの爆発直前に彼女に戻す。",
+    "ko": "제작자에 따르면 그녀의 {term:绝技}는 꽃이 터질 때, 즉 그녀로 다시 교체하거나 15초가 지나야 팀에 피해 심화 12%를 준다. 그래서 {term:绝技} 후 자동 교체되면 바로 {chr:摩戈}로 돌아왔다가 메인 딜러로 넘어가거나, 처음에 {term:绝技}를 쓰고 메인 딜러의 폭딜 직전에 그녀로 돌아온다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "gratia",
+   "kind": "tip",
+   "at": 350,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:库拉蒂} as a universal survival shield support for the survival slot of any team: she rarely takes field time, switching in for one {term:技能} to shield the team and out again, and her {term:绝技} adds a small damage buff.",
+    "zh-tw": "創作者把{chr:库拉蒂}定位為泛用生存盾輔，可以安插到任意隊伍的生存位：通常不佔出場時間，切上場開個{term:技能}套完盾就切走，{term:绝技}還能給全隊小額增傷。",
+    "ja": "制作者は{chr:库拉蒂}をどの編成の生存枠にも入る汎用シールドサポーターとする。ほとんど場に出る必要がなく、交代して{term:技能}を1回使い、全体にシールドを張ったらすぐ交代する。{term:绝技}は小さな強化も付ける。",
+    "ko": "제작자는 {chr:库拉蒂}를 어느 파티의 생존 자리에나 들어가는 범용 보호막 서포터로 본다. 필드 시간을 거의 차지하지 않고, 교체해 {term:技能}을 한 번 써서 팀에 보호막을 씌운 뒤 바로 교체한다. {term:绝技}는 작은 피해 증가도 준다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "gratia",
+   "kind": "rotation",
+   "at": 381,
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "技能",
+     "note": {
+      "en": "When the bar above her HP bar is full; it shields the whole team.",
+      "zh-tw": "血條上方的冷凝條滿時開，為全隊套盾。",
+      "ja": "HPバー上のゲージが満ちたら使い、全体にシールドを張る。",
+      "ko": "HP 바 위 게이지가 차면 써서 팀 전체에 보호막을 씌운다."
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "切人",
+     "note": {
+      "en": "If you want more, first hold {term:蓄力攻击} for a shield strike and use the {term:绝技} when ready.",
+      "zh-tw": "還想操作的話，可以先長按蓄滿盾擊再打一下，有{term:绝技}就開。",
+      "ja": "もっと操作したいなら、先に{term:蓄力攻击}長押しでシールド攻撃を出し、{term:绝技}が使えれば使う。",
+      "ko": "더 조작하고 싶다면 먼저 {term:蓄力攻击}를 길게 눌러 방패 공격을 하고, {term:绝技}가 준비됐으면 쓴다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "gratia",
+   "kind": "tip",
+   "reply": "326987833696",
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's pinned chart: bring {chr:库拉蒂} when the team lacks survival, in any lineup; if her shield is enough she can replace the healer, if the team still needs healing add one such as {chr:法索}, and to bring both, drop a sub damage dealer.",
+    "zh-tw": "創作者置頂的一圖流：缺生存就帶{chr:库拉蒂}套盾，不限陣容；盾夠用可以替代治療，還缺回血就再帶治療（如{chr:法索}）；要同時帶盾和治療，可以換下一名副輸出。",
+    "ja": "制作者の固定コメントのまとめ：生存力が足りなければ{chr:库拉蒂}を入れてシールドを張る。編成は問わない。シールドで足りれば回復役の代わりになり、回復も要るなら{chr:法索}などの回復役も入れ、両方入れるならサブアタッカーを1人外す。",
+    "ko": "제작자의 고정 댓글 요약: 생존이 부족하면 {chr:库拉蒂}를 넣어 보호막을 씌우며, 파티 구성은 가리지 않는다. 보호막으로 충분하면 힐러를 대신하고, 여전히 회복이 필요하면 {chr:法索} 같은 힐러도 넣는다. 둘 다 넣으려면 서브 딜러 한 명을 뺀다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 405,
+   "topic": "role",
+   "text": {
+    "en": "The creator rates {chr:汀思黎}'s break efficiency the highest of any character the creator has played: entering with {term:奇袭技}, one set of {term:普攻}, her {term:技能} and {term:绝技} complete a break, with some damage besides.",
+    "zh-tw": "創作者認為{chr:汀思黎}的破韌效率應該是自己玩過的角色中最高的：{term:奇袭技}入場加一套{term:普攻}，配合{term:技能}、{term:绝技}就能直接完成破盾，還能提供一定傷害。",
+    "ja": "制作者は{chr:汀思黎}のブレイク効率を、自分が使ったキャラの中でおそらく最高と評価する。{term:奇袭技}での出場、{term:普攻}1セット、{term:技能}と{term:绝技}でブレイクが完了し、ある程度のダメージも出る。",
+    "ko": "제작자는 {chr:汀思黎}의 브레이크 효율이 자신이 써 본 캐릭터 중 아마 가장 높다고 본다. {term:奇袭技}로 등장해 {term:普攻} 한 세트, {term:技能}과 {term:绝技}로 바로 브레이크가 되고 어느 정도 피해도 낸다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 414,
+   "topic": "role",
+   "text": {
+    "en": "The creator's drawbacks: {chr:汀思黎} brings no support ability, and her heavy feel and long attack recovery leave her open to staggers from enemies, which slows her passive stacking and her break.",
+    "zh-tw": "創作者說的不足：{chr:汀思黎}沒有輔助能力；角色手感比較重，攻擊後搖有點大，容易吃怪物打擊僵直，從而拖慢平A疊被動、降低破韌效率。",
+    "ja": "制作者が挙げる欠点：{chr:汀思黎}にはサポート能力がない。操作感が重く攻撃後の隙が大きいため、敵の攻撃で怯みやすく、パッシブの蓄積とブレイクが遅れる。",
+    "ko": "제작자가 꼽는 단점: {chr:汀思黎}는 지원 능력이 없다. 조작감이 무겁고 공격 후딜이 커서 적의 공격에 경직되기 쉬우며, 그만큼 패시브 중첩과 브레이크가 늦어진다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 430,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says {chr:汀思黎} can go in any team as its breaker, raising the boss's vulnerability while downed and downing it faster.",
+    "zh-tw": "創作者說{chr:汀思黎}可以塞入任意隊伍當破盾手，提高Boss倒地易傷，也能更快把Boss打入倒地狀態。",
+    "ja": "制作者によれば{chr:汀思黎}はどの編成にもブレイク役として入れられ、ボスのダウン中の被ダメージを上げ、より早くダウンさせる。",
+    "ko": "제작자에 따르면 {chr:汀思黎}는 어느 파티에나 브레이크 담당으로 들어가 보스가 쓰러졌을 때 받는 피해를 높이고 더 빨리 쓰러뜨린다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 537,
+   "topic": "role",
+   "text": {
+    "en": "The creator's path for {chr:汀思黎}: use her first as main damage dealer for the early game, then move her to breaker sub damage dealer, raising the team's break efficiency and adding damage.",
+    "zh-tw": "創作者對{chr:汀思黎}的路線：抽出來可以先當主C開荒，後續轉為破盾副C，提高隊伍破盾效率並補充傷害。",
+    "ja": "制作者が示す{chr:汀思黎}の使い道：まず序盤のメインアタッカーとして使い、その後ブレイク役のサブアタッカーに回して、編成のブレイク効率を上げつつダメージを補う。",
+    "ko": "제작자가 제시하는 {chr:汀思黎}의 활용: 처음에는 초반 메인 딜러로 쓰고, 이후 브레이크 담당 서브 딜러로 돌려 파티의 브레이크 효율을 높이고 피해를 보탠다."
+   }
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "rotation",
+   "at": 443,
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技入场 > 普攻",
+     "note": {
+      "en": "Gains one bullet.",
+      "zh-tw": "獲取1枚子彈。",
+      "ja": "弾を1発得る。",
+      "ko": "탄환 1발을 얻는다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "一套普攻",
+     "note": {
+      "en": "Or a held {term:蓄力攻击}; the third hit of either restores a bullet. Two full rounds bring three bullets, which merge into an alloy warhead.",
+      "zh-tw": "或長按重擊；第三段{term:普攻}或三段蓄力重擊命中還能補子彈。連續打出完整兩輪補上剩餘兩枚，三枚子彈合併升級出合金彈頭。",
+      "ja": "または{term:蓄力攻击}長押し。どちらも3段目の命中で弾が補充される。2セット打ち切れば弾が3発になり、合金弾頭に統合される。",
+      "ko": "또는 {term:蓄力攻击}를 길게 누른다. 어느 쪽이든 3타가 명중하면 탄환이 보충된다. 두 세트를 끝까지 치면 탄환 3발이 모여 합금 탄두로 합쳐진다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能",
+     "note": {
+      "en": "Enters the shooting state.",
+      "zh-tw": "進入射擊狀態。",
+      "ja": "射撃状態に入る。",
+      "ko": "사격 상태에 들어간다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "普攻",
+     "note": {
+      "en": "Tap repeatedly to stack weak-point break on the enemy until the bullets are spent.",
+      "zh-tw": "連點{term:普攻}給怪疊加弱點擊破debuff，直到子彈射完。",
+      "ja": "連打して敵に弱点撃破を重ね、弾を撃ち切る。",
+      "ko": "연타해 적에게 약점 격파를 쌓고 탄환을 다 쓴다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技",
+     "note": {
+      "en": "Settles the weak-point break.",
+      "zh-tw": "結算弱點擊破。",
+      "ja": "弱点撃破を清算する。",
+      "ko": "약점 격파를 정산한다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-starter-five-stars",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 474,
+   "topic": "play",
+   "text": {
+    "en": "The creator gathers three bullets before {term:技能} for the best break, but if the boss's shield bar is fragile, or one bullet and the {term:绝技} can break it, use {term:技能} and the {term:绝技} straight away: the goal is to down the enemy.",
+    "zh-tw": "創作者的循環是湊齊三發子彈再開{term:技能}，破韌效果最佳；但實戰Boss盾條本身就脆，或一發子彈接{term:绝技}就能破盾時，也可以直接開{term:技能}接{term:绝技}，核心目標是把怪打到倒地。",
+    "ja": "制作者は弾を3発揃えてから{term:技能}を使うのがブレイクに最適とするが、ボスのシールドゲージがもろいときや、弾1発と{term:绝技}で割れるときは、すぐ{term:技能}から{term:绝技}へつないでよい。目的は敵をダウンさせることだという。",
+    "ko": "제작자는 탄환 3발을 모은 뒤 {term:技能}을 쓰는 것이 브레이크에 가장 좋다고 하지만, 보스의 실드 게이지가 약하거나 탄환 1발과 {term:绝技}로 깰 수 있다면 바로 {term:技能}에서 {term:绝技}로 이어도 된다고 한다. 목표는 적을 쓰러뜨리는 것이다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 58,
+   "topic": "teams",
+   "text": {
+    "en": "The creator builds a team from four slots: a main damage dealer, a sub-DPS who suppresses, a support and a survival character.",
+    "zh-tw": "創作者的一般配隊由四個位置組成：主C、副C（壓制）、輔助（支援）和生存。",
+    "ja": "制作者の基本編成は4枠：メインアタッカー、制圧役のサブアタッカー、サポート、生存役。",
+    "ko": "제작자의 기본 편성은 네 자리다: 메인 딜러, 제압 역할의 서브 딜러, 서포터, 생존 캐릭터."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 436,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's {term:催化剂} picks fill the late-game {term:反应釜} cap; early on, without that many {term:催化剂} or that high a cap, bring whatever you have.",
+    "zh-tw": "創作者的{term:催化剂}搭配是按後期{term:反应釜}上限配的；前期沒有那麼多{term:催化剂}、上限也不夠時，有啥帶啥即可。",
+    "ja": "制作者の{term:催化剂}構成は終盤の{term:反应釜}上限に合わせたもの。序盤で{term:催化剂}も上限も足りないうちは、手持ちのものを付ければよい。",
+    "ko": "제작자의 {term:催化剂} 구성은 후반 {term:反应釜} 상한에 맞춘 것이다. 초반에 {term:催化剂}도 상한도 부족할 때는 가진 것을 끼우면 된다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 716,
+   "topic": "teams",
+   "text": {
+    "en": "The creator suggests the {chr:阿芙} team for a player who has not yet pulled a 5-star character, or who likes a 4-star main damage dealer.",
+    "zh-tw": "創作者建議還沒抽到五星之前，或者四星裡有喜歡的主C時，都可以玩{chr:阿芙}這一隊。",
+    "ja": "制作者は、星5を持っていない人や、好きな星4メインアタッカーがいる人には{chr:阿芙}編成を勧める。",
+    "ko": "제작자는 5성이 없거나 좋아하는 4성 메인 딜러가 있다면 {chr:阿芙} 파티를 권한다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "beginner",
+   "kind": "tip",
+   "reply": "323191012753",
+   "topic": "teams",
+   "text": {
+    "en": "In the pinned comment the creator says any of these teams works; what matters is having {chr:馨西亚二世}: early on, take a damage dealer and {chr:馨西亚二世}, and invest a little in the healer so the damage does not fall flat.",
+    "zh-tw": "創作者在置頂評論說這幾個配隊都能玩，重點是隊內帶{chr:馨西亚二世}：前期開荒帶一個C、帶{chr:馨西亚二世}，再給奶媽一點練度就不會刮痧。",
+    "ja": "制作者は固定コメントで、どの編成でも遊べるが要は{chr:馨西亚二世}を入れることだと言う。序盤はアタッカー1人と{chr:馨西亚二世}を入れ、ヒーラーも少し育てれば火力不足にならない。",
+    "ko": "제작자는 고정 댓글에서 이 파티들 모두 쓸 만하지만 핵심은 {chr:馨西亚二世}를 넣는 것이라고 한다. 초반에는 딜러 하나와 {chr:馨西亚二世}를 넣고 힐러를 조금 키우면 딜이 약해지지 않는다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "detective",
+   "kind": "team",
+   "at": 66,
+   "key": "主角队",
+   "label": {
+    "en": "Protagonist team",
+    "zh-tw": "主角隊",
+    "ja": "主人公編成",
+    "ko": "주인공 파티"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:劳伦}",
+     "{chr:考狄莱}",
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:馨西亚二世}",
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The Detective is the core of a {el:重力} direct-damage team. Sub-DPS: {chr:汀思黎} first for the fastest Stun, then {chr:劳伦} (faster damage rhythm), {chr:考狄莱} (higher total damage), {chr:咯噔队长}; {chr:梭闪} if her {term:本性} level is high; survival: {chr:法索} (easy to play) if no {chr:库拉蒂}, else {chr:菲斯}. The {term:反应釜} card lines up {chr:馨西亚二世}, {chr:菲斯}, {chr:汀思黎} and the Detective, switched in that order, with {catalyst:辉晨星}; {catalyst:沥青铀} and {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉}; {catalyst:金托帕} and {catalyst:金榍石}.",
+    "zh-tw": "主角是{el:重力}直傷隊的核心。副C首選擊暈速度最快的{chr:汀思黎}，其次{chr:劳伦}（輸出節奏更快）、{chr:考狄莱}（總輸出更高）、{chr:咯噔队长}；{chr:梭闪}{term:本性}等級高時可替換；生存位沒有{chr:库拉蒂}就選操作簡單的{chr:法索}，都沒有選{chr:菲斯}。{term:反应釜}卡按{chr:馨西亚二世}、{chr:菲斯}、{chr:汀思黎}、主角的順序編隊並依次切人，分別帶{catalyst:辉晨星}；{catalyst:沥青铀}、{catalyst:荧光铀}；{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}；{catalyst:金托帕}、{catalyst:金榍石}。",
+    "ja": "主人公は{el:重力}直接ダメージ編成の核。サブアタッカーは気絶が最も速い{chr:汀思黎}が第一、次に{chr:劳伦}（火力のテンポが速い）、{chr:考狄莱}（総火力が高い）、{chr:咯噔队长}。{chr:梭闪}は{term:本性}レベルが高ければ代替に。生存枠は{chr:库拉蒂}がいなければ操作が簡単な{chr:法索}、どちらもいなければ{chr:菲斯}。{term:反应釜}カードは{chr:馨西亚二世}、{chr:菲斯}、{chr:汀思黎}、主人公の順に並べてその順に交代し、{catalyst:辉晨星}、{catalyst:沥青铀}と{catalyst:荧光铀}、{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、{catalyst:金托帕}と{catalyst:金榍石}。",
+    "ko": "주인공은 {el:重力} 직접 피해 팀의 핵심이다. 서브 딜러는 기절이 가장 빠른 {chr:汀思黎}가 우선이고, 다음은 {chr:劳伦}(딜 템포가 빠름), {chr:考狄莱}(총 딜량이 높음), {chr:咯噔队长}. {chr:梭闪}은 {term:本性} 레벨이 높으면 대체로 쓴다. 생존 자리는 {chr:库拉蒂}가 없으면 조작이 쉬운 {chr:法索}, 둘 다 없으면 {chr:菲斯}. {term:反应釜} 카드는 {chr:馨西亚二世}, {chr:菲斯}, {chr:汀思黎}, 주인공 순서로 편성해 그 순서대로 교체하며, {catalyst:辉晨星}; {catalyst:沥青铀}, {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}; {catalyst:金托帕}, {catalyst:金榍石}를 든다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "detective",
+   "kind": "build",
+   "at": 96,
+   "motive": [
+    "{motive:镜中你我之谜}",
+    "{motive:小飞侠之谜}",
+    "{motive:洞若观火之谜}"
+   ],
+   "revelation": [
+    "莫戈街惨案"
+   ],
+   "stats": {
+    "sub": "暴击、爆伤、大攻击、全技能等级"
+   },
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "catalyst": [
+    "{catalyst:金托帕}",
+    "{catalyst:金榍石}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 112,
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 普攻 > 技能",
+     "note": {
+      "en": "EEAE, which the creator calls the easiest of her derived attacks; repeat this loop.",
+      "zh-tw": "EEAE：創作者說這是她多種派生攻擊中最輪椅的一種，一直重複這個循環。",
+      "ja": "EEAE。制作者いわく多くの派生攻撃の中で最も簡単なもので、このループを繰り返す。",
+      "ko": "EEAE. 제작자는 여러 파생 공격 중 가장 쉬운 것이라며 이 루프를 반복한다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "一套普攻",
+     "note": {
+      "en": "When out of bullets, to reload.",
+      "zh-tw": "沒子彈了就平A一套攢子彈。",
+      "ja": "弾切れになったら通常攻撃で弾を溜める。",
+      "ko": "탄이 떨어지면 일반 공격 한 세트로 탄을 모은다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "长按技能",
+     "note": {
+      "en": "When the gravity energy bar (重力势能量条) at the bottom is full, for an enhanced attack.",
+      "zh-tw": "底下的重力勢能量條攢滿後，長按一次打出強化攻擊。",
+      "ja": "下の重力勢エネルギーゲージ（重力势能量条）が満タンになったら、長押しで強化攻撃。",
+      "ko": "아래의 중력 에너지 게이지(重力势能量条)가 가득 차면 길게 눌러 강화 공격."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "大招",
+     "note": {
+      "en": "Whenever it is ready.",
+      "zh-tw": "有大開大。",
+      "ja": "使えるときに使う。",
+      "ko": "준비되면 쓴다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 132,
+   "motive": [
+    "{motive:隐秘齿轮之谜}",
+    "{motive:形式主义之谜}",
+    "{motive:生死相依之谜}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "stats": {
+    "sub": "破势伤害、攻击力、全技能等级、提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:百年学术积累}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "tinsley",
+   "kind": "rotation",
+   "at": 152,
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻",
+     "note": {
+      "en": "On entry, hold for the three-stage {term:蓄力攻击}.",
+      "zh-tw": "進場後按住左鍵不動打三段重擊。",
+      "ja": "登場したら左ボタンを押しっぱなしで3段の{term:蓄力攻击}。",
+      "ko": "등장하면 왼쪽 버튼을 누른 채 3단 {term:蓄力攻击}."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能",
+     "note": {
+      "en": "Enter gun mode.",
+      "zh-tw": "進入開槍模式。",
+      "ja": "射撃モードに入る。",
+      "ko": "사격 모드에 들어간다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Hold until every bullet is fired.",
+      "zh-tw": "再次按住左鍵不鬆手，直到子彈全部打完。",
+      "ja": "弾を撃ち尽くすまで左ボタンを押し続ける。",
+      "ko": "탄을 모두 쏠 때까지 왼쪽 버튼을 누르고 있는다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "大招 > 切人",
+     "note": {
+      "en": "Then she leaves the field.",
+      "zh-tw": "開大下場。",
+      "ja": "必殺技を撃って退場。",
+      "ko": "필살기를 쓰고 퇴장한다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "lorin",
+   "kind": "build",
+   "at": 164,
+   "motive": [
+    "{motive:形式主义之谜}"
+   ],
+   "revelation": [
+    "雷霆之击"
+   ],
+   "stats": {
+    "sub": "破势伤害、攻击力、全技能等级、提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:精英主义}"
+   ],
+   "note": {
+    "en": "The creator places him as an {el:电激} suppressor in the sub-DPS slot.",
+    "zh-tw": "創作者把他定位為{el:电激}屬性的副C壓制手。",
+    "ja": "制作者は彼を{el:电激}の制圧役（サブアタッカー枠）とする。",
+    "ko": "제작자는 그를 {el:电激} 속성의 제압 담당 서브 딜러로 본다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "lorin",
+   "kind": "rotation",
+   "at": 174,
+   "steps": [
+    {
+     "who": "{chr:劳伦}",
+     "do": "普攻",
+     "note": {
+      "en": "Fill the energy bar.",
+      "zh-tw": "平A攢能量條。",
+      "ja": "通常攻撃でエネルギーゲージを溜める。",
+      "ko": "일반 공격으로 에너지 게이지를 모은다."
+     }
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "技能",
+     "note": {
+      "en": "Turn the bar into small yellow dots.",
+      "zh-tw": "放{term:技能}把能量轉化為小黃點。",
+      "ja": "スキルでゲージを小さな黄色い点に変える。",
+      "ko": "스킬로 게이지를 작은 노란 점으로 바꾼다."
+     }
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "长按技能",
+     "note": {
+      "en": "With two yellow dots, for the enhanced {term:技能}; the {term:绝技} gives one dot directly.",
+      "zh-tw": "有兩個小黃點時長按發動強化{term:技能}；{term:绝技}可以直接給一個小黃點。",
+      "ja": "黄色い点が2つあれば長押しで強化{term:技能}。{term:绝技}で点が1つ直接もらえる。",
+      "ko": "노란 점이 두 개면 길게 눌러 강화 {term:技能}. {term:绝技}는 점 하나를 바로 준다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "captain-kaboom",
+   "kind": "build",
+   "at": 190,
+   "motive": [
+    "{motive:小大人之谜}"
+   ],
+   "revelation": [
+    "荒岛生存记"
+   ],
+   "stats": {
+    "sub": "破势伤害、攻击力、全技能等级、提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:城市的螺丝}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "captain-kaboom",
+   "kind": "rotation",
+   "at": 202,
+   "steps": [
+    {
+     "who": "{chr:咯噔队长}",
+     "do": "普攻",
+     "note": {
+      "en": "Fill the energy bar; spending the small battery above it with {term:技能} also gives energy.",
+      "zh-tw": "平A攢能量條，或用{term:技能}消耗能量條上面那個小電池充能。",
+      "ja": "通常攻撃でゲージを溜める。ゲージ上の小さな電池を{term:技能}で消費しても溜まる。",
+      "ko": "일반 공격으로 게이지를 모은다. 게이지 위의 작은 배터리를 {term:技能}으로 소모해도 충전된다."
+     }
+    },
+    {
+     "who": "{chr:咯噔队长}",
+     "do": "长按普攻",
+     "note": {
+      "en": "When the bar is full, for the enhanced {term:蓄力攻击}.",
+      "zh-tw": "能量條滿了就長按打出強化重擊。",
+      "ja": "ゲージが満タンなら長押しで強化{term:蓄力攻击}。",
+      "ko": "게이지가 차면 길게 눌러 강화 {term:蓄力攻击}."
+     }
+    },
+    {
+     "who": "{chr:咯噔队长}",
+     "do": "大招",
+     "note": {
+      "en": "Whenever it is ready.",
+      "zh-tw": "有大就開。",
+      "ja": "使えるときに使う。",
+      "ko": "준비되면 쓴다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cordelia",
+   "kind": "build",
+   "at": 218,
+   "motive": [
+    "{motive:青春期之谜}"
+   ],
+   "revelation": [
+    "神父与面包贼"
+   ],
+   "stats": {
+    "sub": "破势伤害、攻击力、全技能等级、提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:城市的螺丝}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cordelia",
+   "kind": "rotation",
+   "at": 228,
+   "steps": [
+    {
+     "who": "{chr:考狄莱}",
+     "do": "大招 > 技能",
+     "note": {
+      "en": "Fill the energy bar quickly.",
+      "zh-tw": "透過大招和{term:技能}快速攢能量條。",
+      "ja": "必殺技とスキルでゲージを素早く溜める。",
+      "ko": "필살기와 스킬로 게이지를 빠르게 모은다."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "普攻",
+     "note": {
+      "en": "When the bar is full, the derived attack of {term:普攻} spends it for an enhanced {term:蓄力攻击}.",
+      "zh-tw": "能量條滿了後，透過平A的派生攻擊消耗能量條打出強化重擊。",
+      "ja": "ゲージが満タンなら{term:普攻}の派生攻撃で消費して強化{term:蓄力攻击}。",
+      "ko": "게이지가 차면 {term:普攻}의 파생 공격으로 소모해 강화 {term:蓄力攻击}."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 250,
+   "motive": [
+    "{motive:午间梦之谜}",
+    "{motive:庆典冷饮之谜}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "stats": {
+    "sub": "提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "note": {
+    "en": "{motive:午间梦之谜} is her signature Motive; {motive:庆典冷饮之谜} bridges the early game until you have it.",
+    "zh-tw": "{motive:午间梦之谜}是她的專屬{term:动机}；前期還沒拿到時可以先用{motive:庆典冷饮之谜}過渡。",
+    "ja": "{motive:午间梦之谜}は専用{term:动机}。入手前は{motive:庆典冷饮之谜}でつなぐ。",
+    "ko": "{motive:午间梦之谜}는 그녀의 전용 {term:动机}이다. 얻기 전에는 {motive:庆典冷饮之谜}로 버틴다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cynthia-ii",
+   "kind": "rotation",
+   "at": 270,
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "大招 > 蓄力攻击 > 技能",
+     "note": {
+      "en": "Every round; her {term:技能} throws the big donut (大甜甜圈).",
+      "zh-tw": "每輪先開大招，再放一次{term:蓄力攻击}，最後放她的戰技大甜甜圈。",
+      "ja": "毎ラウンド必殺技、{term:蓄力攻击}1回、最後に{term:技能}の大きなドーナツ（大甜甜圈）。",
+      "ko": "매 라운드 필살기, {term:蓄力攻击} 한 번, 마지막으로 {term:技能}의 큰 도넛(大甜甜圈)."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "note": {
+      "en": "If she did not enter with {term:奇袭技}, press {term:技能} three times, each when the pointer of the dial on the right reaches the yellow flash; after a {term:奇袭技} entry once is enough.",
+      "zh-tw": "不是{term:奇袭技}進場時，右邊會有一個類似鐘錶的圈，要讓指針到黃色閃光部分時按戰技，一共按三次；{term:奇袭技}進場只要按一次。",
+      "ja": "{term:奇袭技}で登場していない場合、右側の時計のような輪の針が黄色く光る部分に来たときに{term:技能}を押す、計3回。{term:奇袭技}で登場したなら1回でよい。",
+      "ko": "{term:奇袭技}로 등장하지 않았다면 오른쪽 시계 같은 원의 바늘이 노란 빛 부분에 올 때 {term:技能}을 누르기를 총 세 번 한다. {term:奇袭技}로 등장했다면 한 번이면 된다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "susan",
+   "kind": "build",
+   "at": 296,
+   "motive": [
+    "{motive:无声雨之谜}",
+    "{motive:小聪明之谜}"
+   ],
+   "revelation": [
+    "少年的烦恼"
+   ],
+   "stats": {
+    "sub": "绝技准备效率（首选）；也可以适当选择攻击力、技能等级"
+   },
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "note": {
+    "en": "The creator calls her a field support who gives {el:重力} characters a large buff, a good fit for the protagonist.",
+    "zh-tw": "創作者說她是{el:重力}屬性的戰場支援，可以給{el:重力}角色提供高額增益，非常適合主角。",
+    "ja": "制作者は彼女を{el:重力}キャラに大きなバフを与える戦場サポートとし、主人公と相性がよいと言う。",
+    "ko": "제작자는 그녀를 {el:重力} 캐릭터에게 큰 버프를 주는 필드 서포터로 보며 주인공과 잘 맞는다고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "susan",
+   "kind": "rotation",
+   "at": 312,
+   "steps": [
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技入场 > 技能 > 长按技能 > 大招 > 重击",
+     "note": {
+      "en": "When she enters with {term:奇袭技}.",
+      "zh-tw": "{term:奇袭技}入場時。",
+      "ja": "{term:奇袭技}で登場したとき。",
+      "ko": "{term:奇袭技}로 등장했을 때."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "普攻*4 > 技能 > 长按技能 > 大招 > 重击",
+     "note": {
+      "en": "Without a {term:奇袭技} entry.",
+      "zh-tw": "沒有{term:奇袭技}時。",
+      "ja": "{term:奇袭技}がないとき。",
+      "ko": "{term:奇袭技}가 없을 때."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 338,
+   "motive": [
+    "{motive:骑士精神之谜}",
+    "{motive:小聪明之谜}",
+    "{motive:野家族之谜}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "stats": {
+    "sub": "提升绝技准备效率、生命值加成、技能等级、全技能等级"
+   },
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "gratia",
+   "kind": "rotation",
+   "at": 360,
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "普攻",
+     "note": {
+      "en": "Fill the energy bar at the bottom.",
+      "zh-tw": "平A把下方的能量條打滿。",
+      "ja": "通常攻撃で下のゲージを満タンにする。",
+      "ko": "일반 공격으로 아래 게이지를 채운다."
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "技能",
+     "note": {
+      "en": "Tap it to turn the bar into a shield.",
+      "zh-tw": "點按{term:技能}把能量條變為護盾。",
+      "ja": "スキルを短押ししてゲージをシールドに変える。",
+      "ko": "스킬을 짧게 눌러 게이지를 보호막으로 바꾼다."
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "大招",
+     "note": {
+      "en": "Fills the {term:反应釜}.",
+      "zh-tw": "開大打滿{term:反应釜}。",
+      "ja": "{term:反应釜}を満たす。",
+      "ko": "{term:反应釜}를 채운다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 370,
+   "motive": [
+    "{motive:心跳率之谜}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "stats": {
+    "sub": "绝技准备效率、生命值、技能等级、全技能等级"
+   },
+   "suit": [
+    "{suit:医者的宣誓}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "firtho",
+   "kind": "rotation",
+   "at": 382,
+   "steps": [
+    {
+     "who": "{chr:法索}",
+     "do": "普攻",
+     "note": {
+      "en": "Fill the energy bar.",
+      "zh-tw": "平A攢能量條。",
+      "ja": "通常攻撃でゲージを溜める。",
+      "ko": "일반 공격으로 게이지를 모은다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能",
+     "note": {
+      "en": "When full, it buffs the whole team.",
+      "zh-tw": "攢滿後長按{term:技能}給全隊上增益。",
+      "ja": "満タンになったら長押しでチーム全体にバフ。",
+      "ko": "가득 차면 길게 눌러 파티 전체에 버프."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "大招"
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "feys",
+   "kind": "build",
+   "at": 390,
+   "motive": [
+    "{motive:骑士精神之谜}",
+    "{motive:小聪明之谜}",
+    "{motive:野家族之谜}"
+   ],
+   "revelation": [
+    "钻石项链"
+   ],
+   "stats": {
+    "sub": "绝技准备效率、防御力、技能等级、全技能等级"
+   },
+   "suit": [
+    "{suit:侍从的准则}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "feys",
+   "kind": "rotation",
+   "at": 402,
+   "steps": [
+    {
+     "who": "{chr:菲斯}",
+     "do": "普攻",
+     "note": {
+      "en": "{term:普攻} or {term:奇袭技} fills the energy bar.",
+      "zh-tw": "透過平A或{term:奇袭技}獲得能量。",
+      "ja": "{term:普攻}か{term:奇袭技}でゲージを溜める。",
+      "ko": "{term:普攻}이나 {term:奇袭技}로 게이지를 모은다."
+     }
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "技能 > 普攻",
+     "note": {
+      "en": "When the bar is full, convert it.",
+      "zh-tw": "能量條滿了後用{term:技能}再平A進行轉化。",
+      "ja": "ゲージが満タンならスキルの後に通常攻撃で変換する。",
+      "ko": "게이지가 차면 스킬 후 일반 공격으로 전환한다."
+     }
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "普攻",
+     "note": {
+      "en": "Once a bar is spent, {term:普攻} shields teammates.",
+      "zh-tw": "一條能量噴完後再平A就能給隊友上盾。",
+      "ja": "ゲージを1本使い切ったら、通常攻撃で味方にシールドを張る。",
+      "ko": "게이지 한 줄을 다 쓰면 일반 공격으로 아군에게 보호막을 준다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "bentham",
+   "kind": "team",
+   "at": 468,
+   "key": "边沁队",
+   "label": {
+    "en": "{chr:边沁} team",
+    "zh-tw": "{chr:边沁}隊",
+    "ja": "{chr:边沁}編成",
+    "ko": "{chr:边沁} 파티"
+   },
+   "members": [
+    [
+     "{chr:边沁}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:劳伦}",
+     "{chr:考狄莱}",
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:馨西亚二世}",
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "A 4-star {el:凝结} {term:谐振} damage dealer. Sub-DPS {chr:汀思黎} first for her high 5-star numbers; {chr:法索} is the easier survival pick at equal {term:本性}. The one-picture summary and the {term:反应釜} card instead line up {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:边沁}, switched in that order, with {catalyst:方铅矿}; {catalyst:沥青铀} and {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉}; {catalyst:夜明方} and {catalyst:浓硝酸}.",
+    "zh-tw": "四星{el:凝结}屬性的{term:谐振}C。副C首選五星數值高的{chr:汀思黎}；{term:本性}相同時生存位選操作更簡單的{chr:法索}。一圖流與{term:反应釜}卡則按{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:边沁}的順序編隊並依次切人，分別帶{catalyst:方铅矿}；{catalyst:沥青铀}、{catalyst:荧光铀}；{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}；{catalyst:夜明方}、{catalyst:浓硝酸}。",
+    "ja": "星4・{el:凝结}の{term:谐振}アタッカー。サブアタッカーは星5で数値の高い{chr:汀思黎}が第一。{term:本性}が同じなら生存枠は操作が簡単な{chr:法索}。一枚絵と{term:反应釜}カードでは{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:边沁}の順に並べてその順に交代し、{catalyst:方铅矿}、{catalyst:沥青铀}と{catalyst:荧光铀}、{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、{catalyst:夜明方}と{catalyst:浓硝酸}。",
+    "ko": "4성 {el:凝结} 속성 {term:谐振} 딜러. 서브 딜러는 5성이라 수치가 높은 {chr:汀思黎}가 우선이다. {term:本性}가 같다면 생존 자리는 조작이 쉬운 {chr:法索}. 한 장 요약과 {term:反应釜} 카드는 {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:边沁} 순서로 편성해 그 순서대로 교체하며, {catalyst:方铅矿}; {catalyst:沥青铀}, {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}; {catalyst:夜明方}, {catalyst:浓硝酸}를 든다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "bentham",
+   "kind": "build",
+   "at": 488,
+   "motive": [
+    "{motive:办公室之谜}"
+   ],
+   "revelation": [
+    "杀死汝爱"
+   ],
+   "stats": {
+    "sub": "谐振暴击、谐振爆伤、攻击力、绝技准备效率"
+   },
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "catalyst": [
+    "{catalyst:夜明方}",
+    "{catalyst:浓硝酸}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "bentham",
+   "kind": "rotation",
+   "at": 500,
+   "steps": [
+    {
+     "who": "{chr:边沁}",
+     "do": "技能",
+     "note": {
+      "en": "Whenever it is ready.",
+      "zh-tw": "有戰技直接開。",
+      "ja": "使えるときに使う。",
+      "ko": "준비되면 쓴다."
+     }
+    },
+    {
+     "who": "{chr:边沁}",
+     "note": {
+      "en": "Hold to enter the derived state (派生状态); if the coin mark above the HP bar is lit, press the right mouse button, if not, the left.",
+      "zh-tw": "長按進入派生狀態；血條上方的小硬幣標記亮著就按右鍵，沒亮就按左鍵。",
+      "ja": "長押しで派生状態（派生状态）に入る。HPバー上のコインマークが点灯していれば右クリック、していなければ左クリック。",
+      "ko": "길게 눌러 파생 상태(派生状态)에 들어간다. 체력 바 위 동전 표시가 켜져 있으면 오른쪽 버튼, 아니면 왼쪽 버튼."
+     }
+    },
+    {
+     "who": "{chr:边沁}",
+     "do": "大招",
+     "note": {
+      "en": "Whenever it is ready.",
+      "zh-tw": "有大開大。",
+      "ja": "使えるときに使う。",
+      "ko": "준비되면 쓴다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "morgane",
+   "kind": "build",
+   "at": 524,
+   "motive": [
+    "{motive:爱与死之谜}",
+    "{motive:繁盛辉光之谜}"
+   ],
+   "revelation": [
+    "枯朽之屋的倒塌"
+   ],
+   "stats": {
+    "sub": "提升绝技准备效率"
+   },
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "note": {
+    "en": "The creator calls her a support for any {term:谐振} team; at launch she fits the {chr:边沁}, {chr:阿芙} and {chr:雷可司} teams. {motive:繁盛辉光之谜} is the 4-star pick without her signature {motive:爱与死之谜}.",
+    "zh-tw": "創作者說她是{term:谐振}隊泛用輔助，只要是{term:谐振}隊她都能進，開服版本可以進{chr:边沁}、{chr:阿芙}和{chr:雷可司}的隊伍。沒有專屬{term:动机}{motive:爱与死之谜}時推薦四星的{motive:繁盛辉光之谜}。",
+    "ja": "制作者は彼女を{term:谐振}編成ならどこにでも入る汎用サポートとし、リリース時は{chr:边沁}、{chr:阿芙}、{chr:雷可司}の編成に入ると言う。専用{term:动机}の{motive:爱与死之谜}がなければ星4の{motive:繁盛辉光之谜}。",
+    "ko": "제작자는 그녀를 어떤 {term:谐振} 팀에도 들어가는 범용 서포터로 보며, 출시 시점에는 {chr:边沁}, {chr:阿芙}, {chr:雷可司} 파티에 들어간다고 한다. 전용 {term:动机} {motive:爱与死之谜}가 없으면 4성 {motive:繁盛辉光之谜}."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "morgane",
+   "kind": "rotation",
+   "at": 544,
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "do": "普攻",
+     "note": {
+      "en": "Fill the energy bar at the bottom.",
+      "zh-tw": "上場後平A把底下的能量條攢滿。",
+      "ja": "登場したら通常攻撃で下のゲージを溜める。",
+      "ko": "등장 후 일반 공격으로 아래 게이지를 모은다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能",
+     "note": {
+      "en": "Fire the laser.",
+      "zh-tw": "直接用{term:技能}射出激光。",
+      "ja": "スキルでレーザーを撃つ。",
+      "ko": "스킬로 레이저를 쏜다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "重击",
+     "note": {
+      "en": "After the laser, one {term:蓄力攻击} takes back the pain (苦痛).",
+      "zh-tw": "激光放完後打一個重擊回收苦痛。",
+      "ja": "レーザーの後、{term:蓄力攻击}1回で苦痛（苦痛）を回収。",
+      "ko": "레이저 뒤 {term:蓄力攻击} 한 번으로 고통(苦痛)을 회수한다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "大招"
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "argos",
+   "kind": "build",
+   "at": 560,
+   "motive": [
+    "{motive:假真心之谜}"
+   ],
+   "revelation": [
+    "人间悲剧",
+    "丰草区的理发师"
+   ],
+   "stats": {
+    "sub": "绝技准备效率即可；其他三条可以带点生命/防御增加生存"
+   },
+   "suit": [
+    "{suit:天生银汤匙}",
+    "{suit:降灵的私语}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "argos",
+   "kind": "rotation",
+   "at": 578,
+   "steps": [
+    {
+     "who": "{chr:尔阁}",
+     "do": "技能",
+     "note": {
+      "en": "Once the energy bar at the bottom is full.",
+      "zh-tw": "底下的能量條打滿後直接開一次{term:技能}。",
+      "ja": "下のゲージが満タンになったらスキルを1回。",
+      "ko": "아래 게이지가 차면 스킬을 한 번 쓴다."
+     }
+    },
+    {
+     "who": "{chr:尔阁}",
+     "do": "大招",
+     "note": {
+      "en": "It refills the energy bar.",
+      "zh-tw": "開大會充滿能量條。",
+      "ja": "必殺技でゲージが満タンになる。",
+      "ko": "필살기로 게이지가 다시 찬다."
+     }
+    },
+    {
+     "who": "{chr:尔阁}",
+     "do": "技能 > 切人"
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "gucia",
+   "kind": "build",
+   "at": 592,
+   "motive": [
+    "{motive:象牙塔之谜}",
+    "{motive:白雪公主之谜}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "stats": {
+    "sub": "绝技准备效率（首选），其他可以随便选"
+   },
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:天生银汤匙}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "gucia",
+   "kind": "rotation",
+   "at": 604,
+   "note": {
+    "en": "The creator advises entering with {term:奇袭技}, since her energy builds slowly.",
+    "zh-tw": "創作者說古科最好用{term:奇袭技}入場，她的攢條效率比較慢。",
+    "ja": "制作者はゲージの溜まりが遅いので{term:奇袭技}での登場を勧める。",
+    "ko": "제작자는 게이지가 느리게 차므로 {term:奇袭技}로 등장하라고 권한다."
+   },
+   "steps": [
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场 > 大招 > 重击 > 长按技能 > 切人"
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "alf",
+   "kind": "team",
+   "at": 644,
+   "key": "阿芙队",
+   "label": {
+    "en": "{chr:阿芙} team",
+    "zh-tw": "{chr:阿芙}隊",
+    "ja": "{chr:阿芙}編成",
+    "ko": "{chr:阿芙} 파티"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:劳伦}",
+     "{chr:考狄莱}",
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:馨西亚二世}",
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "A 4-star {el:燃烧} {term:谐振} damage dealer. Sub-DPS {chr:汀思黎}, the fastest suppressor in this version; {chr:梭闪} is the 4-star support stand-in. The one-picture summary and the {term:反应釜} card line up {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:阿芙}, switched in that order, with {catalyst:方铅矿}; {catalyst:沥青铀} and {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉}; {catalyst:夜明方} and {catalyst:浓硝酸}.",
+    "zh-tw": "四星{el:燃烧}屬性的{term:谐振}C。副C選當前版本壓制最快的{chr:汀思黎}；支援位也可以替換為四星的{chr:梭闪}。一圖流與{term:反应釜}卡按{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:阿芙}的順序編隊並依次切人，分別帶{catalyst:方铅矿}；{catalyst:沥青铀}、{catalyst:荧光铀}；{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}；{catalyst:夜明方}、{catalyst:浓硝酸}。",
+    "ja": "星4・{el:燃烧}の{term:谐振}アタッカー。サブアタッカーは現バージョンで最も制圧が速い{chr:汀思黎}。サポートは星4の{chr:梭闪}でも代替可。一枚絵と{term:反应釜}カードは{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:阿芙}の順に並べてその順に交代し、{catalyst:方铅矿}、{catalyst:沥青铀}と{catalyst:荧光铀}、{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、{catalyst:夜明方}と{catalyst:浓硝酸}。",
+    "ko": "4성 {el:燃烧} 속성 {term:谐振} 딜러. 서브 딜러는 현 버전에서 제압이 가장 빠른 {chr:汀思黎}. 서포터는 4성 {chr:梭闪}으로 대체할 수 있다. 한 장 요약과 {term:反应釜} 카드는 {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:阿芙} 순서로 편성해 그 순서대로 교체하며, {catalyst:方铅矿}; {catalyst:沥青铀}, {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}; {catalyst:夜明方}, {catalyst:浓硝酸}를 든다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "alf",
+   "kind": "build",
+   "at": 658,
+   "motive": [
+    "{motive:求知欲之谜}",
+    "{motive:白银失窃之谜}",
+    "{motive:围猎者之谜}"
+   ],
+   "revelation": [
+    "直到死亡分离我们"
+   ],
+   "stats": {
+    "sub": "谐振暴击、谐振爆伤、攻击力、绝技准备效率"
+   },
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "catalyst": [
+    "{catalyst:夜明方}",
+    "{catalyst:浓硝酸}"
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 674,
+   "steps": [
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 技能 > 长按普攻",
+     "note": {
+      "en": "Hold for seven shots in all.",
+      "zh-tw": "長按左鍵一共發射七發。",
+      "ja": "左ボタン長押しで計7発。",
+      "ko": "왼쪽 버튼을 길게 눌러 총 일곱 발."
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "大招 > 长按普攻",
+     "note": {
+      "en": "One more shot.",
+      "zh-tw": "再長按左鍵射一發。",
+      "ja": "もう1発。",
+      "ko": "한 발 더."
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "普攻",
+     "note": {
+      "en": "After the {term:技能}, keep attacking: each shot banks a pink bean (粉豆) above the HP bar.",
+      "zh-tw": "{term:技能}開完後一直保持平A，每射一發都能攢一個血條上的粉豆。",
+      "ja": "{term:技能}の後は通常攻撃を続ける。1発ごとにHPバー上のピンクの豆（粉豆）が1つ溜まる。",
+      "ko": "{term:技能} 뒤에는 일반 공격을 계속한다. 한 발마다 체력 바 위 분홍 콩(粉豆)이 하나 쌓인다."
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "长按普攻",
+     "note": {
+      "en": "With six beans.",
+      "zh-tw": "粉豆有六個之後。",
+      "ja": "豆が6つになったら。",
+      "ko": "콩이 여섯 개가 되면."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "rex",
+   "kind": "team",
+   "at": 732,
+   "key": "雷可司队",
+   "label": {
+    "en": "{chr:雷可司} team",
+    "zh-tw": "{chr:雷可司}隊",
+    "ja": "{chr:雷可司}編成",
+    "ko": "{chr:雷可司} 파티"
+   },
+   "members": [
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:劳伦}",
+     "{chr:考狄莱}",
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:摩戈}",
+     "{chr:馨西亚二世}",
+     "{chr:古科}",
+     "{chr:尔阁}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The only main damage dealer among the standard 5-stars, an {el:电激} {term:谐振} damage dealer. Sub-DPS {chr:汀思黎} for the fastest Stun, then {chr:劳伦} (same element), {chr:考狄莱} (higher total damage), {chr:咯噔队长}; support {chr:摩戈} ({term:谐振} specialist), then {chr:馨西亚二世}, {chr:古科}, {chr:尔阁}. The {term:反应釜} card lines up {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:雷可司}, switched in that order, with {catalyst:金河沙}; {catalyst:沥青铀} and {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉}; {catalyst:电气石} and {catalyst:电锡石}.",
+    "zh-tw": "五星常駐中唯一的主C，{el:电激}屬性的{term:谐振}C。副C首選擊暈速度最快的{chr:汀思黎}，其次同屬性的{chr:劳伦}、輸出總量更高的{chr:考狄莱}、{chr:咯噔队长}；支援位首選{term:谐振}專輔{chr:摩戈}，其次{chr:馨西亚二世}、{chr:古科}、{chr:尔阁}。{term:反应釜}卡按{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:雷可司}的順序編隊並依次切人，分別帶{catalyst:金河沙}；{catalyst:沥青铀}、{catalyst:荧光铀}；{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}；{catalyst:电气石}、{catalyst:电锡石}。",
+    "ja": "恒常星5で唯一のメインアタッカー、{el:电激}の{term:谐振}アタッカー。サブアタッカーは気絶が最も速い{chr:汀思黎}、次に同属性の{chr:劳伦}、総火力が高い{chr:考狄莱}、{chr:咯噔队长}。サポートは{term:谐振}専用サポートの{chr:摩戈}、次に{chr:馨西亚二世}、{chr:古科}、{chr:尔阁}。{term:反应釜}カードは{chr:库拉蒂}、{chr:摩戈}、{chr:汀思黎}、{chr:雷可司}の順に並べてその順に交代し、{catalyst:金河沙}、{catalyst:沥青铀}と{catalyst:荧光铀}、{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、{catalyst:电气石}と{catalyst:电锡石}。",
+    "ko": "상시 5성 중 유일한 메인 딜러로, {el:电激} 속성 {term:谐振} 딜러다. 서브 딜러는 기절이 가장 빠른 {chr:汀思黎}, 다음은 같은 속성의 {chr:劳伦}, 총 딜량이 높은 {chr:考狄莱}, {chr:咯噔队长}. 서포터는 {term:谐振} 전용 서포터 {chr:摩戈}, 다음은 {chr:馨西亚二世}, {chr:古科}, {chr:尔阁}. {term:反应釜} 카드는 {chr:库拉蒂}, {chr:摩戈}, {chr:汀思黎}, {chr:雷可司} 순서로 편성해 그 순서대로 교체하며, {catalyst:金河沙}; {catalyst:沥青铀}, {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}; {catalyst:电气石}, {catalyst:电锡石}를 든다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "rex",
+   "kind": "build",
+   "at": 766,
+   "motive": [
+    "{motive:秩序与罚之谜}",
+    "{motive:围猎者之谜}"
+   ],
+   "revelation": [
+    "魔犬的诅咒"
+   ],
+   "stats": {
+    "sub": "谐振暴击、谐振爆伤、攻击力、绝技准备效率"
+   },
+   "suit": [
+    "{suit:服务与保护}"
+   ],
+   "catalyst": [
+    "{catalyst:电气石}",
+    "{catalyst:电锡石}"
+   ],
+   "note": {
+    "en": "The creator says to take {suit:服务与保护} without a second thought, since it works together with the {term:启示} 魔犬的诅咒.",
+    "zh-tw": "創作者說{suit:服务与保护}與{term:启示}魔犬的詛咒有聯動效果，推薦無腦帶。",
+    "ja": "制作者によると{suit:服务与保护}は{term:启示}「魔犬的诅咒」と連動するので、迷わず付けてよい。",
+    "ko": "제작자는 {suit:服务与保护}가 {term:启示} 魔犬的诅咒와 연동되므로 고민 없이 끼우라고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "rex",
+   "kind": "rotation",
+   "at": 784,
+   "steps": [
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能",
+     "note": {
+      "en": "When the white progress bar shows at the bottom.",
+      "zh-tw": "底部有白色進度條時開啟{term:技能}。",
+      "ja": "下に白い進行ゲージが出たら。",
+      "ko": "아래에 흰색 진행 바가 보이면."
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "普攻*3",
+     "note": {
+      "en": "Refills the energy bar.",
+      "zh-tw": "平A三次後能量條就會充回來。",
+      "ja": "3回でゲージが戻る。",
+      "ko": "세 번이면 게이지가 다시 찬다."
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能 > 普攻*3",
+     "note": {
+      "en": "Repeat this EAAA loop; each {term:绝技} adds a red dot on the white bar.",
+      "zh-tw": "接著重複EAAA流程；每次開大都會攢一個白色條上的紅點。",
+      "ja": "このEAAAを繰り返す。{term:绝技}のたびに白いゲージに赤い点が1つ付く。",
+      "ko": "이 EAAA를 반복한다. {term:绝技}마다 흰 바에 빨간 점이 하나 쌓인다."
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能",
+     "note": {
+      "en": "With three red dots, for the enhanced {term:技能}.",
+      "zh-tw": "紅點有三個之後開一次強化{term:技能}。",
+      "ja": "赤い点が3つで強化{term:技能}。",
+      "ko": "빨간 점이 세 개면 강화 {term:技能}."
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "大招",
+     "note": {
+      "en": "Whenever it is ready.",
+      "zh-tw": "有大開大。",
+      "ja": "使えるときに使う。",
+      "ko": "준비되면 쓴다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "grimm",
+   "kind": "build",
+   "at": 812,
+   "motive": [
+    "{motive:闪光灯之谜}"
+   ],
+   "revelation": [
+    "小办事员之死"
+   ],
+   "stats": {
+    "sub": "绝技准备效率；其他三个位置可以随便选一些生存词条"
+   },
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:天生银汤匙}"
+   ],
+   "note": {
+    "en": "{suit:天生银汤匙} if nobody else on the team has it.",
+    "zh-tw": "如果隊內沒人帶{suit:天生银汤匙}，也可以選它。",
+    "ja": "編成で誰も{suit:天生银汤匙}を付けていなければそれでも可。",
+    "ko": "파티에 {suit:天生银汤匙}를 낀 사람이 없으면 그것도 된다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "grimm",
+   "kind": "rotation",
+   "at": 830,
+   "steps": [
+    {
+     "who": "{chr:格林}",
+     "do": "技能*2",
+     "note": {
+      "en": "At the start.",
+      "zh-tw": "開局直接用兩次{term:技能}。",
+      "ja": "開幕に2回。",
+      "ko": "시작할 때 두 번."
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "长按普攻",
+     "note": {
+      "en": "The held {term:蓄力攻击} brings up a camera ring; release when both pointers point at the gap.",
+      "zh-tw": "長按重擊會出現相機光圈，等兩個指針指向空缺部分時鬆手。",
+      "ja": "{term:蓄力攻击}を長押しするとカメラの輪が出る。2本の針が空いた部分を指したら離す。",
+      "ko": "{term:蓄力攻击}를 길게 누르면 카메라 원이 나온다. 두 바늘이 빈 부분을 가리킬 때 뗀다."
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "大招 > 技能",
+     "note": {
+      "en": "The last {term:技能} fills the {term:反应釜} energy.",
+      "zh-tw": "再用一次{term:技能}補滿{term:反应釜}能量。",
+      "ja": "最後の{term:技能}で{term:反应釜}エネルギーを満たす。",
+      "ko": "마지막 {term:技能}으로 {term:反应釜} 에너지를 채운다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 872,
+   "key": "厄什栗队",
+   "label": {
+    "en": "{chr:厄什栗} team",
+    "zh-tw": "{chr:厄什栗}隊",
+    "ja": "{chr:厄什栗}編成",
+    "ko": "{chr:厄什栗} 파티"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:考狄莱}",
+     "{chr:劳伦}",
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:馨西亚二世}",
+     "{chr:红蔷薇}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "A {el:燃烧} direct-damage main damage dealer with many team options. Sub-DPS {chr:汀思黎} (faster suppression) or {chr:考狄莱} (same element), or {chr:劳伦}, then {chr:咯噔队长}, by your {term:本性} levels and taste; {chr:红蔷薇} from the second half of 1.0 is a strong {el:燃烧} support worth saving pulls for. The {term:反应釜} card lines up {chr:馨西亚二世}, {chr:库拉蒂}, {chr:考狄莱}, {chr:厄什栗}, switched in that order, with {catalyst:玫瑰辉}; {catalyst:沥青铀} and {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉}; {catalyst:金虎眼} and {catalyst:黑索金}.",
+    "zh-tw": "{el:燃烧}屬性的直傷大C，配隊選擇比較多。副C可選壓制更快的{chr:汀思黎}或同屬性的{chr:考狄莱}，也可換成{chr:劳伦}，再其次{chr:咯噔队长}，看自己的{term:本性}等級和喜好；1.0下半的{chr:红蔷薇}是很強力的{el:燃烧}支援角色，有需求可以提前留好抽數。{term:反应釜}卡按{chr:馨西亚二世}、{chr:库拉蒂}、{chr:考狄莱}、{chr:厄什栗}的順序編隊並依次切人，分別帶{catalyst:玫瑰辉}；{catalyst:沥青铀}、{catalyst:荧光铀}；{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}；{catalyst:金虎眼}、{catalyst:黑索金}。",
+    "ja": "{el:燃烧}の直接ダメージ型メインアタッカーで、編成の選択肢が多い。サブアタッカーは制圧が速い{chr:汀思黎}か同属性の{chr:考狄莱}、または{chr:劳伦}、次に{chr:咯噔队长}で、{term:本性}レベルと好みで選ぶ。1.0後半の{chr:红蔷薇}は強力な{el:燃烧}サポートで、必要なら石を貯めておくとよい。{term:反应釜}カードは{chr:馨西亚二世}、{chr:库拉蒂}、{chr:考狄莱}、{chr:厄什栗}の順に並べてその順に交代し、{catalyst:玫瑰辉}、{catalyst:沥青铀}と{catalyst:荧光铀}、{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、{catalyst:金虎眼}と{catalyst:黑索金}。",
+    "ko": "{el:燃烧} 속성 직접 피해 메인 딜러로 편성 선택지가 많다. 서브 딜러는 제압이 빠른 {chr:汀思黎}나 같은 속성 {chr:考狄莱}, 또는 {chr:劳伦}, 그다음 {chr:咯噔队长}로, {term:本性} 레벨과 취향에 따라 고른다. 1.0 후반의 {chr:红蔷薇}는 강력한 {el:燃烧} 서포터라 필요하면 뽑기를 모아 두라고 한다. {term:反应釜} 카드는 {chr:馨西亚二世}, {chr:库拉蒂}, {chr:考狄莱}, {chr:厄什栗} 순서로 편성해 그 순서대로 교체하며, {catalyst:玫瑰辉}; {catalyst:沥青铀}, {catalyst:荧光铀}; {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}; {catalyst:金虎眼}, {catalyst:黑索金}를 든다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cinderella",
+   "kind": "build",
+   "at": 900,
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}",
+    "{motive:地下棺椁之谜}",
+    "{motive:不朽皮囊之谜}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "stats": {
+    "sub": "暴击率、暴击伤害、大攻击、全技能等级"
+   },
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "catalyst": [
+    "{catalyst:金虎眼}",
+    "{catalyst:黑索金}"
+   ],
+   "note": {
+    "en": "The card writes the gear set as 火与炬.",
+    "zh-tw": "卡上{term:行装}寫作「火與炬」。",
+    "ja": "カードでは{term:行装}が「火与炬」と書かれている。",
+    "ko": "카드에는 {term:行装}이 '火与炬'로 적혀 있다."
+   }
+  },
+  {
+   "source": "mengxuan-teams",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 912,
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "普攻",
+     "note": {
+      "en": "Without the {term:绝技}, build the yellow energy bar at the bottom.",
+      "zh-tw": "沒有大招時，平A攢下方的黃色能量條。",
+      "ja": "{term:绝技}がないときは通常攻撃で下の黄色いゲージを溜める。",
+      "ko": "{term:绝技}가 없을 때는 일반 공격으로 아래 노란 게이지를 모은다."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "长按技能",
+     "note": {
+      "en": "When it is full, turn the energy into swords.",
+      "zh-tw": "滿了之後長按{term:技能}把能量轉化為劍。",
+      "ja": "満タンになったら長押しでエネルギーを剣に変える。",
+      "ko": "가득 차면 길게 눌러 에너지를 검으로 바꾼다."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "长按普攻",
+     "note": {
+      "en": "With the swords full, the held {term:蓄力攻击} speeds up the {term:绝技} charge.",
+      "zh-tw": "劍滿了之後長按重擊打出去，加速大招的充能。",
+      "ja": "剣が満タンなら長押しの{term:蓄力攻击}で{term:绝技}のチャージを早める。",
+      "ko": "검이 차면 길게 눌러 {term:蓄力攻击}로 {term:绝技} 충전을 앞당긴다."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "绝技",
+     "note": {
+      "en": "When it is charged, hold the left button down; press {term:技能} once whenever the yellow bar is full.",
+      "zh-tw": "大招充滿後左鍵按死，黃色的條滿了就按一次{term:技能}。",
+      "ja": "チャージできたら左ボタンを押しっぱなしにし、黄色いゲージが満タンになるたびに{term:技能}を1回。",
+      "ko": "충전되면 왼쪽 버튼을 계속 누르고, 노란 게이지가 찰 때마다 {term:技能}을 한 번 누른다."
+     }
+    }
+   ]
   }
  ]
 }

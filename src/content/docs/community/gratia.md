@@ -1,13 +1,13 @@
 ---
 title: "Gratia guide"
-description: "Player advice on Gratia from 13 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Gratia from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 春风满马, 卡特亚, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 春风满马, 黑礼服え, 卡特亚, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -24,10 +24,14 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -75,6 +79,10 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Reason | Rated T0: her Skill raises a shield, her Ultimate boosts damage, and her Passive energy gain is the highest among survival characters, maxing out both protection and support. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator places [Gratia](/characters/gratia/) as a universal survival shield support for the survival slot of any team: she rarely takes field time, switching in for one Skill to shield the team and out again, and her Ultimate adds a small damage buff. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -149,15 +157,12 @@ sources:
 | Epiphanies | 再见骑士时代 |
 | Note | The Clever Tricks Mystery and The Wild Ones Mystery are equal second choices. Skill priority on the card: Ultimate > Skill > Standard Attack = Tactical Assault. The card's Epiphanies box also lists four stats: 绝技准备、防御力%、生命值%、治疗加成. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
 | Gear set | City Grime Alliance |
-| Epiphanies | 再见，骑士时代, 钻石项链 |
-
-|  | 梦轩dada (2026-12-14) |
-| --- | --- |
-| Tip | The creator says the Reactor catalysts in her team follow the team type: Galena, Wolframite and Fluorescent Uranium in a Resonance team; Heavy Black Lead, Wolframite and Lotus Agate in a direct-damage team. |
+| Epiphanies | 再见，骑士时代 |
+| Substats | 提升绝技准备效率、生命值加成、技能等级、全技能等级 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -195,6 +200,14 @@ sources:
 | --- | --- |
 | Tip | Her team card names no particular teammates: any main DPS, any breaker and any support. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's pinned chart: bring [Gratia](/characters/gratia/) when the team lacks survival, in any lineup; if her shield is enough she can replace the healer, if the team still needs healing add one such as [Firtho](/characters/firtho/), and to bring both, drop a sub damage dealer. |
+
+|  | 黑礼服え (2026-12-14) |
+| --- | --- |
+| Rotation | Skill (When the bar above her HP bar is full; it shields the whole team); switch (If you want more, first hold Charged Attack for a shield strike and use the Ultimate when ready) |
+
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
 | Tip | If you pulled this 5-star survival character, she is worth a try in [Cinderella](/characters/cinderella/)'s team, in [Firtho](/characters/firtho/)'s slot on the creator's chart. |
@@ -202,6 +215,10 @@ sources:
 |  | 卡特亚 (2026-12-14) |
 | --- | --- |
 | Rotation | Ultimate → Skill → Charged Attack → Standard Attack ×2 (Then the Reactor energy is full and she can switch out) |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| Rotation | Standard Attack (Fill the energy bar at the bottom); Skill (Tap it to turn the bar into a shield); Ultimate (Fills the Reactor) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

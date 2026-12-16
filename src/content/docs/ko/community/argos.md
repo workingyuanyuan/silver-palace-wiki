@@ -6,8 +6,8 @@ aliases:
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥의 공략 8건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
-lastVerified: 2026-12-14
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥의 공략 8건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -20,8 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
@@ -100,11 +100,12 @@ sources:
 | 깨달음 | 风草区的理发师 |
 | 비고 | 잠자는 숲속의 공주 수수께끼, 거짓된 진심의 수수께끼 동급 차선. 카드의 스킬 강화 순서: 스킬 > 필살기 > 일반적인 공격 = 기습기. 카드의 깨달음 칸에는 네 가지 능력치도 적혀 있다: 绝技准备、攻击力%、凝结伤害、防御力%. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 동기 | 거짓된 진심의 수수께끼 |
 | 세트 | 타고난 은수저, 영혼의 속삭임 |
-| 깨달음 | 人间悲剧, 神父与面包贼 |
+| 깨달음 | 人间悲剧, 丰草区的理发师 |
+| 부 능력치 | 绝技准备效率即可；其他三条可以带点生命/防御增加生存 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -140,9 +141,9 @@ sources:
 | --- | --- |
 | 멤버 | [아르고스](/ko/characters/argos/) + [벤담](/ko/characters/bentham/) + [틴슬리](/ko/characters/tinsley/) + [그라티아](/ko/characters/gratia/) |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 이유 | 제작자는 그가 응결 버프를 주므로 응결 캐릭터, 즉 [벤담](/ko/characters/bentham/)과 팀을 짜는 편이 맞는다고 한다. |
+| 스킬 순서 | 스킬(아래 게이지가 차면 스킬을 한 번 쓴다); 필살기(필살기로 게이지가 다시 찬다); 스킬 → 교체 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

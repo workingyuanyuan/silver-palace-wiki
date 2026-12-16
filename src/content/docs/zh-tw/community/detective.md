@@ -1,13 +1,13 @@
 ---
 title: "偵探攻略"
-description: "16 份 Bilibili 玩家攻略對偵探的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "18 份 Bilibili 玩家攻略對偵探的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Detective guide"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、钓钩钧XJ、绝不是dd、梦轩dada、丸子、在下油甘、春风满马、黑礼服え、卡特亚、叫我棉被、棉花大哥哥、缥缈群星、树池来了的 16 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14 讀取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、钓钩钧XJ、绝不是dd、梦轩dada、丸子、在下油甘、春风满马、黑礼服え、卡特亚、叫我棉被、棉花大哥哥、缥缈群星、树池来了的 18 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -30,10 +30,14 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！（Bilibili，卡特亚，2026-12-14）"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
@@ -179,13 +183,13 @@ sources:
 | 啟示 | 莫戈街慘案 |
 | 備註 | 小飛俠之謎與洞若觀火之謎並列次選。卡上的加點順序：技能 > 常規攻擊 = 絕技 > 奇襲技。卡片的啟示欄另列四項屬性：暴擊傷害、暴擊率、攻擊力%、全技能等級+1。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 動機 | 鏡中你我之謎、小飛俠之謎、洞若觀火之謎 |
 | 套裝 | 天授君權 |
-| 催化劑 | 黑索金、金托帕、金榍石 |
-| 啟示 | 莫戈街慘案、最後一葉 |
-| 備註 | 卡上是女性偵探（偵探（烏鴉的利爪））；隊內壓制角色帶重黑鉛、壓縮鎢、紅蓮玉。 |
+| 催化劑 | 金托帕、金榍石 |
+| 啟示 | 莫戈街慘案 |
+| 副屬性 | 暴擊、爆傷、大攻擊、全技能等級 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -296,16 +300,23 @@ sources:
 | --- | --- |
 | 出招順序 | 技能 → 常規攻擊（技能（E）銜接常規攻擊累積子彈）；長按技能（重力勢能攢滿後長按技能爆發） |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
-| --- | --- |
-| 出招順序 | 奇襲技入場（奇襲技入場和常規攻擊都會回子彈）；技能（有子彈就連點技能消耗子彈；命中目標會轉化為能量條，6發子彈打出能量條就滿）；長按技能（能量條滿後解鎖強化技能，長按打出強化子彈）；絕技（在確保輔助buff覆蓋的情況下，有絕技就開） |
+### 直傷示例（帶馨西亞二世）
 
-### 偵探（烏鴉的利爪）的推薦配隊
-
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| 成員 | [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [汀思黎](/zh-tw/characters/tinsley/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/) + [梭閃](/zh-tw/characters/susan/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
-| 備註 | 卡上欄位：副C四選一；輔助有誰帶誰；生存位三人任選一位。 |
+| 成員 | [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [勞倫](/zh-tw/characters/lorin/) + [法索](/zh-tw/characters/firtho/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) |
+| 備註 | 創作者標的定位：主C、破韌、治療、增傷。 |
+
+### 主角隊
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| 成員 | [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [汀思黎](/zh-tw/characters/tinsley/)或[勞倫](/zh-tw/characters/lorin/)或[考狄萊](/zh-tw/characters/cordelia/)或[咯噔隊長](/zh-tw/characters/captain-kaboom/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/)或[梭閃](/zh-tw/characters/susan/) + [庫拉蒂](/zh-tw/characters/gratia/)或[法索](/zh-tw/characters/firtho/)或[菲斯](/zh-tw/characters/feys/) |
+| 備註 | 主角是重力直傷隊的核心。副C首選擊暈速度最快的汀思黎，其次勞倫（輸出節奏更快）、考狄萊（總輸出更高）、咯噔隊長；梭閃本性等級高時可替換；生存位沒有庫拉蒂就選操作簡單的法索，都沒有選菲斯。反應釜卡按馨西亞二世、菲斯、汀思黎、主角的順序編隊並依次切人，分別帶輝晨星；瀝青鈾、螢光鈾；壓縮鎢、綠硫礬、紅蓮玉；金托帕、金榍石。 |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 出招順序 | 技能 ×2 → 常規攻擊 → 技能（EEAE：創作者說這是她多種派生攻擊中最輪椅的一種，一直重複這個循環）；一套普攻（沒子彈了就平A一套攢子彈）；長按技能（底下的重力勢能量條攢滿後，長按一次打出強化攻擊）；絕技（有大開大） |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

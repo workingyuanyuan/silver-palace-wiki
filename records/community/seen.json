@@ -2,6 +2,358 @@
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
+   "id": "BV19xxb6MEuM",
+   "published": "2026-11-01",
+   "decided": "2026-12-16 05:14",
+   "creator": "魚粮",
+   "title": "【影之刃零】再会兄长 全流程 胭脂盒（饰品）绣花鞋（红妆鬼斩铸魂材料）",
+   "reason": "a guide to another game (影之刃零)"
+  },
+  {
+   "id": "BV1WExx6jEsC",
+   "published": "2026-11-01",
+   "decided": "2026-12-16 05:14",
+   "creator": "魚粮",
+   "title": "【影之刃零】崇拜大侠的小雪 杀气头巾（饰品） 全流程",
+   "reason": "a guide to another game (影之刃零)"
+  },
+  {
+   "id": "BV1Zj4c6eExr",
+   "published": "2026-11-02",
+   "decided": "2026-12-16 05:14",
+   "creator": "打游戏的老二",
+   "title": "【白银之城】公测定档12月14日，福利汇总一览",
+   "reason": "the launch date and rewards, news, not a guide"
+  },
+  {
+   "id": "BV11D4T6vEWd",
+   "published": "2026-11-03",
+   "decided": "2026-12-16 05:14",
+   "creator": "魚粮",
+   "title": "【影之刃零】3个浑源石位置 鬼斩客我的好大哥！忠义英雄像 青龙偃月刀铸魂材料 浑源经脉仪获取全流程",
+   "reason": "a guide to another game (影之刃零)"
+  },
+  {
+   "id": "BV1CD4N6oEUe",
+   "published": "2026-11-03",
+   "decided": "2026-12-16 05:14",
+   "creator": "魚粮",
+   "title": "【影之刃零】小翠任务线全流程 粗糙煌心 断肢锯 白山风雷剑铸魂材料",
+   "reason": "a guide to another game (影之刃零)"
+  },
+  {
+   "id": "BV1Uisp6VE23",
+   "published": "2026-11-15",
+   "decided": "2026-12-16 05:14",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】能自动战斗的3D二游？白银之城的战斗有深度吗？",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1gMsh6vEaV",
+   "published": "2026-11-19",
+   "decided": "2026-12-16 05:13",
+   "creator": "老懂是我了_DongGaming",
+   "title": "米哈游发布AI代打星穹铁道？每日任务会取消吗！蓝色星原，白银之城，无限大即将上线！二游行业会怎么走？大懂哥怎么看新生代游戏！原神冰神安娜丝塔夏竞争时代上线？",
+   "reason": "commentary on the games industry, not a guide"
+  },
+  {
+   "id": "BV1tpy6zREdT",
+   "published": "2026-11-25",
+   "decided": "2026-12-16 05:13",
+   "creator": "老懂是我了_DongGaming",
+   "title": "冰神比米提亚强20%不过分吧？米堕是好选择？原神n6数值膨胀起飞！安娜丝塔夏强度预测分析？蓝色星原，白银之城，无限大相继到来！二游迎来最强竞争时代？",
+   "reason": "commentary on another game and the industry, not a guide"
+  },
+  {
+   "id": "BV1iHyUztENR",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 05:13",
+   "creator": "阿芙攻略团",
+   "title": "【白银之城】可以写进教科书的新手教学！完美讲解游戏机制！",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1vsyUzxEN8",
+   "published": "2026-11-26",
+   "decided": "2026-12-16 05:13",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】最有意思的战斗机制？白银之城战斗思路演示！",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV15R1xzhE9m",
+   "published": "2026-11-27",
+   "decided": "2026-12-16 05:13",
+   "creator": "老懂是我了_DongGaming",
+   "title": "蓝色星原能比肩原神吗！流水差强人意？社区反馈改进空间颇大？异环终末地分走近100亿！二游进入火热竞争？因缘精灵，白银之城，归环，无限大蓄势待发！黄鸡后续压力山大",
+   "reason": "commentary on the games industry, not a guide"
+  },
+  {
+   "id": "BV1cD1uzFExb",
+   "published": "2026-11-28",
+   "decided": "2026-12-16 05:13",
+   "creator": "黑礼服え",
+   "title": "【白银之城】世界观pv解析，原来藏了这么多东西？！",
+   "reason": "a discussion of the world trailer, not a guide"
+  },
+  {
+   "id": "BV1dN1dzjEba",
+   "published": "2026-12-01",
+   "decided": "2026-12-16 05:13",
+   "creator": "打游戏的老二",
+   "title": "【白银之城】B站独家预约活动开启，快来抽黄金！",
+   "reason": "a pre-registration event, news, not a guide"
+  },
+  {
+   "id": "BV15ykvzEEZn",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 05:13",
+   "creator": "春风满马",
+   "title": "【白银之城】公测倒计时！预约活动查漏补缺！小女仆阿芙领取指北！",
+   "reason": "a pre-registration event, news, not a guide"
+  },
+  {
+   "id": "BV1RW1CzyEyM",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 05:13",
+   "creator": "叫我棉被",
+   "title": "【白银之城】对不起，所有童话已黑化！世界观PV解析 记得预约！",
+   "reason": "a discussion of the world trailer, not a guide"
+  },
+  {
+   "id": "BV1qC1vzfEEF",
+   "published": "2026-12-02",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "【白银之城二测】边沁 重制测试版（没有新内容）",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
+   "id": "BV1qFkxz4EQD",
+   "published": "2026-12-04",
+   "decided": "2026-12-16 05:13",
+   "creator": "渥窝瓜",
+   "title": "开局练谁最划算？五分钟教会你《白银之城》如何开荒！",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV13bkez6Ew7",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "午觉已到",
+   "title": "【白银之城】零氪党狂喜！146 抽 + 五星角色 + 专武直接领！白银之城前瞻直播福利全汇总",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV17mCwzcE2c",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "超凡至臻SSR叶乐",
+   "title": "【白银之城】摩戈解析 卡池分析 新手池角色推荐 不行多买几个手机号吧",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV196khzeEMf",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "钓钩钧XJ",
+   "title": "《白银之城》开服福利卡池一键省流！二游也能多人跑团？新角色新玩法量大管饱！",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV19VCwzWEWx",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "卡特亚",
+   "title": "【白银之城公测前瞻】侦探+黑童话+大世界，角色模型细节拉满！质感真不错啊））",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1HNkazEE1K",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "在下油甘",
+   "title": "【白银之城】公测前瞻省流！免费送五星辅助和专武，还有单手操作一键扫荡？",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1XHkaziE2Z",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "春风满马",
+   "title": "【白银之城】签到送5星！100抽必出up角色！公测前瞻总结！一根手指也能玩动作二游？",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1Zxk4ztEN3",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "梦轩dada",
+   "title": "【白银之城】公测福利如何？前瞻省流！免费送5星角色&动机！免费146抽！公测时间 角色战斗优化解析攻略！",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1bTCAz7EM8",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "老懂是我了_DongGaming",
+   "title": "白银之城将公测！值得入坑吗？画质质量领先！虚幻五新二游？美术诱人拉满！前瞻福利卡池战斗全方位分析！优化方案是亮点？侦探推理系硬核动作游戏！轻度手游玩家也能爽玩？",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1gXkYzNEPp",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "叫我棉被",
+   "title": "【白银之城】公测前瞻省流 免费送泛用5星辅助+专武！开服总计146抽 还有单手操作一键扫荡？",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1kKkezsEyw",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "丸子",
+   "title": "白银之城前瞻1小时信息量爆炸！五星馨西亚+专武签到送.未来还有多人跑团玩法实装！最有实力的一集！",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1u9kYzeE9E",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "冰糖小堃",
+   "title": "【白银之城】不用爆肝！不用劳动！登录就送60抽+5星角色！升级可肝86抽！50抽必出五星！海量新角色来袭！白银之城公测福利全汇总！",
+   "reason": "a summary of the launch rewards, news, not a guide"
+  },
+  {
+   "id": "BV1yFkazDEL5",
+   "published": "2026-12-05",
+   "decided": "2026-12-16 05:13",
+   "creator": "北夏咯咯",
+   "title": "【白银之城】年终大boss！是否值得入坑？公测前瞻解读！",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV15VCwzsEMS",
+   "published": "2026-12-06",
+   "decided": "2026-12-16 05:13",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】毕业难？刷取周期长？养成系统深度如何？",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1bvCMzYEq1",
+   "published": "2026-12-06",
+   "decided": "2026-12-16 05:13",
+   "creator": "阿芙攻略团",
+   "title": "【白银之城】公测玩法大变？优化一步到位！",
+   "reason": "changes announced for launch, news, not a guide"
+  },
+  {
+   "id": "BV1mokYzhEAB",
+   "published": "2026-12-06",
+   "decided": "2026-12-16 05:13",
+   "creator": "凉夏喵",
+   "title": "【白银之城】公测前瞻省流！开服福利146抽，新时代二次元大世界侦探推理ARPG？",
+   "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1K2kSzVEBK",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 05:13",
+   "creator": "钻石蘑菇Yume",
+   "title": "【白银之城】白银公测福利放出&前瞻兑换码&维多利亚画风&游戏特色&前瞻直播信息一览！",
+   "reason": "news of the launch preview stream and its rewards, not a guide"
+  },
+  {
+   "id": "BV1cqC3zfEyp",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 05:13",
+   "creator": "卡比恶灵",
+   "title": "白银之城全网最细解析！你需要的一切知识！这游戏究竟是玩什么的 | 和别的游戏比有什么优势 | 剧情如何 | 有什么玩法 | 养成 | 卡池",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1hBkSzUEUb",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 05:13",
+   "creator": "棣哥专注养号",
+   "title": "【白银之城】不抽UP！如何完美开荒手册！！",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1mxCwzLERW",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 05:13",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】不会配队？一个视频教会你底层逻辑",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1owkUzWE6b",
+   "published": "2026-12-07",
+   "decided": "2026-12-16 05:13",
+   "creator": "棉花大哥哥",
+   "title": "画面角色建模细节拉满了！来看看白银之城公测前瞻",
+   "reason": "a look at the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV183C8zbELN",
+   "published": "2026-12-08",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "全网唯一！你绝对没见过的厄什栗配队实战【白银之城二测内容】",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
+   "id": "BV1LgCwz4Eej",
+   "published": "2026-12-08",
+   "decided": "2026-12-16 05:13",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】速通核心玩法！侦探玩法好玩在哪？",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1h9kZz6E4N",
+   "published": "2026-12-08",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "现在做白银之城二测攻略没有素材？没关系，我来帮助你！",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
+   "id": "BV1BACeznEKF",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "太好了！论开发轮椅我可是有压倒性的优势【白银之城二测边沁配队实战】",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
+   "id": "BV1edCizXEe9",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "清晨雨战！滨河公园！来自白银之城最美景点",
+   "reason": "scenery footage, not a guide"
+  },
+  {
+   "id": "BV1iACazkE4y",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 05:13",
+   "creator": "余香真的非常香",
+   "title": "白银之城开服抽卡规划及建议，完美适配大部分玩家！",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows"
+  },
+  {
+   "id": "BV1o7CbzvEAs",
+   "published": "2026-12-09",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "依旧全网唯一！还是你没见过的白银之城配队实战！纯享版画质【二测内容】",
+   "reason": "made on the second closed test build, not the launch build"
+  },
+  {
    "id": "BV1MiCJzaEbh",
    "published": "2026-12-10",
    "decided": "2026-12-15 10:35",
@@ -16,6 +368,22 @@
    "creator": "洛水可鉴",
    "title": "【白银之城】一条龙全收集攻略丨路线规划丨宝箱、邮筒、探索度、微型谜题全收集",
    "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1XUCEzeELH",
+   "published": "2026-12-10",
+   "decided": "2026-12-16 05:13",
+   "creator": "大小姐驾到Ciallo",
+   "title": "用笔杆子战斗？格林是在为真相说话，还是“喉舌",
+   "reason": "a discussion of a character's story, not a guide"
+  },
+  {
+   "id": "BV1mJCnzwE6G",
+   "published": "2026-12-11",
+   "decided": "2026-12-16 05:13",
+   "creator": "缥缈群星",
+   "title": "白银之城新手开荒角色培养推荐｜200+小时深度攻略UP带你分析【二测+前瞻内容版】",
+   "reason": "made on the second closed test build and the preview stream, not the launch build"
   },
   {
    "id": "BV1S8C4zUEnE",
@@ -34,12 +402,196 @@
    "reason": "first impressions of the game, no play advice"
   },
   {
+   "id": "BV1tJyKzfEU3",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 05:14",
+   "creator": "缥缈群星",
+   "title": "【白银之城】战斗系统解析，最简单的一集",
+   "reason": "explains the combat system: a lead for the fact pages, which a community run does not change"
+  },
+  {
+   "id": "BV1uECCzwErN",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 05:13",
+   "creator": "游戏玩甲",
+   "title": "白银之城，你应该选择b服",
+   "reason": "which server or channel to play on, not play advice"
+  },
+  {
+   "id": "BV1uwyTzcE1L",
+   "published": "2026-12-13",
+   "decided": "2026-12-16 05:12",
+   "creator": "卡比恶灵",
+   "title": "千万别搞错！白银之城画面设置 | BIOS更新 | 氪金性价比 | 如何下载",
+   "reason": "graphics settings, BIOS update, purchase value and download, not play advice"
+  },
+  {
+   "id": "BV13ZCRzNEWr",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "丸子",
+   "title": "白银之城公测全收集丨分P路线图全程带跑.探索度100%全收集！解谜/宝箱/迷失包裹/战斗/城市探索.持续更新中~",
+   "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV14wCdzhEBZ",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "德鲁伊的故乡",
+   "title": "看完了各种商单和黑流，你愿意看一个第一天爆肝8小时玩家对于白银之城的测评吗？",
+   "reason": "a review of the game, no play advice"
+  },
+  {
+   "id": "BV15sCQzFEvK",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "缺德的德鲁伊",
+   "title": "【白银之城】全剧情流程(主线完结) 4K 最高画质 公测",
+   "reason": "a recording of the main story, not a guide"
+  },
+  {
+   "id": "BV16PUczuEch",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "白白风风呀",
+   "title": "全网最细！白银之城1.0抽卡资源统计",
+   "reason": "a count of the free pulls of the launch period, time-limited, not play advice"
+  },
+  {
+   "id": "BV16qCRzmE6y",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "宅叔马克斯",
+   "title": "全是个人主观没有一点客观的LSP看“白银之城”3D建模",
+   "reason": "commentary on the character models, not a guide"
+  },
+  {
+   "id": "BV16wUcz6E2v",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "白衣问道",
+   "title": "白银之城首日测评！全网差评？有问题但是个好游戏！",
+   "reason": "a review of the game, no play advice"
+  },
+  {
+   "id": "BV1BeCDzPECi",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "钻石蘑菇Yume",
+   "title": "【白银之城】轮椅之躯比肩马匹！Respect！",
+   "reason": "a joke clip, no play advice"
+  },
+  {
+   "id": "BV1CHCDzGEeG",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "永办",
+   "title": "看的出白银之城真的想赚钱，专武无替代，皮肤要抽奖，限定强度断档。",
+   "reason": "a review of the game's monetisation, no play advice"
+  },
+  {
+   "id": "BV1HVC9zLEJS",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "叫我棉被",
+   "title": "【白银之城】公测版本全地图100%全收集 战斗/解谜/宝箱/都市探索（莫戈街临河区完结）",
+   "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1LxC9zTEh8",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "MadeGs",
+   "title": "白银之城-集群噩梦历史重现全宝箱跟跑（5个基础宝箱，1个精工宝箱）如果遇到石像bug或者不想解密请看P2",
+   "reason": "a chest route through one area, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1MxC1zNEKC",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:14",
+   "creator": "丸子",
+   "title": "白银之城机制解析丨最高出伤必看教学！【白银之城】公测谐振系统全解.催化剂通用公式.战斗配队逻辑.压制角色解析丨基础玩法教学",
+   "reason": "explains the game's rules (resonance, catalyst formula): a lead for the fact pages, which a community run does not change"
+  },
+  {
+   "id": "BV1TCC9zREga",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "白洲梓ツ",
+   "title": "避雷垃圾二游 白银之城",
+   "reason": "a review of the game, no play advice"
+  },
+  {
+   "id": "BV1VsCQzFEww",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "钻石蘑菇Yume",
+   "title": "【白银之城】厄什栗&侦探，四国配音你最喜欢哪一个？",
+   "reason": "a comparison of voice actors, not a guide"
+  },
+  {
+   "id": "BV1ekCDzZEaK",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "愚蠢的狐nick",
+   "title": "【白银之城公测版】一条龙地图全收集攻略 宝箱/迷失包裹/坊间流言/邮筒/气球/微型谜题/街区清剿/临时委托/书籍/临河区/福荣区",
+   "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1faCDzvEFF",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "黑衣侦探",
+   "title": "（白银之城）1.0 白银之城全球公测开服神了！灰姑娘＆红蔷薇真好看！这才是2026年游戏该有的样子！1.0公测 氪金＆抽卡＆剧情＆角色养成一览！大家感觉如何？",
+   "reason": "first impressions of the launch (payments, story, art), no play advice"
+  },
+  {
    "id": "BV1jiCtzeEjY",
    "published": "2026-12-14",
    "decided": "2026-12-15 10:35",
    "creator": "最上川下山",
    "title": "我算出了白银之城灰姑娘踩我有多痛？b站第一人",
    "reason": "a joke video, no play advice"
+  },
+  {
+   "id": "BV1mSC2zqEKx",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:14",
+   "creator": "梦轩dada",
+   "title": "【白银之城】突破材料怎么刷？金枝槲寄生、铁血爪牙、精馏高温原液获取攻略｜灰姑娘突破材料一图流",
+   "reason": "where to farm ascension materials: game facts, a lead for the fact pages, not play advice"
+  },
+  {
+   "id": "BV1ngCQzzEs3",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "冰之雪灵",
+   "title": "【白银之城】华为手机闪退",
+   "reason": "a crash problem on one brand of phone, not play advice"
+  },
+  {
+   "id": "BV1pTCQzrEb8",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "在下油甘",
+   "title": "【白银之城】1.0全收集一条龙，宝箱/遗失包裹/清缴/微型谜题/资源回收/莫戈街/四冠街/白日大道/临河区/福荣区/丰草区/桥前区/布客区/哨区/金融区",
+   "reason": "a collection route through the map, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1qrCXzTE3n",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "神奇宝贝大湿",
+   "title": "白银之城首日评测！制作堆料确实强但很多东西要优化",
+   "reason": "a review of the game, no play advice"
+  },
+  {
+   "id": "BV1zhCDzTEQu",
+   "published": "2026-12-14",
+   "decided": "2026-12-16 05:12",
+   "creator": "卡特亚",
+   "title": "【白银之城】公测体验如何？灰姑娘冲锋！全流程公测开荒实机演示！来看看白银之城到底效果如何",
+   "reason": "a recorded first playthrough of launch day (5 h), not a guide"
   }
  ]
 }

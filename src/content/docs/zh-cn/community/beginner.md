@@ -1,6 +1,6 @@
 ---
 title: "新手攻略"
-description: "《白银之城》新手建议，出自 20 份 Bilibili 攻略：评价、抽取、养成、动机与装备、配队、操作。"
+description: "《白银之城》新手建议，出自 22 份 Bilibili 攻略：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Beginner guide"
   - "初心者攻略"
@@ -11,8 +11,8 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、钻石蘑菇Yume的 20 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14 读取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、钻石蘑菇Yume的 22 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
+lastVerified: 2026-12-16
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、冰糖小堃 2026-12-12、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（创作者体验服）、卡特亚 2026-12-12（创作者体验服）、打游戏的老二 2026-12-12（创作者体验服）、凉夏喵 2026-12-12、梦轩dada 2026-12-12（创作者体验服）、叫我棉被 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -47,8 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析（Bilibili，黑礼服え，2026-12-14）"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？（Bilibili，老懂是我了_DongGaming，2026-12-14）"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
@@ -68,10 +72,9 @@ sources:
 | 理由 | 创作者实测，在小规模战斗中输出比较强的是[灰姑娘](/zh-cn/characters/cinderella/)、[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)、[阿芙](/zh-cn/characters/alf/)，其他角色表现比较一般。 |
 | 技巧 | 创作者认为前期开荒综合体验最好的毫无疑问是[灰姑娘](/zh-cn/characters/cinderella/)，其次是解锁本性 2及以上的[咯噔队长](/zh-cn/characters/captain-kaboom/)，再往后是[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)、[阿芙](/zh-cn/characters/alf/)、[考狄莱](/zh-cn/characters/cordelia/)和[汀思黎](/zh-cn/characters/tinsley/)这几位性价比极高的角色。 |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| 技巧 | 开服赠送的两名输出角色[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)和[阿芙](/zh-cn/characters/alf/)该练哪个，创作者的答案是都练：两人没有明确的主C、副C之分，可以一起上场组双C。 |
-| 理由 | 创作者实测，[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)和[阿芙](/zh-cn/characters/alf/)都能应付中后期玩法，包括深渊高层。 |
+| 技巧 | 创作者对新手池五位五星的总结：[馨西亚二世](/zh-cn/characters/cynthia-ii/)是泛用辅助，[雷可司](/zh-cn/characters/rex/)是谐振主C，[摩戈](/zh-cn/characters/morgane/)是谐振辅助，[库拉蒂](/zh-cn/characters/gratia/)是生存盾辅，[汀思黎](/zh-cn/characters/tinsley/)是破韧副C。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -166,11 +169,6 @@ sources:
 | 技巧 | 创作者说启示的基础词条是固定的，但有一条可以消耗分解装备得到的道具来刷新，遇到好词条选择确定就可以了。 |
 | 技巧 | 创作者建议主要让副C角色堆破势伤害词条，因为它能在敌人晕眩前造成更多伤害。 |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1sryczgEmk/) (2026-12-12) |
-| --- | --- |
-| 技巧 | 催化剂不一定要让主C带最多：创作者的队伍中副C带三个，主C只带两个。 |
-| 技巧 | 创作者选的反应釜组合只是其中一种，大家可以研究自己用着顺手的组合。 |
-
 |  | [叫我棉被](https://www.bilibili.com/video/BV19nyczXEyd/) (2026-12-12) |
 | --- | --- |
 | 技巧 | 刷启示的附记词条时，要先刷出4个想要的初始词条，再把它们叠加到满级；创作者的理由是替换附记后之前的叠加次数不会保留。 |
@@ -187,6 +185,10 @@ sources:
 | 技巧 | 降灵的私语四件套需要自身绝技准备效率达到125%才触发，创作者说不必特别担心：1.0版本生存治疗角色的被动都会给予一定的绝技准备效率，只要点上被动、让角色上场，套装就能直接触发。 |
 | 技巧 | 没有特别合适的动机时，创作者说也可以依角色玩法选择其他替代动机；动机效果有身份要求，搭配前记得确认角色是否对应、能不能吃到。 |
 | 技巧 | 创作者说先凑齐行装、吃到套装效果，再逐步完善启示的结局词条（结局效果）即可。 |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 创作者的催化剂搭配是按后期反应釜上限配的；前期没有那么多催化剂、上限也不够时，有啥带啥即可。 |
 
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
@@ -270,17 +272,15 @@ sources:
 | 技巧 | 创作者在配队中加入生存角色，主要是为了其被动提升全队绝技充能效率；在新手前期装备和武器都不充足时，对全队的充能循环帮助非常大。 |
 | 技巧 | 没有[库拉蒂](/zh-cn/characters/gratia/)的情况下，创作者认为只能选择[菲斯](/zh-cn/characters/feys/)加[法索](/zh-cn/characters/firtho/)作为两个队伍的生存位，也正好节省资源多培养输出和压制角色。 |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| 技巧 | 创作者说这两名破韧角色不只是开荒过渡：玩[灰姑娘](/zh-cn/characters/cinderella/)、[阿芙](/zh-cn/characters/alf/)等燃烧队可以专精培养[考狄莱](/zh-cn/characters/cordelia/)，抽到[雷可司](/zh-cn/characters/rex/)要练电队则培养[劳伦](/zh-cn/characters/lorin/)。 |
-| 技巧 | 创作者建议：还没领到[馨西亚二世](/zh-cn/characters/cynthia-ii/)时，先让[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)和[阿芙](/zh-cn/characters/alf/)一起上；领到后可换下其中一位，不缺治疗的话也可以换下[法索](/zh-cn/characters/firtho/)。 |
+| 技巧 | 创作者在置顶评论说：普池的几位角色除了[雷可司](/zh-cn/characters/rex/)，其他几位都比较泛用，不是泛用生存位、泛用增伤辅助，就是泛用破盾位，几乎不挑体系和配队。 |
 
-### 开荒配队一图流
-
-|  | 黑礼服え (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 成员 | [侦探（乌鸦的利爪）](/zh-cn/characters/detective/) + [阿芙](/zh-cn/characters/alf/) + [劳伦](/zh-cn/characters/lorin/)或[考狄莱](/zh-cn/characters/cordelia/) + [法索](/zh-cn/characters/firtho/) |
-| 备注 | 创作者的位置：1号位直伤输出，2号位谐振输出，3号位压制位二选一，4号位治疗辅助。适用于没抽到新手池五星的玩家；缺人时用同定位的角色补位。 |
+| 技巧 | 创作者的一般配队由四个位置组成：主C、副C（压制）、辅助（支援）和生存。 |
+| 技巧 | 创作者建议还没抽到五星之前，或者四星里有喜欢的主C时，都可以玩[阿芙](/zh-cn/characters/alf/)这一队。 |
+| 技巧 | 创作者在置顶评论说这几个配队都能玩，重点是队内带[馨西亚二世](/zh-cn/characters/cynthia-ii/)：前期开荒带一个C、带[馨西亚二世](/zh-cn/characters/cynthia-ii/)，再给奶妈一点练度就不会刮痧。 |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |

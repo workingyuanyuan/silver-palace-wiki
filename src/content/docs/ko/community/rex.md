@@ -1,12 +1,12 @@
 ---
 title: "렉스 공략"
-description: "Bilibili 플레이어 공략 15건의 렉스 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 16건의 렉스 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Rex guide"
   - "雷可司攻略"
   - "レックス攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume의 공략 15건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14 확인)"
-lastVerified: 2026-12-14
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume의 공략 16건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 冰糖小堃 2026-12-12, 绝不是dd 2026-12-12, 打游戏的老二 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -27,10 +27,12 @@ sources:
     url: https://www.bilibili.com/video/BV1wKCQzVEXh/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！ (Bilibili, 黑礼服え, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
+  - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
@@ -84,6 +86,11 @@ sources:
 | --- | --- |
 | 이유 | T0인 이유는 출시 때 공명 제압 캐릭터 [틴슬리](/ko/characters/tinsley/)가 추가되고, [모르가네](/ko/characters/morgane/)나 [그림](/ko/characters/grimm/)과 함께하면 공명 팀 전체가 강해졌기 때문이다. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 [렉스](/ko/characters/rex/)를 상시 뽑기에서 유일하게 제대로 된 메인 딜러라고 하며, 뽑으면 바로 메인 딜러로 쓸 수 있고 팀원도 모으기 쉽다고 한다. |
+| 팁 | 제작자가 강화하지 않은 장비로 몇 번 시험해 보니 전기 파티의 체감은 평범했다. 심연(深渊) 클리어 속도가 4성 [알프](/ko/characters/alf/)와 비슷하고 때로는 더 느렸는데, 게이지가 잘 쌓이지 않기 때문이라고 한다. 제작자는 정밀한 성능 테스트가 아니라고 강조한다. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | 이유 | 제작자는 그 역시 딜러 틀로 분류한다. |
@@ -102,6 +109,10 @@ sources:
 | 팁 | 제작자는 [렉스](/ko/characters/rex/)를 상시 캐릭터 중 유일한 순수 딜러라고 한다. 일반적인 공격 손맛이 아주 좋고 공격 빈도가 높으며 다루기 쉽다. |
 
 ## 뽑기
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 추천 | 제작자에 따르면 [렉스](/ko/characters/rex/)를 뽑았다면 안심하고 키워도 된다. 이건 초반 공략이고, 파티만 갖추면 초반 스테이지는 여전히 쉽다. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
@@ -177,13 +188,14 @@ sources:
 | 깨달음 | 魔犬的诅咒 |
 | 비고 | 껍질을 깨는 아기 새 수수께끼, 은화 도난 수수께끼 동급 차선. 카드의 스킬 강화 순서: 스킬 > 일반적인 공격 > 필살기 = 기습기. 카드의 깨달음 칸에는 네 가지 능력치도 적혀 있다: 谐振暴伤、谐振暴击、攻击力%、电激伤害. |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | 동기 | 질서와 형벌의 수수께끼, 몰이사냥꾼의 수수께끼 |
 | 세트 | 봉사와 보호 |
-| 촉매제 | 루미너스 큐브, 투르말린, 볼트 틴스톤 |
-| 깨달음 | 雷霆之击 |
-| 비고 | 팀의 제압 또는 치유 캐릭터에게는 방연광, 압축 텅스텐, 홍련옥을 든다. |
+| 촉매제 | 투르말린, 볼트 틴스톤 |
+| 깨달음 | 魔犬的诅咒 |
+| 부 능력치 | 谐振暴击、谐振爆伤、攻击力、绝技准备效率 |
+| 비고 | 제작자는 봉사와 보호가 깨달음 魔犬的诅咒와 연동되므로 고민 없이 끼우라고 한다. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -271,18 +283,23 @@ sources:
 | --- | --- |
 | 스킬 순서 | 스킬 → 일반적인 공격(주로 스킬에서 일반적인 공격으로 잇는다(E→A). 일반적인 공격으로 분노(怒意)를 모은다); 스킬 길게 누르기(분노가 가득 차면 스킬을 길게 누른다) |
 
-### 렉스 획득 후
+### 전격 공명 파티
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
-| 멤버 | [렉스](/ko/characters/rex/) + [로른](/ko/characters/lorin/) + [그림](/ko/characters/grimm/) + [퍼소](/ko/characters/firtho/) |
+| 멤버 | [렉스](/ko/characters/rex/) + [로른](/ko/characters/lorin/) + [그림](/ko/characters/grimm/) + [퍼소](/ko/characters/firtho/) 또는 [모르가네](/ko/characters/morgane/) 또는 [신시아 2세](/ko/characters/cynthia-ii/) 또는 [그라티아](/ko/characters/gratia/) |
+| 비고 | 메인 스토리에서 받는 로른이 브레이크, 그림이 전격 서포터다. 4번 자리는 치유·생존·피해 증가 서포터 중에서 유연하게 고른다. 치유가 부족하면 퍼소, 모르가네를 얻으면 피해 증가용으로 그녀를 넣는다. 영상에서는 신시아 2세와 그라티아도 이 자리에 넣는다. |
 
-### 렉스 추천 편성
+### 렉스 파티
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
+|  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
-| 멤버 | [렉스](/ko/characters/rex/) + [틴슬리](/ko/characters/tinsley/) 또는 [덜커덩 팀장](/ko/characters/captain-kaboom/) 또는 [로른](/ko/characters/lorin/) 또는 [코델리아](/ko/characters/cordelia/) + [모르가네](/ko/characters/morgane/) 또는 [그림](/ko/characters/grimm/) 또는 [구시아](/ko/characters/gucia/) 또는 [신시아 2세](/ko/characters/cynthia-ii/) + [그라티아](/ko/characters/gratia/) 또는 [퍼소](/ko/characters/firtho/) 또는 [페시](/ko/characters/feys/) |
-| 비고 | 카드상의 자리: 서브 딜러는 넷 중 하나, 서포터는 넷 중 아무나 한 명, 생존 자리는 셋 중 하나. |
+| 멤버 | [렉스](/ko/characters/rex/) + [틴슬리](/ko/characters/tinsley/) 또는 [로른](/ko/characters/lorin/) 또는 [코델리아](/ko/characters/cordelia/) 또는 [덜커덩 팀장](/ko/characters/captain-kaboom/) + [모르가네](/ko/characters/morgane/) 또는 [신시아 2세](/ko/characters/cynthia-ii/) 또는 [구시아](/ko/characters/gucia/) 또는 [아르고스](/ko/characters/argos/) + [그라티아](/ko/characters/gratia/) 또는 [퍼소](/ko/characters/firtho/) 또는 [페시](/ko/characters/feys/) |
+| 비고 | 상시 5성 중 유일한 메인 딜러로, 전격 속성 공명 딜러다. 서브 딜러는 기절이 가장 빠른 틴슬리, 다음은 같은 속성의 로른, 총 딜량이 높은 코델리아, 덜커덩 팀장. 서포터는 공명 전용 서포터 모르가네, 다음은 신시아 2세, 구시아, 아르고스. 리액터 카드는 그라티아, 모르가네, 틴슬리, 렉스 순서로 편성해 그 순서대로 교체하며, 사금; 우라니나이트, 형광 우라늄; 압축 텅스텐, 녹반, 홍련옥; 투르말린, 볼트 틴스톤을 든다. |
+
+|  | 梦轩dada (2026-12-14) |
+| --- | --- |
+| 스킬 순서 | 스킬(아래에 흰색 진행 바가 보이면); 일반적인 공격 ×3(세 번이면 게이지가 다시 찬다); 스킬 → 일반적인 공격 ×3(이 EAAA를 반복한다. 필살기마다 흰 바에 빨간 점이 하나 쌓인다); 스킬(빨간 점이 세 개면 강화 스킬); 필살기(준비되면 쓴다) |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -326,6 +343,10 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1wKCQzVEXh/) (2026-12-14) |
 | --- | --- |
 | 팁 | 그의 패링은 피해와 공명 축적 능력이 좋아서 실전에서 적극적으로 쓰라고 제작자는 말한다. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자의 고정 댓글 요약: [그림](/ko/characters/grimm/)이 기습기로 등장해 스킬을 두 번 누르고, [로른](/ko/characters/lorin/)으로 브레이크한다. [렉스](/ko/characters/rex/)로 교체해 계속 공격하며 전격 공명 수치를 채우고, 초전도(超导)가 발동한 뒤에도 공격을 이어 간다. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
 | --- | --- |
