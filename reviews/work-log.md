@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-17: community watch, no guide taken
+
+- Unattended run of the guide watch: 24 candidates; none taken, 3 declined in `records/community/seen.json` (a collection route, a count of launch pull resources, a reputation-reward route), 21 left to wait.
+- Not taken: the run's sandbox refused the video download (`bili-dl`) to the agent and its subagents, so no guide could be read frame by frame. Three were chosen and their description and creator comments read: 月见黑black's tier list (BV14hUAzbE4t), 丸子's Morgane guide (BV191UKz1ERq), 春风满马's team guide (BV1nuCQzgEvp); they wait unrecorded for a run that can download.
+- Not run: the prose reader, refused by the sandbox as before. `pnpm verify` fails only on the units of the 2026-12-16 run that the ledger lacks; this run changed no page.
+
 ## 2026-12-16: community watch, two guides
 
 - Unattended run of the guide watch: 19 candidates; 2 taken, 5 declined in `records/community/seen.json`, 12 left to wait.
