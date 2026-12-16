@@ -16,13 +16,13 @@ sources:
   - title: "「탐정의 지령」 안내 (2026-12-11)"
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=282
   - title: "AmicBeam/silver_palace_lab: release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "AmicBeam/silver_palace_lab: release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
 ---
 
 | 시스템 | 요약 |
@@ -39,7 +39,7 @@ sources:
 | [캐릭터 육성](/ko/systems/character-progression/) | 캐릭터마다 돌파 6회, 스킬 레벨 10까지, 특성 노드 12개[^4] |
 | [육성 재료](/ko/systems/upgrade-materials/) | 클래스별 스킬·특성 재료 27종과 캐릭터별 돌파 재료[^4] |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
-[^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
-[^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
-[^4]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
+[^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

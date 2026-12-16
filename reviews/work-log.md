@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-16: game data pin moved to c363fb4
+
+- `pnpm upstream` reported new game data (c363fb4df5, pinned 79cfe5bbc9) and the PlayStation 5 FAQ notice changed in five languages.
+- The FAQ notice: title and text equal, in every language, to the copy the Systems pages were written from (cached 2026-12-14); only its server time differs. The manifest had no hash for it, so the line was the missing record, not a change.
+- The pin: none of the eight data files the pages read changed between the two commits (the lab changed only a character's combo data, which no page uses); `meta.json` still gives 1.0.0.25. The pipeline, rerun at the new pin, changed nothing but the commit in the source links; the hand-written Systems index and elements pages got the same link change.
+- `pnpm verify` passes.
+
 ## 2026-12-15: character progression, talents and the passive skill
 
 - Design reviewed by Fable, Codex (`gpt-6.3-astra`) and Gemini (`gemini-4-carbon-medium`): all three put base stats, level-up EXP and 盎司, ascension and skill level-up costs in this release and skill multipliers later. Talents went in with sp.csxylic.com's talents pages as the second source, and the shared tables went on two Systems pages (owner, 2026-12-15). Gemini found the passive skill missing from last release's Skills sections; it is added.

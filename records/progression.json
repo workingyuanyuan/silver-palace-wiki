@@ -1,7 +1,7 @@
 {
  "_about": "Written by pipeline/build_progression.py; do not edit. Character progression of game data 1.0.0.25: base stats, level-up EXP and 盎司, ascension, skill and talent costs (sp.csxylic.com, global client data, and the pinned Silver Palace Lab data, cross-checked), and the names of materials and stats in each page language (sp's client strings). Rows: stats [level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, cumulative EXP from level 1, 盎司 to the next level]. `sp`: the page a fact or name was read from.",
  "gameVersion": "1.0.0.25",
- "commit": "79cfe5bbc92520315759ca2f9b821cf533d58589",
+ "commit": "c363fb4df588f95ec4259b55fb92a135dc12196b",
  "read": "2026-12-15",
  "labels": {
   "hp": {

@@ -6,7 +6,7 @@ caveat: "The catalyst names and effects are quoted from game client version 1.0.
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab, release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "sp.csxylic.com, Tiger's Eye"
     url: https://sp.csxylic.com/items/21501018/
   - title: "sp.csxylic.com, Heavy Black Lead"
@@ -92,7 +92,7 @@ sources:
 | 「Asphaltnium」 | 「Grants Trauma when a Tactical Assault hits the target. Trauma: Increases DMG taken by 3% for 20s.」[^21] |
 | 「Fluorescent Uranium」 | 「When equipped alongside Trauma, increases Trauma's duration to 50s.」[^22] |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Tiger's Eye](https://sp.csxylic.com/items/21501018/)
 [^3]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Heavy Black Lead](https://sp.csxylic.com/items/21501022/)
 [^4]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [Galena](https://sp.csxylic.com/items/21501024/)

@@ -6,9 +6,9 @@ caveat: "돌파 재료는 캐릭터마다, 스킬·특성 재료는 캐릭터의
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com: 아르고스"
     url: https://sp.csxylic.com/characters/1007/
   - title: "sp.csxylic.com: 그라티아"
@@ -148,8 +148,8 @@ sources:
 | 「병 속의 호문쿨루스 배아」[^28] | 빅팀, 세이비어, 윗니스 | Embryo in a Bottle / 瓶中小人胚胎 / ホムンクルスの胚 | [아르고스](/ko/characters/argos/), [신시아 2세](/ko/characters/cynthia-ii/), [붉은 장미](/ko/characters/red-rose/), [그림](/ko/characters/grimm/), [덜커덩 팀장](/ko/characters/captain-kaboom/), [구시아](/ko/characters/gucia/), [모르가네](/ko/characters/morgane/), [코델리아](/ko/characters/cordelia/) |
 | 「쌍둥이 실버 스트림」[^27] | 모든 클래스 | Twin Argent Strands / 孿生銀河 / 孪生银河 / 双子のシルバーストリーム | [탐정](/ko/characters/detective/), [알프](/ko/characters/alf/), [아르고스](/ko/characters/argos/), [신데렐라](/ko/characters/cinderella/), [신시아 2세](/ko/characters/cynthia-ii/), [퍼소](/ko/characters/firtho/), [로른](/ko/characters/lorin/), [붉은 장미](/ko/characters/red-rose/), [그라티아](/ko/characters/gratia/), [렉스](/ko/characters/rex/), [벤담](/ko/characters/bentham/), [그림](/ko/characters/grimm/), [덜커덩 팀장](/ko/characters/captain-kaboom/), [구시아](/ko/characters/gucia/), [모르가네](/ko/characters/morgane/), [코델리아](/ko/characters/cordelia/), [수잔](/ko/characters/susan/), [페시](/ko/characters/feys/), [블루텅](/ko/characters/skink/), [틴슬리](/ko/characters/tinsley/) |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
-[^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^3]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [아르고스](https://sp.csxylic.com/characters/1007/)
 [^4]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [그라티아](https://sp.csxylic.com/characters/1502/)
 [^5]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [벤담](https://sp.csxylic.com/characters/1008/)

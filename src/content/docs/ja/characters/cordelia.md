@@ -8,9 +8,9 @@ sources:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com：コーディリア"
     url: https://sp.csxylic.com/characters/1011/
   - title: "sp.csxylic.com：コーディリア：天賦"
@@ -199,7 +199,7 @@ sp.csxylic.com では撃破モメンタムの各ノードを50ではなく0.50%�
 
 スキルの各レベル、パッシブ、天賦の各ノードに必要な数とオンス：[キャラクター育成](/ja/systems/character-progression/)。
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）: [コーディリア](https://sp.csxylic.com/characters/1011/)
-[^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）。各突破前のHP・攻撃力・防御力は、その成長係数と release-roster.json の基礎値の積を四捨五入した計算値: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）。各突破前のHP・攻撃力・防御力は、その成長係数と release-roster.json の基礎値の積を四捨五入した計算値: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^4]: バージョン1.0.0.25のゲームクライアントのデータ（sp.csxylic.com が公開）: [コーディリア：天賦](https://sp.csxylic.com/characters/1011/talents/)

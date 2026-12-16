@@ -6,11 +6,11 @@ caveat: "升級消耗按目前等級計算：1 級升到 2 級需要 1,000 經�
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com：偵探"
     url: https://sp.csxylic.com/characters/1001/
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com：摩戈：天賦"
     url: https://sp.csxylic.com/characters/1507/talents/
   - title: "sp.csxylic.com：爾閣：天賦"
@@ -177,9 +177,9 @@ sources:
 
 節點 1 至 4 是四個技能，節點 5 是被動技能。節點 6 至 17 的項目與數值依角色而定，見各角色頁面。
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^2]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [偵探](https://sp.csxylic.com/characters/1001/)
-[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^4]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [摩戈：天賦](https://sp.csxylic.com/characters/1507/talents/)
 [^5]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [爾閣：天賦](https://sp.csxylic.com/characters/1007/talents/)
 [^6]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [偵探：天賦](https://sp.csxylic.com/characters/1001/talents/)

@@ -6,7 +6,7 @@ caveat: "触媒の名前と効果はゲームクライアント1.0.0.25版のも
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "sp.csxylic.com：金虎目"
     url: https://sp.csxylic.com/items/21501018/
   - title: "sp.csxylic.com：重黒鉛"
@@ -92,7 +92,7 @@ sources:
 | 「ウラニナイト」 | 「奇襲が命中すると、その敵に【創傷】を付与する。【創傷】：被ダメージが3%上昇する（20秒間持続）。」[^21] |
 | 「蛍光ウラン」 | 「【創傷】を付与する触媒と同時に装着すると、【創傷】の持続時間が50秒に延長される。」[^22] |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^2]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [金虎目](https://sp.csxylic.com/items/21501018/)
 [^3]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [重黒鉛](https://sp.csxylic.com/items/21501022/)
 [^4]: バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）: [ガレナ](https://sp.csxylic.com/items/21501024/)

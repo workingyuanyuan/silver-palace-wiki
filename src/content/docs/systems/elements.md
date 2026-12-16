@@ -8,7 +8,7 @@ sources:
   - title: "Detective's Field Manual I (2026-12-11)"
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=220
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
 ---
 
 ## Resonance Effects
@@ -47,4 +47,4 @@ sources:
 | Alba | 純化 | 纯化 | 純化 | 정화 |
 | Ferrugo | 腐化 | 腐化 | 腐食 | 부식 |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)

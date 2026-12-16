@@ -8,9 +8,9 @@ sources:
   - title: "공식 사이트: 캐릭터 소개(텍스트 표)"
     url: https://silverpalace.elementagames.com/ko-kr/roles
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "sp.csxylic.com: 로른"
     url: https://sp.csxylic.com/characters/1006/
   - title: "sp.csxylic.com: 로른: 특성"
@@ -197,7 +197,7 @@ sp.csxylic.com은 격파 강화 노드를 각각 50이 아닌 0.50%로 표시한
 
 스킬 레벨, 패시브 스킬, 특성 노드마다 필요한 수량과 온스: [캐릭터 육성](/ko/systems/character-progression/).
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [로른](https://sp.csxylic.com/characters/1006/)
-[^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개). 각 돌파 전의 HP, 공격력, 방어력은 그 성장 계수와 release-roster.json의 기본값을 곱해 반올림한 계산값: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
+[^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개). 각 돌파 전의 HP, 공격력, 방어력은 그 성장 계수와 release-roster.json의 기본값을 곱해 반올림한 계산값: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
 [^4]: 1.0.0.25 버전 게임 클라이언트 데이터(sp.csxylic.com 공개): [로른: 특성](https://sp.csxylic.com/characters/1006/talents/)

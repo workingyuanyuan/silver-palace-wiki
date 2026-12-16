@@ -6,7 +6,7 @@ caveat: "套装的名称与效果引自 1.0.0.25 版游戏客户端。"
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
 ---
 
 | 套装[^1] | 效果 |
@@ -28,4 +28,4 @@ sources:
 | 「天生银汤匙」 | 「使装备角色绝技准备效率增加18%。当角色释放绝技时，全队攻击力提升12%，持续50秒。」[^1] |
 | 「群花与命运」 | 「造成燃烧属性伤害时，装备角色会使全队与自身属性相同的其他角色攻击力提升12%，持续50秒。」[^1] |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-suits.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)

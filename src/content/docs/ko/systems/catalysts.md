@@ -6,7 +6,7 @@ caveat: "촉매제의 이름과 효과는 게임 클라이언트 1.0.0.25 버전
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "sp.csxylic.com: 골든 타이거아이"
     url: https://sp.csxylic.com/items/21501018/
   - title: "sp.csxylic.com: 중흑연"
@@ -92,7 +92,7 @@ sources:
 | 「우라니나이트」 | 「기습기가 대상에게 적중하면 \[상처\]를 부여한다. \[상처\]: 받는 피해가 3% 증가한다, 지속시간: 20초.」[^21] |
 | 「형광 우라늄」 | 「\[상처\]와 함께 장착하면 \[상처\]의 지속시간이 50초로 증가한다.」[^22] |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^2]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [골든 타이거아이](https://sp.csxylic.com/items/21501018/)
 [^3]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [중흑연](https://sp.csxylic.com/items/21501022/)
 [^4]: 1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개): [방연광](https://sp.csxylic.com/items/21501024/)

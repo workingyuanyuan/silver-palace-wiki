@@ -6,9 +6,9 @@ caveat: "Ascension materials depend on the character; skill and talent materials
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com, Argos"
     url: https://sp.csxylic.com/characters/1007/
   - title: "sp.csxylic.com, Gratia"
@@ -148,8 +148,8 @@ sources:
 | 「Embryo in a Bottle」[^28] | Victim, Saviour, Witness | 瓶中小人胚胎 / ホムンクルスの胚 / 병 속의 호문쿨루스 배아 | [Argos](/characters/argos/), [Cynthia II](/characters/cynthia-ii/), [Red Rose](/characters/red-rose/), [Grimm](/characters/grimm/), [Captain Kaboom](/characters/captain-kaboom/), [Gucia](/characters/gucia/), [Morgane](/characters/morgane/), [Cordelia](/characters/cordelia/) |
 | 「Twin Argent Strands」[^27] | All classes | 孿生銀河 / 孪生银河 / 双子のシルバーストリーム / 쌍둥이 실버 스트림 | [Detective](/characters/detective/), [Alf](/characters/alf/), [Argos](/characters/argos/), [Cinderella](/characters/cinderella/), [Cynthia II](/characters/cynthia-ii/), [Firtho](/characters/firtho/), [Lorin](/characters/lorin/), [Red Rose](/characters/red-rose/), [Gratia](/characters/gratia/), [Rex](/characters/rex/), [Bentham](/characters/bentham/), [Grimm](/characters/grimm/), [Captain Kaboom](/characters/captain-kaboom/), [Gucia](/characters/gucia/), [Morgane](/characters/morgane/), [Cordelia](/characters/cordelia/), [Susan](/characters/susan/), [Feys](/characters/feys/), [Skink](/characters/skink/), [Tinsley](/characters/tinsley/) |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
-[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^3]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos](https://sp.csxylic.com/characters/1007/)
 [^4]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Gratia](https://sp.csxylic.com/characters/1502/)
 [^5]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham](https://sp.csxylic.com/characters/1008/)

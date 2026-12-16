@@ -6,7 +6,7 @@ caveat: "催化剂的名称与效果引自 1.0.0.25 版游戏客户端。"
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
 ---
 
 ## 燃烧
@@ -50,4 +50,4 @@ sources:
 | 「沥青铀」 | 「释放奇袭技命中目标时，添加【创伤】。【创伤】：受到伤害增加3%，持续20秒。」[^1] |
 | 「荧光铀」 | 「与【创伤】一同携带时，【创伤】的持续时间增加至50秒。」[^1] |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-catalysts.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)

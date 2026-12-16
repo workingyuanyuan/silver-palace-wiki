@@ -6,7 +6,7 @@ caveat: "效果文字是 1.0.0.25 版遊戲資料的簡體中文，以繁體字�
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
   - title: "sp.csxylic.com：鏡中你我之謎"
     url: https://sp.csxylic.com/motives/12051001/
   - title: "sp.csxylic.com：秩序與罰之謎"
@@ -1239,7 +1239,7 @@ sources:
 | 4 | 「啟用該動機的角色攻擊力提升14%。啟用該動機的角色腐化傷害增加17.5%。」 |
 | 5 | 「啟用該動機的角色攻擊力提升16%。啟用該動機的角色腐化傷害增加20%。」 |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-motives.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [鏡中你我之謎](https://sp.csxylic.com/motives/12051001/)
 [^3]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [秩序與罰之謎](https://sp.csxylic.com/motives/12051002/)
 [^4]: 1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開: [小飛俠之謎](https://sp.csxylic.com/motives/12051003/)

@@ -6,9 +6,9 @@ caveat: "突破材料依角色而定；技能與天賦材料依角色的身分�
 lastVerified: 2026-12-15
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "sp.csxylic.com：爾閣"
     url: https://sp.csxylic.com/characters/1007/
   - title: "sp.csxylic.com：庫拉蒂"
@@ -148,8 +148,8 @@ sources:
 | 「瓶中小人胚胎」[^28] | 亡者、救星、證人 | Embryo in a Bottle / ホムンクルスの胚 / 병 속의 호문쿨루스 배아 | [爾閣](/zh-tw/characters/argos/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)、[紅薔薇](/zh-tw/characters/red-rose/)、[格林](/zh-tw/characters/grimm/)、[咯噔隊長](/zh-tw/characters/captain-kaboom/)、[古科](/zh-tw/characters/gucia/)、[摩戈](/zh-tw/characters/morgane/)、[考狄萊](/zh-tw/characters/cordelia/) |
 | 「孿生銀河」[^27] | 所有身分 | Twin Argent Strands / 孪生银河 / 双子のシルバーストリーム / 쌍둥이 실버 스트림 | [偵探](/zh-tw/characters/detective/)、[阿芙](/zh-tw/characters/alf/)、[爾閣](/zh-tw/characters/argos/)、[灰姑娘](/zh-tw/characters/cinderella/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)、[法索](/zh-tw/characters/firtho/)、[勞倫](/zh-tw/characters/lorin/)、[紅薔薇](/zh-tw/characters/red-rose/)、[庫拉蒂](/zh-tw/characters/gratia/)、[雷可司](/zh-tw/characters/rex/)、[邊沁](/zh-tw/characters/bentham/)、[格林](/zh-tw/characters/grimm/)、[咯噔隊長](/zh-tw/characters/captain-kaboom/)、[古科](/zh-tw/characters/gucia/)、[摩戈](/zh-tw/characters/morgane/)、[考狄萊](/zh-tw/characters/cordelia/)、[梭閃](/zh-tw/characters/susan/)、[菲斯](/zh-tw/characters/feys/)、[藍舌](/zh-tw/characters/skink/)、[汀思黎](/zh-tw/characters/tinsley/) |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-talents.json)
-[^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/79cfe5bbc92520315759ca2f9b821cf533d58589/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^3]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [爾閣](https://sp.csxylic.com/characters/1007/)
 [^4]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [庫拉蒂](https://sp.csxylic.com/characters/1502/)
 [^5]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [邊沁](https://sp.csxylic.com/characters/1008/)
