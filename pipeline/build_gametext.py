@@ -371,6 +371,15 @@ def main():
         out['characters'][rec['slug']] = entry
 
     archive = json.loads((ARCHIVE / 'motives.json').read_text())['motives']
+    # Since 2026-12-17 the archive's pages carry no id (pipeline/fetch_gametext.py keys them by slug):
+    # a Motive's page is then the one this record already names (matched by page id at 1.0.0.25), and
+    # a Motive the record lacks is matched by the client's English name, which the archive's own names
+    # differ from for some Motives.
+    by_slug = {v['slug']: v for v in archive.values()}
+    recorded = {x['id']: x['archive'].rsplit('/', 1)[1] for x in json.loads(OUT.read_text()).get('motives', [])} if OUT.exists() else {}
+    archive_by_name = {}
+    for v in archive.values():
+        archive_by_name.setdefault(v['name'], []).append(v)
     for m in json.loads((LAB / 'release-motives.json').read_text())['items']:
         page = Page(SP / 'motives' / f'{m["id"]}.html')
         where = f'motive {m["id"]} {m["name"]}'
@@ -389,7 +398,15 @@ def main():
             same(f'{where} R{r["level"]}', d, r['desc'])
         if len(sp_desc) != len(refs) or len(refs) != 5:
             fails.append(f'MISSING {where}: {len(refs)} lab and {len(sp_desc)} sp refinement levels')
-        arc = {r['lv']: r for r in archive[m['id']]['refine']}
+        name = name_of(page.text(page.h1(), where), m['name'], where)
+        found = archive.get(m['id']) or by_slug.get(recorded.get(m['id']))
+        if found is None:
+            named = archive_by_name.get(name['en'], [])
+            found = named[0] if len(named) == 1 else None
+        if found is None:
+            fails.append(f'MISSING {where}: no silverpalacearchive.com page (none recorded, none named {name["en"]!r})')
+            found = {'slug': '', 'refine': []}
+        arc = {r['lv']: r for r in found['refine']}
         refine = []
         for r in refs:
             en = arc.get(r['level'])
@@ -401,10 +418,10 @@ def main():
             refine.append(t)
         out['motives'].append({
             'id': m['id'], 'rarity': m['rarity'], 'profession': m['profession'],
-            'name': name_of(page.text(page.h1(), where), m['name'], where),
+            'name': name,
             'passive': name_of(page.text(passive_i, where + ' passive'), refs[0]['name'], where + ' passive'),
             'refine': refine,
-            'sp': f'{SP_URL}/motives/{m["id"]}/', 'archive': f'https://silverpalacearchive.com/motives/{archive[m["id"]]["slug"]}',
+            'sp': f'{SP_URL}/motives/{m["id"]}/', 'archive': f'https://silverpalacearchive.com/motives/{found["slug"]}',
         })
 
     for s in json.loads((LAB / 'release-suits.json').read_text()):
