@@ -134,21 +134,29 @@ def archive():
     html = fetch('archive', f'{ARCHIVE}/motives', OUT / 'archive' / 'motives.html').decode()
     build = re.search(r'_payload\.json\?([0-9a-f-]+)', html).group(1)
     raw = fetch('archive', f'{ARCHIVE}/motives/_payload.json?{build}', OUT / 'archive' / 'motives.payload.json')
-    lists = [v for k, v in devalue(raw)['data'].items() if k != 'site' and isinstance(v, list)]
+    # The list is the payload's one list, or (since 2026-12-17) the `rows` of its one object.
+    data = [v for k, v in devalue(raw)['data'].items() if k != 'site']
+    lists = [v if isinstance(v, list) else v.get('rows') for v in data if isinstance(v, list) or isinstance(v, dict) and isinstance(v.get('rows'), list)]
     if len(lists) != 1:
         sys.exit('archive: the Motive list payload has no single list')
-    # The list's icons do not name every Motive's id (two reuse another's icon): read each page's id.
+    # The list's icons do not name every Motive's id (two reuse another's icon): read each page.
     out = {}
     for m in lists[0]:
         raw = fetch('archive', f"{ARCHIVE}/motives/{m['slug']}/_payload.json?{build}", OUT / 'archive' / 'motives' / f"{m['slug']}.payload.json")
         page = next(v for k, v in devalue(raw)['data'].items() if k != 'site')['m']
-        if page['id'] in out:
-            sys.exit(f"archive: Motive {page['id']} on two pages")
-        out[page['id']] = {'slug': page['slug'], 'name': page['name'], 'refine': page['refine']}
+        # Since 2026-12-17 a page has no id (and art files are shared): such a page is keyed by its
+        # slug, and pipeline/build_gametext.py matches it to a Motive by the client's English name.
+        key = page.get('id') or page['slug']
+        if key in out:
+            sys.exit(f"archive: Motive {key} on two pages")
+        out[key] = {'id': page.get('id'), 'slug': page['slug'], 'name': page['name'], 'refine': page['refine']}
     want = [m['id'] for m in load('release-motives.json')['items']]
-    missing = [i for i in want if i not in out]
-    if missing:
-        sys.exit(f'archive: no Motive page for {missing}')
+    if all(v['id'] for v in out.values()):
+        missing = [i for i in want if i not in out]
+        if missing:
+            sys.exit(f'archive: no Motive page for {missing}')
+    elif len(out) != len(want):
+        sys.exit(f'archive: {len(out)} Motive pages for {len(want)} Motives')
     (OUT / 'archive' / 'motives.json').write_text(json.dumps({'build': build, 'motives': out}, ensure_ascii=False, indent=1) + '\n')
 
 
