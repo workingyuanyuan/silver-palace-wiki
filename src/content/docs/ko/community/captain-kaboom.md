@@ -1,12 +1,12 @@
 ---
 title: "덜커덩 팀장 공략"
-description: "Bilibili 플레이어 공략 12건의 덜커덩 팀장 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 13건의 덜커덩 팀장 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Captain Kaboom guide"
   - "咯噔隊長攻略"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 梦轩dada, 棉花大哥哥, 树池来了의 공략 12건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了의 공략 13건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
 lastVerified: 2026-12-16
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 叫我棉被 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV1PDCdzZEfB/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -66,6 +68,10 @@ sources:
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
 | 이유 | 제작자는 本性 2 이상이면 그녀가 초반 종합 체감에서 [신데렐라](/ko/characters/cinderella/) 다음이라고 본다. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 이유 | 제작자는 [덜커덩 팀장](/ko/characters/captain-kaboom/)을 방사 속성 제압 서브 딜러로 보며, 일반 공격 길게 누르기 회전으로 딜과 브레이크를 하고 브레이크에 스킬은 별로 필요 없다고 한다. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -203,6 +209,10 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | 스킬 순서 | 스킬 → 차지 공격(스킬과 차지 공격을 함께 써서 적을 계속 깎는다) |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 팁 | 제작자는 [덜커덩 팀장](/ko/characters/captain-kaboom/)이 구조상 이상(异常) 딜러 [벤담](/ko/characters/bentham/)과 직접 피해 딜러 [탐정(까마귀의 발톱)](/ko/characters/detective/)에 잘 맞는다고 본다. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

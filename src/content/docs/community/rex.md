@@ -1,11 +1,11 @@
 ---
 title: "Rex guide"
-description: "Player advice on Rex from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Rex from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "雷可司攻略"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -29,6 +29,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV11ZCDzmES1/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -91,6 +93,10 @@ sources:
 | Tip | The creator calls [Rex](/characters/rex/) the only proper main damage dealer of the standard banner: pulled, he can play main damage dealer at once, and his teammates are easy to gather. |
 | Tip | In the creator's own few test runs with unenhanced gear, the electric team felt average: it cleared the Abyss (深渊) about as fast as the 4-star [Alf](/characters/alf/), sometimes slower, because its gauge is hard to fill; the creator stresses this is no detailed strength test. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Rex](/characters/rex/) as a 5-star Fulmen Resonance damage dealer, very good in 1.0 for both strength and the feel of his hits, with many team options. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator classes him, too, as a damage dealer template. |
@@ -113,6 +119,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
 | Advice | The creator says you can still raise [Rex](/characters/rex/) without worry if you pull him: this is an early-game guide, and with his team assembled, early stages stay easy. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Advice | The creator strongly recommends raising [Rex](/characters/rex/) if you pull him, as a pick for a second team. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |

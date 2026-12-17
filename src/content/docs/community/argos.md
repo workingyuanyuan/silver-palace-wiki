@@ -1,12 +1,12 @@
 ---
 title: "Argos guide"
-description: "Player advice on Argos from 8 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Argos from 9 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "Version 1.0, creator preview server; 8 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 9 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -140,6 +142,13 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | Members | [Argos](/characters/argos/) + [Bentham](/characters/bentham/) + [Tinsley](/characters/tinsley/) + [Gratia](/characters/gratia/) |
+
+### Argos team
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Members | [Argos](/characters/argos/) + [Captain Kaboom](/characters/captain-kaboom/) + [Bentham](/characters/bentham/) |
+| Note | The creator says teams for the 4-star Glacies support Argos are limited in 1.0; any survival character in the fourth slot. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

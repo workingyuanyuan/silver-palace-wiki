@@ -1,6 +1,6 @@
 ---
 title: "新手攻略"
-description: "《白銀之城》新手建議，出自 22 份 Bilibili 攻略：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "《白銀之城》新手建議，出自 23 份 Bilibili 攻略：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Beginner guide"
   - "初心者攻略"
@@ -11,7 +11,7 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、钻石蘑菇Yume的 22 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、午觉已到、钻石蘑菇Yume的 23 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
 lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（創作者體驗服）、卡特亚 2026-12-12（創作者體驗服）、打游戏的老二 2026-12-12（創作者體驗服）、凉夏喵 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、叫我棉被 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -57,6 +57,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
@@ -93,6 +95,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者說開服送的普池抽也很快就能抽出新手池五星，到時再依新手池角色替換隊伍成員。 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 創作者為零氪玩家介紹五位強力的平民戰神：偵探、[馨西亞二世](/zh-tw/characters/cynthia-ii/)、[考狄萊](/zh-tw/characters/cordelia/)、[法索](/zh-tw/characters/firtho/)和[菲斯](/zh-tw/characters/feys/)。 |
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |

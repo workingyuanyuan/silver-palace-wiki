@@ -1,12 +1,12 @@
 ---
 title: "劳伦攻略"
-description: "10 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队、操作。"
+description: "11 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Lorin guide"
   - "勞倫攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了的 11 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
 lastVerified: 2026-12-16
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
@@ -22,6 +22,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！（Bilibili，黑礼服え，2026-12-14）"
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析（Bilibili，叫我棉被，2026-12-14）"
@@ -65,6 +67,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 创作者觉得有绝技时，[劳伦](/zh-cn/characters/lorin/)作为破盾位打眩晕的速度体感上其实还行。 |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 理由 | 创作者把[劳伦](/zh-cn/characters/lorin/)定位为四星电激属性的谐振压制副C，也是搭配异常C[雷可司](/zh-cn/characters/rex/)非常不错的四星副C。 |
 
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |

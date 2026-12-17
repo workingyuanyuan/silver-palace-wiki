@@ -1,12 +1,12 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -34,6 +34,8 @@ sources:
     url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -46,6 +48,8 @@ sources:
     url: https://www.bilibili.com/video/BV1THCRzfEGB/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## Role and rating
@@ -92,6 +96,10 @@ sources:
 | --- | --- |
 | Tip | Without [Cinderella](/characters/cinderella/), the creator puts the Detective in her place: also a direct-damage main DPS, who can carry the fight herself when you have no other main DPS. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator lists the protagonist, [Detective (The Raven's Claws)](/characters/detective/), among the main damage dealers: a Gravitas damage dealer whose kit builds up to high-multiplier Skill damage. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls the Detective a very standard main damage dealer template. |
@@ -107,6 +115,12 @@ sources:
 |  | 树池来了 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls [Detective (The Raven's Claws)](/characters/detective/) a Gravitas direct-damage dealer with decent damage and a very fixed routine: a one-turn-kill (OTK) character with 90% of the damage in the charged Skill. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls the Detective perhaps the strongest protagonist of any gacha game, able to clear every stage of the launch version alone: the main story, boss challenges, the roguelike mode (肉鸽) and 深渊. |
+| Tip | The creator calls the Detective a 5-star Gravitas Skill Striker (战技输出) of the burst type: deal one full combo and leave. |
+| Tip | The creator says the Detective holds a steady middle place in damage among the 5-star main DPS characters and is a strong help for new players in early progression (开荒). |
 
 ## Pulls
 
@@ -127,6 +141,10 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator notes that [Detective (The Raven's Claws)](/characters/detective/) unlocks 本性 levels as the main story advances, so the character keeps getting stronger. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
@@ -352,6 +370,10 @@ sources:
 | --- | --- |
 | Tip | The creator says she can serve as a transitional carry for a second team. |
 
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Rotation | Standard Attack (Basic attacks build bullets, up to 6); Skill (The Skill (E) spends the bullets and fills the long bar below); hold Skill (Finally hold E for a charged strike) |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -386,3 +408,8 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says that on the field you fire all six Skill shots, then hold Skill for the charged burst, and that her Ultimate and Standard Attack matter little; the creator puts the charged Skill at about one round per 10 seconds, by feel. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says the area slow after the Detective's Ultimate lets you force a stable damage window in any situation. |
+| Tip | The creator says that by following the combo shown on screen the Detective keeps dealing damage without end, with very strong single-target pressure. |

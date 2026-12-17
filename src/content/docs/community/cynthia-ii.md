@@ -1,14 +1,14 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 凉夏喵, 丸子, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1G1ywzxEYy/
@@ -16,8 +16,6 @@ sources:
     url: https://www.bilibili.com/video/BV15rCtzcEqR/
   - title: "白银之城公测全角色强度榜，开荒资源有限，千万乱练错角色！ (Bilibili, 绝不是dd, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
-  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
-    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
   - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
@@ -28,6 +26,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
 ---
@@ -64,10 +66,6 @@ sources:
 | Reason | She also pulls enemies together. |
 | Reason | The creator says she supports both direct-damage and reaction teams, but demands good timing of her skills. |
 
-|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
-| --- | --- |
-| Reason | In the creator's demonstration team she is the support, who buffs the team. |
-
 |  | 丸子 (2026-12-12) |
 | --- | --- |
 | Reason | The creator calls her a very strong 5-star support who fits every team of the launch version. |
@@ -90,6 +88,10 @@ sources:
 | Reason | For the third slot the creator picks [Cynthia II](/characters/cynthia-ii/), a buffer every player owns, and calls her the general all-round buffer of the game with a wide range of teams. |
 | Reason | The creator sums her up as an all-rounder: 30–34% team ATK, 12% team damage and 15% enemy vulnerability, all lasting 40–50 s, a safety-net character who fits many teams. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls [Cynthia II](/characters/cynthia-ii/) a 5-star support that is very handy with [Cinderella](/characters/cinderella/) at launch, and says to raise her as soon as you get her. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her a straightforward buffer and enemy-gathering support who fits every team in 1.0: an absolute all-rounder (万金油). |
@@ -106,6 +108,10 @@ sources:
 | --- | --- |
 | Reason | The creator calls her a general damage-boost support who also enters on Reactor energy; her buff has two parts: one from enhanced Standard Attack and Ultimate, after which she leaves, the other from an enhanced Skill that needs Reactor energy. |
 | Reason | The creator finds the gap to [Morgane](/characters/morgane/) very small and says she fits any team; her weak points are her Ultimate and Passive, which feel deliberately held back. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a T0 general-purpose support who fits almost every team at launch, with strong enemy-grouping. |
 
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
@@ -152,6 +158,10 @@ sources:
 | --- | --- |
 | Skill priority | 绝技准备效率 |
 | 本性 | 本性 1, 本性 3, 本性 5 |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator says her buff values do not change with skill level, so she works as soon as you get her. |
 
 ## Motives and gear
 
@@ -265,6 +275,10 @@ sources:
 | --- | --- |
 | Rotation | Skill (Hit the wheel's judgement three times in a row; after entering with Tactical Assault, a single press is enough); Charged Attack (Throw the bomb onto the target); Ultimate; switch (Once the buffs are stacked) |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (entering with Tactical Assault gives her the resource at once, so there is no slow build-up with Skill; the held basic attack throws jars that make the enemy take more damage, the Skill leap raises the team's damage; switch once the Reactor energy is full) |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Rotation | Ultimate → Charged Attack → Skill (Every round; her Skill throws the big donut (大甜甜圈)); If she did not enter with Tactical Assault, press Skill three times, each when the pointer of the dial on the right reaches the yellow flash; after a Tactical Assault entry once is enough |
@@ -277,6 +291,10 @@ sources:
 | --- | --- |
 | Cold start (about 5.5 s) | hold basic attack → Ultimate → Skill (Hold basic attack and release; Ultimate after she throws the candy; then press Skill); Skill (Press Skill when the pointer reaches the highlighted zone; the on-screen bar marks this press ×2). About 5.5 s; her buffs do not need a Tactical Assault, so she can take slot 1. |
 | Hot start (3.6 s) | Tactical Assault entry → Ultimate → hold basic attack → Skill (Skill after the candy is thrown; one slam fills Reactor Energy) |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Rotation | Standard Attack (Basic attacks build 糖度, the candy at the lower right); Skill (Her Skill or Ultimate fills the 蓬松度 bar); Charged Attack (A charged basic attack spends the candy jar and, on hit, puts a vulnerability debuff on the enemy); Skill (When the bar is full, press E to give the whole team a damage bonus) |
 
 ## How to play
 

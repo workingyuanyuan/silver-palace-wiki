@@ -5,9 +5,9 @@ aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 凉夏喵, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
-caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
+caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1G1ywzxEYy/
@@ -21,8 +21,6 @@ sources:
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
   - title: "【白银之城】新手入坑攻略 (Bilibili, 打游戏的老二, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1j9CszxEL7/
-  - title: "【白银之城】零基础入坑 战斗机制+玩法演示 带你快速了解白银之城战斗系统更好上手！ (Bilibili, 凉夏喵, 2026-12-12)"
-    url: https://www.bilibili.com/video/BV1XcCxzSEbG/
   - title: "白银之城公测节奏榜 ｜ 全角色强度&玩法&养成&配队百科全书 ｜ 推荐复看 (Bilibili, 丸子, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】灰姑娘值得抽吗？开荒T0主C灰姑娘·厄什栗全面攻略：强度/配队/养成/抽取建议 (Bilibili, 午觉已到, 2026-12-12)"
@@ -37,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1ScC2zgECF/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】灰姑娘攻略！开荒战神！补几命最划算？只抽一个就能组队！配队养成＋爆发连招＋抽取建议一次讲清！ 技能 实机 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV17NC1zUEYi/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -84,10 +84,6 @@ sources:
 | --- | --- |
 | Tip | The creator describes [Cinderella](/characters/cinderella/), the launch rate-up character, as a Skill Striker well suited to a fire direct-damage team. |
 
-|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
-| --- | --- |
-| Reason | The creator calls her the first limited main damage dealer (大C) at launch, a Ignis one, and uses her to demonstrate combat. |
-
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
 | Reason | The creator calls her an Ignis Skill Striker (战技输出) who deals damage mainly with her enhanced Standard Attack and her transformed state after her Ultimate; long invincibility frames on her Skill, the enemy-grouping effect of her Standard Attack after her Ultimate and her own damage multipliers make her good against one enemy or many. |
@@ -117,6 +113,11 @@ sources:
 | Reason | The creator calls her a burst-type Ignis main damage dealer whose whole kit leans on her Ultimate. |
 | Reason | The creator finds her damage routine simple and flexible: during recharge she trades the field back and forth with [Cordelia](/characters/cordelia/). |
 | Reason | As the first limited main damage dealer, the creator expects her to help players a lot through early progression. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Cinderella](/characters/cinderella/) as a 5-star Ignis damage dealer built mainly for burst, who deals high burst damage by building up special energy resources. |
+| Reason | As the first featured limited character at launch, [Cinderella](/characters/cinderella/) has in the creator's words no real flaw in either strength or how she plays. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
@@ -169,6 +170,10 @@ sources:
 | Advice | For a smoother clear the creator suggests pulling her signature The Burning Stone Mystery (0+1), for example if you like her or want the Motive art. |
 | Advice | Above 0+1 the creator's next step for [Cinderella](/characters/cinderella/) is 2+1; if you pull past that, go straight to 本性 6 rather than stop at 本性 3, 本性 4 or 本性 5. |
 | Advice | Purely by the numbers, the creator ranks 0+1 above 1+0 for [Cinderella](/characters/cinderella/), because the Motive banner guarantees the signature within 80 pulls. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Advice | The creator says that for the early game, pulling [Cinderella](/characters/cinderella/) alone is enough for a good start with this team. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |
@@ -258,6 +263,10 @@ sources:
 | Reason | 本性 3 is fine in itself, but the creator notes that the carriage finisher is not a large share of her damage at 本性 0. |
 | Reason | The creator calls 本性 6 a mechanics change that alters how she plays: her energy cycle is solved outright and she gains strong enemy grouping. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
+
 | Item | Gain: [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) | Conditions |
 | --- | --- | --- |
 | 本性 1 | ≈25% | — |
@@ -339,11 +348,6 @@ sources:
 | --- | --- |
 | Gear set | Embers and Flame |
 | Epiphanies | 灰姑娘 |
-
-|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
-| --- | --- |
-| Epiphanies | 灰姑娘 |
-| Note | The creator says her Epiphanies needs these lines: all skill levels, CRIT Rate, CRIT DMG and ATK%. |
 
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
@@ -451,6 +455,24 @@ sources:
 | Reason | The creator sums up her signature The Burning Stone Mystery as 24% CRIT Rate, 33.6% CRIT DMG and 24% fire damage after her Ultimate, spread evenly and mostly on crit, which makes it comfortable to build around. |
 | Reason | Without the signature, The Little Red Riding Hood Mystery also works: after her Ultimate it stacks up to 30% ATK on her, the creator says. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 暴击、爆伤、攻击百分比、全技能等级 |
+| Note | The creator maxes every skill in the late game; with scarce resources early, Standard Attack and Skill come first and equal, then Ultimate, then Tactical Assault. The Buried Coffin Mystery, a 4-star, is for a player who will not pull the signature Motive and lacks The Little Red Riding Hood Mystery. |
+
+| Item | Gain: 凉夏喵 (2026-12-14) |
+| --- | --- |
+| The Burning Stone Mystery | 18% |
+| Measured against | The creator's gain of the signature Motive over The Little Red Riding Hood Mystery, the next choice; a large gap in the creator's words. |
+
+|  | 凉夏喵 (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls The Burning Stone Mystery a big gain: its ATK, CRIT Rate, CRIT DMG and Ignis damage are all stats she needs, and its CRIT Rate counts most beside the 48% CRIT DMG of Embers and Flame, since without crits CRIT DMG does nothing. |
+| Tip | In the creator's view she needs CRIT Rate and CRIT DMG lines to get the full value of her set: stack CRIT Rate first, and consider CRIT DMG once CRIT Rate is capped. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Buried Coffin Mystery, The Undying Flesh Mystery |
@@ -546,14 +568,6 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
 | Note | Breaker: Tinsley if you pulled her from the standard pool, otherwise the 4★ Cordelia; Healer: Gratia first, otherwise whichever of the two 4★ Healers Firtho and Feys you have. |
-
-### Demonstration team
-
-|  | [凉夏喵](https://www.bilibili.com/video/BV1XcCxzSEbG/) (2026-12-12) |
-| --- | --- |
-| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
-| Note | Cinderella is the main DPS, Cordelia the sub-DPS, Cynthia II the support and Gratia the survival slot. |
-| Rotation | Gratia: Ultimate → Skill → Standard Attack → switch (the Ultimate raises the team's damage and the Skill shields the team; basic attacks until the Reactor energy is full); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (holding the basic attack and the Skill buff the team; switch when the Reactor energy is full); Cordelia: Tactical Assault entry → Skill → Standard Attack → Charged Attack → Ultimate → switch (after the Skill, ride the vehicle to build up its speed (转速) and attack until the Charged Attack comes out; repeat until the enemy is broken); Tactical Assault entry → Ultimate → Execution → Standard Attack → hold Skill (the Ultimate at once puts her in her empowered mode; F for the Execution; then basic attacks, the Skill whenever ready and the held basic attack whenever possible; after the Ultimate ends, bring out the carriage (马车) and hold the Skill to sweep the enemy with machine-gun fire). Switch as the situation requires; the creator's demonstration against a boss. |
 
 |  | [午觉已到](https://www.bilibili.com/video/BV1FmC4zMELi/) (2026-12-12) |
 | --- | --- |
@@ -667,6 +681,14 @@ sources:
 
 ### Cinderella team
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | The creator wants teammates who fill the stun bar fast and supports who buff her: Cordelia as the sub-DPS for her fast stun, Cynthia II for damage and vulnerability buffs, Gratia for a damage buff after her Ultimate and shields for the team; without Gratia, Firtho from the main story heals and raises ATK, or the 4-star Feys gives shields and ATK. |
+| Rotation | Gratia: Ultimate → Skill → Standard Attack → switch (the Ultimate raises the team's damage and the Skill shields; basic attacks until the Reactor energy is full); Cynthia II: Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (the held basic attack applies vulnerability and the Skill raises damage; switch once the Reactor energy is full); Cordelia: Tactical Assault entry (before the break she stays on the field, dealing damage with her high break damage while filling the stun bar); Tactical Assault entry → Execution → Ultimate → Standard Attack → Skill → hold basic attack → Ultimate, second hit (once the enemy is stunned: F for the Execution, then the Ultimate at once; tap Skill when the bar above her HP bar is full, hold the basic attack when the topmost blade bar is full, basic attacks otherwise; the second stage fires itself when the mode ends). The creator splits the fight into before and after the enemy is stunned (broken). |
+
+### Cinderella team
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) or [Lorin](/characters/lorin/) or [Captain Kaboom](/characters/captain-kaboom/) + [Cynthia II](/characters/cynthia-ii/) or [Red Rose](/characters/red-rose/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
@@ -749,6 +771,13 @@ sources:
 | Tip | The creator's ideal moment for her opening Ultimate: once every teammate buff is up and, against a single target, the boss has just been stunned with the break vulnerability on its health bar at 150%. |
 | Tip | Her Ultimate can be ended early with Q to launch the carriage, but the creator advises against it unless you are speedrunning, especially with a low-investment build. |
 | Tip | Keep her burst, Execution included, for inside her Ultimate, because it buffs her own ATK; the creator notes that a Execution animation stops the clock, so no Ultimate time is lost. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator's short version of her controls: outside her Ultimate, hold Skill for the machine-gun sweep when the fire bar above her HP bar is full; during her Ultimate, tap Skill when that bar is full; hold Standard Attack for a Charged Attack when the topmost blade bar is full; otherwise just use basic attacks. |
+| Tip | The creator finds almost nothing hard to grasp in her controls, so that even players who are clumsy at action games can pick her up easily. |
+| Tip | The creator advises against switching early just to get buffs up sooner: fill the Reactor energy first so that the next teammate enters with Tactical Assault, which keeps the rotation smoother and gives the team more buffs. |
+| Tip | To shorten her burst round, the creator presses the Ultimate again to detonate early; while the Ultimate is not ready, deal damage with the held Skill machine gun and the held basic attack, and use the Ultimate once it is. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV17NC1zUEYi/) (2026-12-14) |
 | --- | --- |

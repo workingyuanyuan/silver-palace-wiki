@@ -28650,6 +28650,1183 @@
      }
     }
    ]
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 1,
+   "topic": "pulls",
+   "text": {
+    "en": "For players who spend nothing (零氪), the creator presents five strong low-cost characters (平民战神): the Detective, {chr:馨西亚二世}, {chr:考狄莱}, {chr:法索} and {chr:菲斯}.",
+    "zh-tw": "創作者為零氪玩家介紹五位強力的平民戰神：偵探、{chr:馨西亚二世}、{chr:考狄莱}、{chr:法索}和{chr:菲斯}。",
+    "ja": "制作者は無課金（零氪）プレイヤー向けに、低コストで強いキャラ（平民战神）5人を紹介する：探偵、{chr:馨西亚二世}、{chr:考狄莱}、{chr:法索}、{chr:菲斯}。",
+    "ko": "제작자는 무과금(零氪) 플레이어를 위해 저비용으로 강한 캐릭터(平民战神) 다섯 명을 소개한다: 탐정, {chr:馨西亚二世}, {chr:考狄莱}, {chr:法索}, {chr:菲斯}."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 7,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls the Detective perhaps the strongest protagonist of any gacha game, able to clear every stage of the launch version alone: the main story, boss challenges, the roguelike mode (肉鸽) and 深渊.",
+    "zh-tw": "創作者說偵探可以說是二遊最強主角，單人就能通關開服版本的所有關卡：主線、boss挑戰、肉鴿、深淵。",
+    "ja": "制作者いわく、探偵はソシャゲ最強の主人公とも言え、ローンチ版のステージをすべて単独でクリアできる：メインストーリー、ボス挑戦、ローグライク（肉鸽）、深渊。",
+    "ko": "제작자는 탐정이 서브컬처 게임 최강의 주인공이라 할 만하며, 출시 버전의 모든 스테이지를 혼자서 깰 수 있다고 한다: 메인 스토리, 보스 도전, 로그라이크(肉鸽), 深渊."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 14,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls the Detective a 5-star {el:重力} Skill Striker (战技输出) of the burst type: deal one full combo and leave.",
+    "zh-tw": "創作者說偵探是五星{el:重力}屬性的戰技輸出角色，屬於爆發輸出類型，打完一套就走。",
+    "ja": "制作者によると、探偵は★5の{el:重力}スキル火力（战技输出）で瞬間火力型。1セット打ち切ったらすぐ退場する。",
+    "ko": "제작자는 탐정을 5성 {el:重力} 스킬 딜러(战技输出)로 보며, 폭딜형이라 한 세트를 쏟고 바로 빠진다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 18,
+   "topic": "play",
+   "text": {
+    "en": "The creator says the area slow after the Detective's {term:绝技} lets you force a stable damage window in any situation.",
+    "zh-tw": "創作者說偵探釋放{term:绝技}後的範圍緩速，可以在所有場合強行創造穩定的輸出環境。",
+    "ja": "制作者によると、探偵の{term:绝技}後の範囲スローにより、どんな場面でも安定した火力環境を強引に作れる。",
+    "ko": "제작자는 탐정의 {term:绝技} 후 범위 감속 덕분에 어떤 상황에서도 안정적인 딜 환경을 억지로 만들 수 있다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 21,
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "do": "普攻",
+     "note": {
+      "en": "Basic attacks build bullets, up to 6.",
+      "zh-tw": "以{term:普攻}積攢子彈，最多6枚。",
+      "ja": "{term:普攻}で弾を溜める（最大6発）。",
+      "ko": "{term:普攻}으로 탄환을 모은다(최대 6발)."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能",
+     "note": {
+      "en": "The {term:技能} (E) spends the bullets and fills the long bar below.",
+      "zh-tw": "用{term:技能}（E）消耗子彈，積攢下方的長條。",
+      "ja": "{term:技能}（E）で弾を消費し、下の長いゲージを溜める。",
+      "ko": "{term:技能}(E)으로 탄환을 소모해 아래쪽 긴 게이지를 채운다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "长按技能",
+     "note": {
+      "en": "Finally hold E for a charged strike.",
+      "zh-tw": "最後長按E釋放蓄力一擊。",
+      "ja": "最後にEを長押しして溜めの一撃を放つ。",
+      "ko": "마지막으로 E를 길게 눌러 차지 일격을 날린다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 29,
+   "topic": "play",
+   "text": {
+    "en": "The creator says that by following the combo shown on screen the Detective keeps dealing damage without end, with very strong single-target pressure.",
+    "zh-tw": "創作者說只要按畫面上這套連招手法，偵探就能無限輸出，對單壓制力十分強力。",
+    "ja": "制作者によると、画面に示したこのコンボどおりに回せば探偵は途切れずに火力を出し続けられ、単体への制圧力は非常に強い。",
+    "ko": "제작자는 화면에 보인 이 콤보대로만 하면 탐정이 끝없이 딜을 넣을 수 있고, 단일 대상 압박력이 매우 강하다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 31,
+   "topic": "role",
+   "text": {
+    "en": "The creator says the Detective holds a steady middle place in damage among the 5-star main DPS characters and is a strong help for new players in early progression (开荒).",
+    "zh-tw": "創作者說偵探能在五星主C裡穩坐輸出的中間位，是新手玩家開荒的得力幫手。",
+    "ja": "制作者によると、探偵は★5メインアタッカーの中で火力の中位を安定して保ち、初心者の序盤攻略（开荒）の頼れる助っ人。",
+    "ko": "제작자는 탐정이 5성 메인 딜러 가운데 딜 순위 중간 자리를 안정적으로 지키며, 초보자의 초반 공략(开荒)에 든든한 조력자라고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cynthia-ii",
+   "kind": "reason",
+   "at": 40,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls her a T0 general-purpose support who fits almost every team at launch, with strong enemy-grouping.",
+    "zh-tw": "創作者稱她為T0泛用輔助角色，適配開服幾乎所有隊伍，具有很強的聚怪能力。",
+    "ja": "制作者は彼女をT0の汎用サポートと呼び、ローンチ時のほぼすべての編成に合い、敵をまとめる力も強いと言う。",
+    "ko": "제작자는 그녀를 T0 범용 서포터로 부르며, 출시 시점의 거의 모든 파티에 맞고 몰이 능력도 강하다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cynthia-ii",
+   "kind": "rotation",
+   "at": 43,
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "普攻",
+     "note": {
+      "en": "Basic attacks build 糖度, the candy at the lower right.",
+      "zh-tw": "{term:普攻}積攢糖度，也就是右下角的糖果。",
+      "ja": "{term:普攻}で糖度（右下のキャンディ）を溜める。",
+      "ko": "{term:普攻}으로 糖度(오른쪽 아래 사탕)를 모은다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能",
+     "note": {
+      "en": "Her {term:技能} or {term:绝技} fills the 蓬松度 bar.",
+      "zh-tw": "{term:技能}或{term:绝技}都能獲得蓬鬆度長條。",
+      "ja": "{term:技能}でも{term:绝技}でも蓬松度ゲージが溜まる。",
+      "ko": "{term:技能}이나 {term:绝技}로 蓬松度 게이지를 채운다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "蓄力攻击",
+     "note": {
+      "en": "A charged basic attack spends the candy jar and, on hit, puts a vulnerability debuff on the enemy.",
+      "zh-tw": "消耗糖罐的蓄力{term:普攻}命中後，會給敵人套上易傷debuff。",
+      "ja": "キャンディ瓶を消費する溜め通常攻撃が命中すると、敵に被ダメージ増加のデバフを付ける。",
+      "ko": "사탕 단지를 소모하는 차지 일반 공격이 적중하면 적에게 받는 피해 증가 디버프를 건다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能",
+     "note": {
+      "en": "When the bar is full, press E to give the whole team a damage bonus.",
+      "zh-tw": "長條滿了按E，會給全隊施加增傷效果。",
+      "ja": "ゲージが満タンになったらEを押し、チーム全体にダメージバフを付ける。",
+      "ko": "게이지가 가득 차면 E를 눌러 파티 전체에 피해 증가 효과를 건다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cynthia-ii",
+   "kind": "reason",
+   "at": 54,
+   "topic": "build",
+   "text": {
+    "en": "The creator says her buff values do not change with skill level, so she works as soon as you get her.",
+    "zh-tw": "創作者說她的增益數值不隨技能等級變化，入手即可用。",
+    "ja": "制作者によると、彼女のバフ数値はスキルレベルで変わらないため、入手してすぐ使える。",
+    "ko": "제작자는 그녀의 버프 수치가 스킬 레벨에 따라 변하지 않아 얻자마자 쓸 수 있다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cordelia",
+   "kind": "reason",
+   "at": 59,
+   "topic": "role",
+   "text": {
+    "en": "A 4-star {el:燃烧} Skill breaker (战技压制): the creator says the continuous damage of her chainsaw Stuns enemies fairly fast and speeds up the team's attack rhythm.",
+    "zh-tw": "四星{el:燃烧}屬性的戰技壓制角色：創作者說{chr:考狄莱}鏈鋸的持續輸出能較快打出眩暈，加快隊伍的攻擊節奏。",
+    "ja": "★4の{el:燃烧}ブレイク役（战技压制）。制作者によると、{chr:考狄莱}のチェーンソーの継続ダメージで素早くスタンを取り、編成の攻撃テンポを上げる。",
+    "ko": "4성 {el:燃烧} 브레이크 담당(战技压制). 제작자는 {chr:考狄莱}의 전기톱 지속 딜이 기절을 비교적 빨리 쌓아 파티의 공격 템포를 높인다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 64,
+   "topic": "play",
+   "text": {
+    "en": "Bring her in, break the enemy with one full combo, then switch to the main DPS for the burst.",
+    "zh-tw": "{chr:考狄莱}上場打完一套連招破防，就可以切出主C暴力輸出。",
+    "ja": "{chr:考狄莱}を出してコンボ1セットでブレイクし、メインアタッカーに交代して一気に火力を出す。",
+    "ko": "{chr:考狄莱}를 내보내 콤보 한 세트로 브레이크한 뒤 메인 딜러로 교체해 폭딜을 넣는다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 66,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says {chr:考狄莱} is especially good if you happen to have {chr:厄什栗} (jokingly: her pumpkin carriage becomes a truck).",
+    "zh-tw": "創作者說若湊巧抽到了{chr:厄什栗}，搭配{chr:考狄莱}特別強（創作者戲稱南瓜車變成了大運）。",
+    "ja": "制作者によると、{chr:厄什栗}がいれば{chr:考狄莱}は特に活きる（カボチャの馬車がトラックになる、と冗談めかして言う）。",
+    "ko": "제작자는 {chr:厄什栗}가 있다면 {chr:考狄莱}가 특히 좋다고 한다(호박 마차가 트럭이 된다는 농담과 함께)."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 72,
+   "topic": "teams",
+   "text": {
+    "en": "Without {chr:厄什栗} that is fine too: the creator says {chr:考狄莱} is a strong breaker in her own right and easily makes a finished team (毕业) with the Detective.",
+    "zh-tw": "沒有{chr:厄什栗}也沒關係：創作者說{chr:考狄莱}本身就是很強的壓制位，加入主角隊伍也能輕鬆畢業。",
+    "ja": "{chr:厄什栗}がいなくても問題ない。制作者によると、{chr:考狄莱}自体が強いブレイク役で、主人公の編成に入れても楽に完成形（毕业）になる。",
+    "ko": "{chr:厄什栗}가 없어도 괜찮다. 제작자는 {chr:考狄莱} 자체가 강한 브레이크 담당이라 주인공 파티에 넣어도 쉽게 졸업(毕业)한다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 80,
+   "topic": "pulls",
+   "text": {
+    "en": "A 4-star {el:辐射} survival character the main story gives free; the creator calls her the most general-purpose survival pick if you did not pull {chr:库拉蒂} early on and lack a survival character.",
+    "zh-tw": "四星{el:辐射}屬性的生存位角色，遊戲主線就能免費獲取；創作者說如果開荒期沒有抽到{chr:库拉蒂}且缺乏生存位，{chr:法索}就是最泛用的生存位角色。",
+    "ja": "★4の{el:辐射}生存役で、メインストーリーで無料入手できる。制作者によると、序盤に{chr:库拉蒂}を引けず生存役が足りないなら、{chr:法索}が最も汎用的な生存役。",
+    "ko": "4성 {el:辐射} 생존 캐릭터로 메인 스토리에서 무료로 얻는다. 제작자는 초반에 {chr:库拉蒂}를 뽑지 못해 생존 캐릭터가 없다면 {chr:法索}가 가장 범용적인 생존 캐릭터라고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 84,
+   "topic": "play",
+   "text": {
+    "en": "The creator says her play is very friendly to players who are weak at action games (手残党).",
+    "zh-tw": "創作者說{chr:法索}的操作對手殘黨玩家非常友好。",
+    "ja": "制作者によると、{chr:法索}の操作はアクションが苦手なプレイヤー（手残党）にとても優しい。",
+    "ko": "제작자는 {chr:法索}의 조작이 액션에 서툰 플레이어(手残党)에게 매우 친절하다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "firtho",
+   "kind": "rotation",
+   "at": 86,
+   "steps": [
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能",
+     "note": {
+      "en": "On entry, hold E to spend her injections (针剂).",
+      "zh-tw": "入場長按E消耗針劑。",
+      "ja": "出場したらEを長押しして注射剤（针剂）を消費する。",
+      "ko": "등장하면 E를 길게 눌러 주사제(针剂)를 소모한다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "绝技 > 普攻*5",
+     "note": {
+      "en": "She also reduces damage taken meanwhile.",
+      "zh-tw": "期間還能減傷。",
+      "ja": "その間、被ダメージ軽減も付く。",
+      "ko": "그동안 받는 피해도 줄여 준다."
+     }
+    },
+    {
+     "who": null,
+     "do": "切人"
+    }
+   ]
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 89,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls her a support who raises the whole team's {term:绝技} charge rate, with a very good buffing kit of her own.",
+    "zh-tw": "創作者說{chr:法索}是能增加全隊{term:绝技}積攢效率的支援角色，自身的增益機制非常優秀。",
+    "ja": "制作者によると、{chr:法索}はチーム全体の{term:绝技}チャージ効率を上げるサポートで、自身のバフの仕組みも非常に優秀。",
+    "ko": "제작자는 {chr:法索}가 파티 전체의 {term:绝技} 충전 효율을 높이는 서포터이며, 자체 버프 메커니즘도 매우 뛰어나다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 113,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator says {chr:法索} and {chr:菲斯} both have very good buffing kits; in early progression new players can pick by their own taste and raise whichever is better invested.",
+    "zh-tw": "創作者說{chr:法索}和{chr:菲斯}都屬於增益機制很不錯的角色，開荒階段新手完全可以依自己的喜好選擇，哪個練度高就練誰。",
+    "ja": "制作者によると、{chr:法索}と{chr:菲斯}はどちらもバフの仕組みが優秀で、序盤の初心者は好みで選び、育成が進んでいる方を育てればよい。",
+    "ko": "제작자는 {chr:法索}와 {chr:菲斯} 모두 버프 메커니즘이 좋은 캐릭터라서, 초반 초보자는 취향대로 고르고 육성도가 높은 쪽을 키우면 된다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 101,
+   "topic": "pulls",
+   "text": {
+    "en": "A 4-star {el:重力} survival character; the creator says that early on without {chr:库拉蒂}, the usual choice is between {chr:菲斯} and {chr:法索}.",
+    "zh-tw": "四星{el:重力}屬性的生存位角色；創作者說開荒期如果沒有{chr:库拉蒂}，一般都是在{chr:菲斯}和{chr:法索}之間做選擇。",
+    "ja": "★4の{el:重力}生存役。制作者によると、序盤に{chr:库拉蒂}がいなければ、たいてい{chr:菲斯}と{chr:法索}のどちらかを選ぶ。",
+    "ko": "4성 {el:重力} 생존 캐릭터. 제작자는 초반에 {chr:库拉蒂}가 없으면 보통 {chr:菲斯}와 {chr:法索} 중에서 고른다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "feys",
+   "kind": "rotation",
+   "at": 104,
+   "steps": [
+    {
+     "who": "{chr:菲斯}",
+     "do": "一套普攻"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "大招 > 技能",
+     "note": {
+      "en": "She enters her aiming state.",
+      "zh-tw": "進入瞄準狀態。",
+      "ja": "照準状態に入る。",
+      "ko": "조준 상태에 들어간다."
+     }
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Hold basic attack until every bullet is spent.",
+      "zh-tw": "{term:普攻}按住不放，直到消耗完全部子彈。",
+      "ja": "弾をすべて撃ち切るまで{term:普攻}を押し続ける。",
+      "ko": "탄환을 모두 소모할 때까지 {term:普攻}을 누르고 있는다."
+     }
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "普攻 > 切人",
+     "note": {
+      "en": "One more basic attack and you can switch straight out.",
+      "zh-tw": "再按一次{term:普攻}就能直接切走。",
+      "ja": "もう一度{term:普攻}を押せばそのまま交代できる。",
+      "ko": "{term:普攻}을 한 번 더 누르면 바로 교체할 수 있다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "feys",
+   "kind": "reason",
+   "at": 109,
+   "topic": "role",
+   "text": {
+    "en": "The creator says she gives the whole team shields and skill charge efficiency (技能积攒效率).",
+    "zh-tw": "創作者說{chr:菲斯}能為全隊提供護盾和{term:技能}積攢效率。",
+    "ja": "制作者によると、{chr:菲斯}はチーム全体にシールドとスキルのチャージ効率（技能积攒效率）を与える。",
+    "ko": "제작자는 {chr:菲斯}가 파티 전체에 보호막과 스킬 충전 효율(技能积攒效率)을 준다고 한다."
+   }
+  },
+  {
+   "source": "wujiaoyidao-free-characters",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 113,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator says {chr:法索} and {chr:菲斯} both have very good buffing kits; in early progression new players can pick by their own taste and raise whichever is better invested.",
+    "zh-tw": "創作者說{chr:法索}和{chr:菲斯}都屬於增益機制很不錯的角色，開荒階段新手完全可以依自己的喜好選擇，哪個練度高就練誰。",
+    "ja": "制作者によると、{chr:法索}と{chr:菲斯}はどちらもバフの仕組みが優秀で、序盤の初心者は好みで選び、育成が進んでいる方を育てればよい。",
+    "ko": "제작자는 {chr:法索}와 {chr:菲斯} 모두 버프 메커니즘이 좋은 캐릭터라서, 초반 초보자는 취향대로 고르고 육성도가 높은 쪽을 키우면 된다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 35,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:厄什栗} as a 5-star {el:燃烧} damage dealer built mainly for burst, who deals high burst damage by building up special energy resources.",
+    "zh-tw": "創作者把{chr:厄什栗}定位為五星{el:燃烧}屬性輸出角色，主打爆發輸出，透過累積特殊能量資源打出高額爆發傷害。",
+    "ja": "制作者は{chr:厄什栗}を星5の{el:燃烧}属性アタッカーとし、バースト主体で、特殊なエネルギー資源を溜めて高いバーストダメージを出すと位置づける。",
+    "ko": "제작자는 {chr:厄什栗}를 5성 {el:燃烧} 속성 딜러로 보며, 폭딜 위주로 특수 에너지 자원을 모아 높은 폭발 피해를 낸다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 56,
+   "topic": "role",
+   "text": {
+    "en": "As the first featured limited character at launch, {chr:厄什栗} has in the creator's words no real flaw in either strength or how she plays.",
+    "zh-tw": "創作者說{chr:厄什栗}作為開服首個限定UP角色，強度高，體驗這一塊也真的沒什麼毛病。",
+    "ja": "制作者いわく、{chr:厄什栗}はリリース時最初の限定ピックアップキャラとして、性能も操作感も文句なしだという。",
+    "ko": "제작자에 따르면 {chr:厄什栗}는 출시 시점 첫 한정 픽업 캐릭터로서 성능도 손맛도 흠잡을 데가 없다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 180,
+   "topic": "play",
+   "text": {
+    "en": "The creator's short version of her controls: outside her {term:绝技}, hold {term:技能} for the machine-gun sweep when the fire bar above her HP bar is full; during her {term:绝技}, tap {term:技能} when that bar is full; hold {term:普攻} for a {term:蓄力攻击} when the topmost blade bar is full; otherwise just use basic attacks.",
+    "zh-tw": "創作者的簡化手法：常態下血條上方的火條滿了就長按{term:技能}機槍掃射；{term:绝技}狀態下火條滿了就點按{term:技能}；最上方的刀條滿了就長按{term:普攻}打出{term:蓄力攻击}；其他時間平A就行。",
+    "ja": "制作者による操作のまとめ：{term:绝技}外ではHPバー上の炎ゲージが満タンになったら{term:技能}長押しで機関銃掃射、{term:绝技}中は同じゲージが満タンで{term:技能}を短押し、最上段の刃ゲージが満タンなら{term:普攻}長押しで{term:蓄力攻击}、それ以外は通常攻撃でよい。",
+    "ko": "제작자의 조작 요약: {term:绝技} 밖에서는 HP 바 위 불꽃 게이지가 차면 {term:技能}을 길게 눌러 기관총 소사, {term:绝技} 중에는 그 게이지가 차면 {term:技能}을 짧게 누르고, 맨 위 칼날 게이지가 차면 {term:普攻}을 길게 눌러 {term:蓄力攻击}, 그 외에는 일반 공격만 하면 된다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 216,
+   "topic": "play",
+   "text": {
+    "en": "The creator finds almost nothing hard to grasp in her controls, so that even players who are clumsy at action games can pick her up easily.",
+    "zh-tw": "創作者說她幾乎沒有很難理解的操作，手殘黨玩家也可以輕鬆上手。",
+    "ja": "制作者いわく、彼女の操作には理解しにくい点がほとんどなく、アクションが苦手なプレイヤーでも簡単に扱える。",
+    "ko": "제작자에 따르면 그녀의 조작에는 이해하기 어려운 부분이 거의 없어, 손이 느린 플레이어도 쉽게 다룰 수 있다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "build",
+   "at": 221,
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}",
+    "{motive:地下棺椁之谜}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "stats": {
+    "sub": "暴击、爆伤、攻击百分比、全技能等级"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "The creator maxes every skill in the late game; with scarce resources early, {term:普攻} and {term:技能} come first and equal, then {term:绝技}, then {term:奇袭技}. {motive:地下棺椁之谜}, a 4-star, is for a player who will not pull the signature {term:动机} and lacks {motive:小红帽之谜}.",
+    "zh-tw": "創作者說後期畢業全部拉滿；前期資源不多的話優先點{term:普攻}＝{term:技能}＞{term:绝技}＞{term:奇袭技}。不打算抽專武、也沒有{motive:小红帽之谜}時，可以選四星的{motive:地下棺椁之谜}。",
+    "ja": "制作者は終盤には全スキルを最大まで上げる。序盤で資源が限られるうちは{term:普攻}と{term:技能}を同列で優先し、次に{term:绝技}、最後に{term:奇袭技}。専用{term:动机}を引かず{motive:小红帽之谜}もない場合は、星4の{motive:地下棺椁之谜}でよい。",
+    "ko": "제작자는 후반에는 모든 스킬을 최대로 올린다. 초반 자원이 부족할 때는 {term:普攻}과 {term:技能}을 같은 순위로 먼저, 그다음 {term:绝技}, 마지막으로 {term:奇袭技}. 전용 {term:动机}를 뽑지 않고 {motive:小红帽之谜}도 없다면 4성 {motive:地下棺椁之谜}를 쓰면 된다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 254,
+   "topic": "gear",
+   "text": {
+    "en": "The creator calls {motive:石中流火之谜} a big gain: its ATK, CRIT Rate, CRIT DMG and {el:燃烧} damage are all stats she needs, and its CRIT Rate counts most beside the 48% CRIT DMG of {suit:火与烬}, since without crits CRIT DMG does nothing.",
+    "zh-tw": "創作者說{motive:石中流火之谜}提升非常大：攻擊白值、雙暴和{el:燃烧}增傷全都是{chr:厄什栗}所需的詞條，特別是暴擊率配上{suit:火与烬}提供的48%暴傷收益更大，畢竟不暴擊的話暴傷再高也沒用。",
+    "ja": "制作者は{motive:石中流火之谜}の伸びが大きいとする。攻撃力、会心率、会心ダメージ、{el:燃烧}ダメージはどれも彼女に必要なステータスで、特に会心率は{suit:火与烬}の会心ダメージ48%と合わせると効果が大きい。会心が出なければ会心ダメージは意味がないからだという。",
+    "ko": "제작자는 {motive:石中流火之谜}의 상승 폭이 크다고 한다. 공격력, 치명타 확률, 치명타 피해, {el:燃烧} 피해 증가가 모두 그녀에게 필요한 옵션이며, 특히 치명타 확률은 {suit:火与烬}의 치명타 피해 48%와 합쳐 효과가 더 크다. 치명타가 안 터지면 치명타 피해는 소용없기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 267,
+   "item": "{motive:石中流火之谜}",
+   "value": "18%",
+   "basis": {
+    "en": "The creator's gain of the signature {term:动机} over {motive:小红帽之谜}, the next choice; a large gap in the creator's words.",
+    "zh-tw": "創作者說的專武相對下位{motive:小红帽之谜}的提升，創作者稱差距比較大。",
+    "ja": "専用{term:动机}の次点{motive:小红帽之谜}に対する上げ幅（制作者の数字）。制作者は差が大きいと言う。",
+    "ko": "전용 {term:动机}가 차선책 {motive:小红帽之谜}보다 높은 정도(제작자의 수치). 제작자는 차이가 꽤 크다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 296,
+   "topic": "gear",
+   "text": {
+    "en": "In the creator's view she needs CRIT Rate and CRIT DMG lines to get the full value of her set: stack CRIT Rate first, and consider CRIT DMG once CRIT Rate is capped.",
+    "zh-tw": "創作者認為{chr:厄什栗}比較剛需雙暴詞條，才能吃滿套裝的收益：優先堆暴擊，滿暴後再考慮暴傷。",
+    "ja": "制作者の見方では、彼女はセット効果を活かし切るために会心率と会心ダメージの効果が欠かせない。まず会心率を積み、会心率が上限に達してから会心ダメージを考える。",
+    "ko": "제작자는 그녀가 세트 효과를 온전히 받으려면 치명타 확률과 치명타 피해 옵션이 꼭 필요하다고 본다. 치명타 확률을 먼저 쌓고, 상한에 닿은 뒤 치명타 피해를 고려한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 316,
+   "key": "灰姑娘队",
+   "label": {
+    "en": "{chr:厄什栗} team",
+    "zh-tw": "{chr:厄什栗}隊",
+    "ja": "{chr:厄什栗}編成",
+    "ko": "{chr:厄什栗} 파티"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The creator wants teammates who fill the stun bar fast and supports who buff her: {chr:考狄莱} as the sub-DPS for her fast stun, {chr:馨西亚二世} for damage and vulnerability buffs, {chr:库拉蒂} for a damage buff after her {term:绝技} and shields for the team; without {chr:库拉蒂}, {chr:法索} from the main story heals and raises ATK, or the 4-star {chr:菲斯} gives shields and ATK.",
+    "zh-tw": "創作者要的是能快速打暈眩條的隊友和能給增益的輔助：副C選打暈眩條比較快的{chr:考狄莱}，輔助選能提供增傷和易傷的{chr:馨西亚二世}，{chr:库拉蒂}放{term:绝技}後提供增傷並給全隊護盾；沒有{chr:库拉蒂}時，生存位可以選主線贈送的{chr:法索}，能回血和加攻，或選四星生存{chr:菲斯}，提供護盾和攻擊力。",
+    "ja": "制作者が求めるのは、気絶ゲージを素早く削る味方とバフを配るサポート。サブアタッカーは気絶ゲージを削るのが速い{chr:考狄莱}、サポートは与ダメージアップと被ダメージアップを付ける{chr:馨西亚二世}、{chr:库拉蒂}は{term:绝技}後の与ダメージアップと全体シールド。{chr:库拉蒂}がいなければ、メインストーリーで手に入る{chr:法索}（回復と攻撃力アップ）か、星4の{chr:菲斯}（シールドと攻撃力）。",
+    "ko": "제작자가 원하는 것은 기절 게이지를 빨리 깎는 팀원과 버프를 주는 서포터다. 서브 딜러는 기절 게이지를 빨리 깎는 {chr:考狄莱}, 서포터는 피해 증가와 받는 피해 증가를 거는 {chr:馨西亚二世}, {chr:库拉蒂}는 {term:绝技} 후 피해 증가와 파티 보호막을 준다. {chr:库拉蒂}가 없으면 메인 스토리에서 얻는 {chr:法索}(회복과 공격력 증가)나 4성 {chr:菲斯}(보호막과 공격력)를 쓴다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "pull",
+   "at": 350,
+   "text": {
+    "en": "The creator says that for the early game, pulling {chr:厄什栗} alone is enough for a good start with this team.",
+    "zh-tw": "創作者說開荒期只需要抽一個{chr:厄什栗}，搭配這套隊伍就有不錯的開荒體驗。",
+    "ja": "制作者いわく、序盤は{chr:厄什栗}を1人引くだけで、この編成で快適に進められる。",
+    "ko": "제작자에 따르면 초반에는 {chr:厄什栗} 하나만 뽑아도 이 파티로 충분히 쾌적하게 진행할 수 있다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 367,
+   "team": "灰姑娘队",
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 技能 > 普攻 > 切人",
+     "note": {
+      "en": "the {term:绝技} raises the team's damage and the {term:技能} shields; basic attacks until the {term:反应釜} energy is full",
+      "zh-tw": "{term:绝技}提供增傷，{term:技能}套盾，平A打滿{term:反应釜}能量",
+      "ja": "{term:绝技}で与ダメージアップ、{term:技能}でシールド、{term:反应釜}エネルギーが満タンになるまで通常攻撃",
+      "ko": "{term:绝技} 사용으로 피해 증가, {term:技能} 사용으로 보호막, {term:反应釜} 에너지가 찰 때까지 일반 공격"
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场 > 绝技 > 长按普攻 > 技能 > 切人",
+     "note": {
+      "en": "the held basic attack applies vulnerability and the {term:技能} raises damage; switch once the {term:反应釜} energy is full",
+      "zh-tw": "長按A上易傷，{term:技能}提供增傷；{term:反应釜}能量滿了再切人",
+      "ja": "通常攻撃長押しで被ダメージアップ、{term:技能}で与ダメージアップ。{term:反应釜}エネルギーが満タンになったら交代",
+      "ko": "일반 공격 길게 누르기로 받는 피해 증가, {term:技能} 사용으로 피해 증가. {term:反应釜} 에너지가 차면 교체"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "奇袭技入场",
+     "note": {
+      "en": "before the break she stays on the field, dealing damage with her high break damage while filling the stun bar",
+      "zh-tw": "敵人破盾前由她站場，靠高額破勢傷害打傷害，同時累積暈眩條",
+      "ja": "ブレイク前は彼女が場に残り、高い破势ダメージで火力を出しつつ気絶ゲージを溜める",
+      "ko": "브레이크 전에는 그녀가 필드에 남아 높은 破势 피해로 딜을 넣으며 기절 게이지를 쌓는다"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "奇袭技入场 > 处决 > 绝技 > 普攻 > 技能 > 长按普攻 > 大招2段",
+     "note": {
+      "en": "once the enemy is stunned: F for the {term:处决}, then the {term:绝技} at once; tap {term:技能} when the bar above her HP bar is full, hold the basic attack when the topmost blade bar is full, basic attacks otherwise; the second stage fires itself when the mode ends",
+      "zh-tw": "敵人暈眩後入場，按F{term:处决}，直接開{term:绝技}進入淬火狀態；血條上方的條滿了就點{term:技能}，最上方的刀條滿了就長按A，其他時間平A；模式結束時自動釋放二段大",
+      "ja": "敵が気絶したら出場し、Fで{term:处决}、すぐ{term:绝技}。HPバー上のゲージが満タンなら{term:技能}を短押し、最上段の刃ゲージが満タンなら通常攻撃長押し、それ以外は通常攻撃。モード終了時に2段目が自動で発動する",
+      "ko": "적이 기절하면 등장해 F 키로 {term:处决}, 바로 {term:绝技}. HP 바 위 게이지가 차면 {term:技能}을 짧게, 맨 위 칼날 게이지가 차면 일반 공격 길게 누르기, 그 외에는 일반 공격. 모드가 끝나면 2단이 자동 발동한다"
+     }
+    }
+   ],
+   "note": {
+    "en": "The creator splits the fight into before and after the enemy is stunned (broken).",
+    "zh-tw": "創作者把戰鬥分為敵人暈眩前與暈眩後，也就是破盾前與破盾後。",
+    "ja": "制作者は戦闘を敵の気絶（ブレイク）前と後に分けて考える。",
+    "ko": "제작자는 전투를 적 기절(브레이크) 전과 후로 나눈다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 417,
+   "topic": "play",
+   "text": {
+    "en": "The creator advises against switching early just to get buffs up sooner: fill the {term:反应釜} energy first so that the next teammate enters with {term:奇袭技}, which keeps the rotation smoother and gives the team more buffs.",
+    "zh-tw": "創作者不推薦為了更快上buff馬上切人：最好先打滿{term:反应釜}能量，讓下一位隊友能打出{term:奇袭技}再切人，隊伍循環會更好，也吃到更多增益。",
+    "ja": "制作者は、バフを早く付けるためにすぐ交代することを勧めない。先に{term:反应釜}エネルギーを満タンにし、次の味方が{term:奇袭技}で出場できるようにしてから交代すれば、ローテーションが回りやすく、バフも多く受けられるという。",
+    "ko": "제작자는 버프를 빨리 걸려고 바로 교체하는 것을 권하지 않는다. 먼저 {term:反应釜} 에너지를 채워 다음 팀원이 {term:奇袭技}로 등장하게 한 뒤 교체해야 순환이 매끄럽고 버프도 더 많이 받는다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 459,
+   "topic": "play",
+   "text": {
+    "en": "To shorten her burst round, the creator presses the {term:绝技} again to detonate early; while the {term:绝技} is not ready, deal damage with the held {term:技能} machine gun and the held basic attack, and use the {term:绝技} once it is.",
+    "zh-tw": "想縮短爆發時間，創作者會提前再按{term:绝技}引爆；{term:绝技}還沒好時，先用長按{term:技能}機槍掃射和長按A蓄力輸出，有大再開大。",
+    "ja": "バースト時間を短くしたいときは、{term:绝技}をもう一度押して早めに起爆する。{term:绝技}が使えない間は、{term:技能}長押しの機関銃掃射と通常攻撃長押しで火力を出し、使えるようになったら{term:绝技}を使う。",
+    "ko": "폭딜 시간을 줄이려면 제작자는 {term:绝技}를 다시 눌러 일찍 기폭한다. {term:绝技}가 준비되지 않았을 때는 {term:技能} 길게 누르기 기관총 소사와 일반 공격 길게 누르기로 딜을 넣고, 준비되면 {term:绝技}를 쓴다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 487,
+   "topic": "role",
+   "text": {
+    "en": "The creator lists the protagonist, {chr:雾宁}, among the main damage dealers: a {el:重力} damage dealer whose kit builds up to high-multiplier {term:技能} damage.",
+    "zh-tw": "創作者把主角{chr:雾宁}列在主C：{el:重力}屬性的輸出角色，最終靠高倍率的{term:技能}傷害輸出。",
+    "ja": "制作者は主人公の{chr:雾宁}をメインアタッカーに分類する。{el:重力}属性のアタッカーで、最終的に高倍率の{term:技能}ダメージで火力を出す。",
+    "ko": "제작자는 주인공 {chr:雾宁}를 메인 딜러로 분류한다. {el:重力} 속성 딜러로, 최종적으로 고배율 {term:技能} 피해로 딜을 넣는다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 503,
+   "topic": "build",
+   "text": {
+    "en": "The creator notes that {chr:雾宁} unlocks {term:本性} levels as the main story advances, so the character keeps getting stronger.",
+    "zh-tw": "創作者提到{chr:雾宁}隨著主線推進還能解鎖{term:本性}，強度會越來越高。",
+    "ja": "制作者によれば、{chr:雾宁}はメインストーリーを進めると{term:本性}が解放され、どんどん強くなる。",
+    "ko": "제작자에 따르면 {chr:雾宁}는 메인 스토리를 진행하면 {term:本性}가 해금되어 점점 강해진다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "rex",
+   "kind": "reason",
+   "at": 507,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:雷可司} as a 5-star {el:电激} {term:谐振} damage dealer, very good in 1.0 for both strength and the feel of his hits, with many team options.",
+    "zh-tw": "創作者把{chr:雷可司}定位為五星{el:电激}屬性的{term:谐振}輸出角色，在1.0版本不管是強度還是打擊感都非常不錯，配隊選擇也非常多。",
+    "ja": "制作者は{chr:雷可司}を星5の{el:电激}属性{term:谐振}アタッカーとし、1.0では性能も打撃感も非常に良く、編成の選択肢も多いとする。",
+    "ko": "제작자는 {chr:雷可司}를 5성 {el:电激} 속성 {term:谐振} 딜러로 보며, 1.0에서 성능과 타격감 모두 매우 좋고 파티 선택지도 많다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "rex",
+   "kind": "pull",
+   "at": 526,
+   "text": {
+    "en": "The creator strongly recommends raising {chr:雷可司} if you pull him, as a pick for a second team.",
+    "zh-tw": "創作者說抽到{chr:雷可司}後強烈推薦培養，可以作為第二隊的選擇。",
+    "ja": "制作者は、{chr:雷可司}を引いたらぜひ育てるよう勧め、第2編成の候補になるという。",
+    "ko": "제작자는 {chr:雷可司}를 뽑으면 꼭 키우라고 강력히 권하며, 두 번째 파티 후보가 된다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "bentham",
+   "kind": "reason",
+   "at": 531,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:边沁} as a 4-star {term:谐振} damage dealer.",
+    "zh-tw": "創作者把{chr:边沁}定位為四星{term:谐振}輸出角色。",
+    "ja": "制作者は{chr:边沁}を星4の{term:谐振}アタッカーとする。",
+    "ko": "제작자는 {chr:边沁}를 4성 {term:谐振} 딜러로 본다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 548,
+   "topic": "build",
+   "text": {
+    "en": "As a 4-star damage dealer her damage ceiling is limited, the creator says, so it is better to raise {chr:边沁} once she has {dupe:3}.",
+    "zh-tw": "創作者說{chr:边沁}作為四星輸出，輸出上限受限，推薦有{dupe:3}後再培養會比較好。",
+    "ja": "制作者いわく、{chr:边沁}は星4アタッカーなので火力の上限が限られ、{dupe:3}になってから育てるほうがよい。",
+    "ko": "제작자에 따르면 {chr:边沁}는 4성 딜러라 딜 상한이 제한적이므로 {dupe:3}을 갖춘 뒤 키우는 편이 낫다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 553,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:阿芙} as a 4-star {el:燃烧} {term:谐振} damage dealer.",
+    "zh-tw": "創作者把{chr:阿芙}定位為四星{el:燃烧}屬性的{term:谐振}輸出角色。",
+    "ja": "制作者は{chr:阿芙}を星4の{el:燃烧}属性{term:谐振}アタッカーとする。",
+    "ko": "제작자는 {chr:阿芙}를 4성 {el:燃烧} 속성 {term:谐振} 딜러로 본다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 573,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls {chr:汀思黎}, a {el:纯化} character, the only 5-star {term:谐振} suppression sub-DPS: very good at breaking shields and the core sub-DPS of {term:谐振} teams.",
+    "zh-tw": "創作者稱{chr:汀思黎}是{el:纯化}屬性唯一一位{term:谐振}壓制副C五星角色，破盾能力非常優秀，也是{term:谐振}隊的核心副C。",
+    "ja": "制作者は{el:纯化}属性の{chr:汀思黎}を唯一の星5{term:谐振}制圧サブアタッカーとし、ブレイク能力が非常に高く、{term:谐振}編成の核となるサブアタッカーだという。",
+    "ko": "제작자는 {el:纯化} 속성 {chr:汀思黎}를 유일한 5성 {term:谐振} 제압 서브 딜러로 보며, 브레이크 능력이 매우 뛰어나고 {term:谐振} 파티의 핵심 서브 딜러라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "tinsley",
+   "kind": "pull",
+   "at": 600,
+   "text": {
+    "en": "The creator highly recommends raising {chr:汀思黎} if you pull her, since her kit suits the protagonist {chr:雾宁} as well as {chr:雷可司}.",
+    "zh-tw": "創作者說{chr:汀思黎}在機制上也非常適合主角{chr:雾宁}以及{chr:雷可司}，抽到後非常推薦去培養一下。",
+    "ja": "制作者は、{chr:汀思黎}は仕組みの面で主人公{chr:雾宁}にも{chr:雷可司}にも合うので、引いたらぜひ育てるよう勧める。",
+    "ko": "제작자는 {chr:汀思黎}가 구조상 주인공 {chr:雾宁}와 {chr:雷可司} 모두에 잘 맞으니 뽑으면 꼭 키워 보라고 권한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cordelia",
+   "kind": "reason",
+   "at": 630,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:考狄莱} as a 4-star {el:燃烧} suppression sub-DPS, the core sub-DPS of {chr:厄什栗} and a very handy breaker in direct-damage teams.",
+    "zh-tw": "創作者把{chr:考狄莱}定位為四星{el:燃烧}屬性的壓制副C，是{chr:厄什栗}的核心副C，作為直傷隊破盾手也非常好用。",
+    "ja": "制作者は{chr:考狄莱}を星4の{el:燃烧}属性の制圧サブアタッカーとし、{chr:厄什栗}の核となるサブアタッカーで、直撃ダメージ編成のブレイク役としても非常に使いやすいとする。",
+    "ko": "제작자는 {chr:考狄莱}를 4성 {el:燃烧} 속성 제압 서브 딜러로 보며, {chr:厄什栗}의 핵심 서브 딜러이자 직접 피해 파티의 브레이커로도 아주 쓸 만하다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cordelia",
+   "kind": "rotation",
+   "at": 613,
+   "steps": [
+    {
+     "who": "{chr:考狄莱}",
+     "do": "技能 > 一套普攻 > 长按普攻",
+     "note": {
+      "en": "the {term:技能} puts her on her vehicle to build its speed (转速); after a round of basic attacks, hold the basic attack for a charged attack that breaks",
+      "zh-tw": "{term:技能}騎車攢轉速，打出一輪平A後長按A蓄力破盾",
+      "ja": "{term:技能}で乗り物に乗って回転数（转速）を溜め、通常攻撃を一通り出したら通常攻撃長押しの溜め攻撃でブレイク",
+      "ko": "{term:技能} 사용으로 탈것에 올라 회전수(转速)를 모으고, 일반 공격 한 세트 뒤 일반 공격을 길게 눌러 차지 공격으로 브레이크"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "绝技 > 普攻 > 长按普攻",
+     "note": {
+      "en": "the {term:绝技} gives speed and leads into the fourth basic attack; then hold again to break",
+      "zh-tw": "{term:绝技}可以獲取轉速，同時銜接{term:普攻}第四段，然後繼續長按A蓄力破盾",
+      "ja": "{term:绝技}で回転数を得て通常攻撃4段目につなぎ、再び長押しでブレイク",
+      "ko": "{term:绝技}로 회전수를 얻고 일반 공격 4타로 이은 뒤, 다시 길게 눌러 브레이크"
+     }
+    }
+   ]
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 623,
+   "topic": "play",
+   "text": {
+    "en": "The creator advises against using her {term:绝技} as soon as she enters: finish one set first, then use the {term:绝技} and chain basic attacks to break.",
+    "zh-tw": "創作者建議{chr:考狄莱}實戰中登場後不要馬上開{term:绝技}，打完一套後再開，銜接平A破盾會比較好。",
+    "ja": "制作者は、{chr:考狄莱}が出場してすぐ{term:绝技}を使わず、一通り攻撃してから{term:绝技}を使い、通常攻撃につないでブレイクするよう勧める。",
+    "ko": "제작자는 {chr:考狄莱}가 등장하자마자 {term:绝技}를 쓰지 말고, 한 세트를 친 뒤 {term:绝技}를 써서 일반 공격으로 이어 브레이크하라고 권한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "lorin",
+   "kind": "reason",
+   "at": 660,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:劳伦} as a 4-star {el:电激} {term:谐振} suppression sub-DPS, and a very good 4-star sub-DPS beside the anomaly (异常) damage dealer {chr:雷可司}.",
+    "zh-tw": "創作者把{chr:劳伦}定位為四星{el:电激}屬性的{term:谐振}壓制副C，也是搭配異常C{chr:雷可司}非常不錯的四星副C。",
+    "ja": "制作者は{chr:劳伦}を星4の{el:电激}属性{term:谐振}制圧サブアタッカーとし、異常（异常）アタッカーの{chr:雷可司}と組む星4サブアタッカーとして非常に良いとする。",
+    "ko": "제작자는 {chr:劳伦}을 4성 {el:电激} 속성 {term:谐振} 제압 서브 딜러로 보며, 이상(异常) 딜러 {chr:雷可司}와 함께 쓰기 아주 좋은 4성 서브 딜러라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "captain-kaboom",
+   "kind": "reason",
+   "at": 665,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:咯噔队长} as an {el:辐射} suppression sub-DPS who spins with a held basic attack to deal damage and break, and hardly needs her {term:技能} to break.",
+    "zh-tw": "創作者把{chr:咯噔队长}定位為{el:辐射}屬性的壓制副C，靠長按A轉圈打傷害和破盾，不太剛需{term:技能}去破盾。",
+    "ja": "制作者は{chr:咯噔队长}を{el:辐射}属性の制圧サブアタッカーとし、通常攻撃長押しの回転で火力とブレイクを担い、ブレイクに{term:技能}はあまり必要ないとする。",
+    "ko": "제작자는 {chr:咯噔队长}를 {el:辐射} 속성 제압 서브 딜러로 보며, 일반 공격 길게 누르기 회전으로 딜과 브레이크를 하고 브레이크에 {term:技能}은 별로 필요 없다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "captain-kaboom",
+   "kind": "tip",
+   "at": 689,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's view her kit fits the anomaly (异常) damage dealer {chr:边沁} and the direct-damage dealer {chr:雾宁} best.",
+    "zh-tw": "創作者認為{chr:咯噔队长}在機制上比較契合異常C的{chr:边沁}和直傷C的{chr:雾宁}。",
+    "ja": "制作者の見方では、{chr:咯噔队长}は仕組みの面で異常（异常）アタッカーの{chr:边沁}と直撃アタッカーの{chr:雾宁}に合う。",
+    "ko": "제작자는 {chr:咯噔队长}가 구조상 이상(异常) 딜러 {chr:边沁}와 직접 피해 딜러 {chr:雾宁}에 잘 맞는다고 본다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cynthia-ii",
+   "kind": "rotation",
+   "at": 710,
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场 > 绝技 > 长按普攻 > 技能 > 切人",
+     "note": {
+      "en": "entering with {term:奇袭技} gives her the resource at once, so there is no slow build-up with {term:技能}; the held basic attack throws jars that make the enemy take more damage, the {term:技能} leap raises the team's damage; switch once the {term:反应釜} energy is full",
+      "zh-tw": "{term:奇袭技}入場後直接拿到資源，不需要用{term:技能}慢慢獲取；長按A丟罐子給敵人掛易傷，{term:技能}大跳後給全隊增傷；{term:反应釜}能量滿了再切人",
+      "ja": "{term:奇袭技}で出場すると資源がすぐ手に入り、{term:技能}でゆっくり溜める必要がない。通常攻撃長押しで瓶を投げて敵に被ダメージアップ、{term:技能}の大ジャンプで全体の与ダメージアップ。{term:反应釜}エネルギーが満タンになったら交代",
+      "ko": "{term:奇袭技}로 등장하면 자원을 바로 얻어 {term:技能}으로 천천히 모을 필요가 없다. 일반 공격 길게 누르기로 병을 던져 적에게 받는 피해 증가, {term:技能} 점프로 파티 피해 증가. {term:反应釜} 에너지가 차면 교체"
+     }
+    }
+   ]
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "cynthia-ii",
+   "kind": "reason",
+   "at": 726,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls {chr:馨西亚二世} a 5-star support that is very handy with {chr:厄什栗} at launch, and says to raise her as soon as you get her.",
+    "zh-tw": "創作者說{chr:馨西亚二世}是開服版本搭配{chr:厄什栗}非常好用的五星輔助，領到就練起來。",
+    "ja": "制作者は{chr:馨西亚二世}をリリース時に{chr:厄什栗}と組んで非常に使いやすい星5サポートとし、手に入ったらすぐ育てるよう言う。",
+    "ko": "제작자는 {chr:馨西亚二世}를 출시 버전에서 {chr:厄什栗}와 함께 쓰기 아주 좋은 5성 서포터라고 하며, 받으면 바로 키우라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "morgane",
+   "kind": "reason",
+   "at": 738,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:摩戈} as a 5-star {el:腐化} {term:谐振} support, the only 5-star {term:谐振} support in 1.0.",
+    "zh-tw": "創作者把{chr:摩戈}定位為五星{el:腐化}屬性的{term:谐振}支援輔助，是1.0版本唯一一個五星{term:谐振}輔助。",
+    "ja": "制作者は{chr:摩戈}を星5の{el:腐化}属性{term:谐振}サポートとし、1.0で唯一の星5{term:谐振}サポートだという。",
+    "ko": "제작자는 {chr:摩戈}를 5성 {el:腐化} 속성 {term:谐振} 서포터로 보며, 1.0에서 유일한 5성 {term:谐振} 서포터라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 765,
+   "topic": "teams",
+   "text": {
+    "en": "Because her {term:绝技}, used last, buffs the team and switches to the next teammate by itself, the creator orders the team with {chr:摩戈} first and the sub-DPS next to break.",
+    "zh-tw": "因為{chr:摩戈}最後開{term:绝技}給全隊增傷後會自動切到下一位隊友，創作者建議配隊順序是{chr:摩戈}在前，下一位放副C破盾。",
+    "ja": "{chr:摩戈}は最後に{term:绝技}で全体を強化すると自動で次の味方に交代するため、制作者は編成順を{chr:摩戈}を先、その次にブレイク役のサブアタッカーとする。",
+    "ko": "{chr:摩戈}는 마지막에 {term:绝技}로 파티를 강화하면 자동으로 다음 팀원에게 교체되므로, 제작자는 파티 순서를 {chr:摩戈} 다음에 브레이크용 서브 딜러를 두라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 772,
+   "topic": "teams",
+   "text": {
+    "en": "With the anomaly (异常) damage dealer {chr:雷可司} she performs very well, and once you have both, the creator says, the anomaly team takes off.",
+    "zh-tw": "創作者說{chr:摩戈}搭配異常C的{chr:雷可司}表現非常不俗，這兩個抽到後異常隊就爽起來了。",
+    "ja": "制作者いわく、{chr:摩戈}は異常（异常）アタッカーの{chr:雷可司}と組むと非常に良く、2人がそろえば異常編成が一気に快適になる。",
+    "ko": "제작자에 따르면 {chr:摩戈}는 이상(异常) 딜러 {chr:雷可司}와 함께 쓰면 성능이 아주 좋고, 둘을 다 뽑으면 이상 파티가 확 살아난다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "gucia",
+   "kind": "team",
+   "at": 802,
+   "key": "侦探队",
+   "label": {
+    "en": "Detective team",
+    "zh-tw": "偵探隊",
+    "ja": "探偵編成",
+    "ko": "탐정 파티"
+   },
+   "members": [
+    [
+     "{chr:古科}"
+    ],
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ]
+   ],
+   "note": {
+    "en": "The creator places {chr:古科} as a 4-star {el:纯化} {term:谐振} support who sees no fitting team for her in 1.0, and offers this one as an option, with any survival character in the fourth slot.",
+    "zh-tw": "創作者把{chr:古科}定位為四星{el:纯化}屬性的{term:谐振}支援輔助，認為她在1.0版本暫時沒有合適的就業環境，建議以這套作為一種選擇，第四位放任意生存位。",
+    "ja": "制作者は{chr:古科}を星4の{el:纯化}属性{term:谐振}サポートとし、1.0では合う編成がないと見て、この編成を選択肢の一つに挙げる。4人目は任意の生存役。",
+    "ko": "제작자는 {chr:古科}를 4성 {el:纯化} 속성 {term:谐振} 서포터로 보며, 1.0에서는 맞는 파티가 없다고 보고 이 구성을 하나의 선택지로 제시한다. 네 번째 자리는 아무 생존 캐릭터."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "susan",
+   "kind": "team",
+   "at": 825,
+   "key": "梭闪队",
+   "label": {
+    "en": "{chr:梭闪} team",
+    "zh-tw": "{chr:梭闪}隊",
+    "ja": "{chr:梭闪}編成",
+    "ko": "{chr:梭闪} 파티"
+   },
+   "members": [
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:咯噔队长}"
+    ]
+   ],
+   "note": {
+    "en": "A 4-star support whose {term:绝技} raises the team's {el:重力} damage, so the creator pairs her with the protagonist; any survival character in the fourth slot.",
+    "zh-tw": "四星輔助{chr:梭闪}的{term:绝技}能給全隊提升{el:重力}傷害，所以創作者讓她搭配主角；第四位放任意生存位。",
+    "ja": "星4サポートの{chr:梭闪}は{term:绝技}で全体の{el:重力}ダメージを上げるため、制作者は主人公と組ませる。4人目は任意の生存役。",
+    "ko": "4성 서포터 {chr:梭闪}는 {term:绝技}로 파티의 {el:重力} 피해를 올리므로 제작자는 주인공과 함께 쓴다. 네 번째 자리는 아무 생존 캐릭터."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "skink",
+   "kind": "team",
+   "at": 850,
+   "key": "谐振队",
+   "label": {
+    "en": "{term:谐振} team",
+    "zh-tw": "{term:谐振}隊",
+    "ja": "{term:谐振}編成",
+    "ko": "{term:谐振} 파티"
+   },
+   "members": [
+    [
+     "{chr:蓝舌}"
+    ],
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:咯噔队长}"
+    ]
+   ],
+   "note": {
+    "en": "The creator sees no fitting team for the 4-star support {chr:蓝舌}, whose {term:绝技} gives the team 15% {el:辐射} damage, in 1.0, and recommends only this {term:谐振} team, with any survival character in the fourth slot.",
+    "zh-tw": "四星輔助{chr:蓝舌}的{term:绝技}能給全隊提供15%的{el:辐射}屬性增傷；創作者認為他在1.0版本暫時沒有合適的就業環境，只推薦這套{term:谐振}隊，第四位放任意生存位。",
+    "ja": "星4サポートの{chr:蓝舌}は{term:绝技}で全体に{el:辐射}ダメージ15%アップを付ける。制作者は1.0では合う編成がないと見て、この{term:谐振}編成だけを勧める。4人目は任意の生存役。",
+    "ko": "4성 서포터 {chr:蓝舌}는 {term:绝技}로 파티에 {el:辐射} 피해 15% 증가를 준다. 제작자는 1.0에서 그에게 맞는 파티가 없다고 보고 이 {term:谐振} 파티만 권한다. 네 번째 자리는 아무 생존 캐릭터."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "argos",
+   "kind": "team",
+   "at": 876,
+   "key": "尔阁队",
+   "label": {
+    "en": "{chr:尔阁} team",
+    "zh-tw": "{chr:尔阁}隊",
+    "ja": "{chr:尔阁}編成",
+    "ko": "{chr:尔阁} 파티"
+   },
+   "members": [
+    [
+     "{chr:尔阁}"
+    ],
+    [
+     "{chr:咯噔队长}"
+    ],
+    [
+     "{chr:边沁}"
+    ]
+   ],
+   "note": {
+    "en": "The creator says teams for the 4-star {el:凝结} support {chr:尔阁} are limited in 1.0; any survival character in the fourth slot.",
+    "zh-tw": "創作者說四星{el:凝结}屬性輔助{chr:尔阁}在1.0版本配隊就業有限；第四位放任意生存位。",
+    "ja": "制作者いわく、星4の{el:凝结}属性サポート{chr:尔阁}は1.0では使える編成が限られる。4人目は任意の生存役。",
+    "ko": "제작자에 따르면 4성 {el:凝结} 속성 서포터 {chr:尔阁}는 1.0에서 쓸 수 있는 파티가 제한적이다. 네 번째 자리는 아무 생존 캐릭터."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "grimm",
+   "kind": "team",
+   "at": 900,
+   "key": "电激队",
+   "label": {
+    "en": "{el:电激} team",
+    "zh-tw": "{el:电激}隊",
+    "ja": "{el:电激}編成",
+    "ko": "{el:电激} 파티"
+   },
+   "members": [
+    [
+     "{chr:格林}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:雷可司}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's 1.0 team for the 4-star {el:电激} support {chr:格林}; any survival character in the fourth slot.",
+    "zh-tw": "創作者給四星{el:电激}屬性輔助{chr:格林}的1.0版本配隊；第四位放任意生存位。",
+    "ja": "星4の{el:电激}属性サポート{chr:格林}の、制作者による1.0での編成。4人目は任意の生存役。",
+    "ko": "4성 {el:电激} 속성 서포터 {chr:格林}를 위한 제작자의 1.0 파티. 네 번째 자리는 아무 생존 캐릭터."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "gratia",
+   "kind": "reason",
+   "at": 930,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls {chr:库拉蒂} the only 5-star survival character in 1.0: simple to play, and able to fill the survival slot of any team.",
+    "zh-tw": "創作者說{chr:库拉蒂}是1.0版本唯一一個五星生存位，操作很簡單，配隊方面可以加入任何隊伍的生存位，非常好用。",
+    "ja": "制作者は{chr:库拉蒂}を1.0で唯一の星5生存役とし、操作が簡単で、どの編成の生存枠にも入れられるという。",
+    "ko": "제작자는 {chr:库拉蒂}를 1.0의 유일한 5성 생존 캐릭터로 보며, 조작이 간단하고 어느 파티의 생존 자리에도 들어간다고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "gratia",
+   "kind": "rotation",
+   "at": 936,
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 技能 > 普攻 > 切人",
+     "note": {
+      "en": "the {term:绝技} at the start raises the team's damage, the {term:技能} shields the team, then basic attacks fill the {term:反应釜} energy before she leaves the field",
+      "zh-tw": "開局直接開{term:绝技}給全隊增傷，{term:技能}給全隊套盾，然後平A累積{term:反应釜}能量就可以下場",
+      "ja": "開幕に{term:绝技}で全体の与ダメージアップ、{term:技能}で全体にシールド、通常攻撃で{term:反应釜}エネルギーを溜めたら交代",
+      "ko": "시작하자마자 {term:绝技}로 파티 피해 증가, {term:技能}으로 파티 보호막, 일반 공격으로 {term:反应釜} 에너지를 모은 뒤 교체"
+     }
+    }
+   ]
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "gratia",
+   "kind": "pull",
+   "at": 955,
+   "text": {
+    "en": "The creator calls {chr:库拉蒂} a character to raise without fail if you pull her.",
+    "zh-tw": "創作者說{chr:库拉蒂}是抽到必練的角色。",
+    "ja": "制作者は{chr:库拉蒂}を、引いたら必ず育てるべきキャラだとする。",
+    "ko": "제작자는 {chr:库拉蒂}를 뽑으면 반드시 키워야 할 캐릭터라고 한다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 960,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:法索}, a 4-star {el:辐射} healer obtained in the main story, as a good fallback without {chr:库拉蒂}: her held {term:技能} raises the team's ATK and heals over time.",
+    "zh-tw": "創作者把開服主線就能獲得的四星{el:辐射}屬性治療{chr:法索}，當作沒有{chr:库拉蒂}時不錯的下位選擇：長按{term:技能}給全隊加攻和持續治療。",
+    "ja": "制作者は、メインストーリーで手に入る星4の{el:辐射}属性ヒーラー{chr:法索}を、{chr:库拉蒂}がいないときの良い代替とする。{term:技能}長押しで全体の攻撃力アップと継続回復。",
+    "ko": "제작자는 메인 스토리에서 얻는 4성 {el:辐射} 속성 힐러 {chr:法索}를 {chr:库拉蒂}가 없을 때 괜찮은 대안으로 본다. {term:技能}을 길게 눌러 파티 공격력 증가와 지속 회복을 준다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "feys",
+   "kind": "reason",
+   "at": 980,
+   "topic": "role",
+   "text": {
+    "en": "The creator places {chr:菲斯}, a 4-star {el:重力} survival character, as another fallback without {chr:库拉蒂}: after her {term:技能}, a held basic attack spends all her bullets to shield the team, and her {term:绝技} raises the team's ATK.",
+    "zh-tw": "創作者把四星{el:重力}屬性生存位{chr:菲斯}也當作沒有{chr:库拉蒂}時的下位選擇：放{term:技能}後長按A消耗所有子彈給全隊套盾，有大開大還能給全隊加攻。",
+    "ja": "制作者は星4の{el:重力}属性の生存役{chr:菲斯}も、{chr:库拉蒂}がいないときの代替とする。{term:技能}の後、通常攻撃長押しで弾をすべて使って全体にシールド、{term:绝技}で全体の攻撃力アップ。",
+    "ko": "제작자는 4성 {el:重力} 속성 생존 캐릭터 {chr:菲斯}도 {chr:库拉蒂}가 없을 때의 대안으로 본다. {term:技能} 뒤 일반 공격을 길게 눌러 탄환을 모두 써서 파티에 보호막을 씌우고, {term:绝技}로 파티 공격력을 올린다."
+   }
+  },
+  {
+   "source": "liangxiamiao-cinderella",
+   "subject": "feys",
+   "kind": "pull",
+   "at": 1008,
+   "text": {
+    "en": "Since the Abyss (深渊) calls for several teams, the creator says {chr:菲斯} is worth raising if you pull her.",
+    "zh-tw": "創作者說考慮到深淵需要培養多隊，抽到{chr:菲斯}後可以去培養一下。",
+    "ja": "深淵（深渊）では複数の編成が必要になるので、{chr:菲斯}を引いたら育ててよいと制作者は言う。",
+    "ko": "심연(深渊)에는 여러 파티가 필요하므로, 제작자는 {chr:菲斯}를 뽑으면 키워 둘 만하다고 한다."
+   }
   }
  ]
 }

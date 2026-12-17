@@ -1,11 +1,11 @@
 ---
 title: "Firtho guide"
-description: "Player advice on Firtho from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Firtho from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -25,6 +25,8 @@ sources:
     url: https://www.bilibili.com/video/BV16gCQzzE3E/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1WQC9zJEWB/
   - title: "【白银之城】这些角色公测必练！全网最细角色强度榜+养成/配队/操作/伤害公式解析 (Bilibili, 叫我棉被, 2026-12-14)"
@@ -37,6 +39,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1xwC9zXEKx/
 ---
 
 ## Role and rating
@@ -83,6 +87,10 @@ sources:
 | --- | --- |
 | Reason | The creator places her as a survival character who raises the whole team's ATK and energy regain; simple and easy to use. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Firtho](/characters/firtho/), a 4-star Radiatio healer obtained in the main story, as a good fallback without [Gratia](/characters/gratia/): her held Skill raises the team's ATK and heals over time. |
+
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls her a 4-star survival character: early on, with no [Gratia](/characters/gratia/) and the survival slot empty, just take [Firtho](/characters/firtho/). |
@@ -93,6 +101,17 @@ sources:
 | Reason | The creator credits her Skill and Ultimate with strong knock-ups, and her with her own damage reduction, damage boost and healing in one. |
 | Reason | Under a comment on survival characters, the creator replied that [Firtho](/characters/firtho/) is the only usable one in this game. |
 | Reason | Asked about rating her 夯 when others put her at T2 or T3, the creator replied that it is certain: on the creator experience server the creator timed clears of hard stages, and she improves a team a lot. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls her a support who raises the whole team's Ultimate charge rate, with a very good buffing kit of her own. |
+
+## Pulls
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Tip | A 4-star Radiatio survival character the main story gives free; the creator calls her the most general-purpose survival pick if you did not pull [Gratia](/characters/gratia/) early on and lack a survival character. |
+| Tip | The creator says [Firtho](/characters/firtho/) and [Feys](/characters/feys/) both have very good buffing kits; in early progression new players can pick by their own taste and raise whichever is better invested. |
 
 ## Level, skills and copies
 
@@ -208,6 +227,10 @@ sources:
 | --- | --- |
 | Tip | If the launch version gives her through the main story as the closed beta did, the creator would lock her into the fourth slot. |
 
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Rotation | hold Skill (On entry, hold E to spend her injections (针剂)); Ultimate → Standard Attack ×5 (She also reduces damage taken meanwhile); switch |
+
 ## How to play
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -229,3 +252,7 @@ sources:
 |  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
 | --- | --- |
 | Tip | In this team the creator's basic way to play [Firtho](/characters/firtho/) is as a passive add-on (挂件), only now and then using her Tactical Assault to renew her buff. |
+
+|  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
+| --- | --- |
+| Tip | The creator says her play is very friendly to players who are weak at action games (手残党). |

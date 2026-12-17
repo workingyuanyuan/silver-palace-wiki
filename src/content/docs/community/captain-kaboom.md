@@ -1,12 +1,12 @@
 ---
 title: "Captain Kaboom guide"
-description: "Player advice on Captain Kaboom from 12 Bilibili guides: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Captain Kaboom from 13 Bilibili guides: rating, level and skills, Motives and gear, teams."
 aliases:
   - "咯噔隊長攻略"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
   - "덜커덩 팀장 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 梦轩dada, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV1PDCdzZEfB/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -66,6 +68,10 @@ sources:
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
 | Reason | For overall early-game experience the creator rates her second only to [Cinderella](/characters/cinderella/), once she has 本性 2 or above. |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator places [Captain Kaboom](/characters/captain-kaboom/) as an Radiatio suppression sub-DPS who spins with a held basic attack to deal damage and break, and hardly needs her Skill to break. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -203,6 +209,10 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Rotation | Skill → Charged Attack (Keep wearing enemies down with the Skill and the Charged Attack) |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Tip | In the creator's view her kit fits the anomaly (异常) damage dealer [Bentham](/characters/bentham/) and the direct-damage dealer [Detective (The Raven's Claws)](/characters/detective/) best. |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

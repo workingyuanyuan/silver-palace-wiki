@@ -1,11 +1,11 @@
 ---
 title: "摩戈攻略"
-description: "13 份 Bilibili 玩家攻略對摩戈的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "14 份 Bilibili 玩家攻略對摩戈的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Morgane guide"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、黑礼服え、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume的 13 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume的 14 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
 lastVerified: 2026-12-16
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
@@ -23,6 +23,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析（Bilibili，黑礼服え，2026-12-14）"
     url: https://www.bilibili.com/video/BV11ZCDzmES1/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！（Bilibili，凉夏喵，2026-12-14）"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测（Bilibili，梦轩dada，2026-12-14）"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清（Bilibili，梦轩dada，2026-12-14）"
@@ -78,6 +80,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
 | --- | --- |
 | 理由 | 創作者把[摩戈](/zh-tw/characters/morgane/)定位為諧振體系的泛用輔助：依創作者整理，她能為[雷可司](/zh-tw/characters/rex/)、[阿芙](/zh-tw/characters/alf/)、[邊沁](/zh-tw/characters/bentham/)這類諧振角色提供18%暴擊增幅，也能給全隊泛用的12%傷害加深，所以也能塞任意隊伍4號位。 |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 理由 | 創作者把[摩戈](/zh-tw/characters/morgane/)定位為五星腐化屬性的諧振支援輔助，是1.0版本唯一一個五星諧振輔助。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
@@ -192,6 +198,11 @@ sources:
 |  | 黑礼服え (2026-12-14) |
 | --- | --- |
 | 出招順序 | 技能（給怪疊苦痛，注意看血條下方的層數）；蓄力攻擊（到10層解鎖特殊重擊，長按重擊結算buff，為全隊提供18%諧振暴擊）；絕技（有絕技就開） |
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| 技巧 | 因為[摩戈](/zh-tw/characters/morgane/)最後開絕技給全隊增傷後會自動切到下一位隊友，創作者建議配隊順序是[摩戈](/zh-tw/characters/morgane/)在前，下一位放副C破盾。 |
+| 技巧 | 創作者說[摩戈](/zh-tw/characters/morgane/)搭配異常C的[雷可司](/zh-tw/characters/rex/)表現非常不俗，這兩個抽到後異常隊就爽起來了。 |
 
 |  | [梦轩dada](https://www.bilibili.com/video/BV1WQC9zJEWB/) (2026-12-14) |
 | --- | --- |

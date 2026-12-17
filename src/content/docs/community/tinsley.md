@@ -1,11 +1,11 @@
 ---
 title: "Tinsley guide"
-description: "Player advice on Tinsley from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Tinsley from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "汀思黎攻略"
   - "ティンズリー攻略"
   - "틴슬리 공략"
-appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
+appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -27,6 +27,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
   - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
     url: https://www.bilibili.com/video/BV11ZCDzmES1/
+  - title: "【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！ (Bilibili, 凉夏喵, 2026-12-14)"
+    url: https://www.bilibili.com/video/BV1V4yAztE2o/
   - title: "【白银之城】谁夯谁垃？开服必练+避雷角色一览！18个全角色养成配队攻略！灰姑娘/侦探/雷可司谁先练？四星必练＋反应釜＋动机装备一次讲清 开荒 公测 (Bilibili, 梦轩dada, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1cHC2zoEMY/
   - title: "【白银之城】开服必看！开荒怎么配队？全角色配队推荐榜！保姆级配队新手教学攻略！附配装、操作手法、公测五星角色 动机启示反应釜一次讲清 (Bilibili, 梦轩dada, 2026-12-14)"
@@ -81,6 +83,10 @@ sources:
 | Tip | The creator's drawbacks: [Tinsley](/characters/tinsley/) brings no support ability, and her heavy feel and long attack recovery leave her open to staggers from enemies, which slows her passive stacking and her break. |
 | Tip | The creator's path for [Tinsley](/characters/tinsley/): use her first as main damage dealer for the early game, then move her to breaker sub damage dealer, raising the team's break efficiency and adding damage. |
 
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Reason | The creator calls [Tinsley](/characters/tinsley/), a Alba character, the only 5-star Resonance suppression sub-DPS: very good at breaking shields and the core sub-DPS of Resonance teams. |
+
 |  | [梦轩dada](https://www.bilibili.com/video/BV1cHC2zoEMY/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator rates her as a Resonance suppression character (压制, one who Stuns enemies before the main damage dealer switches in to burst); since few suppression characters exist at launch, she also goes into direct-damage teams, which makes her a fairly versatile suppressor. |
@@ -108,6 +114,12 @@ sources:
 | --- | --- |
 | Tip | The creator presents [Tinsley](/characters/tinsley/) as a Resonance suppression character: her huge weapon feels like a greatsword and is less fluid, but her toughness damage (削韧) is very high. |
 | Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her Standard Attack is interrupted. |
+
+## Pulls
+
+|  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
+| --- | --- |
+| Advice | The creator highly recommends raising [Tinsley](/characters/tinsley/) if you pull her, since her kit suits the protagonist [Detective (The Raven's Claws)](/characters/detective/) as well as [Rex](/characters/rex/). |
 
 ## Level, skills and copies
 
