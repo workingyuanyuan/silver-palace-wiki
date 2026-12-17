@@ -2,6 +2,10 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-18: prose read for the community watch branch
+
+- Claude Opus 5.5 merged `main` into `scout/community` (no conflict) and reran `build_community.py`: the home pages' community row now counts 36 videos. Prose reader (Claude Sonnet via `claude -p`): 280 units of the 2026-12-16 guides and the home row, none flagged, none accepted. `pnpm verify` passes.
+
 ## 2026-12-17: community watch, no guide taken
 
 - Unattended run of the guide watch: 24 candidates; none taken, 3 declined in `records/community/seen.json` (a collection route, a count of launch pull resources, a reputation-reward route), 21 left to wait.
