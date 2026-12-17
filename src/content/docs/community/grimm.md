@@ -1,12 +1,12 @@
 ---
 title: "Grimm guide"
-description: "Player advice on Grimm from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Grimm from 13 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "格林攻略"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## Role and rating
@@ -161,17 +163,6 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry → Ultimate → Skill ×2 → hold basic attack |
 
-### Teammates for Grimm
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Grimm](/characters/grimm/) + [Rex](/characters/rex/) + [Gucia](/characters/gucia/) + [Lorin](/characters/lorin/) |
-| Note | On the card: Rex: The Ordinance Mystery, To Serve and Protect; Gucia: The Ivory Tower Mystery, Séance Whispers; Lorin: The Formalism Mystery, Elitism. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Ultimate → Skill (Short-press Skill, then the Skill follow-up) |
-
 ### Team for Grimm
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -208,6 +199,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator pairs [Grimm](/characters/grimm/) with Fulmen main DPS, that is [Rex](/characters/rex/). |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (Motive The Flashbulb Mystery at refinement 1), [Grimm](/characters/grimm/) raises damage at 本性 0 / 本性 6 by 26.7% / 46.8% for [Rex](/characters/rex/), against 12.3% to 13.0% at both levels for the Detective, [Cinderella](/characters/cinderella/), [Alf](/characters/alf/), [Bentham](/characters/bentham/) and [Tinsley](/characters/tinsley/). |
 
 ## How to play
 

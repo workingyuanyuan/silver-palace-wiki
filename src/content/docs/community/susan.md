@@ -1,13 +1,13 @@
 ---
 title: "Susan guide"
-description: "Player advice on Susan from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Susan from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "梭閃攻略"
   - "梭闪攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -34,6 +34,10 @@ sources:
     url: https://www.bilibili.com/video/BV1THCRzfEGB/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1zWU3zKEuR/
 ---
 
 ## Role and rating
@@ -150,6 +154,13 @@ sources:
 | --- | --- |
 | Tip | Motive: only The Silent Rain Mystery, which gives the team 6% Gravitas damage; on the Epiphanies only Ultimate charge efficiency, since her own damage share is too low to farm damage substats. |
 
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
+| --- | --- |
+| Motive | The Silent Rain Mystery |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
+| Note | In the Detective's team. The creator names no alternative Motive, calls her complete at 本性 5, and says that as a guard (护卫) class without a shield she misses most alternative Motive bonuses. |
+
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -163,17 +174,6 @@ sources:
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
 | Rotation | Tactical Assault entry → Ultimate (The Ultimate gathers enemies); Skill ×2 → hold Skill → hold basic attack (Two-stage Skill) |
-
-### Teammates for Susan
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Susan](/characters/susan/) + [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Detective (The Raven's Claws): The Doppelganger Mystery, Queen's Divine Right; Cynthia II: The Daydream Mystery, Séance Whispers; Cordelia: The Adolescence Mystery, Cogs of the City. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Ultimate → Skill; hold Skill → hold basic attack. Short Skill: plain letter (素白信笺); hold Skill: patterned letter (暗纹信件); hold basic attack: silvered letter (镀银信函). |
 
 ### Team for Susan
 
@@ -209,6 +209,10 @@ sources:
 | --- | --- |
 | Basic-attack combo (普攻连) | Skill → Standard Attack → Skill → Ultimate → switch (Skill, Standard Attack up to the fourth hit, Skill, then Ultimate and switch out); Skill → Charged Attack (Back on the field: the enhanced Skill and the enhanced heavy attack; the Skill here is an extra, and you can go straight to the heavy attack) |
 | Ambush combo (奇袭连) | Tactical Assault → Skill → Ultimate → switch; Charged Attack (Come back for the heavy attack, as in the basic-attack combo) |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (Motive The Silent Rain Mystery at refinement 1), [Susan](/characters/susan/) raises damage at 本性 0 / 本性 6 by 24.3% / 49.8% for the Detective, against 12.6% to 14.2% for [Rex](/characters/rex/), [Cinderella](/characters/cinderella/), [Alf](/characters/alf/), [Bentham](/characters/bentham/) and [Tinsley](/characters/tinsley/). |
 
 ## How to play
 

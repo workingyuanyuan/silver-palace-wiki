@@ -1,13 +1,13 @@
 ---
 title: "アーガス攻略"
-description: "Bilibiliのプレイヤー攻略 9 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 10 件によるアーガスへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "尔阁攻略"
   - "아르고스 공략"
-appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥の攻略 9 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14、2026-12-16 確認）"
-lastVerified: 2026-12-16
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥の攻略 10 件（Bilibili、2026-12-12〜2026-12-15 投稿、2026-12-14、2026-12-16、2026-12-18 確認）"
+lastVerified: 2026-12-18
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -28,6 +28,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili、棉花大哥哥、2026-12-14）"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili、丸子、2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 役割と評価
@@ -128,17 +130,6 @@ sources:
 
 ### アーガスの編成
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| メンバー | [アーガス](/ja/characters/argos/) + [ベリンダ](/ja/characters/bentham/) + [シンシア2世](/ja/characters/cynthia-ii/) + [ティンズリー](/ja/characters/tinsley/) |
-| 注記 | カード上の装備：ベリンダ：朽ちぬ肉体の謎、偽りの命；シンシア2世：白昼夢の謎、降霊の囁き；ティンズリー：隠された歯車の謎、百年にわたる学術の蓄積。 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| スキル回し | 奇襲 → 通常攻撃 → スキル（通常攻撃3段目、スキル短押し：波澜香槟）；必殺技 → スキル（スキル短押し：满沫香槟） |
-
-### アーガスの編成
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | メンバー | [アーガス](/ja/characters/argos/) + [ベリンダ](/ja/characters/bentham/) + [ティンズリー](/ja/characters/tinsley/) + [クラティ](/ja/characters/gratia/) |
@@ -166,6 +157,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | コツ | 制作者は[アーガス](/ja/characters/argos/)を凍結属性のメインアタッカー、つまり[ベリンダ](/ja/characters/bentham/)と組ませる。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| コツ | 制作者のサポート比較表（モーティヴ偽心の謎1階）では、[アーガス](/ja/characters/argos/)の本性0／本性6でのダメージ上昇は[ベリンダ](/ja/characters/bentham/)に28.2%／55.3%、探偵・[レックス](/ja/characters/rex/)・[シンデレラ](/ja/characters/cinderella/)・[フウ](/ja/characters/alf/)・[ティンズリー](/ja/characters/tinsley/)には14.5〜15.5%／18.1〜19.6%。制作者は、星4サポートは同属性のアタッカーへの上昇が大きいと述べる。 |
 
 ## 操作
 

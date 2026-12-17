@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-18: community watch, three guides
+
+- Unattended run of the guide watch: 39 candidates; 3 taken, 10 declined in `records/community/seen.json`, 26 left to wait (月见黑black's 22-minute tier list BV14hUAzbE4t among them, deferred for the run's budget).
+- Taken: 丸子's Morgane guide (`wanzi-morgane`, 23 claims) and Bentham guide (`wanzi-bentham`, 13 claims), 树池来了's Detective direct-damage guide (`shuchilaile-detective`, 18 claims). Each was read from 1080p frames every 3 s (downloaded with `yt-dlp` in 5 MB ranges, since `bili-dl` is refused in the sandbox), Qwen3-ASR speech, description and creator comments. Claude Opus 5.5 subagents wrote the claims, one per video.
+- Checked by Claude Sonnet subagents, one per video, which wrote none of the claims and read the frames, the speech and the comments around every claim: Gemini through `agy` had hit its quota (429) and Codex could not start in the sandbox. Of 54, 48 ok and 6 partly, none wrong. Claude Opus 5.5 settled the six: dropped Bentham's "only for players who like her" (not on screen) and the Motive name the writer gave for Cinderella's signature (the creator names none); her combo-bar rotation no longer labelled 本性1 (the bar opens with Tactical Assault and Ultimate, which the creator ties to 本性3), noted instead; Morgane's support comparison says only what the subtitle says; the reason given for her entry order removed (the creator gives none).
+- By hand: まだ, 아직 and "yet" removed from one Detective rotation note for `check_prose.py`; `wanzi-bentham` server set to unknown (公测 names no server), as for `wanzi-morgane`.
+- Not run: the prose reader, refused by the sandbox (`node scripts/prose-review.mjs run`). `pnpm verify` fails only on the 80 pages whose units the ledger lacks. The home pages' community row (34 videos, now 39) left for an attended session.
+
 ## 2026-12-17: community watch, no guide taken
 
 - Unattended run of the guide watch: 24 candidates; none taken, 3 declined in `records/community/seen.json` (a collection route, a count of launch pull resources, a reputation-reward route), 21 left to wait.

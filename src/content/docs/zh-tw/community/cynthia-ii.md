@@ -1,13 +1,13 @@
 ---
 title: "馨西亞二世攻略"
-description: "17 份 Bilibili 玩家攻略對馨西亞二世的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "18 份 Bilibili 玩家攻略對馨西亞二世的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Cynthia II guide"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume的 17 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
-lastVerified: 2026-12-16
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume的 18 份攻略（Bilibili，2026-12-12 至 2026-12-16 發布，2026-12-14、2026-12-16、2026-12-18 讀取）"
+lastVerified: 2026-12-18
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -36,14 +36,16 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
-  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！（Bilibili，树池来了，2026-12-14）"
-    url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前（Bilibili，树池来了，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1zWU3zKEuR/
 ---
 
 ## 定位與評價
@@ -223,12 +225,12 @@ sources:
 | 技巧 | 動機直接帶開服就送的午間夢之謎；啟示推薦「变虫记」，能為全隊提供攻擊加成，詞條只推薦絕技充能效率，搭配了生存角色的話也可以不點，還是得看具體配隊缺不缺充能。 |
 | 技巧 | 行裝有三個方向：直傷隊伍推薦天生銀湯匙或比銀河更早的光，諧振隊可以帶降靈的私語；同名套裝的效果不可疊加，別和其他角色穿同一套。 |
 
-|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | 動機 | 午間夢之謎、假真心之謎、無魂者之謎、慶典冷飲之謎 |
 | 套裝 | 天生銀湯匙 |
 | 啟示 | 變蟲記 |
-| 備註 | 雷可司隊中的配置。 |
+| 備註 | 主角隊中的配置。 |
 
 ## 配隊與出招順序
 
@@ -247,10 +249,6 @@ sources:
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | 技巧 | [灰姑娘](/zh-tw/characters/cinderella/)、[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)、[雷可司](/zh-tw/characters/rex/)都能帶她。 |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 出招順序 | 奇襲技 → 絕技 → 技能；長按普攻（糖果炸彈） |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -296,6 +294,10 @@ sources:
 | --- | --- |
 | 出招順序 | 常規攻擊（常規攻擊積攢糖度，也就是右下角的糖果）；技能（技能或絕技都能獲得蓬鬆度長條）；蓄力攻擊（消耗糖罐的蓄力常規攻擊命中後，會給敵人套上易傷debuff）；技能（長條滿了按E，會給全隊施加增傷效果） |
 
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 技巧 | 在創作者的支援橫評表（動機午間夢之謎1階、本性 0）中，[馨西亞二世](/zh-tw/characters/cynthia-ii/)對偵探的傷害提升為29.4%、[雷可司](/zh-tw/characters/rex/)31.5%、[灰姑娘](/zh-tw/characters/cinderella/)30.6%、[阿芙](/zh-tw/characters/alf/)33.2%、[邊沁](/zh-tw/characters/bentham/)34.7%、[汀思黎](/zh-tw/characters/tinsley/)33.4%。 |
+
 ## 操作
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -330,6 +332,6 @@ sources:
 | 技巧 | 糖分滿時（血條右上方糖罐蓋子打開）長按常規攻擊打出蓄力攻擊；蓬鬆度滿時點按技能打出特殊E；隊友打滿反應釜後切她出來放奇襲技，能瞬間充滿蓬鬆度。 |
 | 技巧 | 創作者說她實戰中一般還是要開絕技：專武與四件套的增益都由絕技觸發，絕技本身還有一定聚怪效果。 |
 
-|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
-| 技巧 | 所以創作者用她來開局，打完一套切走，等時間再切進場。 |
+| 技巧 | 在主角隊中，創作者在反應釜不滿時用她的強普加大招就切走，反應釜滿了再讓她進場放技能。 |

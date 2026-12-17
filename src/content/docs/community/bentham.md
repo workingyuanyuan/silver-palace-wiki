@@ -1,13 +1,13 @@
 ---
 title: "Bentham guide"
-description: "Player advice on Bentham from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Bentham from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -32,6 +32,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略 (Bilibili, 丸子, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1HnmDzmEnX/
 ---
 
 ## Role and rating
@@ -52,11 +54,6 @@ sources:
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
 | --- | --- |
 | Reason | A 4-star Resonance damage dealer with many derived moves and a lot of room for skilful play. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Reason | The creator says she was the best 4-star in the second test but after public-test nerfs is an average Resonance damage dealer; at launch her total damage is not far from [Alf](/characters/alf/)'s, she just plays more smoothly. |
-| Reason | Pinned comment: in raw numbers she and [Alf](/characters/alf/) are close and both fall short of [Rex](/characters/rex/), so both are T2. |
 
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
 | --- | --- |
@@ -83,6 +80,10 @@ sources:
 | Reason | The creator calls her a Glacies anomaly damage dealer (异常C) whose Standard Attack can chain without end, but as a 4-star she is fragile throughout, has no super armor and is easily interrupted by enemy basic attacks. |
 | Tip | The creator replied that one could gamble on her as a sub damage dealer, though on the creator experience server she never earned a team slot. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
+| --- | --- |
+| Reason | The creator's verdict: she is playable but needs 本性; the creator calls her the lowest-damage of the five damage dealers of version 1.0 and considers her usable from 本性 3; her summary card rates her T2. |
+
 ## Level, skills and copies
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -92,15 +93,6 @@ sources:
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
 | Tip | Unlock at least 本性 3 before raising her as a main damage dealer, or her rotation may stall; the creator recommends her only to fans of the character. |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Skill priority | Standard Attack > Ultimate > Skill |
-| 本性 | 本性 1, 本性 3 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Tip | If you raise her because you like her, the creator advises starting from 本性 1, which greatly improves her damage loop; 本性 3 is her complete form. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -124,6 +116,16 @@ sources:
 | Tip | Basic attack has top skill priority; with spare resources, max her other skills for faster Resonance build-up. |
 | Tip | The creator recommends 本性 3, which greatly smooths her rotation, and does not recommend using her before it. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
+| --- | --- |
+| Skill priority | Standard Attack > Ultimate > Skill |
+| 本性 | 本性 1, 本性 3 |
+
+|  | 丸子 (2026-12-16) |
+| --- | --- |
+| Tip | Because her 本性 changes how she gains resources and the order of her combo, the creator recommends at least 本性 1 before building her. |
+| Tip | Going by damage share, the creator levels Standard Attack first, then Ultimate, and Skill and Tactical Assault last; on the card most of her total damage is Resonance, and most of her Resonance gauge comes from Standard Attack (Execution included). |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -136,13 +138,6 @@ sources:
 | --- | --- |
 | Gear set | Illusion of Life |
 | Epiphanies | 杀死汝爱 |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Motive | The Undying Flesh Mystery, The Office Mystery |
-| Gear set | Illusion of Life |
-| Epiphanies | 杀死汝爱 |
-| Substats | 谐振暴击、谐振暴击倍率、全技能等级、普攻等级 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -182,6 +177,19 @@ sources:
 | --- | --- |
 | Tip | Motive: The Little Red Riding Hood Mystery is recommended; among 4-stars, The Undying Flesh Mystery or The Office Mystery have lower stats but she uses their effects fully, so they do well; the Epiphanies 杀死汝爱's energy recharge substat also lets her run two supports for more damage. |
 
+|  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
+| --- | --- |
+| Motive | The Little Red Riding Hood Mystery, The Office Mystery |
+| Gear set | Illusion of Life, To Serve and Protect |
+| Epiphanies | 杀死汝爱, 岩窟恩仇记 |
+| Substats | 谐振暴击、谐振暴击倍率、全技能等级、普攻等级 |
+| Note | On the card The Office Mystery is marked as the lower substitute for The Little Red Riding Hood Mystery; in the video the creator also names The Undying Flesh Mystery and The Burning Stone Mystery. Only 杀死汝爱 is on the card; the creator names 岩窟恩仇记 as its substitute. |
+
+|  | 丸子 (2026-12-16) |
+| --- | --- |
+| Tip | For her Motive the creator names the 4-star The Office Mystery, the monthly-pass The Undying Flesh Mystery and the shop-exchange The Little Red Riding Hood Mystery; [Cinderella](/characters/cinderella/)'s signature Motive also works, performing about like The Little Red Riding Hood Mystery on her because its numbers are so high, even though less than 30% of her damage is direct damage. |
+| Tip | The creator's Epiphanies is 杀死汝爱, which stacks a Glacies damage buff through Standard Attack and Skill and so suits her combo well; 岩窟恩仇记 comes out 3%–8% lower in comparison and can replace it. |
+
 ## Teams and rotations
 
 ### Bentham ice Resonance team
@@ -202,17 +210,6 @@ sources:
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
 | Rotation | Tactical Assault entry → Skill (Second-stage Skill until the orbs (豆) are full); Charged Attack (Spend all orbs); Ultimate → Charged Attack (The Ultimate refills the orbs; spend them again) |
-
-### Teammates for Bentham
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Bentham](/characters/bentham/) + [Cynthia II](/characters/cynthia-ii/) + [Argos](/characters/argos/) + [Tinsley](/characters/tinsley/) |
-| Note | On the card: Cynthia II: The Daydream Mystery, Born With a Silver Spoon; Argos: The Duplicity Mystery, Séance Whispers; Tinsley: The Unrecognised Gear Mystery, Centuries of Wisdom. The card sets no sub-stat requirement for Cynthia II and Argos. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Ultimate → Skill; Standard Attack ×2 → Execution → Dodge → Parry ×3 (Basic hits 3–4, Execution, hold Dodge, then parry follow-up hits 1–3); Skill → Standard Attack ×2 → Dodge → Parry ×3 (Skill, basic hits 3–4, hold Dodge, parry follow-up hits 1–3) |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -254,16 +251,31 @@ sources:
 | --- | --- |
 | 本性 3 and above | Tactical Assault entry → Skill ×2 → hold basic attack (Hold basic attack until core energy is spent); Ultimate → hold basic attack (Hold again until core energy is spent, then switch out). The creator gives this rotation for 本性 3 and above only. |
 
+### Team for Bentham
+
+|  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
+| --- | --- |
+| Members | [Bentham](/characters/bentham/) + [Argos](/characters/argos/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) + [Captain Kaboom](/characters/captain-kaboom/) |
+| Note | Since her damage comes mainly from Resonance Effects, the creator calls Argos close to a must; the survival slot can be Firtho or Gratia, and the suppressor slot is whoever you have (Captain Kaboom on the card). On the summary card: Captain Kaboom: The Would-Be Adult Mystery, Epiphanies 荒岛生存记, Cogs of the City, sub-stats 破势伤害, Charged Attack damage bonus, basic attack level, All Skill Level; Argos: The Duplicity Mystery, Epiphanies 丰草区的理发师, Séance Whispers; Firtho: The Heart Rate Mystery, Epiphanies 亡者归途, Born With a Silver Spoon; no sub-stat requirement for Argos and Firtho. |
+
+|  | 丸子 (2026-12-16) |
+| --- | --- |
+| Rotation | Tactical Assault → Ultimate → Skill; Standard Attack ×2 → Execution → Dodge → Parry ×3 (Basic hits 3–4, Execution, hold Dodge, then parry follow-up hits 1–3); Skill → Standard Attack ×2 → Dodge → Parry ×3 (Skill, basic hits 3–4, hold Dodge, parry follow-up hits 1–3; repeat). The combo bar shown in the video and on the summary card; the creator's spoken 本性 1 loop starts from Skill without the opening Tactical Assault and Ultimate. |
+
 ## How to play
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | Tip | Build up her assets (资产) with her Skill, unleash a round of charged attacks once the enemy is Stunned, and switch out when her resources run dry. |
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Tip | Her funds recover by basic-attack hits, so follow each Skill with basic attacks; this chains straight into the 3rd and 4th hits and makes the combo smoother. |
-
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says playing her takes learning to slip in right-click parries of yellow-flash attacks (黄光弹反) and reading enemy moves to cancel Standard Attack with a dodge. |
+
+|  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
+| --- | --- |
+| Tip | The creator says her parry follow-up deals more damage than her basic-attack follow-up, even counting what her 本性 adds to the latter, but sees no need to agonise: either save 6 liquid assets for the basic-attack follow-up or use the parry follow-up, by the situation and how it feels. |
+| Tip | When her Skill animation ends, the creator chains straight into the 3rd Standard Attack hit to refill funds quickly; in practice the creator's usual pattern is Skill followed by hits 3–4. |
+| Tip | During her Ultimate she sits and watches the guards fire if you do nothing, but the creator points out you can control her the moment she mounts. |
+| Tip | To play her as a damage dealer the creator's idea is simple: build up liquid assets (流动资产) and fire the enhanced charged follow-up. From 本性 1: the first part of Skill into Standard Attack hits 3–4, quickly the second part of Skill into hits 3–4, then hold Dodge to take the stance and hold the right mouse button for parry follow-up hits 1–3; the creator says this can be repeated endlessly. |
+| Tip | If you use the basic-attack follow-up instead of the parry follow-up, the creator notes her funds (资金) run short, so add a few Standard Attack hits first; with 本性 3 you can also cast the Ultimate in the gap when funds run out. |

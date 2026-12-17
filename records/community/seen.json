@@ -498,6 +498,14 @@
    "reason": "a collection route through the map, not tier, team, build or pull advice"
   },
   {
+   "id": "BV1KrCQzEEgF",
+   "published": "2026-12-14",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a collection route through the map (402 min), not tier, team, build or pull advice"
+  },
+  {
    "id": "BV1LxC9zTEh8",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -626,6 +634,14 @@
    "reason": "a review of the game, no play advice"
   },
   {
+   "id": "BV1uqC9zfEi7",
+   "published": "2026-12-14",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "explains the damage formula: a lead for the fact pages, which a community run does not change; the creator corrected it in BV1J9UTzFEyg"
+  },
+  {
    "id": "BV1zhCDzTEQu",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -656,6 +672,70 @@
    "creator": "黑礼服え",
    "title": "【白银之城】城中动向毕业攻略！白嫖29.5抽和5星动机！教你快速提升知名度拿满奖励",
    "reason": "not a guide to playing characters: how to collect the rewards of the 城中动向 reputation track"
+  },
+  {
+   "id": "BV1erCtzcEos",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "explains the combat system: a lead for the fact pages, which a community run does not change"
+  },
+  {
+   "id": "BV1xWUMzzEXr",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a character story scene, not a guide"
+  },
+  {
+   "id": "BV135UgzWE73",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a recording of the main story's ending, not a guide"
+  },
+  {
+   "id": "BV15DmmzhE5A",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "introduces the side activities (cafe, racing, cards): game facts, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV17dUTzZE9S",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a combat clip (1:34) with no play advice"
+  },
+  {
+   "id": "BV1aZmSzYEMJ",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a review of the game's progression, no play advice"
+  },
+  {
+   "id": "BV1jnm2zwEyk",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a model of a banner's drop rate: a lead for the fact pages, not play advice"
+  },
+  {
+   "id": "BV1n9UTzFEAF",
+   "published": "2026-12-16",
+   "decided": "2026-12-18 07:33",
+   "creator": "",
+   "title": "",
+   "reason": "a combat clip (1:52) with no play advice"
   }
  ]
 }

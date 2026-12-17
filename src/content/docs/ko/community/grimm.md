@@ -1,12 +1,12 @@
 ---
 title: "그림 공략"
-description: "Bilibili 플레이어 공략 12건의 그림 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 13건의 그림 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Grimm guide"
   - "格林攻略"
   - "グリム攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了의 공략 12건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
-lastVerified: 2026-12-16
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了의 공략 13건(Bilibili, 2026-12-12~2026-12-15 게시, 2026-12-14, 2026-12-16, 2026-12-18 확인)"
+lastVerified: 2026-12-18
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 역할과 평가
@@ -163,17 +165,6 @@ sources:
 
 ### 그림 편성
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 멤버 | [그림](/ko/characters/grimm/) + [렉스](/ko/characters/rex/) + [구시아](/ko/characters/gucia/) + [로른](/ko/characters/lorin/) |
-| 비고 | 카드상의 장비: 렉스: 질서와 형벌의 수수께끼, 봉사와 보호; 구시아: 상아탑 수수께끼, 영혼의 속삭임; 로른: 형식주의 수수께끼, 엘리트주의. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| 스킬 순서 | 기습기 → 필살기 → 스킬(스킬을 짧게 누른 뒤 스킬 파생) |
-
-### 그림 편성
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | 멤버 | [그림](/ko/characters/grimm/) + [렉스](/ko/characters/rex/) + [틴슬리](/ko/characters/tinsley/) 또는 [로른](/ko/characters/lorin/) + [그라티아](/ko/characters/gratia/) |
@@ -208,6 +199,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | 팁 | 제작자는 [그림](/ko/characters/grimm/)을 전격 속성 메인 딜러, 즉 [렉스](/ko/characters/rex/)와 조합한다. |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 팁 | 제작자의 서포터 비교표(동기 플래시의 수수께끼 1단계)에서 [그림](/ko/characters/grimm/)의 本性 0 / 本性 6 피해 상승은 [렉스](/ko/characters/rex/)에게 26.7% / 46.8%, 탐정·[신데렐라](/ko/characters/cinderella/)·[알프](/ko/characters/alf/)·[벤담](/ko/characters/bentham/)·[틴슬리](/ko/characters/tinsley/)에게는 둘 다 12.3~13.0%이다. |
 
 ## 조작
 

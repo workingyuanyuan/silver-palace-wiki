@@ -1,12 +1,12 @@
 ---
 title: "グリム攻略"
-description: "Bilibiliのプレイヤー攻略 12 件によるグリムへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 13 件によるグリムへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Grimm guide"
   - "格林攻略"
   - "그림 공략"
-appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了の攻略 12 件（Bilibili、2026-12-12〜2026-12-14 投稿、2026-12-14、2026-12-16 確認）"
-lastVerified: 2026-12-16
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了の攻略 13 件（Bilibili、2026-12-12〜2026-12-15 投稿、2026-12-14、2026-12-16、2026-12-18 確認）"
+lastVerified: 2026-12-18
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili、树池来了、2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili、丸子、2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 役割と評価
@@ -163,17 +165,6 @@ sources:
 
 ### グリムの編成
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| メンバー | [グリム](/ja/characters/grimm/) + [レックス](/ja/characters/rex/) + [グシア](/ja/characters/gucia/) + [ローレン](/ja/characters/lorin/) |
-| 注記 | カード上の装備：レックス：秩序と罰の謎、奉仕と保護；グシア：象牙の塔の謎、降霊の囁き；ローレン：形式主義の謎、エリート主義。 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| スキル回し | 奇襲 → 必殺技 → スキル（スキル短押しの後にスキル派生） |
-
-### グリムの編成
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | メンバー | [グリム](/ja/characters/grimm/) + [レックス](/ja/characters/rex/) + [ティンズリー](/ja/characters/tinsley/)または[ローレン](/ja/characters/lorin/) + [クラティ](/ja/characters/gratia/) |
@@ -208,6 +199,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | コツ | 制作者は[グリム](/ja/characters/grimm/)を電撃属性のメインアタッカー、つまり[レックス](/ja/characters/rex/)と組ませる。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| コツ | 制作者のサポート比較表（モーティヴフラッシュの謎1階）では、[グリム](/ja/characters/grimm/)の本性0／本性6でのダメージ上昇は[レックス](/ja/characters/rex/)に26.7%／46.8%、探偵・[シンデレラ](/ja/characters/cinderella/)・[フウ](/ja/characters/alf/)・[ベリンダ](/ja/characters/bentham/)・[ティンズリー](/ja/characters/tinsley/)にはどちらも12.3〜13.0%。 |
 
 ## 操作
 

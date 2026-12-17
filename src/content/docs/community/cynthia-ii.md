@@ -1,13 +1,13 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -36,14 +36,16 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
-  - title: "【白银之城】雷霆万钧？棍棒教育！雷可司电激谐振队毕业攻略！技能+武器+装备+命座+配队+实战！执法者必须分寸不让！ (Bilibili, 树池来了, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV1SnCRzbELL/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1zWU3zKEuR/
 ---
 
 ## Role and rating
@@ -223,12 +225,12 @@ sources:
 | Tip | Motive: The Daydream Mystery, given at launch; Epiphanies 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
 | Tip | Implements by team: Born With a Silver Spoon or The Pre-Argent Light for direct-damage teams, Séance Whispers for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
 
-|  | [树池来了](https://www.bilibili.com/video/BV1SnCRzbELL/) (2026-12-14) |
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Motive | The Daydream Mystery, The Duplicity Mystery, The Soulless Mystery, The Festival Drinks Mystery |
 | Gear set | Born With a Silver Spoon |
 | Epiphanies | 变虫记 |
-| Note | In Rex's team. |
+| Note | In the Detective's team. |
 
 ## Teams and rotations
 
@@ -247,10 +249,6 @@ sources:
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | Tip | [Cinderella](/characters/cinderella/), [Detective (The Raven's Claws)](/characters/detective/) and [Rex](/characters/rex/) can all take her. |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Ultimate → Skill; hold basic attack (Candy bomb (糖果炸弹)) |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -296,6 +294,10 @@ sources:
 | --- | --- |
 | Rotation | Standard Attack (Basic attacks build 糖度, the candy at the lower right); Skill (Her Skill or Ultimate fills the 蓬松度 bar); Charged Attack (A charged basic attack spends the candy jar and, on hit, puts a vulnerability debuff on the enemy); Skill (When the bar is full, press E to give the whole team a damage bonus) |
 
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (Motive The Daydream Mystery at refinement 1, 本性 0), [Cynthia II](/characters/cynthia-ii/) raises damage by 29.4% for the Detective, 31.5% for [Rex](/characters/rex/), 30.6% for [Cinderella](/characters/cinderella/), 33.2% for [Alf](/characters/alf/), 34.7% for [Bentham](/characters/bentham/) and 33.4% for [Tinsley](/characters/tinsley/). |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -330,6 +332,6 @@ sources:
 | Tip | Hold Standard Attack for her Charged Attack when her sweetness (糖分) is full (the candy-jar lid on the bar opens), and tap Skill for the special skill when fluffiness (蓬松度) is full; swapping her in for Tactical Assault after a teammate fills the Reactor fills fluffiness at once. |
 | Tip | She should usually still use her Ultimate, the creator says: her signature Motive and her four-piece set trigger on it, and it also groups enemies. |
 
-|  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
-| Tip | So the creator uses her to open the fight, switches out after one combo and switches her back in when the time comes. |
+| Tip | In the Detective's team, the creator uses her enhanced Standard Attack and Ultimate and switches out while the Reactor is not full; once it is full, she comes back in for her Skill. |

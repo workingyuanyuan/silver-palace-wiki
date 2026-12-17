@@ -1,12 +1,12 @@
 ---
 title: "阿芙攻略"
-description: "12 份 Bilibili 玩家攻略对阿芙的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "13 份 Bilibili 玩家攻略对阿芙的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Alf guide"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了的 12 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
-lastVerified: 2026-12-16
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了的 13 份攻略（Bilibili，2026-12-12 至 2026-12-15 发布，2026-12-14、2026-12-16、2026-12-18 读取）"
+lastVerified: 2026-12-18
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 定位与评价
@@ -193,17 +195,6 @@ sources:
 | --- | --- |
 | 出招顺序 | 奇袭技入场 → 绝技 → 蓄力攻击；技能 → 常规攻击（技能加常规攻击打空子弹，之后持续常规攻击） |
 
-### 阿芙的队友
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 成员 | [阿芙](/zh-cn/characters/alf/) + [摩戈](/zh-cn/characters/morgane/) + [古科](/zh-cn/characters/gucia/) + [考狄莱](/zh-cn/characters/cordelia/) |
-| 备注 | 卡上队友配置：摩戈：爱与死之谜、降灵的私语；古科：象牙塔之谜、天生银汤匙；考狄莱：青春期之谜、城市的螺丝。卡上摩戈和古科的附记词条无要求。 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| 出招顺序 | 奇袭技 → 技能（短按技能：滑铲射击，接连续射击×5）；拙稚的一击；处决 → 绝技（再接拙稚的一击）；常规攻击 ×3 → 技能（常规攻击1-3段，短按技能滑铲射击，连续射击×5，拙稚的一击） |
-
 ### 周本配队
 
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
@@ -254,6 +245,13 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 对抽到[灰姑娘](/zh-cn/characters/cinderella/)又想养[阿芙](/zh-cn/characters/alf/)的观众，创作者建议[灰姑娘](/zh-cn/characters/cinderella/)和[阿芙](/zh-cn/characters/alf/)一队，[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)带[梭闪](/zh-cn/characters/susan/)一队。 |
+
+### 阿芙配队（摩戈）
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 成员 | [阿芙](/zh-cn/characters/alf/) + [摩戈](/zh-cn/characters/morgane/) + [汀思黎](/zh-cn/characters/tinsley/)或[考狄莱](/zh-cn/characters/cordelia/) + [菲斯](/zh-cn/characters/feys/)或[法索](/zh-cn/characters/firtho/) |
+| 备注 | 配队图上是考狄莱和法索；总览卡则给出菲斯的配置，并写压制角色有汀选汀、无汀用考。卡上的入场顺序：摩戈→支援角色→压制角色→谐振主C。卡上：阿芙：秩序与罚之谜或求知欲之谜、启示「直到死亡分离我们」、生命伪像，附记词条谐振暴击、谐振暴击倍率、全技能等级、常规攻击等级；汀思黎：隐秘齿轮之谜、启示「圣骑士之歌」、百年学术积累；考狄莱：青春期之谜、启示「红舞鞋」或「奉承与真心」、城市的螺丝；菲斯：小聪明之谜、启示「钻石项链」、侍从的准则，附记词条无要求。 |
 
 ## 操作
 
