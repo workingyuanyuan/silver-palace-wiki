@@ -1,13 +1,13 @@
 ---
 title: "아르고스 공략"
-description: "Bilibili 플레이어 공략 9건의 아르고스 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 10건의 아르고스 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Argos guide"
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥의 공략 9건(Bilibili, 2026-12-12~2026-12-14 게시, 2026-12-14, 2026-12-16 확인)"
-lastVerified: 2026-12-16
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥의 공략 10건(Bilibili, 2026-12-12~2026-12-15 게시, 2026-12-14, 2026-12-16, 2026-12-18 확인)"
+lastVerified: 2026-12-18
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -28,6 +28,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 역할과 평가
@@ -128,17 +130,6 @@ sources:
 
 ### 아르고스 편성
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 멤버 | [아르고스](/ko/characters/argos/) + [벤담](/ko/characters/bentham/) + [신시아 2세](/ko/characters/cynthia-ii/) + [틴슬리](/ko/characters/tinsley/) |
-| 비고 | 카드상의 장비: 벤담: 불멸의 육신 수수께끼, 생명 시뮬라크르; 신시아 2세: 한낮의 꿈 수수께끼, 영혼의 속삭임; 틴슬리: 은밀한 수레바퀴 수수께끼, 백년의 지식. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| 스킬 순서 | 기습기 → 일반적인 공격 → 스킬(일반 공격 3타, 스킬 짧게: 波澜香槟); 필살기 → 스킬(스킬 짧게: 满沫香槟) |
-
-### 아르고스 편성
-
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
 | 멤버 | [아르고스](/ko/characters/argos/) + [벤담](/ko/characters/bentham/) + [틴슬리](/ko/characters/tinsley/) + [그라티아](/ko/characters/gratia/) |
@@ -166,6 +157,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | 팁 | 제작자는 [아르고스](/ko/characters/argos/)를 응결 속성 메인 딜러, 즉 [벤담](/ko/characters/bentham/)과 조합한다. |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 팁 | 제작자의 서포터 비교표(동기 거짓된 진심의 수수께끼 1단계)에서 [아르고스](/ko/characters/argos/)의 本性 0 / 本性 6 피해 상승은 [벤담](/ko/characters/bentham/)에게 28.2% / 55.3%, 탐정·[렉스](/ko/characters/rex/)·[신데렐라](/ko/characters/cinderella/)·[알프](/ko/characters/alf/)·[틴슬리](/ko/characters/tinsley/)에게는 14.5~15.5% / 18.1~19.6%이다. 제작자는 4성 서포터가 같은 속성 딜러에게 더 큰 상승을 준다고 말한다. |
 
 ## 조작
 

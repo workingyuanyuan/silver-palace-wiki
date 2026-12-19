@@ -1,13 +1,13 @@
 ---
 title: "Gratia guide"
-description: "Player advice on Gratia from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Gratia from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1zWU3zKEuR/
 ---
 
 ## Role and rating
@@ -178,6 +180,13 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | She is not picky about Motives, since a survival character does not deal the damage; what matters is the Motive's team buff: 5-star The Chivalry Mystery first, with almost no gap to 4-star The Clever Tricks Mystery and The Wild Ones Mystery. |
+
+|  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
+| --- | --- |
+| Motive | The Chivalry Mystery, The Clever Tricks Mystery, The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
+| Note | In the Detective's team. The creator says that for an all-round survival and damage-boost slot this set is the one. |
 
 ## Teams and rotations
 

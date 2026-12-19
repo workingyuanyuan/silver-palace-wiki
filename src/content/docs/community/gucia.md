@@ -1,12 +1,12 @@
 ---
 title: "Gucia guide"
-description: "Player advice on Gucia from 9 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Gucia from 10 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "古科攻略"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "Version 1.0, creator preview server; 9 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -27,6 +27,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## Role and rating
@@ -139,10 +141,6 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry → Charged Attack → Charged Skill → Ultimate |
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault; hold basic attack (A Charged Attack); hold Skill → Ultimate |
-
 ### Team for Gucia
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -168,6 +166,10 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Hot start (about 6.3 s) | Tactical Assault entry → hold basic attack → hold Skill → Ultimate (Hold basic attack until the energy bar fills, then hold Skill; Ultimate once the attack is released). The creator does not recommend a cold start for her; it is too slow. |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (Motive The Ivory Tower Mystery at refinement 1), [Gucia](/characters/gucia/) raises damage at 本性 0 / 本性 6 by 14.5% / 24.4% for the Detective, 14.9% / 32.4% for [Rex](/characters/rex/), 15.5% / 25.8% for [Cinderella](/characters/cinderella/), 15.2% / 32.7% for [Alf](/characters/alf/), 15.0% / 34.8% for [Bentham](/characters/bentham/) and 23.0% / 39.4% for [Tinsley](/characters/tinsley/). |
 
 ## How to play
 

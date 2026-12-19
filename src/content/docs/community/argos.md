@@ -1,13 +1,13 @@
 ---
 title: "Argos guide"
-description: "Player advice on Argos from 9 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Argos from 10 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "Version 1.0, creator preview server; 9 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -28,6 +28,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解 (Bilibili, 棉花大哥哥, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## Role and rating
@@ -126,17 +128,6 @@ sources:
 | --- | --- |
 | Reason | Worth raising for an Glacies team with [Bentham](/characters/bentham/): his Ultimate raises the whole team's ATK, his enhanced second-stage Charged Attack adds a damage buff, and then he hands the field to [Bentham](/characters/bentham/). |
 
-### Teammates for Argos
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Argos](/characters/argos/) + [Bentham](/characters/bentham/) + [Cynthia II](/characters/cynthia-ii/) + [Tinsley](/characters/tinsley/) |
-| Note | On the card: Bentham: The Undying Flesh Mystery, Illusion of Life; Cynthia II: The Daydream Mystery, Séance Whispers; Tinsley: The Unrecognised Gear Mystery, Centuries of Wisdom. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Standard Attack → Skill (The 3rd basic hit, then Skill: wave champagne (波澜香槟)); Ultimate → Skill (Skill: full-foam champagne (满沫香槟)) |
-
 ### Team for Argos
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -166,6 +157,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator pairs [Argos](/characters/argos/) with Glacies main DPS, that is [Bentham](/characters/bentham/). |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (Motive The Duplicity Mystery at refinement 1), [Argos](/characters/argos/) raises damage at 本性 0 / 本性 6 by 28.2% / 55.3% for [Bentham](/characters/bentham/), against 14.5% to 15.5% / 18.1% to 19.6% for the Detective, [Rex](/characters/rex/), [Cinderella](/characters/cinderella/), [Alf](/characters/alf/) and [Tinsley](/characters/tinsley/); the creator notes that the four-star supports give more to a damage dealer of their own element. |
 
 ## How to play
 

@@ -1,12 +1,12 @@
 ---
 title: "Morgane guide"
-description: "Player advice on Morgane from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Morgane from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "摩戈攻略"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -37,6 +37,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## Role and rating
@@ -67,11 +69,6 @@ sources:
 | --- | --- |
 | Reason | Her Skill must stack layers before it detonates, she has few Ferrugo teammates, and the creator finds her practical value middling. |
 
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Reason | The creator rates her as a general Resonance support: higher rarity and stronger buffs than [Gucia](/characters/gucia/) in the same role; her passive Resonance crit gives [Alf](/characters/alf/) and [Bentham](/characters/bentham/) a large boost. |
-| Reason | Pinned comment: before 本性 5, [Gucia](/characters/gucia/) performs worse than her in practice; with [Gucia](/characters/gucia/) at T1 in the same role, she belongs in T1 too, and [Gucia](/characters/gucia/) marks the T1 line. |
-
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Reason | Rated T0.5: the only 5-star Resonance support in 1.0, her amplification is used mostly in Resonance teams, often with [Rex](/characters/rex/) and [Bentham](/characters/bentham/), and she is harder to obtain and less versatile than [Cynthia II](/characters/cynthia-ii/). |
@@ -101,11 +98,12 @@ sources:
 | --- | --- |
 | Tip | The creator presents [Morgane](/characters/morgane/) as a support who mainly puts debuffs on enemies, dealing damage while adding a very long-lasting damage amplification, and who also raises the team's Resonance damage crit rate. |
 
-## Level, skills and copies
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
 | --- | --- |
-| Tip | The card puts her skill levels last: her buff values do not change with skill level. |
+| Reason | The creator introduces her as the only Ferrugo character at launch and a general five-star Resonance support who gives the team Resonance crit and a damage bonus. |
+| Tip | The creator says her buffs chiefly raise the main damage dealer's Resonance crit rate and crit damage. |
+
+## Level, skills and copies
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -115,6 +113,21 @@ sources:
 | --- | --- |
 | Skill priority | Passive > 绝技准备效率 |
 | 本性 | 本性 1, 本性 2, 本性 5 |
+
+| Item | Gain: [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) | Conditions |
+| --- | --- | --- |
+| 本性 1 | +7.1% · +7.1% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| 本性 2 | +12.9% · +5.5% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| 本性 3 | +12.9% · +0.0% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| 本性 4 | +12.9% · +0.0% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| 本性 5 | +20.5% · +6.7% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| 本性 6 | +20.5% · +0.0% | Calculated with Alf as main damage dealer; with Bentham or Rex the figures differ. Levels that raise only her own damage count as 0%. |
+| Measured against | Her boost to teammates; first figure against 本性 0, second against the level below. |  |
+
+|  | 丸子 (2026-12-15) |
+| --- | --- |
+| Tip | The creator says her buffs do not grow with skill level, so her skill levels can be left for last. |
+| Tip | The creator notes that to have the 本性 2 team buff in the first rotation you must change her place in the entry order and switch her in again by hand; from 本性 3 that is no longer needed, and a Tactical Assault entry is enough to get all her buffs. 本性 3, 本性 4 and 本性 6 raise her own damage, and 本性 5 adds more Resonance crit damage. |
 
 ## Motives and gear
 
@@ -128,13 +141,6 @@ sources:
 | --- | --- |
 | Gear set | Séance Whispers |
 | Epiphanies | 枯朽之屋的倒塌 |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Motive | The Love and Death Mystery, The Prosperity Mystery |
-| Gear set | Séance Whispers, Born With a Silver Spoon |
-| Epiphanies | 枯朽之屋的倒塌 |
-| Substats | 绝技充能效率 |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -158,6 +164,23 @@ sources:
 | Epiphanies | 枯朽之屋的倒塌 |
 | Substats | 绝技准备效率 |
 
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Motive | The Love and Death Mystery, The Prosperity Mystery, The Little Mermaid Mystery |
+| Gear set | Séance Whispers, Born With a Silver Spoon |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Substats | 绝技准备效率 |
+| Note | The summary card lists no sub-stat requirement; the creator says Ultimate charge efficiency is enough. Either set works, as long as no one else in the team wears the same set. |
+
+| Item | Gain: 丸子 (2026-12-15) |
+| --- | --- |
+| The Prosperity Mystery | At full refinement (满阶), the same buff as the signature at refinement 1 |
+| Measured against | Against her signature The Love and Death Mystery at refinement 1; the creator's substitute if you lack the signature. |
+
+|  | 丸子 (2026-12-15) |
+| --- | --- |
+| Tip | The five-star Motive The Little Mermaid Mystery from the shop exchange also works, but the creator notes it needs renown (知名度) level 10, so it is not one to plan on early. |
+
 ## Teams and rotations
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -167,15 +190,6 @@ sources:
 |  | 北夏咯咯 (2026-12-12) |
 | --- | --- |
 | Rotation | Tactical Assault entry → Skill (The Skill attacks automatically); Standard Attack → Charged Attack (Basic attacks bring the enemy's stacks to 10; the Charged Attack detonates them); Ultimate (The Ultimate switches out by itself) |
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Tip | After her Ultimate the game switches to the next character, who casts Tactical Assault if Reactor energy is enough, so the creator says to order the team around it. |
-| Tip | The card: she fits every Resonance DPS team, best in [Alf](/characters/alf/) and [Bentham](/characters/bentham/) teams. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Skill; hold basic attack (A Charged Attack, which triggers her passive Resonance crit buff once she has all buffs); Ultimate (Switches to the next character automatically) |
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
 | --- | --- |
@@ -227,6 +241,15 @@ sources:
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | For teams, the creator says [Morgane](/characters/morgane/) is best paired with teammates who deal Resonance damage. |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Tip | In the creator's support comparison (her Motive The Love and Death Mystery at refinement 1, 本性 0), she raises damage by 22.4% for the Detective, 20.7% for [Rex](/characters/rex/), 23.1% for [Cinderella](/characters/cinderella/), 36.0% for [Alf](/characters/alf/), 32.7% for [Bentham](/characters/bentham/) and 34.4% for [Tinsley](/characters/tinsley/); of [Cynthia II](/characters/cynthia-ii/), [Morgane](/characters/morgane/) and [Gucia](/characters/gucia/), the creator notes that the latter two give a little more to Resonance characters. |
+| Tip | The creator's entry order is [Morgane](/characters/morgane/) first, then the support, the suppressor and the Resonance main damage dealer. |
+
+|  | 丸子 (2026-12-15) |
+| --- | --- |
+| Rotation | Tactical Assault → Skill (Use the Skill to stack 苦痛 to 10 layers); hold basic attack (The Charged Attack detonates the stacks); Ultimate (The Ultimate switches out by itself; then play the next support) |
 
 ## How to play
 

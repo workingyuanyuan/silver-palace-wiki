@@ -1,12 +1,12 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 12 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 13 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -33,6 +33,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## Role and rating
@@ -193,17 +195,6 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry → Ultimate → Charged Attack; Skill → Standard Attack (Skill plus basic attacks to spend all bullets, then keep attacking) |
 
-### Teammates for Alf
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Cordelia](/characters/cordelia/) |
-| Note | On the card: Morgane: The Love and Death Mystery, Séance Whispers; Gucia: The Ivory Tower Mystery, Born With a Silver Spoon; Cordelia: The Adolescence Mystery, Cogs of the City. The card sets no sub-stat requirement for Morgane and Gucia. |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| Rotation | Tactical Assault → Skill (Short-press Skill: sliding shot (滑铲射击), then continuous shots ×5 (连续射击)); Clumsy strike (拙稚的一击); Execution → Ultimate (Then clumsy strike (拙稚的一击) again); Standard Attack ×3 → Skill (Basic hits 1–3, sliding shot, continuous shots ×5, clumsy strike) |
-
 ### Weekly boss team
 
 |  | [在下油甘](https://www.bilibili.com/video/BV1PDCdzZEfB/) (2026-12-12) |
@@ -254,6 +245,13 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | To a viewer with [Cinderella](/characters/cinderella/) who wanted to raise [Alf](/characters/alf/), the creator suggested [Cinderella](/characters/cinderella/) with [Alf](/characters/alf/) in one team and [Detective (The Raven's Claws)](/characters/detective/) with [Susan](/characters/susan/) in the other. |
+
+### Alf team with Morgane
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) |
+| Note | The team picture shows Cordelia and Firtho; the summary card gives the build of Feys instead and says to take Tinsley as suppressor if you have her, otherwise Cordelia. Entry order on the card: Morgane, then the support, then the suppressor, then the Resonance main damage dealer. On the card: Alf: The Ordinance Mystery or The Curiosity Mystery, Epiphanies 直到死亡分离我们, Illusion of Life, sub-stats Resonance crit rate, Resonance crit damage, All Skill Level, basic attack level; Tinsley: The Unrecognised Gear Mystery, Epiphanies 圣骑士之歌, Centuries of Wisdom; Cordelia: The Adolescence Mystery, Epiphanies 红舞鞋 or 奉承与真心, Cogs of the City; Feys: The Clever Tricks Mystery, Epiphanies 钻石项链, Retainer's Code, no sub-stat requirement. |
 
 ## How to play
 

@@ -1,12 +1,12 @@
 ---
 title: "古科攻略"
-description: "9 份 Bilibili 玩家攻略对古科的建议：评价、养成、动机与装备、配队、操作。"
+description: "10 份 Bilibili 玩家攻略对古科的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Gucia guide"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了的 9 份攻略（Bilibili，2026-12-12 至 2026-12-14 发布，2026-12-14、2026-12-16 读取）"
-lastVerified: 2026-12-16
+appliesTo: "1.0 版本，创作者体验服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了的 10 份攻略（Bilibili，2026-12-12 至 2026-12-15 发布，2026-12-14、2026-12-16、2026-12-18 读取）"
+lastVerified: 2026-12-18
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -27,6 +27,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 定位与评价
@@ -139,10 +141,6 @@ sources:
 | --- | --- |
 | 出招顺序 | 奇袭技入场 → 蓄力攻击 → 蓄力技能 → 绝技 |
 
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 出招顺序 | 奇袭技；长按普攻（蓄力攻击）；长按技能 → 绝技 |
-
 ### 古科的配队
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -168,6 +166,10 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 热启动（约 6.3 秒） | 奇袭技入场 → 长按普攻 → 长按技能 → 绝技（长按常规攻击不松手等能量条打满，然后长按技能，看到攻击脱手了再接大招）。冷启动速度太慢，创作者不作推荐。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 技巧 | 在创作者的支援横评表（动机象牙塔之谜1阶）中，[古科](/zh-cn/characters/gucia/)本性 0／本性 6的伤害提升：侦探14.5%／24.4%、[雷可司](/zh-cn/characters/rex/)14.9%／32.4%、[灰姑娘](/zh-cn/characters/cinderella/)15.5%／25.8%、[阿芙](/zh-cn/characters/alf/)15.2%／32.7%、[边沁](/zh-cn/characters/bentham/)15.0%／34.8%、[汀思黎](/zh-cn/characters/tinsley/)23.0%／39.4%。 |
 
 ## 操作
 

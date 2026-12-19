@@ -16244,7 +16244,7 @@
    "topic": "build",
    "text": {
     "en": "The creator calls {dupe:6} a mechanics change that alters how she plays: her energy cycle is solved outright and she gains strong enemy grouping.",
-    "zh-tw": "創作者稱{dupe:6}完全是機制命座，角色玩法都變了：充能直接拉滿，還提供聚怪。",
+    "zh-tw": "創作者稱{dupe:6}完全是改變機制的本性，角色玩法都變了：充能直接拉滿，還提供聚怪。",
     "ja": "制作者は{dupe:6}を遊び方そのものが変わる仕組みの凸だという。エネルギー循環が一気に解決し、強力な敵まとめも得る。",
     "ko": "제작자는 {dupe:6}를 플레이 방식이 바뀌는 메커니즘 돌파라고 한다. 에너지 순환이 바로 해결되고 강한 적 모으기도 생긴다."
    }
@@ -29827,6 +29827,1062 @@
     "ja": "深淵（深渊）では複数の編成が必要になるので、{chr:菲斯}を引いたら育ててよいと制作者は言う。",
     "ko": "심연(深渊)에는 여러 파티가 필요하므로, 제작자는 {chr:菲斯}를 뽑으면 키워 둘 만하다고 한다."
    }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "reason",
+   "at": 4,
+   "topic": "role",
+   "text": {
+    "en": "The creator introduces her as the only {el:腐化} character at launch and a general five-star {term:谐振} support who gives the team {term:谐振} crit and a damage bonus.",
+    "zh-tw": "創作者介紹她是開服唯一的{el:腐化}屬性角色，同時也是通用的五星{term:谐振}輔助，能給隊伍提供{term:谐振}暴擊和增傷。",
+    "ja": "制作者は彼女を、リリース時唯一の{el:腐化}属性キャラで、チームに{term:谐振}会心とダメージアップを与える汎用の星5{term:谐振}サポートと紹介している。",
+    "ko": "제작자는 그녀를 출시 시점 유일한 {el:腐化} 속성 캐릭터이자, 파티에 {term:谐振} 치명타와 피해 증가를 주는 범용 5성 {term:谐振} 서포터로 소개한다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 117,
+   "topic": "role",
+   "text": {
+    "en": "The creator says her buffs chiefly raise the main damage dealer's {term:谐振} crit rate and crit damage.",
+    "zh-tw": "創作者說她的增益以提高主C的{term:谐振}雙暴為主。",
+    "ja": "制作者によれば、彼女のバフは主にメインアタッカーの{term:谐振}会心率と会心ダメージを上げるもの。",
+    "ko": "제작자에 따르면 그녀의 버프는 주로 메인 딜러의 {term:谐振} 치명타 확률과 치명타 피해를 올린다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison (her {term:动机} {motive:爱与死之谜} at refinement 1, {dupe:0}), she raises damage by 22.4% for the Detective, 20.7% for {chr:雷可司}, 23.1% for {chr:厄什栗}, 36.0% for {chr:阿芙}, 32.7% for {chr:边沁} and 34.4% for {chr:汀思黎}; of {chr:馨西亚二世}, {chr:摩戈} and {chr:古科}, the creator notes that the latter two give a little more to {term:谐振} characters.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:爱与死之谜}1階、{dupe:0}）中，她對偵探的傷害提升為22.4%、{chr:雷可司}20.7%、{chr:厄什栗}23.1%、{chr:阿芙}36.0%、{chr:边沁}32.7%、{chr:汀思黎}34.4%；創作者提到在{chr:馨西亚二世}、{chr:摩戈}、{chr:古科}之中，後兩者對{term:谐振}角色的增益會更高一點。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:爱与死之谜}1階、{dupe:0}）では、彼女によるダメージ上昇は探偵22.4%、{chr:雷可司}20.7%、{chr:厄什栗}23.1%、{chr:阿芙}36.0%、{chr:边沁}32.7%、{chr:汀思黎}34.4%。制作者は、{chr:馨西亚二世}・{chr:摩戈}・{chr:古科}のうち後の二人のほうが{term:谐振}キャラへの上昇が少し大きいと述べる。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:爱与死之谜} 1단계, {dupe:0})에서 그녀의 피해 상승은 탐정 22.4%, {chr:雷可司} 20.7%, {chr:厄什栗} 23.1%, {chr:阿芙} 36.0%, {chr:边沁} 32.7%, {chr:汀思黎} 34.4%이다. 제작자는 {chr:馨西亚二世}·{chr:摩戈}·{chr:古科} 중 뒤의 둘이 {term:谐振} 캐릭터에게 주는 상승이 조금 더 크다고 말한다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison ({term:动机} {motive:午间梦之谜} at refinement 1, {dupe:0}), {chr:馨西亚二世} raises damage by 29.4% for the Detective, 31.5% for {chr:雷可司}, 30.6% for {chr:厄什栗}, 33.2% for {chr:阿芙}, 34.7% for {chr:边沁} and 33.4% for {chr:汀思黎}.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:午间梦之谜}1階、{dupe:0}）中，{chr:馨西亚二世}對偵探的傷害提升為29.4%、{chr:雷可司}31.5%、{chr:厄什栗}30.6%、{chr:阿芙}33.2%、{chr:边沁}34.7%、{chr:汀思黎}33.4%。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:午间梦之谜}1階、{dupe:0}）では、{chr:馨西亚二世}によるダメージ上昇は探偵29.4%、{chr:雷可司}31.5%、{chr:厄什栗}30.6%、{chr:阿芙}33.2%、{chr:边沁}34.7%、{chr:汀思黎}33.4%。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:午间梦之谜} 1단계, {dupe:0})에서 {chr:馨西亚二世}의 피해 상승은 탐정 29.4%, {chr:雷可司} 31.5%, {chr:厄什栗} 30.6%, {chr:阿芙} 33.2%, {chr:边沁} 34.7%, {chr:汀思黎} 33.4%이다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "gucia",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison ({term:动机} {motive:象牙塔之谜} at refinement 1), {chr:古科} raises damage at {dupe:0} / {dupe:6} by 14.5% / 24.4% for the Detective, 14.9% / 32.4% for {chr:雷可司}, 15.5% / 25.8% for {chr:厄什栗}, 15.2% / 32.7% for {chr:阿芙}, 15.0% / 34.8% for {chr:边沁} and 23.0% / 39.4% for {chr:汀思黎}.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:象牙塔之谜}1階）中，{chr:古科}{dupe:0}／{dupe:6}的傷害提升：偵探14.5%／24.4%、{chr:雷可司}14.9%／32.4%、{chr:厄什栗}15.5%／25.8%、{chr:阿芙}15.2%／32.7%、{chr:边沁}15.0%／34.8%、{chr:汀思黎}23.0%／39.4%。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:象牙塔之谜}1階）では、{chr:古科}の{dupe:0}／{dupe:6}でのダメージ上昇は探偵14.5%／24.4%、{chr:雷可司}14.9%／32.4%、{chr:厄什栗}15.5%／25.8%、{chr:阿芙}15.2%／32.7%、{chr:边沁}15.0%／34.8%、{chr:汀思黎}23.0%／39.4%。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:象牙塔之谜} 1단계)에서 {chr:古科}의 {dupe:0} / {dupe:6} 피해 상승은 탐정 14.5% / 24.4%, {chr:雷可司} 14.9% / 32.4%, {chr:厄什栗} 15.5% / 25.8%, {chr:阿芙} 15.2% / 32.7%, {chr:边沁} 15.0% / 34.8%, {chr:汀思黎} 23.0% / 39.4%이다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "argos",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison ({term:动机} {motive:假真心之谜} at refinement 1), {chr:尔阁} raises damage at {dupe:0} / {dupe:6} by 28.2% / 55.3% for {chr:边沁}, against 14.5% to 15.5% / 18.1% to 19.6% for the Detective, {chr:雷可司}, {chr:厄什栗}, {chr:阿芙} and {chr:汀思黎}; the creator notes that the four-star supports give more to a damage dealer of their own element.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:假真心之谜}1階）中，{chr:尔阁}{dupe:0}／{dupe:6}對{chr:边沁}的傷害提升為28.2%／55.3%，對偵探、{chr:雷可司}、{chr:厄什栗}、{chr:阿芙}、{chr:汀思黎}則在14.5%–15.5%／18.1%–19.6%；創作者提到四星支援對本屬性的C加成更高。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:假真心之谜}1階）では、{chr:尔阁}の{dupe:0}／{dupe:6}でのダメージ上昇は{chr:边沁}に28.2%／55.3%、探偵・{chr:雷可司}・{chr:厄什栗}・{chr:阿芙}・{chr:汀思黎}には14.5〜15.5%／18.1〜19.6%。制作者は、星4サポートは同属性のアタッカーへの上昇が大きいと述べる。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:假真心之谜} 1단계)에서 {chr:尔阁}의 {dupe:0} / {dupe:6} 피해 상승은 {chr:边沁}에게 28.2% / 55.3%, 탐정·{chr:雷可司}·{chr:厄什栗}·{chr:阿芙}·{chr:汀思黎}에게는 14.5~15.5% / 18.1~19.6%이다. 제작자는 4성 서포터가 같은 속성 딜러에게 더 큰 상승을 준다고 말한다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "grimm",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison ({term:动机} {motive:闪光灯之谜} at refinement 1), {chr:格林} raises damage at {dupe:0} / {dupe:6} by 26.7% / 46.8% for {chr:雷可司}, against 12.3% to 13.0% at both levels for the Detective, {chr:厄什栗}, {chr:阿芙}, {chr:边沁} and {chr:汀思黎}.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:闪光灯之谜}1階）中，{chr:格林}{dupe:0}／{dupe:6}對{chr:雷可司}的傷害提升為26.7%／46.8%，對偵探、{chr:厄什栗}、{chr:阿芙}、{chr:边沁}、{chr:汀思黎}則兩者皆在12.3%–13.0%。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:闪光灯之谜}1階）では、{chr:格林}の{dupe:0}／{dupe:6}でのダメージ上昇は{chr:雷可司}に26.7%／46.8%、探偵・{chr:厄什栗}・{chr:阿芙}・{chr:边沁}・{chr:汀思黎}にはどちらも12.3〜13.0%。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:闪光灯之谜} 1단계)에서 {chr:格林}의 {dupe:0} / {dupe:6} 피해 상승은 {chr:雷可司}에게 26.7% / 46.8%, 탐정·{chr:厄什栗}·{chr:阿芙}·{chr:边沁}·{chr:汀思黎}에게는 둘 다 12.3~13.0%이다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 138,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's support comparison ({term:动机} {motive:无声雨之谜} at refinement 1), {chr:梭闪} raises damage at {dupe:0} / {dupe:6} by 24.3% / 49.8% for the Detective, against 12.6% to 14.2% for {chr:雷可司}, {chr:厄什栗}, {chr:阿芙}, {chr:边沁} and {chr:汀思黎}.",
+    "zh-tw": "在創作者的支援橫評表（{term:动机}{motive:无声雨之谜}1階）中，{chr:梭闪}{dupe:0}／{dupe:6}對偵探的傷害提升為24.3%／49.8%，對{chr:雷可司}、{chr:厄什栗}、{chr:阿芙}、{chr:边沁}、{chr:汀思黎}則在12.6%–14.2%。",
+    "ja": "制作者のサポート比較表（{term:动机}{motive:无声雨之谜}1階）では、{chr:梭闪}の{dupe:0}／{dupe:6}でのダメージ上昇は探偵に24.3%／49.8%、{chr:雷可司}・{chr:厄什栗}・{chr:阿芙}・{chr:边沁}・{chr:汀思黎}には12.6〜14.2%。",
+    "ko": "제작자의 서포터 비교표({term:动机} {motive:无声雨之谜} 1단계)에서 {chr:梭闪}의 {dupe:0} / {dupe:6} 피해 상승은 탐정에게 24.3% / 49.8%, {chr:雷可司}·{chr:厄什栗}·{chr:阿芙}·{chr:边沁}·{chr:汀思黎}에게는 12.6~14.2%이다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "bentham",
+   "kind": "team",
+   "at": 153,
+   "key": "摩戈尔阁辅助边沁",
+   "label": {
+    "en": "{chr:边沁} burst team with {chr:尔阁} and {chr:摩戈}",
+    "zh-tw": "{chr:边沁}爆發隊（{chr:尔阁}＋{chr:摩戈}）",
+    "ja": "{chr:边沁}の瞬間火力編成（{chr:尔阁}＋{chr:摩戈}）",
+    "ko": "{chr:边沁} 폭딜 파티({chr:尔阁}+{chr:摩戈})"
+   },
+   "members": [
+    [
+     "{chr:边沁}"
+    ],
+    [
+     "{chr:尔阁}"
+    ],
+    [
+     "{chr:摩戈}"
+    ],
+    [
+     "{chr:咯噔队长}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's example of a combination built purely for burst: {chr:摩戈} supporting {chr:边沁} together with {chr:尔阁}.",
+    "zh-tw": "創作者單論爆發時舉的組合：{chr:摩戈}和{chr:尔阁}一起輔助{chr:边沁}。",
+    "ja": "瞬間火力だけで見た場合の制作者の例：{chr:摩戈}が{chr:尔阁}と一緒に{chr:边沁}を支える。",
+    "ko": "폭딜만 볼 때 제작자가 든 조합: {chr:摩戈}가 {chr:尔阁}와 함께 {chr:边沁}을 지원한다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "alf",
+   "kind": "team",
+   "at": 159,
+   "key": "阿芙配队",
+   "label": {
+    "en": "{chr:阿芙} team with {chr:摩戈}",
+    "zh-tw": "{chr:阿芙}配隊（{chr:摩戈}）",
+    "ja": "{chr:阿芙}編成（{chr:摩戈}）",
+    "ko": "{chr:阿芙} 파티({chr:摩戈})"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:摩戈}"
+    ],
+    [
+     "{chr:汀思黎}",
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:菲斯}",
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "The team picture shows {chr:考狄莱} and {chr:法索}; the summary card gives the build of {chr:菲斯} instead and says to take {chr:汀思黎} as suppressor if you have her, otherwise {chr:考狄莱}. Entry order on the card: {chr:摩戈}, then the support, then the suppressor, then the {term:谐振} main damage dealer. On the card: {chr:阿芙}: {motive:秩序与罚之谜} or {motive:求知欲之谜}, {term:启示} 直到死亡分离我们, {suit:生命伪像}, sub-stats {term:谐振} crit rate, {term:谐振} crit damage, All Skill Level, basic attack level; {chr:汀思黎}: {motive:隐秘齿轮之谜}, {term:启示} 圣骑士之歌, {suit:百年学术积累}; {chr:考狄莱}: {motive:青春期之谜}, {term:启示} 红舞鞋 or 奉承与真心, {suit:城市的螺丝}; {chr:菲斯}: {motive:小聪明之谜}, {term:启示} 钻石项链, {suit:侍从的准则}, no sub-stat requirement.",
+    "zh-tw": "配隊圖上是{chr:考狄莱}和{chr:法索}；總覽卡則給出{chr:菲斯}的配置，並寫壓制角色有汀選汀、無汀用考。卡上的入場順序：{chr:摩戈}→支援角色→壓制角色→{term:谐振}主C。卡上：{chr:阿芙}：{motive:秩序与罚之谜}或{motive:求知欲之谜}、{term:启示}「直到死亡分離我們」、{suit:生命伪像}，附記詞條{term:谐振}暴擊、{term:谐振}暴擊倍率、全技能等級、{term:普攻}等級；{chr:汀思黎}：{motive:隐秘齿轮之谜}、{term:启示}「聖騎士之歌」、{suit:百年学术积累}；{chr:考狄莱}：{motive:青春期之谜}、{term:启示}「紅舞鞋」或「奉承與真心」、{suit:城市的螺丝}；{chr:菲斯}：{motive:小聪明之谜}、{term:启示}「鑽石項鍊」、{suit:侍从的准则}，附記詞條無要求。",
+    "ja": "編成画像では{chr:考狄莱}と{chr:法索}。まとめカードでは代わりに{chr:菲斯}の構成が示され、制圧役は{chr:汀思黎}がいれば{chr:汀思黎}、いなければ{chr:考狄莱}とある。カードの出場順は{chr:摩戈}→サポート→制圧役→{term:谐振}メインアタッカー。カードでは、{chr:阿芙}：{motive:秩序与罚之谜}または{motive:求知欲之谜}、{term:启示}「直到死亡分离我们」、{suit:生命伪像}、サブ効果は{term:谐振}会心率・{term:谐振}会心ダメージ・全スキルレベル・通常攻撃レベル。{chr:汀思黎}：{motive:隐秘齿轮之谜}、{term:启示}「圣骑士之歌」、{suit:百年学术积累}。{chr:考狄莱}：{motive:青春期之谜}、{term:启示}「红舞鞋」または「奉承与真心」、{suit:城市的螺丝}。{chr:菲斯}：{motive:小聪明之谜}、{term:启示}「钻石项链」、{suit:侍从的准则}、サブ効果の指定なし。",
+    "ko": "편성 그림에는 {chr:考狄莱}와 {chr:法索}가 있고, 요약 카드는 대신 {chr:菲斯}의 세팅을 보여 주며 제압 캐릭터는 {chr:汀思黎}가 있으면 {chr:汀思黎}, 없으면 {chr:考狄莱}라고 적는다. 카드의 등장 순서: {chr:摩戈} → 서포터 → 제압 캐릭터 → {term:谐振} 메인 딜러. 카드: {chr:阿芙}: {motive:秩序与罚之谜} 또는 {motive:求知欲之谜}, {term:启示} '直到死亡分离我们', {suit:生命伪像}, 부가 옵션 {term:谐振} 치명타 확률·{term:谐振} 치명타 피해·전체 스킬 레벨·일반 공격 레벨; {chr:汀思黎}: {motive:隐秘齿轮之谜}, {term:启示} '圣骑士之歌', {suit:百年学术积累}; {chr:考狄莱}: {motive:青春期之谜}, {term:启示} '红舞鞋' 또는 '奉承与真心', {suit:城市的螺丝}; {chr:菲斯}: {motive:小聪明之谜}, {term:启示} '钻石项链', {suit:侍从的准则}, 부가 옵션 요구 없음."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "rotation",
+   "at": 165,
+   "team": "阿芙配队",
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "do": "奇袭技 > 战技",
+     "note": {
+      "en": "Use the Skill to stack 苦痛 to 10 layers.",
+      "zh-tw": "用{term:技能}疊滿10層苦痛。",
+      "ja": "スキルで苦痛（苦痛）を10層まで重ねる。",
+      "ko": "스킬로 고통(苦痛)을 10중첩까지 쌓는다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按普攻",
+     "note": {
+      "en": "The Charged Attack detonates the stacks.",
+      "zh-tw": "{term:蓄力攻击}引爆層數。",
+      "ja": "チャージ攻撃で層を起爆する。",
+      "ko": "차지 공격으로 중첩을 터뜨린다."
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "绝技",
+     "note": {
+      "en": "The Ultimate switches out by itself; then play the next support.",
+      "zh-tw": "開大自動切人，接著切出下一位支援上拐即可。",
+      "ja": "必殺技で自動的に交代し、次のサポートでバフを付ける。",
+      "ko": "필살기로 자동 교체되고, 다음 서포터로 버프를 건다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 180,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's entry order is {chr:摩戈} first, then the support, the suppressor and the {term:谐振} main damage dealer.",
+    "zh-tw": "創作者的入場順序是{chr:摩戈}→支援角色→壓制角色→{term:谐振}主C。",
+    "ja": "制作者の出場順は{chr:摩戈}→サポート→制圧役→{term:谐振}メインアタッカー。",
+    "ko": "제작자의 등장 순서는 {chr:摩戈} → 서포터 → 제압 캐릭터 → {term:谐振} 메인 딜러이다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "build",
+   "at": 180,
+   "motive": [
+    "{motive:爱与死之谜}",
+    "{motive:繁盛辉光之谜}",
+    "{motive:小美人鱼之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "枯朽之屋的倒塌"
+   ],
+   "stats": {
+    "sub": "绝技准备效率"
+   },
+   "note": {
+    "en": "The summary card lists no sub-stat requirement; the creator says Ultimate charge efficiency is enough. Either set works, as long as no one else in the team wears the same set.",
+    "zh-tw": "總覽卡上附記詞條寫無要求，創作者口述附記絕技準備效率即可。兩種四件套都可以選，只要不和隊內其他人帶相同套裝就行。",
+    "ja": "まとめカードではサブ効果は指定なしで、制作者は必殺技チャージ効率で十分だと言う。セットはどちらでもよく、チームの他のキャラと同じセットにしなければよい。",
+    "ko": "요약 카드에는 부가 옵션 요구 없음으로 적혀 있고, 제작자는 필살기 충전 효율이면 충분하다고 말한다. 세트는 둘 다 괜찮으며 파티의 다른 캐릭터와 같은 세트만 피하면 된다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 180,
+   "topic": "build",
+   "text": {
+    "en": "The creator says her buffs do not grow with skill level, so her skill levels can be left for last.",
+    "zh-tw": "創作者說她的增益不會隨技能等級提升，所以技能升級可以放到最後考慮。",
+    "ja": "制作者によれば、彼女のバフはスキルレベルで伸びないので、スキル強化は後回しでよい。",
+    "ko": "제작자에 따르면 그녀의 버프는 스킬 레벨에 따라 오르지 않으므로 스킬 레벨은 마지막으로 미뤄도 된다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 186,
+   "item": "{motive:繁盛辉光之谜}",
+   "value": {
+    "en": "At full refinement (满阶), the same buff as the signature at refinement 1",
+    "zh-tw": "滿階時增益與專武1階相同",
+    "ja": "完凸（满阶）で専用1階と同じバフ",
+    "ko": "풀 재련(满阶) 시 전용 1단계와 같은 버프"
+   },
+   "basis": {
+    "en": "Against her signature {motive:爱与死之谜} at refinement 1; the creator's substitute if you lack the signature.",
+    "zh-tw": "對比專屬{motive:爱与死之谜}1階；創作者在沒有專武時給的平替。",
+    "ja": "専用{motive:爱与死之谜}1階との比較。専用がない場合の制作者の代替案。",
+    "ko": "전용 {motive:爱与死之谜} 1단계 대비. 전용이 없을 때 제작자가 권하는 대체품."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 192,
+   "topic": "gear",
+   "text": {
+    "en": "The five-star {term:动机} {motive:小美人鱼之谜} from the shop exchange also works, but the creator notes it needs renown (知名度) level 10, so it is not one to plan on early.",
+    "zh-tw": "商店裡還能兌換五星{term:动机}{motive:小美人鱼之谜}，也可以使用，但創作者提到需要知名度10級，前期就不用考慮。",
+    "ja": "ショップで交換できる星5{term:动机}{motive:小美人鱼之谜}も使えるが、知名度（知名度）10が必要なので序盤は考えなくてよいと制作者は言う。",
+    "ko": "상점에서 교환하는 5성 {term:动机} {motive:小美人鱼之谜}도 쓸 수 있지만, 지명도(知名度) 10레벨이 필요해 초반에는 고려하지 않아도 된다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:1}",
+   "value": "+7.1% · +7.1%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:2}",
+   "value": "+12.9% · +5.5%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:3}",
+   "value": "+12.9% · +0.0%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:4}",
+   "value": "+12.9% · +0.0%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:5}",
+   "value": "+20.5% · +6.7%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 213,
+   "item": "{dupe:6}",
+   "value": "+20.5% · +0.0%",
+   "basis": {
+    "en": "Her boost to teammates; first figure against {dupe:0}, second against the level below.",
+    "zh-tw": "她對隊友的提升幅度；前者對比{dupe:0}，後者對比上一階。",
+    "ja": "チームメイトへの上昇幅。前者は{dupe:0}との比較、後者は一つ下の段階との比較。",
+    "ko": "팀원에 대한 상승 폭. 앞 수치는 {dupe:0} 대비, 뒤 수치는 한 단계 아래 대비."
+   },
+   "cond": {
+    "en": "Calculated with {chr:阿芙} as main damage dealer; with {chr:边沁} or {chr:雷可司} the figures differ. Levels that raise only her own damage count as 0%.",
+    "zh-tw": "以主C為{chr:阿芙}拉表計算，換成{chr:边沁}或{chr:雷可司}提升幅度會有不同；只提升自身傷害的本性按0%計算。",
+    "ja": "メインアタッカーを{chr:阿芙}として計算。{chr:边沁}や{chr:雷可司}では数値が変わる。自身のダメージだけを上げる段階は0%として計算。",
+    "ko": "메인 딜러를 {chr:阿芙}로 계산했으며, {chr:边沁}이나 {chr:雷可司}이면 수치가 달라진다. 자신의 피해만 올리는 단계는 0%로 계산했다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
+   "at": 227,
+   "topic": "build",
+   "text": {
+    "en": "The creator notes that to have the {dupe:2} team buff in the first rotation you must change her place in the entry order and switch her in again by hand; from {dupe:3} that is no longer needed, and a {term:奇袭技} entry is enough to get all her buffs. {dupe:3}, {dupe:4} and {dupe:6} raise her own damage, and {dupe:5} adds more {term:谐振} crit damage.",
+    "zh-tw": "創作者提到{dupe:2}的全隊增益如果想在第一輪觸發，就需要調整{chr:摩戈}的出場順序並手動重複入場；{dupe:3}解決了這個問題，不需要調整順序，只要{term:奇袭技}出場就能吃全增益。{dupe:3}、{dupe:4}和{dupe:6}都是提高她自身傷害，{dupe:5}會再增加更多{term:谐振}暴擊倍率。",
+    "ja": "制作者によれば、{dupe:2}のチームバフを1ローテーション目から得るには彼女の出場順を調整し、手動でもう一度出場させる必要がある。{dupe:3}からはその必要がなく、{term:奇袭技}で出場するだけでバフがすべてそろう。{dupe:3}・{dupe:4}・{dupe:6}は彼女自身のダメージを上げ、{dupe:5}は{term:谐振}会心ダメージをさらに上げる。",
+    "ko": "제작자에 따르면 {dupe:2}의 파티 버프를 첫 로테이션부터 받으려면 그녀의 등장 순서를 조정하고 수동으로 한 번 더 등장시켜야 한다. {dupe:3}부터는 그럴 필요 없이 {term:奇袭技}으로 등장하기만 하면 버프를 모두 받는다. {dupe:3}·{dupe:4}·{dupe:6}은 그녀 자신의 피해를 올리고, {dupe:5}는 {term:谐振} 치명타 피해를 더 올린다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "reason",
+   "at": 4,
+   "topic": "role",
+   "text": {
+    "en": "The creator's verdict: she is playable but needs 本性; the creator calls her the lowest-damage of the five damage dealers of version 1.0 and considers her usable from {dupe:3}; her summary card rates her T2.",
+    "zh-tw": "創作者的結論：能玩，但剛需本性；創作者說她是1.0版本五個輸出中傷害最低的，在{dupe:3}以上可堪一用；總覽卡上評為T2。",
+    "ja": "制作者の結論：使えるが本性が必須。制作者は彼女を1.0の5人のアタッカーの中で最もダメージが低いとし、{dupe:3}以上なら使えると見る。まとめカードの評価はT2。",
+    "ko": "제작자의 결론: 쓸 수는 있지만 本性가 필수다. 제작자는 그녀를 1.0 버전 딜러 다섯 명 중 피해가 가장 낮다고 보며, {dupe:3} 이상이면 쓸 만하다고 한다. 요약 카드 평가는 T2."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 15,
+   "topic": "build",
+   "text": {
+    "en": "Because her 本性 changes how she gains resources and the order of her combo, the creator recommends at least {dupe:1} before building her.",
+    "zh-tw": "因為她的本性會改變資源獲取和連招順序，創作者建議至少{dupe:1}以上再養成。",
+    "ja": "本性で資源の獲得方法とコンボの順序が変わるため、制作者は育成するなら最低でも{dupe:1}以上を勧める。",
+    "ko": "本性에 따라 자원 획득 방식과 콤보 순서가 바뀌므로, 제작자는 키우려면 최소 {dupe:1} 이상을 권한다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "build",
+   "at": 229,
+   "motive": [
+    "{motive:小红帽之谜}",
+    "{motive:办公室之谜}"
+   ],
+   "suit": [
+    "{suit:生命伪像}",
+    "{suit:服务与保护}"
+   ],
+   "revelation": [
+    "杀死汝爱",
+    "岩窟恩仇记"
+   ],
+   "stats": {
+    "sub": "谐振暴击、谐振暴击倍率、全技能等级、普攻等级"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "战技"
+    }
+   ],
+   "dupes": [
+    1,
+    3
+   ],
+   "note": {
+    "en": "On the card {motive:办公室之谜} is marked as the lower substitute for {motive:小红帽之谜}; in the video the creator also names {motive:不朽皮囊之谜} and {motive:石中流火之谜}. Only 杀死汝爱 is on the card; the creator names 岩窟恩仇记 as its substitute.",
+    "zh-tw": "卡片上{motive:办公室之谜}標為{motive:小红帽之谜}的下位替代；影片中創作者也提到{motive:不朽皮囊之谜}和{motive:石中流火之谜}。卡片上的{term:启示}只有「殺死汝愛」，創作者以「巖窟恩仇記」為替代。",
+    "ja": "カードでは{motive:办公室之谜}が{motive:小红帽之谜}の下位代替とされ、動画では{motive:不朽皮囊之谜}と{motive:石中流火之谜}も挙げられている。カードの{term:启示}は「杀死汝爱」のみで、制作者は「岩窟恩仇记」を代替とする。",
+    "ko": "카드에서 {motive:办公室之谜}는 {motive:小红帽之谜}의 하위 대체로 표시되며, 영상에서 제작자는 {motive:不朽皮囊之谜}와 {motive:石中流火之谜}도 언급한다. 카드의 {term:启示}는 '杀死汝爱'뿐이고, 제작자는 '岩窟恩仇记'를 대체로 든다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 229,
+   "topic": "gear",
+   "text": {
+    "en": "For her {term:动机} the creator names the 4-star {motive:办公室之谜}, the monthly-pass {motive:不朽皮囊之谜} and the shop-exchange {motive:小红帽之谜}; {chr:厄什栗}'s signature {term:动机} also works, performing about like {motive:小红帽之谜} on her because its numbers are so high, even though less than 30% of her damage is direct damage.",
+    "zh-tw": "{term:动机}方面，創作者列出四星的{motive:办公室之谜}、大月卡{term:动机}{motive:不朽皮囊之谜}和商店兌換的{motive:小红帽之谜}；{chr:厄什栗}的專武也可以選，因為數值太高，即使她的直傷佔比不到30%，攜帶表現也和{motive:小红帽之谜}差不多。",
+    "ja": "{term:动机}として制作者は★4の{motive:办公室之谜}、月パス（大月卡）の{motive:不朽皮囊之谜}、ショップ交換の{motive:小红帽之谜}を挙げる。{chr:厄什栗}の専用{term:动机}も選択肢で、数値が高いため、彼女の直接ダメージの比率が30%未満でも{motive:小红帽之谜}とほぼ同じ働きをするという。",
+    "ko": "{term:动机}로 제작자는 4성 {motive:办公室之谜}, 월정액(大月卡) {motive:不朽皮囊之谜}, 상점 교환 {motive:小红帽之谜}를 든다. {chr:厄什栗}의 전용 {term:动机}도 선택지로, 수치가 매우 높아서 그녀의 직접 피해 비중이 30% 미만이어도 {motive:小红帽之谜}와 비슷한 성능을 낸다고 한다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 254,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's {term:启示} is 杀死汝爱, which stacks a {el:凝结} damage buff through {term:普攻} and {term:技能} and so suits her combo well; 岩窟恩仇记 comes out 3%–8% lower in comparison and can replace it.",
+    "zh-tw": "創作者的{term:启示}選「殺死汝愛」，靠{term:普攻}和{term:技能}疊buff增加{el:凝结}傷害，非常適配她的連段；「巖窟恩仇記」相對來說低3%–8%，可以替代。",
+    "ja": "制作者の{term:启示}は「杀死汝爱」で、{term:普攻}と{term:技能}でバフを重ねて{el:凝结}ダメージを上げるため彼女のコンボによく合う。「岩窟恩仇记」は比べて3%〜8%低く、代わりに使える。",
+    "ko": "제작자의 {term:启示}는 '杀死汝爱'로, {term:普攻}와 {term:技能}으로 버프를 쌓아 {el:凝结} 피해를 올리므로 그녀의 콤보에 잘 맞는다. '岩窟恩仇记'는 비교해서 3%~8% 낮으며 대신 쓸 수 있다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 247,
+   "topic": "build",
+   "text": {
+    "en": "Going by damage share, the creator levels {term:普攻} first, then {term:绝技}, and {term:技能} and {term:奇袭技} last; on the card most of her total damage is {term:谐振}, and most of her Resonance gauge comes from {term:普攻} (Execution included).",
+    "zh-tw": "按傷害佔比，創作者的加點是優先升{term:普攻}，然後是{term:绝技}，最後再點{term:技能}和{term:奇袭技}；卡片上她的總傷大部分是{term:谐振}，{term:谐振}值貢獻大部分來自{term:普攻}（含{term:处决}）。",
+    "ja": "ダメージ比率から、制作者は{term:普攻}を最優先、次に{term:绝技}、最後に{term:技能}と{term:奇袭技}を上げる。カードでは総ダメージの大半が{term:谐振}で、{term:谐振}値の貢献の大半は{term:普攻}（{term:处决}を含む）から。",
+    "ko": "피해 비중에 따라 제작자는 {term:普攻}를 먼저, 다음에 {term:绝技}, 마지막에 {term:技能}과 {term:奇袭技}를 올린다. 카드에서 그녀의 총 피해 대부분은 {term:谐振}이고, {term:谐振} 수치 기여의 대부분은 {term:普攻}({term:处决} 포함)에서 나온다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "team",
+   "at": 215,
+   "key": "边沁配队",
+   "label": {
+    "en": "Team for {chr:边沁}",
+    "zh-tw": "{chr:边沁}配隊",
+    "ja": "{chr:边沁}の編成",
+    "ko": "{chr:边沁} 파티"
+   },
+   "members": [
+    [
+     "{chr:边沁}"
+    ],
+    [
+     "{chr:尔阁}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}"
+    ],
+    [
+     "{chr:咯噔队长}"
+    ]
+   ],
+   "note": {
+    "en": "Since her damage comes mainly from Resonance Effects, the creator calls {chr:尔阁} close to a must; the survival slot can be {chr:法索} or {chr:库拉蒂}, and the suppressor slot is whoever you have ({chr:咯噔队长} on the card). On the summary card: {chr:咯噔队长}: {motive:小大人之谜}, {term:启示} 荒岛生存记, {suit:城市的螺丝}, sub-stats 破势伤害, Charged Attack damage bonus, basic attack level, All Skill Level; {chr:尔阁}: {motive:假真心之谜}, {term:启示} 丰草区的理发师, {suit:降灵的私语}; {chr:法索}: {motive:心跳率之谜}, {term:启示} 亡者归途, {suit:天生银汤匙}; no sub-stat requirement for {chr:尔阁} and {chr:法索}.",
+    "zh-tw": "因為她的傷害主要來自{term:效应伤害}，創作者認為{chr:尔阁}基本必帶；生存位可以是{chr:法索}或{chr:库拉蒂}，壓制位有誰上誰（卡片上是{chr:咯噔队长}）。總覽卡上：{chr:咯噔队长}：{motive:小大人之谜}、{term:启示}「荒島生存記」、{suit:城市的螺丝}，附記詞條破勢傷害、蓄力傷害加成、{term:普攻}等級、全技能等級；{chr:尔阁}：{motive:假真心之谜}、{term:启示}「豐草區的理髮師」、{suit:降灵的私语}；{chr:法索}：{motive:心跳率之谜}、{term:启示}「亡者歸途」、{suit:天生银汤匙}；{chr:尔阁}和{chr:法索}的附記詞條無要求。",
+    "ja": "彼女のダメージは主に共振効果によるため、制作者は{chr:尔阁}をほぼ必須とする。生存枠は{chr:法索}か{chr:库拉蒂}、制圧枠は手持ちの誰でもよい（カードでは{chr:咯噔队长}）。まとめカードでは、{chr:咯噔队长}：{motive:小大人之谜}、{term:启示}「荒岛生存记」、{suit:城市的螺丝}、サブ効果は破势伤害・チャージ攻撃ダメージアップ・通常攻撃レベル・全スキルレベル。{chr:尔阁}：{motive:假真心之谜}、{term:启示}「丰草区的理发师」、{suit:降灵的私语}。{chr:法索}：{motive:心跳率之谜}、{term:启示}「亡者归途」、{suit:天生银汤匙}。{chr:尔阁}と{chr:法索}のサブ効果は不問。",
+    "ko": "그녀의 피해는 주로 공명 효과에서 나오므로 제작자는 {chr:尔阁}를 사실상 필수로 본다. 생존 자리는 {chr:法索} 또는 {chr:库拉蒂}, 제압 자리는 가진 캐릭터 아무나(카드에서는 {chr:咯噔队长}). 요약 카드: {chr:咯噔队长}: {motive:小大人之谜}, {term:启示} '荒岛生存记', {suit:城市的螺丝}, 부가 옵션 破势伤害·차지 공격 피해 보너스·일반 공격 레벨·전체 스킬 레벨; {chr:尔阁}: {motive:假真心之谜}, {term:启示} '丰草区的理发师', {suit:降灵的私语}; {chr:法索}: {motive:心跳率之谜}, {term:启示} '亡者归途', {suit:天生银汤匙}; {chr:尔阁}와 {chr:法索}의 부가 옵션은 상관없다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "rotation",
+   "at": 186,
+   "steps": [
+    {
+     "who": "{chr:边沁}",
+     "do": "奇袭技 > 绝技 > 战技"
+    },
+    {
+     "who": "{chr:边沁}",
+     "do": "普攻*2 > 处决 > 闪避 > 化解*3",
+     "note": {
+      "en": "Basic hits 3–4, Execution, hold Dodge, then parry follow-up hits 1–3.",
+      "zh-tw": "{term:普攻}3–4段，{term:处决}，長按閃避，接化解派生第1~3段。",
+      "ja": "通常攻撃3〜4段目、致命攻撃、回避長押し、いなし派生1〜3段目。",
+      "ko": "일반 공격 3~4타, 처형, 회피 길게 누르기, 흘리기 파생 1~3타."
+     }
+    },
+    {
+     "who": "{chr:边沁}",
+     "do": "战技 > 普攻*2 > 闪避 > 化解*3",
+     "note": {
+      "en": "Skill, basic hits 3–4, hold Dodge, parry follow-up hits 1–3; repeat.",
+      "zh-tw": "{term:技能}，{term:普攻}3–4段，長按閃避，化解派生第1~3段；之後複讀。",
+      "ja": "スキル、通常攻撃3〜4段目、回避長押し、いなし派生1〜3段目。以降繰り返す。",
+      "ko": "스킬, 일반 공격 3~4타, 회피 길게 누르기, 흘리기 파생 1~3타. 이후 반복."
+     }
+    }
+   ],
+   "note": {
+    "en": "The combo bar shown in the video and on the summary card; the creator's spoken {dupe:1} loop starts from {term:技能} without the opening {term:奇袭技} and {term:绝技}.",
+    "zh-tw": "影片中與總覽卡上所示的連段；創作者口述的{dupe:1}循環從{term:技能}開始，沒有開頭的{term:奇袭技}和{term:绝技}。",
+    "ja": "動画とまとめカードに示されたコンボ。制作者が口頭で説明する{dupe:1}のループは{term:技能}から始まり、冒頭の{term:奇袭技}と{term:绝技}はない。",
+    "ko": "영상과 요약 카드에 표시된 콤보. 제작자가 말로 설명하는 {dupe:1} 루프는 {term:技能}부터 시작하며, 처음의 {term:奇袭技}와 {term:绝技}는 없다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 190,
+   "topic": "play",
+   "text": {
+    "en": "To play her as a damage dealer the creator's idea is simple: build up liquid assets (流动资产) and fire the enhanced charged follow-up. From {dupe:1}: the first part of {term:技能} into {term:普攻} hits 3–4, quickly the second part of {term:技能} into hits 3–4, then hold Dodge to take the stance and hold the right mouse button for parry follow-up hits 1–3; the creator says this can be repeated endlessly.",
+    "zh-tw": "創作者用她打輸出的思路很簡單：攢流動資產，然後打出強化後的蓄力派生。{dupe:1}連段：先打{term:技能}1段接{term:普攻}3–4段，然後快速按下{term:技能}2段接{term:普攻}3–4段，做完這一套長按閃避進入狀態，按住右鍵持續打出化解派生1–3段，創作者說即可無限複讀。",
+    "ja": "アタッカーとしての制作者の考え方は単純で、流動資産（流动资产）をためて強化されたチャージ派生を撃つ。{dupe:1}のコンボは、{term:技能}1段目から{term:普攻}3〜4段目、すぐに{term:技能}2段目から{term:普攻}3〜4段目、続けて回避長押しで構えに入り、右クリック長押しでいなし派生1〜3段目。制作者によればこれを無限に繰り返せる。",
+    "ko": "딜러로 쓸 때 제작자의 생각은 단순하다. 유동자산(流动资产)을 모아 강화된 차지 파생을 쓴다. {dupe:1} 콤보는 {term:技能} 1단에서 {term:普攻} 3~4타, 곧바로 {term:技能} 2단에서 {term:普攻} 3~4타, 이어서 회피를 길게 눌러 자세를 잡고 우클릭을 누른 채 흘리기 파생 1~3타. 제작자에 따르면 이를 무한히 반복할 수 있다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 203,
+   "topic": "play",
+   "text": {
+    "en": "If you use the basic-attack follow-up instead of the parry follow-up, the creator notes her funds (资金) run short, so add a few {term:普攻} hits first; with {dupe:3} you can also cast the {term:绝技} in the gap when funds run out.",
+    "zh-tw": "創作者提到，如果把化解派生換成{term:普攻}派生，資金會不夠用，需要停下來補一點{term:普攻}；有{dupe:3}的情況下，也可以在斷資金的空檔期開{term:绝技}。",
+    "ja": "いなし派生の代わりに通常攻撃派生を使うと資金（资金）が足りなくなるので、先に{term:普攻}を少し挟むと制作者は言う。{dupe:3}があれば、資金が切れた合間に{term:绝技}を使ってもよい。",
+    "ko": "흘리기 파생 대신 일반 공격 파생을 쓰면 자금(资金)이 부족해지므로 먼저 {term:普攻}를 조금 섞으라고 제작자는 말한다. {dupe:3}이 있으면 자금이 끊긴 틈에 {term:绝技}을 써도 된다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 110,
+   "topic": "play",
+   "text": {
+    "en": "The creator says her parry follow-up deals more damage than her basic-attack follow-up, even counting what her 本性 adds to the latter, but sees no need to agonise: either save 6 liquid assets for the basic-attack follow-up or use the parry follow-up, by the situation and how it feels.",
+    "zh-tw": "創作者說化解派生比{term:普攻}派生傷害更高，即使計入她的本性對{term:普攻}派生的提升後也是如此；不過無需糾結，要麼攢6點流動資產打{term:普攻}派生，要麼就用化解派生，戰鬥中根據戰況和手感選擇。",
+    "ja": "制作者によれば、いなし派生は通常攻撃派生よりダメージが高く、本性による通常攻撃派生の強化を含めてもそれは変わらない。ただ悩む必要はなく、流動資産を6ためて通常攻撃派生を撃つか、いなし派生を使うかを、戦況と手触りで選べばよいという。",
+    "ko": "제작자에 따르면 흘리기 파생은 일반 공격 파생보다 피해가 높으며, 本性의 일반 공격 파생 강화를 포함해도 마찬가지다. 다만 고민할 필요는 없고, 유동자산 6을 모아 일반 공격 파생을 쓰든 흘리기 파생을 쓰든 전황과 손맛에 따라 고르면 된다고 한다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 135,
+   "topic": "play",
+   "text": {
+    "en": "When her {term:技能} animation ends, the creator chains straight into the 3rd {term:普攻} hit to refill funds quickly; in practice the creator's usual pattern is {term:技能} followed by hits 3–4.",
+    "zh-tw": "{term:技能}動作結束時，創作者直接銜接{term:普攻}第三段快速恢復資金；實際操作時通常選擇{term:技能}接{term:普攻}3–4段的組合。",
+    "ja": "{term:技能}の動作が終わったら、制作者は{term:普攻}3段目に直接つないで資金を素早く回復する。実戦では{term:技能}から3〜4段目の組み合わせが基本。",
+    "ko": "{term:技能} 동작이 끝나면 제작자는 바로 {term:普攻} 3타로 이어 자금을 빠르게 회복한다. 실전에서는 보통 {term:技能} 뒤 3~4타 조합을 쓴다."
+   }
+  },
+  {
+   "source": "wanzi-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 147,
+   "topic": "play",
+   "text": {
+    "en": "During her {term:绝技} she sits and watches the guards fire if you do nothing, but the creator points out you can control her the moment she mounts.",
+    "zh-tw": "開大後若不做操作，她會坐看子彈打完；但創作者指出，她坐上坐騎的一瞬間就可以操縱她了。",
+    "ja": "{term:绝技}中に何もしなければ彼女は座って弾が撃ち終わるのを眺めるだけだが、乗った瞬間から操作できると制作者は指摘する。",
+    "ko": "{term:绝技} 중 아무것도 하지 않으면 그녀는 앉아서 사격이 끝나기를 지켜보지만, 올라타는 순간부터 조작할 수 있다고 제작자는 짚는다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 13,
+   "topic": "role",
+   "text": {
+    "en": "The creator says {chr:雾宁}, the protagonist every player has, mainly loops a held {term:技能} into her {term:绝技}, fits a first team for early progress and a second team in the abyss, and is middling among the main DPS available at launch.",
+    "zh-tw": "創作者說{chr:雾宁}這位人手一個的主角主要以長按{term:技能}銜接{term:绝技}來循環打傷害，作為開荒一隊和深淵二隊正好合適，強度在一眾開服主C中屬於中規中矩。",
+    "ja": "制作者によれば、誰もが持つ主人公の{chr:雾宁}は長押し{term:技能}から{term:绝技}につなぐループでダメージを出し、序盤攻略の第1編成や深淵の第2編成にちょうどよく、リリース時のメインアタッカーの中では中程度の強さだという。",
+    "ko": "제작자에 따르면 누구나 가진 주인공 {chr:雾宁}는 길게 누르는 {term:技能}을 {term:绝技}로 잇는 루프로 피해를 내며, 초반 공략 1팀과 심연 2팀으로 딱 맞고, 출시 시점 메인 딜러들 사이에서는 무난한 수준이라고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 98,
+   "topic": "play",
+   "text": {
+    "en": "The creator sums up her loop: gain bullets from {term:普攻} and her {term:奇袭技}, turn the bullets into gravity energy (重力势能), and finally cash it in with a held {term:技能} for one big hit, the creator's main source of her damage.",
+    "zh-tw": "創作者總結她的循環：靠{term:普攻}和{term:奇袭技}獲得子彈，再把子彈轉化為重力勢能，最後長按{term:技能}轉化成一次高額傷害，這個長按{term:技能}就是她的主要輸出方式。",
+    "ja": "制作者は彼女のループをこうまとめる。{term:普攻}と{term:奇袭技}で弾を得て、弾を重力エネルギー（重力势能）に変え、最後に長押し{term:技能}で一発の大ダメージにする。この長押し{term:技能}が主な火力源だという。",
+    "ko": "제작자는 그녀의 루프를 이렇게 정리한다. {term:普攻}과 {term:奇袭技}로 탄환을 얻고, 탄환을 중력 에너지(重力势能)로 바꾼 뒤, 길게 누르는 {term:技能}으로 한 방의 큰 피해를 낸다. 이 길게 누르는 {term:技能}이 주된 딜 수단이라고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "build",
+   "at": 110,
+   "motive": [
+    "{motive:镜中你我之谜}",
+    "{motive:雏鸟破壳之谜}",
+    "{motive:洞若观火之谜}"
+   ],
+   "revelation": [
+    "莫戈街惨案"
+   ],
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "note": {
+    "en": "The creator calls this the finished build. Of the alternatives, the creator finds {motive:雏鸟破壳之谜} stronger than {motive:洞若观火之谜} because it adds {term:技能} damage directly. The build stacks {term:技能} damage and gravity damage bonus; her crit is too low (the creator reached only 20% crit rate after long tuning), so just stack damage.",
+    "zh-tw": "創作者說這是畢業套。下位{term:动机}中，創作者個人用起來{motive:雏鸟破壳之谜}比{motive:洞若观火之谜}強些，因為直接加到了{term:技能}傷害。這套靠疊高{term:技能}傷害和重力增傷，雙暴太低了，創作者配了半天堪堪到20%暴擊率，所以直接堆傷害就行。",
+    "ja": "制作者はこれを完成形とする。代替の{term:动机}では、{term:技能}ダメージを直接上げるので{motive:雏鸟破壳之谜}の方が{motive:洞若观火之谜}より強いと感じるという。{term:技能}ダメージと重力ダメージアップを積む構成で、会心は低すぎる（制作者が長く調整しても会心率20%がやっと）ので、ダメージだけ積めばよい。",
+    "ko": "제작자는 이것을 졸업 세팅이라고 한다. 하위 {term:动机} 중에서는 {term:技能} 피해를 직접 올려 주므로 {motive:雏鸟破壳之谜}가 {motive:洞若观火之谜}보다 낫다고 느낀다. {term:技能} 피해와 중력 피해 증가를 쌓는 세팅이며, 치명은 너무 낮아(제작자가 한참 맞춰도 치명률 20%가 고작) 피해만 쌓으면 된다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 21,
+   "topic": "build",
+   "text": {
+    "en": "The creator notes that her 本性 are all damage boosts for the held {term:技能}.",
+    "zh-tw": "創作者說她的本性清一色是長按{term:技能}的增傷。",
+    "ja": "制作者によれば、彼女の本性はすべて長押し{term:技能}のダメージアップだという。",
+    "ko": "제작자에 따르면 그녀의 本性은 모두 길게 누르는 {term:技能}의 피해 증가라고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 163,
+   "topic": "build",
+   "text": {
+    "en": "The creator's advice on her 本性: unlock every one you can, since she cannot be pulled anyway; the creator calls {dupe:1} a very good boost and {dupe:2} pure numbers.",
+    "zh-tw": "創作者對她本性的建議是能點就點，反正也不能抽取；創作者說{dupe:1}是很好的加成，{dupe:2}是純數值。",
+    "ja": "制作者の本性についての助言は、解放できるものはすべて解放すること。どのみちガチャでは引けないからだという。{dupe:1}はとてもよい強化、{dupe:2}は純粋な数値強化とする。",
+    "ko": "제작자의 本性 조언은 열 수 있는 만큼 다 열라는 것이다. 어차피 뽑기로 얻을 수 없기 때문이라고 한다. {dupe:1}은 아주 좋은 강화, {dupe:2}는 순수 수치라고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 168,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's test on stage 3 (课题3), with {chr:雾宁} and {chr:梭闪} and every other character at level 50, the {chr:馨西亚二世} + {chr:库拉蒂} team cleared in 2:02, {chr:库拉蒂} + {chr:法索} in 2:10 and {chr:库拉蒂} + {chr:菲斯} in 2:18.",
+    "zh-tw": "創作者在課題3實測，{chr:雾宁}搭配{chr:梭闪}、除主角外全50級配置：{chr:馨西亚二世}{chr:库拉蒂}隊2分02秒，{chr:库拉蒂}{chr:法索}隊2分10秒，{chr:库拉蒂}{chr:菲斯}隊2分18秒。",
+    "ja": "制作者が課題3（课题3）で、{chr:雾宁}と{chr:梭闪}に、主人公以外は全員レベル50の構成で試したところ、{chr:馨西亚二世}＋{chr:库拉蒂}編成が2分02秒、{chr:库拉蒂}＋{chr:法索}が2分10秒、{chr:库拉蒂}＋{chr:菲斯}が2分18秒だった。",
+    "ko": "제작자가 과제 3(课题3)에서 {chr:雾宁}와 {chr:梭闪}에 주인공 외 전원 50레벨 구성으로 시험한 결과, {chr:馨西亚二世}+{chr:库拉蒂} 팀이 2분 02초, {chr:库拉蒂}+{chr:法索}가 2분 10초, {chr:库拉蒂}+{chr:菲斯}가 2분 18초였다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "team",
+   "at": 195,
+   "key": "主角重力直伤队",
+   "label": {
+    "en": "Detective {el:重力} direct-damage team",
+    "zh-tw": "主角{el:重力}直傷隊",
+    "ja": "主人公 {el:重力}直接ダメージ編成",
+    "ko": "주인공 {el:重力} 직접 피해 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:馨西亚二世}",
+     "{chr:法索}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "For the highest ceiling the creator takes {chr:雾宁} + {chr:梭闪} + {chr:馨西亚二世} + {chr:库拉蒂}; for better value, swap {chr:馨西亚二世} for {chr:法索}.",
+    "zh-tw": "創作者說配隊追上限就主角加{chr:梭闪}加{chr:馨西亚二世}加{chr:库拉蒂}，性價比高一點就把{chr:馨西亚二世}換成{chr:法索}。",
+    "ja": "上限を狙うなら主人公＋{chr:梭闪}＋{chr:馨西亚二世}＋{chr:库拉蒂}、コストパフォーマンスを重視するなら{chr:馨西亚二世}を{chr:法索}に替えるという。",
+    "ko": "상한을 노린다면 주인공+{chr:梭闪}+{chr:馨西亚二世}+{chr:库拉蒂}, 가성비를 원하면 {chr:馨西亚二世}를 {chr:法索}로 바꾸라고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 174,
+   "topic": "teams",
+   "text": {
+    "en": "The creator brings {chr:梭闪} without fail, calling her the gravity-specialised support with no other choice.",
+    "zh-tw": "創作者說{chr:梭闪}必帶，重力專輔沒得選。",
+    "ja": "制作者は{chr:梭闪}を必ず入れる。重力専用サポートで、ほかに選択肢がないという。",
+    "ko": "제작자는 {chr:梭闪}을 반드시 넣는다. 중력 전용 서포터로 다른 선택지가 없다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "323449565745",
+   "topic": "teams",
+   "text": {
+    "en": "To a viewer who finds {chr:梭闪} too weak and brings someone else, the creator replied not to bring her, saying they have switched too.",
+    "zh-tw": "有觀眾說{chr:梭闪}太菜、改帶別人，創作者回覆說別帶了，自己現在也換了。",
+    "ja": "{chr:梭闪}は弱すぎるので別のキャラを入れるという視聴者に、制作者は入れなくていい、自分ももう替えたと返信している。",
+    "ko": "{chr:梭闪}이 너무 약해서 다른 캐릭터를 넣는다는 시청자에게 제작자는 데려가지 말라며 자신도 이제 바꿨다고 답했다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 177,
+   "topic": "teams",
+   "text": {
+    "en": "The creator rates {chr:馨西亚二世} the best third member and the fastest clear in the test, but like {chr:梭闪} she needs {term:反应釜} energy to start, so her team has the longest start-up and is worse value than the {chr:库拉蒂} + {chr:法索} team.",
+    "zh-tw": "創作者說3號位最佳是{chr:馨西亚二世}，雖然是測試配隊裡通關最快的，但和{chr:梭闪}一樣都要靠{term:反应釜}啟動，所以啟動軸是最長的，性價比而言不如{chr:库拉蒂}{chr:法索}隊。",
+    "ja": "制作者は3番枠の最適を{chr:馨西亚二世}とし、テストでもクリアが最速だったが、{chr:梭闪}と同じく{term:反应釜}エネルギーで始動する必要があるため立ち上がりが最も長く、コストパフォーマンスでは{chr:库拉蒂}＋{chr:法索}編成に劣るという。",
+    "ko": "제작자는 3번 자리 최적을 {chr:馨西亚二世}로 보며 테스트에서도 클리어가 가장 빨랐지만, {chr:梭闪}처럼 {term:反应釜} 에너지로 시동을 걸어야 해 시동이 가장 길어 가성비로는 {chr:库拉蒂}+{chr:法索} 팀보다 못하다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 188,
+   "topic": "teams",
+   "text": {
+    "en": "The creator calls {chr:法索} with the Detective a classic nod to Holmes and Watson, and says the {term:绝技} charge efficiency she gives suits the Detective too.",
+    "zh-tw": "創作者說{chr:法索}配主角是致敬福爾摩斯和華生的經典了，她給的{term:绝技}充能效率也適合主角。",
+    "ja": "制作者は{chr:法索}と主人公の組み合わせをホームズとワトソンへのオマージュの定番とし、彼女が与える{term:绝技}チャージ効率も主人公に合うという。",
+    "ko": "제작자는 {chr:法索}와 주인공의 조합을 홈즈와 왓슨을 오마주한 고전이라 부르며, 그녀가 주는 {term:绝技} 충전 효율도 주인공에게 맞는다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "323322008721",
+   "topic": "teams",
+   "text": {
+    "en": "Asked whether a toughness breaker is needed, the creator replied that one certainly comes along if you have one, but {chr:劳伦} and {chr:考狄莱} are not of her own element, so {chr:汀思黎} is best if you have her.",
+    "zh-tw": "被問到不用帶破盾嗎，創作者回覆說有肯定帶，但{chr:劳伦}和{chr:考狄莱}都不是本家，有{chr:汀思黎}肯定最好。",
+    "ja": "ブレイク役は入れなくてよいのかと問われ、制作者は持っていれば当然入れるが、{chr:劳伦}と{chr:考狄莱}は同属性ではないので、{chr:汀思黎}がいれば一番よいと返信している。",
+    "ko": "브레이커를 안 넣어도 되느냐는 질문에 제작자는 있으면 당연히 넣지만 {chr:劳伦}과 {chr:考狄莱}는 같은 속성이 아니니 {chr:汀思黎}가 있으면 가장 좋다고 답했다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "susan",
+   "kind": "build",
+   "at": 199,
+   "motive": [
+    "{motive:无声雨之谜}"
+   ],
+   "revelation": [
+    "少年的烦恼"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "note": {
+    "en": "In the Detective's team. The creator names no alternative {term:动机}, calls her complete at {dupe:5}, and says that as a guard (护卫) class without a shield she misses most alternative {term:动机} bonuses.",
+    "zh-tw": "主角隊中的配置。創作者說她沒有下位{term:动机}，{dupe:5}完全體；她是護衛職業但沒有護盾，吃不到絕大部分下位加成。",
+    "ja": "主人公編成での装備。制作者は代替の{term:动机}を挙げず、{dupe:5}で完成とする。護衛（护卫）職だがシールドがないため、代替{term:动机}の効果はほとんど活かせないという。",
+    "ko": "주인공 팀에서의 장비. 제작자는 하위 {term:动机}를 들지 않으며 {dupe:5}에서 완성이라고 한다. 호위(护卫) 직업이지만 보호막이 없어 하위 {term:动机} 효과 대부분을 받지 못한다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 210,
+   "motive": [
+    "{motive:午间梦之谜}",
+    "{motive:假真心之谜}",
+    "{motive:无魂者之谜}",
+    "{motive:庆典冷饮之谜}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "note": {
+    "en": "In the Detective's team.",
+    "zh-tw": "主角隊中的配置。",
+    "ja": "主人公編成での装備。",
+    "ko": "주인공 팀에서의 장비."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 219,
+   "topic": "play",
+   "text": {
+    "en": "In the Detective's team, the creator uses her enhanced {term:普攻} and {term:绝技} and switches out while the {term:反应釜} is not full; once it is full, she comes back in for her {term:技能}.",
+    "zh-tw": "在主角隊中，創作者在{term:反应釜}不滿時用她的強普加大招就切走，{term:反应釜}滿了再讓她進場放{term:技能}。",
+    "ja": "主人公編成では、制作者は{term:反应釜}が満タンでないあいだは彼女の強化{term:普攻}と{term:绝技}を使って交代し、満タンになったら再登場させて{term:技能}を使う。",
+    "ko": "주인공 팀에서 제작자는 {term:反应釜}가 가득 차지 않았을 때 그녀의 강화 {term:普攻}과 {term:绝技}를 쓰고 교체하며, 가득 차면 다시 등장시켜 {term:技能}을 쓴다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 224,
+   "motive": [
+    "{motive:骑士精神之谜}",
+    "{motive:小聪明之谜}",
+    "{motive:野家族之谜}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ],
+   "note": {
+    "en": "In the Detective's team. The creator says that for an all-round survival and damage-boost slot this set is the one.",
+    "zh-tw": "主角隊中的配置。創作者說泛用生存增傷位就這一套沒跑了。",
+    "ja": "主人公編成での装備。汎用の生存・ダメージアップ枠ならこのセットで決まりだという。",
+    "ko": "주인공 팀에서의 장비. 범용 생존·피해 증가 자리라면 이 세팅으로 정해졌다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 234,
+   "motive": [
+    "{motive:心跳率之谜}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "note": {
+    "en": "In the Detective's team. The creator calls her complete at {dupe:0}; only for a {term:谐振} radiation team are her 本性 somewhat worth it.",
+    "zh-tw": "主角隊中的配置。創作者說她{dupe:0}完全體，只有進{term:谐振}輻射隊，解鎖本性才稍微值得。",
+    "ja": "主人公編成での装備。制作者は彼女を{dupe:0}で完成とし、{term:谐振}放射編成に入れる場合だけ本性を重ねる意味が少しあるという。",
+    "ko": "주인공 팀에서의 장비. 제작자는 그녀가 {dupe:0}에서 완성이며, {term:谐振} 방사 팀에 넣을 때만 本性이 다소 필요하다고 한다."
+   }
+  },
+  {
+   "source": "shuchilaile-detective",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 247,
+   "team": "主角重力直伤队",
+   "variant": {
+    "en": "Demo team: {chr:雾宁}, {chr:梭闪}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "演示隊伍：{chr:雾宁}、{chr:梭闪}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "実演編成：{chr:雾宁}、{chr:梭闪}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "시연 팀: {chr:雾宁}, {chr:梭闪}, {chr:馨西亚二世}, {chr:法索}"
+   },
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "普攻 > 绝技 > 技能",
+     "note": {
+      "en": "The loop starts with her: enhanced basic attack into Ultimate puts up the first round of buffs, then her Skill builds {term:反应釜} energy. Her Skill buff does not apply until her energy bar is full; she comes back later, so no hurry.",
+      "zh-tw": "循環軸以她做起點：強普接大把第一輪增傷上好，再用{term:技能}攢{term:反应釜}能量；因為能量條沒滿，{term:技能}增傷暫時吃不到，後面還要再切上來，不急。",
+      "ja": "ループは彼女から始める。強化通常攻撃から{term:绝技}で1回目のバフを付け、{term:技能}で{term:反应釜}エネルギーを溜める。エネルギーバーが満タンになるまで{term:技能}のバフは乗らないが、あとでもう一度出すので急がない。",
+      "ko": "루프는 그녀로 시작한다. 강화 일반 공격에서 {term:绝技}로 첫 버프를 걸고, {term:技能}으로 {term:反应釜} 에너지를 모은다. 에너지 바가 찰 때까지 {term:技能} 버프는 받지 못하지만, 나중에 다시 꺼내니 서두르지 않는다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "奇袭技 > 战技 > 绝技",
+     "note": {
+      "en": "Switch to her with her {term:奇袭技}; after the chainsaw, Skill into Ultimate. The {term:反应釜} is now full, just right to switch to {chr:梭闪}.",
+      "zh-tw": "切{chr:法索}{term:奇袭技}，電鋸鋸完{term:技能}接大招；此時{term:反应釜}充滿，剛好切{chr:梭闪}上來上buff。",
+      "ja": "{term:奇袭技}で{chr:法索}に交代し、チェーンソーの後に{term:技能}から{term:绝技}。ここで{term:反应釜}が満タンになり、ちょうど{chr:梭闪}に交代してバフを付けられる。",
+      "ko": "{term:奇袭技}로 {chr:法索}로 교체하고, 전기톱이 끝나면 {term:技能}에서 {term:绝技}. 이때 {term:反应釜}가 가득 차서 {chr:梭闪}으로 교체해 버프를 걸기 딱 좋다."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "绝技 > 战技 > 蓄力攻击",
+     "note": {
+      "en": "She needs {term:反应釜} energy to enter; without it, switch to her less. Ultimate, then Skill, then the enhanced charged arrow.",
+      "zh-tw": "這個角色要{term:反应釜}能量入場，平時沒能量可以少切；開大之後接{term:技能}，完事了強普蓄力箭。",
+      "ja": "彼女は{term:反应釜}エネルギーで登場する必要があり、ないときはあまり交代しない。{term:绝技}の後に{term:技能}、最後に強化チャージ矢。",
+      "ko": "그녀는 {term:反应釜} 에너지로 등장해야 하며, 에너지가 없을 때는 덜 교체한다. {term:绝技} 후 {term:技能}, 마지막으로 강화 차지 화살."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能",
+     "note": {
+      "en": "At the second full {term:反应釜}, switch to her: one Skill at full energy fills the buffs.",
+      "zh-tw": "第二次{term:反应釜}能量滿了剛好切{chr:馨西亚二世}上來，滿能量一個E下去buff上滿。",
+      "ja": "2回目の{term:反应釜}エネルギー満タンで彼女に交代し、満タンで{term:技能}1回でバフが揃う。",
+      "ko": "두 번째로 {term:反应釜} 에너지가 차면 그녀로 교체해, 가득 찬 상태로 {term:技能} 한 번이면 버프가 다 걸린다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*6",
+     "note": {
+      "en": "Fire all six bullets with E to build gravity energy; the sixth often jams.",
+      "zh-tw": "按E打滿6發子彈攢勢能，第六發很容易卡彈。",
+      "ja": "Eで6発撃ち切って重力エネルギーを溜める。6発目は詰まりやすい。",
+      "ko": "E로 6발을 다 쏴 중력 에너지를 모은다. 6발째는 잘 걸린다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "长按技能 > 绝技",
+     "note": {
+      "en": "You can squeeze in one more basic attack before the Ultimate.",
+      "zh-tw": "這裡其實可以貪一個{term:普攻}再接大。",
+      "ja": "ここは{term:普攻}を1回挟んでから{term:绝技}にしてもよい。",
+      "ko": "여기서 {term:普攻}을 한 번 더 넣고 {term:绝技}를 써도 된다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "普攻 > 处决",
+     "note": {
+      "en": "Basic attacks to build bullets, then the Execution with F; fill the bullets and empty them again.",
+      "zh-tw": "平A攢子彈接F{term:处决}，滿子彈再打空。",
+      "ja": "通常攻撃で弾を溜めてFで{term:处决}、弾を満たしてまた撃ち切る。",
+      "ko": "일반 공격으로 탄을 모으고 F로 {term:处决}, 탄을 채웠다가 다시 다 쏜다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "note": {
+      "en": "Once {term:反应釜} energy is full, switch out to reapply buffs.",
+      "zh-tw": "{term:反应釜}能量滿了再切走上buff。",
+      "ja": "{term:反应釜}エネルギーが満タンになったら交代してバフをかけ直す。",
+      "ko": "{term:反应釜} 에너지가 가득 차면 교체해 버프를 다시 건다."
+     }
+    }
+   ]
   }
  ]
 }

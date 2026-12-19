@@ -1,13 +1,13 @@
 ---
 title: "爾閣攻略"
-description: "9 份 Bilibili 玩家攻略對爾閣的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "10 份 Bilibili 玩家攻略對爾閣的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Argos guide"
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥的 9 份攻略（Bilibili，2026-12-12 至 2026-12-14 發布，2026-12-14、2026-12-16 讀取）"
-lastVerified: 2026-12-16
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥的 10 份攻略（Bilibili，2026-12-12 至 2026-12-15 發布，2026-12-14、2026-12-16、2026-12-18 讀取）"
+lastVerified: 2026-12-18
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -28,6 +28,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DNCUzLEXD/
   - title: "【白银之城】萌新入坑攻略：开荒必看避坑事项！前期怎么玩？/战斗机制/角色配队/养成推荐/肉鸽教学全面讲解（Bilibili，棉花大哥哥，2026-12-14）"
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
+  - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
+    url: https://www.bilibili.com/video/BV191UKz1ERq/
 ---
 
 ## 定位與評價
@@ -126,17 +128,6 @@ sources:
 | --- | --- |
 | 理由 | 凝結隊帶[邊沁](/zh-tw/characters/bentham/)的話可以練：開絕技給全隊加攻擊，強化二段蓄力攻擊補增傷，放完就把前台交給[邊沁](/zh-tw/characters/bentham/)。 |
 
-### 爾閣的隊友
-
-|  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
-| --- | --- |
-| 成員 | [爾閣](/zh-tw/characters/argos/) + [邊沁](/zh-tw/characters/bentham/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [汀思黎](/zh-tw/characters/tinsley/) |
-| 備註 | 卡上隊友配置：邊沁：不朽皮囊之謎、生命偽像；馨西亞二世：午間夢之謎、降靈的私語；汀思黎：隱密齒輪之謎、百年學術累積。 |
-
-|  | 丸子 (2026-12-12) |
-| --- | --- |
-| 出招順序 | 奇襲技 → 常規攻擊 → 技能（常規攻擊第3段後短按技能：波瀾香檳）；絕技 → 技能（短按技能：滿沫香檳） |
-
 ### 爾閣的配隊
 
 |  | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) |
@@ -166,6 +157,10 @@ sources:
 |  | [棉花大哥哥](https://www.bilibili.com/video/BV1KhCmzzE16/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者認為[爾閣](/zh-tw/characters/argos/)適合搭配凝結屬性主C，也就是[邊沁](/zh-tw/characters/bentham/)。 |
+
+|  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
+| --- | --- |
+| 技巧 | 在創作者的支援橫評表（動機假真心之謎1階）中，[爾閣](/zh-tw/characters/argos/)本性 0／本性 6對[邊沁](/zh-tw/characters/bentham/)的傷害提升為28.2%／55.3%，對偵探、[雷可司](/zh-tw/characters/rex/)、[灰姑娘](/zh-tw/characters/cinderella/)、[阿芙](/zh-tw/characters/alf/)、[汀思黎](/zh-tw/characters/tinsley/)則在14.5%–15.5%／18.1%–19.6%；創作者提到四星支援對本屬性的C加成更高。 |
 
 ## 操作
 
