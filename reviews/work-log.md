@@ -9,6 +9,9 @@ Who wrote and checked what. Newest first.
 - Checked by Claude Sonnet subagents, one per video, which wrote none of the claims and read the frames, the speech and the comments around every claim: Gemini through `agy` had hit its quota (429) and Codex could not start in the sandbox. Of 54, 48 ok and 6 partly, none wrong. Claude Opus 5.5 settled the six: dropped Bentham's "only for players who like her" (not on screen) and the Motive name the writer gave for Cinderella's signature (the creator names none); her combo-bar rotation no longer labelled 本性1 (the bar opens with Tactical Assault and Ultimate, which the creator ties to 本性3), noted instead; Morgane's support comparison says only what the subtitle says; the reason given for her entry order removed (the creator gives none).
 - By hand: まだ, 아직 and "yet" removed from one Detective rotation note for `check_prose.py`; `wanzi-bentham` server set to unknown (公测 names no server), as for `wanzi-morgane`.
 - Not run: the prose reader, refused by the sandbox (`node scripts/prose-review.mjs run`). `pnpm verify` fails only on the 80 pages whose units the ledger lacks. The home pages' community row (34 videos, now 39) left for an attended session.
+## 2026-12-18: prose read for the community watch branch
+
+- Claude Opus 5.5 merged `main` into `scout/community` (no conflict) and reran `build_community.py`: the home pages' community row now counts 36 videos. Prose reader (Claude Sonnet via `claude -p`): 280 units of the 2026-12-16 guides and the home row, none flagged, none accepted. `pnpm verify` passes.
 
 ## 2026-12-17: community watch, no guide taken
 

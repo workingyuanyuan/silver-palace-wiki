@@ -34,15 +34,17 @@
    "292",
    "304",
    "316",
-   "328"
+   "328",
+   "340",
+   "352"
   ]
  },
  "noticeHash": {
-  "en-us/244": "159cf0917fb174d8",
-  "zh-tw/243": "37703f5077a549bb",
-  "zh-cn/242": "1b4cab0003ff9461",
-  "ja-jp/245": "e7dea9e39e181ba6",
-  "ko-kr/246": "3d01e16b1d534793",
+  "en-us/244": "9e4dc5c95a919dc6",
+  "zh-tw/243": "ecd7b52ec85ecf00",
+  "zh-cn/242": "2b5fb254eb41c795",
+  "ja-jp/245": "1ae695dbfd4dfa9d",
+  "ko-kr/246": "30bbe40347952acc",
   "en-us/256": "41b61f4c2781f7a4",
   "zh-tw/255": "3b994e11c943f884",
   "zh-cn/254": "30ea0eebea3bf046",
@@ -203,5 +205,5 @@
   "ko-kr/20": "b8e623c33a9a1010",
   "ko-kr/21": "594382bc17f06648"
  },
- "dataHead": "c363fb4df588f95ec4259b55fb92a135dc12196b"
+ "dataHead": "fa736cdeb2127868c7fbefe7e318b3159b666af1"
 }

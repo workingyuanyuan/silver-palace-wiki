@@ -106,6 +106,10 @@ def sp():
     page = (OUT / 'sp' / 'characters' / f"{load('release-roster.json')[0]['id']}.html").read_text()
     js = re.search(r'/_astro/Base\.astro_astro_type_script_index_0_lang\.[A-Za-z0-9_-]+\.js', page).group(0)
     bundle = fetch('sp', f'{SP}{js}', OUT / 'sp' / 'ui' / 'base.js').decode()
+    if '/i18n/' not in bundle:
+        # Since 2026-12-18 the dictionaries' addresses are in an asset manifest the bundle imports.
+        manifest = re.search(r'from"\./(asset-manifest\.[A-Za-z0-9_-]+\.js)"', bundle).group(1)
+        bundle = fetch('sp', f'{SP}/_astro/{manifest}', OUT / 'sp' / 'ui' / 'asset-manifest.js').decode()
     for lang in ('zh', 'en', 'zhtw', 'ja', 'ko'):
         name = re.search(rf'/i18n/{lang}\.[0-9a-f]+\.json', bundle).group(0)
         fetch('sp', f'{SP}{name}', OUT / 'sp' / 'ui' / f'{lang}.json')
