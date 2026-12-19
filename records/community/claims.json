@@ -16244,7 +16244,7 @@
    "topic": "build",
    "text": {
     "en": "The creator calls {dupe:6} a mechanics change that alters how she plays: her energy cycle is solved outright and she gains strong enemy grouping.",
-    "zh-tw": "創作者稱{dupe:6}完全是機制命座，角色玩法都變了：充能直接拉滿，還提供聚怪。",
+    "zh-tw": "創作者稱{dupe:6}完全是改變機制的本性，角色玩法都變了：充能直接拉滿，還提供聚怪。",
     "ja": "制作者は{dupe:6}を遊び方そのものが変わる仕組みの凸だという。エネルギー循環が一気に解決し、強力な敵まとめも得る。",
     "ko": "제작자는 {dupe:6}를 플레이 방식이 바뀌는 메커니즘 돌파라고 한다. 에너지 순환이 바로 해결되고 강한 적 모으기도 생긴다."
    }
@@ -29845,19 +29845,6 @@
    "source": "wanzi-morgane",
    "subject": "morgane",
    "kind": "tip",
-   "at": 117,
-   "topic": "role",
-   "text": {
-    "en": "The creator places her mainly in {term:谐振} teams, where her buffs chiefly raise the main damage dealer's {term:谐振} crit rate and crit damage.",
-    "zh-tw": "創作者說{chr:摩戈}主要就業於{term:谐振}隊伍，增益以提高主C的{term:谐振}雙暴為主。",
-    "ja": "制作者によれば、彼女の主な活躍の場は{term:谐振}編成で、バフは主にメインアタッカーの{term:谐振}会心率と会心ダメージを上げるもの。",
-    "ko": "제작자에 따르면 그녀는 주로 {term:谐振} 파티에서 쓰이며, 버프는 주로 메인 딜러의 {term:谐振} 치명타 확률과 치명타 피해를 올린다."
-   }
-  },
-  {
-   "source": "wanzi-morgane",
-   "subject": "morgane",
-   "kind": "tip",
    "at": 138,
    "topic": "teams",
    "text": {
@@ -30558,7 +30545,7 @@
    "topic": "build",
    "text": {
     "en": "The creator notes that her 本性 are all damage boosts for the held {term:技能}.",
-    "zh-tw": "創作者說她的命座清一色是長按{term:技能}的增傷。",
+    "zh-tw": "創作者說她的本性清一色是長按{term:技能}的增傷。",
     "ja": "制作者によれば、彼女の本性はすべて長押し{term:技能}のダメージアップだという。",
     "ko": "제작자에 따르면 그녀의 本性은 모두 길게 누르는 {term:技能}의 피해 증가라고 한다."
    }
@@ -30571,7 +30558,7 @@
    "topic": "build",
    "text": {
     "en": "The creator's advice on her 本性: unlock every one you can, since she cannot be pulled anyway; the creator calls {dupe:1} a very good boost and {dupe:2} pure numbers.",
-    "zh-tw": "創作者對她命座的建議是能點就點，反正也不能抽取；創作者說{dupe:1}是很好的加成，{dupe:2}是純數值。",
+    "zh-tw": "創作者對她本性的建議是能點就點，反正也不能抽取；創作者說{dupe:1}是很好的加成，{dupe:2}是純數值。",
     "ja": "制作者の本性についての助言は、解放できるものはすべて解放すること。どのみちガチャでは引けないからだという。{dupe:1}はとてもよい強化、{dupe:2}は純粋な数値強化とする。",
     "ko": "제작자의 本性 조언은 열 수 있는 만큼 다 열라는 것이다. 어차피 뽑기로 얻을 수 없기 때문이라고 한다. {dupe:1}은 아주 좋은 강화, {dupe:2}는 순수 수치라고 한다."
    }
@@ -30785,7 +30772,7 @@
    ],
    "note": {
     "en": "In the Detective's team. The creator calls her complete at {dupe:0}; only for a {term:谐振} radiation team are her 本性 somewhat worth it.",
-    "zh-tw": "主角隊中的配置。創作者說她{dupe:0}完全體，只有進{term:谐振}輻射隊才有點命座的必要。",
+    "zh-tw": "主角隊中的配置。創作者說她{dupe:0}完全體，只有進{term:谐振}輻射隊才有點本性的必要。",
     "ja": "主人公編成での装備。制作者は彼女を{dupe:0}で完成とし、{term:谐振}放射編成に入れる場合だけ本性を重ねる意味が少しあるという。",
     "ko": "주인공 팀에서의 장비. 제작자는 그녀가 {dupe:0}에서 완성이며, {term:谐振} 방사 팀에 넣을 때만 本性이 다소 필요하다고 한다."
    }
