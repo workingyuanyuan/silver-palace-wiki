@@ -29845,6 +29845,19 @@
    "source": "wanzi-morgane",
    "subject": "morgane",
    "kind": "tip",
+   "at": 117,
+   "topic": "role",
+   "text": {
+    "en": "The creator says her buffs chiefly raise the main damage dealer's {term:谐振} crit rate and crit damage.",
+    "zh-tw": "創作者說她的增益以提高主C的{term:谐振}雙暴為主。",
+    "ja": "制作者によれば、彼女のバフは主にメインアタッカーの{term:谐振}会心率と会心ダメージを上げるもの。",
+    "ko": "제작자에 따르면 그녀의 버프는 주로 메인 딜러의 {term:谐振} 치명타 확률과 치명타 피해를 올린다."
+   }
+  },
+  {
+   "source": "wanzi-morgane",
+   "subject": "morgane",
+   "kind": "tip",
    "at": 138,
    "topic": "teams",
    "text": {
@@ -30772,7 +30785,7 @@
    ],
    "note": {
     "en": "In the Detective's team. The creator calls her complete at {dupe:0}; only for a {term:谐振} radiation team are her 本性 somewhat worth it.",
-    "zh-tw": "主角隊中的配置。創作者說她{dupe:0}完全體，只有進{term:谐振}輻射隊才有點本性的必要。",
+    "zh-tw": "主角隊中的配置。創作者說她{dupe:0}完全體，只有進{term:谐振}輻射隊，解鎖本性才稍微值得。",
     "ja": "主人公編成での装備。制作者は彼女を{dupe:0}で完成とし、{term:谐振}放射編成に入れる場合だけ本性を重ねる意味が少しあるという。",
     "ko": "주인공 팀에서의 장비. 제작자는 그녀가 {dupe:0}에서 완성이며, {term:谐振} 방사 팀에 넣을 때만 本性이 다소 필요하다고 한다."
    }

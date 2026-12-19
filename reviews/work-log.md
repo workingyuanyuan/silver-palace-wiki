@@ -6,7 +6,7 @@ Who wrote and checked what. Newest first.
 
 - Claude Opus 5.5 merged `main` into `scout/community` (no conflict) and reran `build_community.py`: the home pages' community row now counts 39 videos.
 - By hand: 命座 replaced by 本性 in four zh-tw claim sentences (three of `shuchilaile-detective`, one of `laodong-cinderella-guide`), as the en, ja and ko sentences and the game already say.
-- Prose reader (Claude Sonnet via `claude -p`): 206 units, 1 flagged: the Morgane tip at 117 s restated her role reason at 4 s, so that claim was removed from the records; none accepted. Second pass: 0 units left. `pnpm verify` passes.
+- Prose reader (Claude Sonnet via `claude -p`): 206 units, 1 flagged: the Morgane tip at 117 s restated her role reason at 4 s; it now says only what the reason lacks (her buffs chiefly raise the main damage dealer's 谐振 crit rate and crit damage). None accepted. Codex (gpt-6.2-sol) reviewed the change: all community pages match the generator's output, the home rows match the index; on its advice the Firtho note's zh-tw 本性 sentence was made unambiguous. Second pass: 5 units, none flagged. `pnpm verify` passes.
 
 ## 2026-12-18: community watch, three guides
 

@@ -101,6 +101,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
 | --- | --- |
 | Reason | The creator introduces her as the only Ferrugo character at launch and a general five-star Resonance support who gives the team Resonance crit and a damage bonus. |
+| Tip | The creator says her buffs chiefly raise the main damage dealer's Resonance crit rate and crit damage. |
 
 ## Level, skills and copies
 
