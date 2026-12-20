@@ -1,0 +1,16 @@
+{
+  "_about": "What the daily watch (../site-watch.sh, ../WATCH.md) needs to know of this site. A kind matches a report line that starts with it. autoKinds: lines whose run may go live by itself when site-watch-classify.mjs passes the diff; none here, because the report has no line of a cited notice that is gone. versionKinds: lines of a new game version; their pull request is labelled version and the community stage waits until it is merged; new official character is one, since guides need the character's names on main. new game data and game text source moved are not: AmicBeam/silver_palace_lab changes its data files most days, and a moved pin waits for the owner as a change to pins. noteFlush: how many notes that start with one of flushNotes make the watch run `pnpm upstream --write` without an agent. pins: files a new version edits, where only lines that match the pattern before and after may change; the pattern matches a whole line (^...$).",
+  "autoKinds": [],
+  "versionKinds": [
+    "new version notice",
+    "community section may be old",
+    "new official character"
+  ],
+  "noteFlush": 8,
+  "flushNotes": [
+    "note: new notice"
+  ],
+  "pins": {
+    "records/pins.json": "^ *\"(commit|gameVersion)\": \"[^\"]*\",?$"
+  }
+}
