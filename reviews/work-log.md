@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-21: draw rates from the 2026-12-19 studio letter
+
+- Claude Opus 5.5 added the letter's draw rules to `systems/banners` in five languages, each from that language's edition (en 376, zh-tw 375, zh-cn 374, ja 377, ko 378): 5★ base and overall rates of all four banners, the rate that rises from the 66th Revelation, the guarantees, the 200-Revelation pick, and the 90/70 guarantee-counter defect fixed by 2026-12-19. The rate columns moved from the kinds table to a new table. The letter's rewards and planned changes are left out (timed or not yet in the game).
+- Independent check (Claude subagent, every changed line against all five letters and the four older banner notices): no wrong value or term; four qualifiers fixed on its advice (the Monologue reset follows any limited 5★ Motive, "standard" 5★ on the en standard rows, the defect fix limited to the affected cases, zh 截至 instead of 前).
+- sp.csxylic.com moved to 1.0.0.36: a full refetch rebuilt `records/gametext.json` and `records/progression.json` byte for byte. The lab's data path moved (fe3cdd2bd0 and later) without touching any pinned file; the pin stays.
+- `check_prose.py` flagged 期間限定/기간 한정 outside the quoted names and zh 截至; those lines were rewritten (ko 해당 공연·독백의 한정 5성, zh 已修復（2026-12-19公告）). Prose reader (Claude Sonnet via `claude -p`): 58 units, then 10 after the rewrite, none flagged. `pnpm verify` passes.
+
 ## 2026-12-19: prose read and fixes for the 2026-12-18 guides
 
 - Claude Opus 5.5 merged `main` into `scout/community` (no conflict) and reran `build_community.py`: the home pages' community row now counts 39 videos.
