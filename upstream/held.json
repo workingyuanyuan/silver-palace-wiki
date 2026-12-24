@@ -1,5 +1,5 @@
 {
  "new version notice: 208": "The version calendar (an image) announces the banners of 2027-01-04 and 2027-01-25 and their characters; they go on fact pages once they are in the game (AGENTS.md).",
  "community section may be old: 208": "Notice 208 is the version calendar of versions from 2027-01-04; guides of those versions are looked for once the version is in the game, as its notice line waits for (../COMMUNITY.md).",
- "game text source not read: sp.csxylic.com": "Waits on a change to scripts/upstream.mjs: the footer now puts the version inside <a class=\"site-footer__ver-link\">, which the pattern after footerDataVersion does not allow. Read by hand on 2026-12-22: v1.0.0.36 (generated 2026-12-21), pages from 1.0.0.25; the lab's meta.json is still 1.0.0.25, so the pin stays."
+ "game text source not read: sp.csxylic.com": "Waits on a change to scripts/upstream.mjs: the footer now puts the version inside <a class=\"site-footer__ver-link\">, which the pattern after footerDataVersion does not allow. Read by hand on 2026-12-25: v1.0.0.41 (generated 2026-12-24), pages from 1.0.0.25; the lab's meta.json is still 1.0.0.25, so the pin stays. In 1.0.0.41 the Simplified effect text of catalysts 21501029, 21501032, 21501035 and 21501038 names the paired catalyst instead of its effect; the lab still has the older text."
 }
