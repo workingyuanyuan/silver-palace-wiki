@@ -94,7 +94,7 @@ export function llmsPath(locale) {
  * - the names in five spellings (English, Traditional and Simplified Chinese, Japanese, Korean)
  *   and the form of page addresses, with one real example;
  * - where the game's own text comes from, once pages show any.
- * `community`: shown once the Community guides section (/community/) has a page (src/lib/llms.mjs);
+ * `community`: the note on the Community guides section (/community/), after the others;
  * the summary's "read from the official notices" is about the fact pages, which never cite the section.
  */
 export const LLMS_NOTES = {

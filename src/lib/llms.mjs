@@ -16,13 +16,6 @@ export function bundlePath(locale, set) {
 	return `${locale.dir ? '/' + locale.dir : ''}/llms-${set}.txt`;
 }
 
-/** A language's notes: the community note once the section has a page in that language. */
-export function llmsNotes(entries, locale) {
-	const t = LLMS_NOTES[locale.lang];
-	const community = entries.some((e) => localeOf(e.id) === locale && /^community(\/|$)/.test(bareId(e.id)));
-	return community && t.community ? [...t.notes, t.community] : t.notes;
-}
-
 /**
  * A language's `llms.txt`. What a reader gets wrong without being told comes first,
  * then the bundles and the other languages, then one link per page. A fetch tool that
@@ -46,7 +39,7 @@ export function llmsIndex(entries, locale) {
 		[
 			`# ${TITLE[locale.lang]}`,
 			`> ${t.summary}`,
-			`## ${t.heading}\n\n${llmsNotes(entries, locale).map((n) => `- ${n}`).join('\n')}`,
+			`## ${t.heading}\n\n${[...t.notes, t.community].map((n) => `- ${n}`).join('\n')}`,
 			`## ${t.more}\n\n${more.join('\n')}`,
 			`## ${t.pages}\n\n${pages.join('\n')}`,
 		].join('\n\n') + '\n'
