@@ -167,8 +167,6 @@ art:
 | 16 | 75 | Radiatio DMG Bonus | 4.00% | 55,000 | 「Saviour's Legacy」 ×4, 「Embryo in a Bottle」 ×3 |
 | 17 | 80 | Radiatio DMG Bonus | 4.00% | 62,500 | 「Saviour's Legacy」 ×5, 「Embryo in a Bottle」 ×3 |
 
-sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
-
 ## Ascension and skill materials
 
 ### Ascension

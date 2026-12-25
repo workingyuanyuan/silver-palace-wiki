@@ -167,7 +167,7 @@ async function main() {
 		const roster = json(join(ROOT, 'records/characters.json'), []);
 		const page = `https://sp.csxylic.com/characters/${roster[0]?.id ?? '1503'}/`;
 		try {
-			const v = /data-i18n="footerDataVersion">[^<]*<\/span>\s*v([0-9.]+)/.exec(await getText(page))?.[1];
+			const v = /data-i18n="footerDataVersion">[^<]*<\/span>(?:\s*<[^>]+>)*\s*v([0-9.]+)/.exec(await getText(page))?.[1];
 			if (!v) lines.push(`game text source not read: sp.csxylic.com: no data version on ${page}`);
 			else if (v !== pins.gameVersion) lines.push(`game text source moved: sp.csxylic.com: data ${v}, pages written from ${pins.gameVersion}`);
 		} catch (e) {

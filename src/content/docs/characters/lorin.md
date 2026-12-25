@@ -164,8 +164,6 @@ art:
 | 16 | 75 | Fulmen DMG Bonus | 4.00% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
 | 17 | 80 | Fulmen DMG Bonus | 4.00% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
 
-sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
-
 ## Ascension and skill materials
 
 ### Ascension

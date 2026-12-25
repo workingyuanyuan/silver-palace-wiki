@@ -28,7 +28,9 @@ display (the count itself is written before it: `1 1|plural(one=stack,other=stac
 
 Checks; the script reports every failure and exits 1 (nothing written) on any of the first two:
   - sp's zh-CN string must equal the lab's text for every skill, 本性, gear set and catalyst, and
-    the name of each (`MISMATCH`).
+    the name of each (`MISMATCH`), unless records/sp-differences.json lists that exact sp string
+    (`DIFFERS`, reported without failing): sp follows newer clients than the pin, and the pages keep
+    the lab's text.
   - The Detective's two forms (lab 1001, 1002) share their skills in every language (`MISMATCH`).
 Reported without failing (the text stays as given; never fix it by hand):
   - `NUMBERS`: a text whose numbers (as a multiset) differ from the zh-CN text's.
@@ -143,11 +145,18 @@ class Page:
         return None
 
     def first_prose(self):
-        return int(re.search(r'<p class="prose" data-th?="(\d+)"', self.h).group(1))
+        return int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', self.h).group(1))
+
+
+# Differences between sp's zh-CN and the lab that were read and kept (key: the check's `where`):
+# {"text": {where: sp string}, "refinements": {motive id: sp's number of levels}, each with a "why"}.
+KNOWN = json.loads((ROOT / 'records' / 'sp-differences.json').read_text())
 
 
 def same(where, sp_zh, lab):
-    if sp_zh != clean(lab):
+    if sp_zh != clean(lab) and KNOWN['text'].get(where, {}).get('sp') == sp_zh:
+        notes.append(f'DIFFERS {where}: sp {sp_zh!r}, lab kept')
+    elif sp_zh != clean(lab):
         fails.append(f'MISMATCH {where}:\n    sp : {sp_zh!r}\n    lab: {clean(lab)!r}')
 
 
@@ -286,8 +295,8 @@ def character(rid, lab, passive):
         if not p.startswith(f'{n}"'):
             fails.append(f'MISSING {where}: skill panel {n}')
             continue
-        name_i = int(re.search(r'class="skill-panel-name" data-th?="(\d+)"', p).group(1))
-        text_i = int(re.search(r'<p class="prose" data-th?="(\d+)"', p).group(1))
+        name_i = int(re.search(r'class="skill-panel-name"[^>]*?\sdata-th?="(\d+)"', p).group(1))
+        text_i = int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', p).group(1))
         w = f'{where} {slot}'
         skills.append({'slot': slot,
                        'name': name_of(page.text(name_i, w + ' name'), lab_skills[slot]['name'], w),
@@ -298,11 +307,11 @@ def character(rid, lab, passive):
         fails.append(f'MISSING {where}: no passive in release-talents.json')
     else:
         p = panels[4]
-        badge = int(re.search(r'class="skill-panel-type-badge" data-th?="(\d+)"', p).group(1))
+        badge = int(re.search(r'class="skill-panel-type-badge"[^>]*?\sdata-th?="(\d+)"', p).group(1))
         if from_html(page.zh[badge]) != PASSIVE:
             fails.append(f'MISMATCH {where}: skill panel 4 is {from_html(page.zh[badge])!r}, not {PASSIVE}')
-        name_i = int(re.search(r'class="skill-panel-name" data-th?="(\d+)"', p).group(1))
-        text_i = int(re.search(r'<p class="prose" data-th?="(\d+)"', p).group(1))
+        name_i = int(re.search(r'class="skill-panel-name"[^>]*?\sdata-th?="(\d+)"', p).group(1))
+        text_i = int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', p).group(1))
         w = f'{where} {PASSIVE}'
         skills.append({'slot': PASSIVE,
                        'name': name_of(page.text(name_i, w + ' name'), passive['name'], w),
@@ -313,7 +322,8 @@ def character(rid, lab, passive):
         fails.append(f'MISSING {where}: no 本性 section')
         return profession, skills, []
     sec = sec[1].split('</section>', 1)[0]
-    cards = re.findall(r'class="effect-name"[^>]*data-th?="(\d+)".*?<p class="prose" data-th?="(\d+)"', sec, re.S)
+    # Each 本性 card is an <article>: its title an h3, its text the prose paragraph after it.
+    cards = re.findall(r'<h3 class="persona-item__title"[^>]*?\sdata-th?="(\d+)".*?<p class="prose\b[^"]*"[^>]*?\sdata-th?="(\d+)"', sec, re.S)
     lab_d = sorted(lab['constellations'], key=lambda c: c['level'])
     if len(cards) != 6 or [c['level'] for c in lab_d] != [1, 2, 3, 4, 5, 6]:
         fails.append(f'MISSING {where}: {len(cards)} 本性 cards, lab levels {[c["level"] for c in lab_d]}')
@@ -389,14 +399,16 @@ def main():
         else:
             prof_add(m['profession'], name_of(page.text(prof, where), m['profession'], f'{where} profession'), where)
         refs = sorted(m['refinements'], key=lambda r: r['level'])
-        passive_i = int(re.search(r'class="effect-name" data-th?="(\d+)"', page.h).group(1))
+        passive_i = int(re.search(r'class="effect-name"[^>]*?\sdata-th?="(\d+)"', page.h).group(1))
         if len({r['name'] for r in refs}) != 1:
             notes.append(f'PASSIVE {where}: the refinement levels name the passive {sorted({r["name"] for r in refs})}')
         # sp's zh-CN refinement text (no other language on sp) against the lab's
-        sp_desc = [from_html(x) for x in re.findall(r'<span class="effect-desc">(.*?)</span>', page.h, re.S)]
+        sp_desc = [from_html(x) for x in re.findall(r'<span class="effect-desc"[^>]*>(.*?)</span>', page.h, re.S)]
         for r, d in zip(refs, sp_desc):
             same(f'{where} R{r["level"]}', d, r['desc'])
-        if len(sp_desc) != len(refs) or len(refs) != 5:
+        if len(refs) == 5 and 0 < len(sp_desc) < 5 and KNOWN['refinements'].get(str(m['id']), {}).get('sp') == len(sp_desc):
+            notes.append(f'DIFFERS {where}: sp shows {len(sp_desc)} of the lab\'s 5 refinement levels; lab kept')
+        elif len(sp_desc) != len(refs) or len(refs) != 5:
             fails.append(f'MISSING {where}: {len(refs)} lab and {len(sp_desc)} sp refinement levels')
         name = name_of(page.text(page.h1(), where), m['name'], where)
         found = archive.get(m['id']) or by_slug.get(recorded.get(m['id']))
@@ -453,7 +465,7 @@ def main():
     rex = Page(SP / 'characters' / f"{recs[0]['id']}.html")
     panels = re.split(r'<div class="skill-panel-card\b[^"]*" id="skill-panel-', rex.h)[1:]
     for n, slot in enumerate((*SLOTS, PASSIVE)):
-        i = int(re.search(r'class="skill-panel-type-badge" data-th?="(\d+)"', panels[n]).group(1))
+        i = int(re.search(r'class="skill-panel-type-badge"[^>]*?\sdata-th?="(\d+)"', panels[n]).group(1))
         label = rex.text(i, 'slot label')
         for lang in ('zh-CN', *SP_KEY):
             if label[lang] != hand['words'][slot][lang]:
@@ -469,7 +481,7 @@ def main():
             continue
         pg = Page(path)
         if i is None:
-            i = int(re.search(r'<span class="tag" data-th?="(\d+)"', pg.h).group(1))
+            i = int(re.search(r'<span class="tag"[^>]*?\sdata-th?="(\d+)"', pg.h).group(1))
         label = pg.text(i, f'label {key}')
         if label['zh-CN'] != key:
             fails.append(f'MISMATCH words {key}: sp {path.name} element {i} is {label["zh-CN"]!r}')

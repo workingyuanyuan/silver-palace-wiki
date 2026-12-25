@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-25: sp 1.0.0.41
+
+- sp.csxylic.com moved to client data 1.0.0.41 and changed its markup: the footer version sits in a link, paragraphs and tags carry `style` and `data-t`, 本性 cards are `<article>`s with an h3, character rows hold numbers with `formats`, ascension rows read "Lv.20 · 0 → 1" with a 危情等级 column, table cells carry `data-loc-num`. Claude Opus 5.5 fixed `scripts/upstream.mjs`, `pipeline/build_gametext.py` and `pipeline/build_progression.py` to read both forms.
+- Full refetch: `records/gametext.json` rebuilt byte for byte. In `records/progression.json` sp now shows Break Exploit nodes 6–10 of Lorin, Captain Kaboom, Cordelia and Tinsley as 50, as the lab does; the 20 `sp` notes and the sentence on those four pages (five languages) are gone.
+- Six differences read and kept in the new `records/sp-differences.json`: sp's zh-CN of four catalysts (金榍石, 电锡石, 异火矿, 荧光铀) names the partner catalyst where the lab (1.0.0.25) names its buff, with en, zh-TW, ja and ko unchanged; sp shows one refinement level of 焚尽灰姑娘之谜 and 死体苏生之谜, the lab five. The pages keep the lab's text.
+- The lab's data commits since 2026-12-21 touch one pinned file, `release-talents.json` (`skillReactorAffixes`, which no page uses); the pin stays. Notice 388 (fixes) is not page content.
+- `pnpm verify` passes; no prose unit to read (only lines removed).
+
 ## 2026-12-21: draw rates from the 2026-12-19 studio letter
 
 - Claude Opus 5.5 added the letter's draw rules to `systems/banners` in five languages, each from that language's edition (en 376, zh-tw 375, zh-cn 374, ja 377, ko 378): 5★ base and overall rates of all four banners, the rate that rises from the 66th Revelation, the guarantees, the 200-Revelation pick, and the 90/70 guarantee-counter defect fixed by 2026-12-19. The rate columns moved from the kinds table to a new table. The letter's rewards and planned changes are left out (timed or not yet in the game).

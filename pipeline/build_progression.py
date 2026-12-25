@@ -77,6 +77,14 @@ def num(s):
     return int(s.replace(',', ''))
 
 
+def shown(v, fmt, i):
+    """One of sp's numeric row values as its table displays it."""
+    d = Decimal(str(v))
+    if fmt == 'percent':
+        return f'{d / 100:.2f}%'
+    return f'{rnd(d):,}' if i < 3 else flat(v)
+
+
 def pct(v):
     """A lab fraction as sp shows a percent stat: two decimals."""
     return f'{Decimal(str(v)) * 100:.2f}%'
@@ -164,6 +172,11 @@ def char_page(rid, page, roster, growth, names):
         names.add(f'stat:{key}', page, i, where)
     raw = roster['rawBase']
     rows = {}
+    if data.get('numeric'):
+        # Since sp 1.0.0.41 the rows hold numbers and `formats`; read them back to the strings the
+        # table shows (flat: rounded half up, thousands comma; percent: hundredths, two decimals).
+        for row in data['levels']:
+            row['values'] = [shown(v, f, i) for i, (v, f) in enumerate(zip(row['values'], data['formats']))]
     for row in data['levels']:
         lv = row['level']
         tier = max(t['tier'] for t in tiers if t['minLevel'] <= lv <= t['maxLevel'])
@@ -197,14 +210,15 @@ def char_page(rid, page, roster, growth, names):
     sec = section(h, 'levelUpCostLabel')
     wrap = sec.split('id="lv-cost-wrap"', 1)[1]
     exp = [[num(x) for x in r] for r in re.findall(
-        r'<th>(\d+)</th>\s*<td class="mono-num">([\d,]+)</td>\s*<td class="mono-num">([\d,]+)</td>\s*<td class="mono-num">([\d,]+)</td>', wrap)]
-    totals = [num(x) for x in re.findall(r'<td class="mono-num">([\d,]+)</td>', sec.split('id="lv-cost-wrap"', 1)[0])[:2]]
+        r'<th>(\d+)</th>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>', wrap)]
+    totals = [num(x) for x in re.findall(r'<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>', sec.split('id="lv-cost-wrap"', 1)[0])[:2]]
     oz = re.search(r'<th data-t="(\d+)">盎司</th>', sec)
     names.add(f'item:{OUNCE}', page, int(oz.group(1)), where)
     # Ascension
     sec = section(h, 'breakthroughLabel')
     asc = []
-    for lv, body in re.findall(r'<tr>\s*<th>(\d+)</th>(.*?)</tr>', sec, re.S):
+    # The step's head is the level ("20"; since 1.0.0.41 "Lv.20 · 0 → 1").
+    for lv, body in re.findall(r'<tr>\s*<th>(?:Lv\.)?(\d+)\b[^<]*</th>(.*?)</tr>', sec, re.S):
         items = page.items(body)
         if not items:
             continue
@@ -221,7 +235,7 @@ def talents_page(rid, page, names):
     nodes = {}
     for m in re.finditer(r'<div class="card" id="node-(\d+)">(.*?)(?=<div class="card" id="node-|<nav class="pager">)', h, re.S):
         b = m.group(2)
-        st = re.search(r'<span data-t="(\d+)">[^<]*</span>\s*<span class="tag" data-t="(\d+)">([^<]*)</span>', b)
+        st = re.search(r'<span data-t="(\d+)">[^<]*</span>\s*<span class="tag"(?: data-t="(\d+)")?>([^<]*)</span>', b)
         lv = int(re.search(r'data-i18n="characterLevelLabel">[^<]*</span>\s*(\d+)', b).group(1))
         pre = [int(x) for x in re.findall(r'href="#node-(\d+)"', b)]
         items = page.items(b)
@@ -231,7 +245,7 @@ def talents_page(rid, page, names):
                                   'items': [(a, c) for a, _, c in items]}
     costs = []
     for m in re.finditer(r'<details class="abyss-layer" id="node-(\d+)">(.*?)</details>', h, re.S):
-        for lv, tier, body in re.findall(r'<tr>\s*<th>(\d+)</th>\s*<td class="mono-num">([^<]*)</td>(.*?)</tr>', m.group(2), re.S):
+        for lv, tier, body in re.findall(r'<tr>\s*<th>(\d+)</th>\s*<td class="mono-num"[^>]*>([^<]*)</td>(.*?)</tr>', m.group(2), re.S):
             items = page.items(body)
             for item, i, _ in items:
                 names.add(f'item:{item}', page, i, f'talents {rid}')
