@@ -28,8 +28,8 @@
 //      files: skills, 本性, Motives, gear sets, catalysts, stats, ascension, talents, materials).
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -181,7 +181,6 @@ async function main() {
 			charHash: keep(charHash, manifest?.charHash),
 			dataHead: heldLines.some((l) => l.startsWith('new game data:')) ? manifest?.dataHead : head,
 		};
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(record, null, 1) + '\n');
 		console.log('wrote upstream/manifest.json');
 		return 0;
