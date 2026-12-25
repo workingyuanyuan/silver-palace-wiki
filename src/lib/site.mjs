@@ -49,14 +49,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/**
- * Whether a page goes into llms-full.txt. Every page does; a large set of the game's own text
- * would be left out here and still listed in llms.txt and llms-small.txt.
- */
-export function inFullBundle(_id) {
-	return true;
-}
-
 /** Entry id of the same page in another locale. */
 export function idInLocale(id, locale) {
 	const bare = bareId(id);

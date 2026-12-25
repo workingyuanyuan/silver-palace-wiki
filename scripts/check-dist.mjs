@@ -14,9 +14,8 @@
 //  6. Language parity: every language has the same pages, dates, sources, names, code
 //     blocks and link targets. No language is partial: a Starlight English fallback at
 //     another language's address is an HTML page without a content entry and fails.
-//  7. Bundles: each language's llms-small.txt carries every page's answer and caveat, and
-//     llms-full.txt those of every page that inFullBundle keeps; a hidden pointer to the
-//     Markdown twin survives extraction.
+//  7. Bundles: each language's llms-full.txt and llms-small.txt carry every page's
+//     answer and caveat; a hidden pointer to the Markdown twin survives extraction.
 //  8. llms.txt: notes, bundles and other languages within the first 5,000 characters.
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
@@ -49,7 +48,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase, inFullBundle } from '../src/lib/site.mjs';
+import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages } from '../src/lib/content-index.mjs';
 import { checkFound, headFacts } from './check-found.mjs';
@@ -414,7 +413,7 @@ async function main() {
 		// 1. Pairing, 7. Bundles
 		if (!llmsTxt.get(localeOf(id)).includes(SITE + mdPath(id))) failHere(id, `Markdown twin not listed in ${llmsPath(localeOf(id))}`);
 		if (!listedTwins.has(SITE + mdPath(id))) failHere(id, 'page not listed in index.json');
-		for (const set of inFullBundle(id) ? ['full', 'small'] : ['small']) {
+		for (const set of ['full', 'small']) {
 			for (const t of [data.description, data.caveat]) {
 				if (!inBundle(localeOf(id), set, normalize(String(t)))) failHere(id, `answer or caveat missing from ${bundlePath(localeOf(id), set)}`);
 			}
