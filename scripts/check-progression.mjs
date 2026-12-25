@@ -93,7 +93,6 @@ const items = (c) => [...c.matchAll(/「((?:[^」\\]|\\.)*)」(?:\[\^\d+\])*(?: 
 const linkTargets = (c) => [...c.matchAll(/\]\(\/(?:[a-z-]+\/)?characters\/([a-z0-9-]+)\/\)/g)].map((m) => m[1]);
 
 export function checkProgression(fail) {
-	if (!existsSync(new URL('records/progression.json', ROOT))) return;
 	const P = json('records/progression.json');
 	const G = json('records/gametext.json');
 	const recs = json('records/characters.json');
