@@ -30,5 +30,14 @@ sources:
 | 「타고난 은수저」 | 「착용 캐릭터의 필살기 충전 효율이 18% 증가한다. 캐릭터가 필살기를 발동하면 파티 내 모든 캐릭터의 공격력이 12% 증가한다, 지속시간: 50초.」[^2] |
 | 「꽃들과 운명」 | 「연소 속성 피해를 주면 착용 캐릭터가 파티 내 자신과 속성이 같은 다른 캐릭터의 공격력을 12% 증가시킨다, 지속시간: 50초.」[^2] |
 
+## 장비 부위
+
+| 부위[^2] | 주 능력치[^2] |
+| --- | --- |
+| 머리 | HP |
+| 목걸이 | 공격력 |
+| 보조 무기 | HP |
+| 장신구 | 방어력 |
+
 [^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json)

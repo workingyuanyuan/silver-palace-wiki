@@ -1,6 +1,6 @@
 ---
 title: "システム"
-description: "『白銀の城』バージョン1.0のシステム：戦闘、属性、ガチャ、探偵パス、サーバー、動作環境、モーティヴ、装備セット、触媒、育成、育成素材。"
+description: "『白銀の城』1.0のシステム：7属性の戦闘、ガチャ、探偵パス、装備と触媒、育成、156のチャレンジ、プレゼント。"
 appliesTo: "バージョン1.0"
 caveat: "ガチャの期間と「探偵パス」の「行動記録」の更新時刻はサーバー時間で、4つのサーバーで異なる。"
 lastVerified: 2026-12-15
@@ -23,6 +23,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
 ---
 
 | システム | 概要 |
@@ -38,8 +42,12 @@ sources:
 | [触媒](/ja/systems/catalysts/) | 触媒21種：燃焼6種、電撃5種、重力4種、共通6種[^3] |
 | [キャラクター育成](/ja/systems/character-progression/) | キャラクターごとに突破6回、スキルレベル10まで、天賦ノード12個[^4] |
 | [育成素材](/ja/systems/upgrade-materials/) | クラス別のスキル・天賦素材27種と、各キャラクターの突破素材[^4] |
+| [チャレンジ](/ja/systems/challenges/) | 26グループ156ステージと、各ステージのクライシスレベル・報酬[^5] |
+| [プレゼント](/ja/systems/gifts/) | 絆を深めるプレゼント27種と、それぞれを好むキャラクター[^6] |
 
 [^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^4]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^5]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
+[^6]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)

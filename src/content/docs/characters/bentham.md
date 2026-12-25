@@ -201,6 +201,15 @@ art:
 
 The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
 
+## Gifting Guide
+
+| Gift[^4] | Rarity[^2] | Trust[^2] |
+| --- | --- | --- |
+| 「Bespoke Gold-Embossed Card Case」 | 5★ | 1,000 |
+| 「Key Intel」 | 5★ | 400 |
+| 「Vintage Records」 | 4★ | 200 |
+| 「Enamel Pocket Watch」 | 4★ | 200 |
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

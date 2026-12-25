@@ -7,7 +7,32 @@ lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/reactor.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json
 ---
+
+## 反应釜
+
+| 规则 | 数值[^2] |
+| --- | --- |
+| 每位角色可装配的不同催化剂 | 3 |
+| 第一、二、三个催化剂消耗的反应釜功率 | 1、2、4 |
+| 同一种催化剂在一支队伍内可装配 | 1 |
+| 触发时机 | 奇袭技 |
+| 再次触发 | 只刷新持续时间，增益不叠加 |
+| 获取方式 | 进阶考核任务“心境突破”、任务与其他奖励 |
+
+### 队伍的反应釜功率上限
+
+| 危情等级[^2] | 反应釜功率上限 |
+| --- | --- |
+| 1 | 1 |
+| 2 | 3 |
+| 3 | 7 |
+| 4 | 14 |
+| 5 | 14 |
+| 6 | 14 |
+| 7 | 14 |
 
 ## 燃烧
 
@@ -51,3 +76,4 @@ sources:
 | 「荧光铀」 | 「与【创伤】一同携带时，【创伤】的持续时间增加至50秒。」[^1] |
 
 [^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
+[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json)

@@ -185,7 +185,11 @@ export function checkGametext(fail) {
 			const order = [...g[key]].sort((a, b) => rank(a) - rank(b));
 			const got = rows(p.body).filter((r) => quoted(r[0]) !== null).map((r) => [quoted(r[0]), quoted(r[1])]);
 			same(page, slug, got, order.map((x) => [x.name[lang], cell(x.effect[lang])]));
-			sourcesOf(page, p.sources, lang === 'zh-CN' ? [] : order.map((x) => x.sp));
+			// The Implement slots (gear-sets) and the Reactor rules (catalysts) cite their dataset file in every
+			// language (records/systems.json, scripts/check-systems.mjs).
+			const sys = json('records/systems.json');
+			const extra = `https://github.com/${sys.repo}/blob/${sys.commit}/${sys.path}/${sys[slug === 'gear-sets' ? 'implements' : 'reactor'].file}`;
+			sourcesOf(page, p.sources, [...(lang === 'zh-CN' ? [] : order.map((x) => x.sp)), extra]);
 		}
 	}
 }

@@ -198,6 +198,15 @@ art:
 
 各技能等級、被動技能與各天賦節點所需的數量與盎司：[角色養成](/zh-tw/systems/character-progression/)。
 
+## 送禮指南
+
+| 禮物[^4] | 稀有度[^2] | 默契[^2] |
+| --- | --- | --- |
+| 「胡蘿蔔勳章」 | 5★ | 1,000 |
+| 「小型訓練器械組」 | 5★ | 400 |
+| 「花邊雜誌」 | 4★ | 200 |
+| 「好運護符」 | 4★ | 200 |
+
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開；每次突破前的生命值、攻擊力與防禦力，由其成長係數與 release-roster.json 的基礎值相乘、四捨五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

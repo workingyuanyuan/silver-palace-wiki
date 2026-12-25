@@ -1,0 +1,553 @@
+{
+ "commit": "fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88",
+ "gameVersion": "1.0.0.41",
+ "repo": "mc-ctrl/SilverPalaceWiki",
+ "path": "WikiOutput",
+ "file": "characters.json",
+ "gifts": [
+  {
+   "item": "21900065",
+   "name": {
+    "en": "Quartz Instrument Set",
+    "zh-TW": "石英儀器套組",
+    "zh-CN": "石英仪器套组",
+    "ja": "石英機器セット",
+    "ko": "쿼츠 기기 세트"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "firtho"
+   ]
+  },
+  {
+   "item": "21900066",
+   "name": {
+    "en": "Barrel of Iced Drinks",
+    "zh-TW": "桶裝冰鎮飲料",
+    "zh-CN": "桶装冰镇饮料",
+    "ja": "冷たい業務用ドリンク",
+    "ko": "통에 담긴 차가운 음료"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "lorin"
+   ]
+  },
+  {
+   "item": "21900067",
+   "name": {
+    "en": "Special Adviser Appointment Letter",
+    "zh-TW": "特別顧問聘書",
+    "zh-CN": "特别顾问聘请书",
+    "ja": "特別顧問の任命状",
+    "ko": "특별 고문 위촉장"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "cynthia-ii"
+   ]
+  },
+  {
+   "item": "21900068",
+   "name": {
+    "en": "Carrot Medal",
+    "zh-TW": "胡蘿蔔勳章",
+    "zh-CN": "胡萝卜勋章",
+    "ja": "ニンジンの勲章",
+    "ko": "당근 훈장"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "gratia"
+   ]
+  },
+  {
+   "item": "21900069",
+   "name": {
+    "en": "Milk Punch Voucher",
+    "zh-TW": "牛奶一擊兌換券",
+    "zh-CN": "牛奶一击兑换券",
+    "ja": "ミルクパンチの引換券",
+    "ko": "밀크 펀치 교환권"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "captain-kaboom"
+   ]
+  },
+  {
+   "item": "21900070",
+   "name": {
+    "en": "Bespoke Gold-Embossed Card Case",
+    "zh-TW": "訂製燙金名片夾",
+    "zh-CN": "定制烫金名片夹",
+    "ja": "特注の箔押し名刺入れ",
+    "ko": "맞춤 금박 명함 케이스"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "bentham"
+   ]
+  },
+  {
+   "item": "21900072",
+   "name": {
+    "en": "Gem-Set Silver Rosin Box",
+    "zh-TW": "銀質寶石松香盒",
+    "zh-CN": "银质宝石松香盒",
+    "ja": "宝石付き銀製松脂ケース",
+    "ko": "은제 보석 송진함"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "red-rose"
+   ]
+  },
+  {
+   "item": "21900073",
+   "name": {
+    "en": "Silverillia Terrarium",
+    "zh-TW": "液銀生物生態瓶",
+    "zh-CN": "液银生物生态瓶",
+    "ja": "シルバーリキッド生物のテラリウム",
+    "ko": "LS 생명체 생태병"
+   },
+   "rarity": 5,
+   "kind": "exclusive",
+   "trust": 1000,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": [
+    "gucia"
+   ]
+  },
+  {
+   "item": "21900001",
+   "name": {
+    "en": "Preserved Bouquet",
+    "zh-TW": "永生花束",
+    "zh-CN": "永生花束",
+    "ja": "プリザーブドフラワー",
+    "ko": "프리저브드 플라워"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "cinderella",
+    "morgane"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900002",
+   "name": {
+    "en": "Honey Gin",
+    "zh-TW": "柔蜜金酒",
+    "zh-CN": "柔蜜金酒",
+    "ja": "ハニージン",
+    "ko": "허니 스위트 진"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "lorin",
+    "argos",
+    "red-rose"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900004",
+   "name": {
+    "en": "Small Weights Set",
+    "zh-TW": "小型訓練器械組",
+    "zh-CN": "小型训练器械组",
+    "ja": "ダンベルセット",
+    "ko": "소형 트레이닝 세트"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "gratia",
+    "rex",
+    "susan"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900005",
+   "name": {
+    "en": "Pocket Silverium Calliper",
+    "zh-TW": "袖珍液銀卡尺",
+    "zh-CN": "袖珍液银卡尺",
+    "ja": "シルバーリキッド製ポケットノギス",
+    "ko": "소형 LS 캘리퍼스"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "gucia",
+    "captain-kaboom",
+    "tinsley"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900006",
+   "name": {
+    "en": "Silverium Terrarium",
+    "zh-TW": "觀賞型液銀生物",
+    "zh-CN": "观赏型液银生物",
+    "ja": "観賞用シルバーリキッド生物",
+    "ko": "관상용 LS 생명체"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "alf",
+    "firtho",
+    "gucia"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900008",
+   "name": {
+    "en": "Key Intel",
+    "zh-TW": "關鍵情報",
+    "zh-CN": "关键情报",
+    "ja": "重要な情報",
+    "ko": "핵심 정보"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "lorin",
+    "bentham",
+    "skink"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900010",
+   "name": {
+    "en": "Limited-Edition Lipstick",
+    "zh-TW": "限量口紅",
+    "zh-CN": "限量口红",
+    "ja": "限定版の口紅",
+    "ko": "한정판 립스틱"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "red-rose",
+    "morgane",
+    "feys",
+    "cordelia"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900011",
+   "name": {
+    "en": "Exotic Finery",
+    "zh-TW": "精緻的異國衣裝",
+    "zh-CN": "精致的异国衣装",
+    "ja": "上品な異国の服",
+    "ko": "화려한 이국 의상"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "cinderella",
+    "grimm",
+    "cordelia"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900017",
+   "name": {
+    "en": "Rare Tropical Fruit",
+    "zh-TW": "珍稀熱帶水果",
+    "zh-CN": "珍稀热带水果",
+    "ja": "希少な熱帯果実",
+    "ko": "희귀 열대 과일"
+   },
+   "rarity": 5,
+   "kind": "regular",
+   "trust": 200,
+   "preferredTrust": 400,
+   "preferred": [
+    "cynthia-ii",
+    "feys",
+    "susan"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900074",
+   "name": {
+    "en": "Raven Feather Bookmark",
+    "zh-TW": "鴉羽書箋",
+    "zh-CN": "鸦羽书签",
+    "ja": "鴉羽のしおり",
+    "ko": "까마귀 깃털 책갈피"
+   },
+   "rarity": 5,
+   "kind": "universal",
+   "trust": 400,
+   "preferredTrust": null,
+   "preferred": [],
+   "only": []
+  },
+  {
+   "item": "21900003",
+   "name": {
+    "en": "Bunny Milk Sweets",
+    "zh-TW": "大耳兔牛奶糖",
+    "zh-CN": "大耳兔奶糖",
+    "ja": "うさぎキャンディ",
+    "ko": "토끼 캐러멜"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "alf",
+    "cynthia-ii",
+    "captain-kaboom",
+    "tinsley"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900007",
+   "name": {
+    "en": "Gossip Magazine",
+    "zh-TW": "花邊雜誌",
+    "zh-CN": "花边杂志",
+    "ja": "ゴシップ誌",
+    "ko": "가십 잡지"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "argos",
+    "grimm",
+    "gratia",
+    "feys"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900009",
+   "name": {
+    "en": "Scientific Frontiers: The Compendium",
+    "zh-TW": "《科學尖端（合訂本）》",
+    "zh-CN": "《科学前沿（合订本）》",
+    "ja": "『科学の最前線（合冊版）』",
+    "ko": "<사이언스(합본)>"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "firtho",
+    "cinderella",
+    "tinsley"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900012",
+   "name": {
+    "en": "Hardy Foliage",
+    "zh-TW": "觀葉植物",
+    "zh-CN": "观叶植物",
+    "ja": "観葉植物",
+    "ko": "관엽식물"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "red-rose",
+    "gucia",
+    "cordelia"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900013",
+   "name": {
+    "en": "Automaton Cat Doll",
+    "zh-TW": "自律機械貓咪玩偶",
+    "zh-CN": "自律机械猫咪玩偶",
+    "ja": "ネコ型ロボット",
+    "ko": "자율 기계 고양이"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "alf",
+    "cynthia-ii",
+    "lorin",
+    "susan"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900014",
+   "name": {
+    "en": "Vintage Records",
+    "zh-TW": "復古唱片",
+    "zh-CN": "复古唱片",
+    "ja": "ヴィンテージ盤",
+    "ko": "레트로 레코드판"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "argos",
+    "bentham",
+    "morgane",
+    "skink"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900015",
+   "name": {
+    "en": "Enamel Pocket Watch",
+    "zh-TW": "琺瑯懷錶",
+    "zh-CN": "珐琅怀表",
+    "ja": "エナメル懐中時計",
+    "ko": "에나멜 회중시계"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "firtho",
+    "rex",
+    "bentham"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900016",
+   "name": {
+    "en": "Fortuitous Amulet",
+    "zh-TW": "好運護符",
+    "zh-CN": "好运护符",
+    "ja": "幸運のお守り",
+    "ko": "행운의 부적"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "gratia"
+   ],
+   "only": []
+  },
+  {
+   "item": "21900018",
+   "name": {
+    "en": "Magician's Cards",
+    "zh-TW": "魔術撲克牌",
+    "zh-CN": "魔术扑克",
+    "ja": "マジックトランプ",
+    "ko": "마술 트럼프 카드"
+   },
+   "rarity": 4,
+   "kind": "regular",
+   "trust": 100,
+   "preferredTrust": 200,
+   "preferred": [
+    "grimm",
+    "captain-kaboom",
+    "skink"
+   ],
+   "only": []
+  }
+ ],
+ "limits": {
+  "perCharacter": 3,
+  "all": 12,
+  "activityTrust": 200,
+  "maxLevel": 10
+ },
+ "words": {
+  "system": {
+   "en": "Acquaintances",
+   "zh-TW": "同謀",
+   "zh-CN": "同谋",
+   "ja": "秘密の盟友",
+   "ko": "공모"
+  },
+  "gifting_guide": {
+   "en": "Gifting Guide",
+   "zh-TW": "送禮指南",
+   "zh-CN": "送礼指南",
+   "ja": "プレゼントガイド",
+   "ko": "선물 가이드"
+  }
+ }
+}

@@ -123,7 +123,9 @@ export function checkProgression(fail) {
 			const h2 = sections(p.body, 2);
 			const sec = (head) => h2.find((s) => s.head === head);
 			// The order of the sections (design review, 2026-12-15).
-			const order = h2.map((s) => s.head);
+			// A character that prefers gifts ends with the Gifting Guide (records/acquaintances.json, scripts/check-systems.mjs).
+			const guide = json('records/acquaintances.json').words.gifting_guide[lang];
+			const order = h2.map((s) => s.head).filter((x, i, a) => !(x === guide && i === a.length - 1));
 			const at = (x) => order.indexOf(x);
 			if (!(at(h.base) > 0 && at(h.base) + 1 === at(SKILLS[lang]) && at(SKILLS[lang]) + 1 === at('本性') && at('本性') + 1 === at(h.talents) && at(h.talents) + 1 === at(h.mats) && at(h.mats) === order.length - 1))
 				fail(page, `sections are not in the order Introduction, ${h.base}, ${SKILLS[lang]}, 本性, ${h.talents}, ${h.mats}: ${order.join(' | ')}`);

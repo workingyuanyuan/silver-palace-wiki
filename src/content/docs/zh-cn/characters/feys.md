@@ -197,6 +197,14 @@ art:
 
 各技能等级、被动技能与各天赋节点所需的数量与盎司：[角色养成](/zh-cn/systems/character-progression/)。
 
+## 送礼指南
+
+| 礼物[^4] | 稀有度[^2] | 默契[^2] |
+| --- | --- | --- |
+| 「限量口红」 | 5★ | 400 |
+| 「珍稀热带水果」 | 5★ | 400 |
+| 「花边杂志」 | 4★ | 200 |
+
 [^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

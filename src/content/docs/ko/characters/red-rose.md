@@ -195,6 +195,15 @@ art:
 
 스킬 레벨, 패시브 스킬, 특성 노드마다 필요한 수량과 온스: [캐릭터 육성](/ko/systems/character-progression/).
 
+## 선물 가이드
+
+| 선물[^4] | 등급[^2] | 교감도[^2] |
+| --- | --- | --- |
+| 「은제 보석 송진함」 | 5성 | 1,000 |
+| 「허니 스위트 진」 | 5성 | 400 |
+| 「한정판 립스틱」 | 5성 | 400 |
+| 「관엽식물」 | 4성 | 200 |
+
 [^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개). 각 돌파 전의 HP, 공격력, 방어력은 그 성장 계수와 release-roster.json의 기본값을 곱해 반올림한 계산값: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
