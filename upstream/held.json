@@ -1,3 +1,4 @@
 {
- "new version notice: 208": "The version calendar (an image) announces the banners of 2027-01-04 and 2027-01-25 and their characters; they go on fact pages once they are in the game (AGENTS.md)."
+ "new version notice: 208": "The version calendar (an image) announces the banners of 2027-01-04 and 2027-01-25 and their characters; they go on fact pages once they are in the game (AGENTS.md). Issue #8 reminds to remove this line from 2027-01-04.",
+ "community section may be old: 208": "Notice 208 is the version calendar of versions from 2027-01-04; guides of those versions are looked for once the version is in the game, as its notice line waits for (../COMMUNITY.md). Issue #8 reminds to remove this line from 2027-01-04."
 }
