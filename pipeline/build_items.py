@@ -519,7 +519,6 @@ def upgrade_materials(prog, g, lang, lab, elements, sysrec):
     notes = SourceNotes(lang)
     lab_t = notes.lab('release-talents.json', lab('release-talents.json'))
     lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
-    lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
     M = prog['materials']
     sp_char = {slug: c['sp'] for slug, c in prog['characters'].items()}
 
