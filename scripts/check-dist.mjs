@@ -435,9 +435,8 @@ async function main() {
 		// contract). The community index, tier list and beginner page are about a set and keep it.
 		{
 			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && (/^(characters|versions)\/./.test(bare) || /^community\/(?!tier-list$|beginner$)./.test(bare))) {
+			if (home && (/^(characters|versions)\/./.test(bareId(id)) || /^community\/(?!tier-list$|beginner$)./.test(bareId(id)))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
