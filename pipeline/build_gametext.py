@@ -216,13 +216,10 @@ def load_record():
     return json.loads(OUT.read_text()) if OUT.exists() else None
 
 
-def page_texts(rel, lang, rec=None):
+def page_texts(rel, lang, rec):
     """The game text a page shows, as plain strings (names and texts, every line, and each text
     joined on one line as a table cell shows it). `rel`: the page's path without its language,
     such as `characters/rex` or `systems/motives`; `lang`: en, zh-TW, zh-CN, ja, ko."""
-    rec = rec or load_record()
-    if not rec:
-        return []
     out = []
 
     def add(t):
