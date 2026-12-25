@@ -293,7 +293,6 @@ P = {
         'm_skill': 'Skill and talent materials', 'm_items': 'Class and shared materials',
         'obtain': 'Obtained from',
         'mat': 'Material', 'el': 'Element', 'other': 'Other names', 'chars': 'Characters', 'classes': 'Classes', 'all': 'All classes',
-        'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
         'fn_sp': 'Game client data and text of version {v}, as the SilverPalaceWiki repository publishes it',
         'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki, {file}',
     },
@@ -318,7 +317,6 @@ P = {
         'm_skill': '技能與天賦材料', 'm_items': '身分材料與共通材料',
         'obtain': '獲取途徑',
         'mat': '材料', 'el': '屬性', 'other': '其他語言名稱', 'chars': '角色', 'classes': '身分', 'all': '所有身分',
-        'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
         'fn_sp': '{v} 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開',
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
@@ -343,7 +341,6 @@ P = {
         'm_skill': '技能与天赋材料', 'm_items': '身份材料与通用材料',
         'obtain': '获取途径',
         'mat': '材料', 'el': '属性', 'other': '其他语言名称', 'chars': '角色', 'classes': '身份', 'all': '所有身份',
-        'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开',
         'fn_sp': '{v} 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开',
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
@@ -368,7 +365,6 @@ P = {
         'm_skill': 'スキル・天賦素材', 'm_items': 'クラス素材と共通素材',
         'obtain': '入手方法',
         'mat': '素材', 'el': '属性', 'other': '他の言語での名前', 'chars': 'キャラクター', 'classes': 'クラス', 'all': '全クラス',
-        'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
         'fn_sp': 'バージョン{v}のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）',
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
@@ -393,7 +389,6 @@ P = {
         'm_skill': '스킬·특성 재료', 'm_items': '클래스 재료와 공통 재료',
         'obtain': '획득 경로',
         'mat': '재료', 'el': '속성', 'other': '다른 언어 이름', 'chars': '캐릭터', 'classes': '클래스', 'all': '모든 클래스',
-        'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
         'fn_sp': '{v} 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개)',
         'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki: {file}',
     },
@@ -413,7 +408,7 @@ class SourceNotes:
     """Footnotes, one per source document, numbered in the order the page first cites them."""
 
     def __init__(self, lang):
-        self.p = P[lang]
+        self.t, self.p = T[lang], P[lang]
         self.by, self.lines, self.sources = {}, [], []
 
     def cite(self, url, note, source):
@@ -424,7 +419,7 @@ class SourceNotes:
         return f'[^{self.by[url]}]'
 
     def lab(self, file, url):
-        return self.cite(url, self.p['fn_lab'], (file, self.p['src_lab'].format(file=file)))
+        return self.cite(url, self.t['fn_lab'], (file, self.p['src_lab'].format(file=file)))
 
     def sp(self, url):
         return self.cite(url, self.p['fn_sp'].format(v=SP_VERSION), (sp_file(url), self.p['src_sp'].format(file=sp_file(url))))
