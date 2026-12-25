@@ -359,7 +359,6 @@ def main():
             for k in ('stats', 'constants', 'ascension', 'skillRows', 'passive', 'talents', 'crisis'):
                 if f[k] != a[k]:
                     fails.append(f'MISMATCH {rec["slug"]}: form {f["id"]} {k} differs from form {a["id"]}; the pages need a table per form')
-        lab = roster[a['id']]
         per[rec['slug']] = a
         out['characters'][rec['slug']] = {
             'ids': ids, 'formsCompared': len(forms) > 1, 'element': a['element'], 'class': a['profession'],
