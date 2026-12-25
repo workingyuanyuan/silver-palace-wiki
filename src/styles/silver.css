@@ -762,9 +762,6 @@ h1#_top {
 		object-fit: contain;
 		object-position: top center;
 	}
-	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ h2:first-of-type {
-		margin-top: 0.5rem;
-	}
 	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type {
 		display: table;
 		width: calc(100% - var(--sp-art-w) - 1.5rem);
