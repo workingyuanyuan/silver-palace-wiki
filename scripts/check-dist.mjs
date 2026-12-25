@@ -66,10 +66,6 @@ const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
 const SECTIONS = ['characters', 'versions', 'systems', 'community'];
-// Section index pages that the home page links within its first 5,000 extracted characters, in
-// every language where they exist; each lists the pages of its section. Add each index page as
-// its section is written.
-const INDEX_PAGES = ['characters', 'versions', 'systems', 'community'];
 
 // Each language's page cites its own language's edition of an official notice or page
 // (`/<lang>/newsDetail?id=<n>`, `/<lang>/roles`): the notice has another id in each language,
@@ -230,7 +226,7 @@ function checkPageHtml({ id, data, mine }) {
 		}
 		const head = turndown.turndown(article?.content ?? '').slice(0, LIMIT);
 		const prefix = id === 'index' ? '' : id + '/';
-		for (const ix of INDEX_PAGES) {
+		for (const ix of SECTIONS) {
 			const ixId = prefix + ix;
 			if (!mine.includes(ixId)) continue;
 			const link = [`(${withBase(htmlPath(ixId))})`, `(${SITE}${htmlPath(ixId)})`];
