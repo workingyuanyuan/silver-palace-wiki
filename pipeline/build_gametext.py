@@ -422,7 +422,7 @@ def main():
         if len(refs) != 5 or not ((len(effects) == 5 and cap == 5 and not deep) or (deep and cap == len(effects) and 0 < cap < 5)):
             fails.append(f'MISSING {where}: {len(refs)} lab and {len(effects)} dataset refinement levels, MaxRefineLevel {cap}, Deep Motive {deep}')
         name = name_of(texts(x['Name'], where), m['name'], where)
-        found = archive.get(m['id']) or by_slug.get(recorded.get(m['id']))
+        found = by_slug.get(recorded.get(m['id']))
         if found is None:
             named = archive_by_name.get(name['en'], [])
             found = named[0] if len(named) == 1 else None

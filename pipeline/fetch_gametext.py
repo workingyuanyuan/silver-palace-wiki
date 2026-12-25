@@ -17,9 +17,9 @@ records/pins.json `sp`, through https://raw.githubusercontent.com/<repo>/<commit
   A moved pin is another folder, so it is fetched again.
 From https://silverpalacearchive.com/ (English Motive effects of all five refinement levels, read
 for comparison only):
-  - /motives (to read the build id), /motives/_payload.json?<build> (the list: slug and id of
+  - /motives (to read the build id), /motives/_payload.json?<build> (the list: the slug of
     every Motive), /motives/<slug>/_payload.json?<build> per Motive (72)
-    -> cache/gametext/archive/motives/<slug>.payload.json, and their Motives by id in
+    -> cache/gametext/archive/motives/<slug>.payload.json, and their Motives by slug in
     cache/gametext/archive/motives.json
 And silverpalacearchive.com's robots.txt -> cache/gametext/archive/robots.txt.
 
@@ -124,18 +124,14 @@ def archive():
     for m in lists[0]:
         raw = fetch('archive', f"{ARCHIVE}/motives/{m['slug']}/_payload.json?{build}", OUT / 'archive' / 'motives' / f"{m['slug']}.payload.json")
         page = next(v for k, v in devalue(raw)['data'].items() if k != 'site')['m']
-        # Since 2026-12-17 a page has no id (and art files are shared): such a page is keyed by its
-        # slug, and pipeline/build_gametext.py matches it to a Motive by the client's English name.
-        key = page.get('id') or page['slug']
-        if key in out:
-            sys.exit(f"archive: Motive {key} on two pages")
-        out[key] = {'id': page.get('id'), 'slug': page['slug'], 'name': page['name'], 'refine': page['refine']}
-    want = [m['id'] for m in load('release-motives.json')['items']]
-    if all(v['id'] for v in out.values()):
-        missing = [i for i in want if i not in out]
-        if missing:
-            sys.exit(f'archive: no Motive page for {missing}')
-    elif len(out) != len(want):
+        # Since 2026-12-17 a page has no id (and art files are shared): it is keyed by its slug, and
+        # pipeline/build_gametext.py matches it to a Motive by the client's English name.
+        slug = page['slug']
+        if slug in out:
+            sys.exit(f"archive: Motive {slug} on two pages")
+        out[slug] = {'slug': slug, 'name': page['name'], 'refine': page['refine']}
+    want = load('release-motives.json')['items']
+    if len(out) != len(want):
         sys.exit(f'archive: {len(out)} Motive pages for {len(want)} Motives')
     (OUT / 'archive' / 'motives.json').write_text(json.dumps({'build': build, 'motives': out}, ensure_ascii=False, indent=1) + '\n')
 
