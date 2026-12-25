@@ -297,8 +297,31 @@ def materials(t, lang, prog, p, sp_n, items_n):
     return out
 
 
+GIFT_COLS = {'en': ('Gift', 'Rarity', 'Trust'), 'zh-TW': ('禮物', '稀有度', '默契'), 'zh-CN': ('礼物', '稀有度', '默契'),
+             'ja': ('プレゼント', 'レアリティ', '絆'), 'ko': ('선물', '등급', '교감도')}
+
+
+def gifting_guide(t, lang, slug, ac, sp_n, items_n):
+    """The gifts the character prefers or that are for it alone, with the Trust each gives it
+    (records/acquaintances.json; the heading is the client's word 送礼指南)."""
+    rows = []
+    for g in ac['gifts']:
+        if slug in g['only']:
+            trust = g['trust']
+        elif slug in g['preferred']:
+            trust = g['preferredTrust']
+        else:
+            continue
+        rows.append(f"| 「{inline(g['name'][lang])}」 | {t['stars'].format(r=g['rarity'])} | {fmt(trust)} |")
+    if not rows:
+        return []
+    c = GIFT_COLS[lang]
+    return [f"## {ac['words']['gifting_guide'][lang]}\n", f"| {c[0]}[^{items_n}] | {c[1]}[^{sp_n}] | {c[2]}[^{sp_n}] |", '| --- | --- | --- |', *rows, '']
+
+
 def main():
     recs = json.loads((ROOT / 'records' / 'characters.json').read_text())
+    ac = json.loads((ROOT / 'records' / 'acquaintances.json').read_text())
     terms = json.loads((ROOT / 'records' / 'terms.json').read_text())['element']
     banners = json.loads((ROOT / 'records' / 'banners.json').read_text())
     pins = json.loads((ROOT / 'records' / 'pins.json').read_text())['lab']
@@ -404,6 +427,9 @@ def main():
                 lines.append('')
             lines += talents(t, lang, prog, p, lab_t_n, sp_n)
             lines += materials(t, lang, prog, p, sp_n, items_n)
+            if ac['file'] != sp_file(char_url).split('/')[-1]:
+                raise SystemExit(f"records/acquaintances.json reads {ac['file']}, not the character file")
+            lines += gifting_guide(t, lang, r['slug'], ac, sp_n, items_n)
             lines.append(f"[^1]: {t['fn']}: [release-roster.json]({lab_url})")
             lines.append(f"[^{sp_n}]: {t['fn_sp'].format(v=sp_version)}: [{sp_file(char_url)}]({char_url})")
             lines.append(f"[^{lab_t_n}]: {t['fn_lab_t']}: [release-talents.json]({lab_t_url})")

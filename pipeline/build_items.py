@@ -37,6 +37,15 @@ DOCS = ROOT / 'src' / 'content' / 'docs'
 DIRS = {'en': '', 'zh-TW': 'zh-tw', 'zh-CN': 'zh-cn', 'ja': 'ja', 'ko': 'ko'}
 LAB = 'https://github.com/{repo}/blob/{commit}/{path}/{file}'
 SP_VERSION = json.loads((ROOT / 'records' / 'pins.json').read_text())['sp']['gameVersion']
+BLOB = 'https://github.com/{repo}/blob/{commit}/{path}/{file}'
+
+
+def systems_record():
+    """records/systems.json (pipeline/build_wikidata.py), with each part's dataset file as `url`."""
+    rec = json.loads((ROOT / 'records' / 'systems.json').read_text())
+    for part in ('reactor', 'implements', 'materialSources'):
+        rec[part]['url'] = BLOB.format(repo=rec['repo'], commit=rec['commit'], path=rec['path'], file=rec[part]['file'])
+    return rec
 VERIFIED = '2026-12-25'
 DESC_MAX = {'en': 110, 'zh-TW': 70, 'zh-CN': 70, 'ja': 70, 'ko': 90}  # src/lib/site.mjs LOCALES
 
@@ -50,6 +59,11 @@ T = {
         'c_title': 'Catalysts', 'c_desc': 'The {n} catalysts of Silver Palace at version 1.0: {per}.', 'c_col': 'Catalyst', 'el': 'Element',
         'c_caveat': 'The catalyst names and effects are quoted from game client version 1.0.0.41.',
         'per': '{k} {el}', 'per_any': '{k} for any element', 'join': ', ', 'last': ' and ',
+        'r_h': 'Reactor', 'r_rule': 'Rule', 'r_value': 'Value', 'r_per': 'Different catalysts per character', 'r_cost': '{rp} of the first, second and third catalyst',
+        'r_once': 'Copies of one catalyst in a team', 'r_trig': 'Triggered by', 'r_again': 'Triggered again', 'r_again_v': 'Its duration restarts; its buff does not stack',
+        'r_get': 'Obtained from', 'r_get_v': 'The Advancement Test 「{test}」, quests and other rewards', 'r_cap_h': '{rp} cap of a team', 'r_crisis': 'Crisis Level', 'r_cap': '{rp} cap',
+        'rp': 'Reactor Power', 'test': 'Mental Breakthrough',
+        'i_h': 'Implement slots', 'i_slot': 'Slot', 'i_main': 'Main stat',
         'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
         'fn_sp': 'Game client text of version {v}, as the SilverPalaceWiki repository publishes it',
         'fn_arc': 'English game text, as silverpalacearchive.com publishes it',
@@ -64,6 +78,11 @@ T = {
         'c_title': '催化劑', 'c_desc': '《白銀之城》1.0 版本的 {n} 種催化劑：{per}。', 'c_col': '催化劑', 'el': '屬性',
         'c_caveat': '催化劑的名稱與效果引自 1.0.0.41 版遊戲用戶端。',
         'per': '{el} {k} 種', 'per_any': '{el} {k} 種', 'join': '、', 'last': '、',
+        'r_h': '反應釜', 'r_rule': '規則', 'r_value': '數值', 'r_per': '每位角色可配備的不同催化劑', 'r_cost': '第一、二、三個催化劑消耗的{rp}',
+        'r_once': '同一種催化劑在一支隊伍內可配備', 'r_trig': '觸發時機', 'r_again': '再次觸發', 'r_again_v': '只刷新持續時間，增益不疊加',
+        'r_get': '獲取方式', 'r_get_v': '進階考核任務「{test}」、任務與其他獎勵', 'r_cap_h': '隊伍的{rp}上限', 'r_crisis': '危情等級', 'r_cap': '{rp}上限',
+        'rp': '反應釜功率', 'test': '心境突破',
+        'i_h': '行裝部位', 'i_slot': '部位', 'i_main': '主屬性',
         'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
         'fn_sp': '{v} 版遊戲用戶端文字，由 SilverPalaceWiki 儲存庫公開', 'fn_arc': '',
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}', 'src_arc': '',
@@ -77,8 +96,13 @@ T = {
         'c_title': '催化剂', 'c_desc': '《白银之城》1.0 版本的 {n} 种催化剂：{per}。', 'c_col': '催化剂', 'el': '属性',
         'c_caveat': '催化剂的名称与效果引自 1.0.0.25 版游戏客户端。',
         'per': '{el} {k} 种', 'per_any': '{el} {k} 种', 'join': '、', 'last': '、',
-        'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开', 'fn_sp': '', 'fn_arc': '',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': '', 'src_arc': '',
+        'r_h': '反应釜', 'r_rule': '规则', 'r_value': '数值', 'r_per': '每位角色可装配的不同催化剂', 'r_cost': '第一、二、三个催化剂消耗的{rp}',
+        'r_once': '同一种催化剂在一支队伍内可装配', 'r_trig': '触发时机', 'r_again': '再次触发', 'r_again_v': '只刷新持续时间，增益不叠加',
+        'r_get': '获取方式', 'r_get_v': '进阶考核任务“{test}”、任务与其他奖励', 'r_cap_h': '队伍的{rp}上限', 'r_crisis': '危情等级', 'r_cap': '{rp}上限',
+        'rp': '反应釜功率', 'test': '心境突破',
+        'i_h': '行装部位', 'i_slot': '部位', 'i_main': '主属性',
+        'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开', 'fn_sp': '{v} 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开', 'fn_arc': '',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}', 'src_arc': '',
     },
     'ja': {
         'applies': 'バージョン1.0', 'rarity': 'レアリティ', 'stars': '★{r}', 'cls': 'クラス', 'passive': 'パッシブ', 'refine': '段階', 'effect': '効果', 'type': '種類', 'cap': '最高段階',
@@ -89,6 +113,11 @@ T = {
         'c_title': '触媒', 'c_desc': '『白銀の城』バージョン1.0の触媒{n}種：{per}。', 'c_col': '触媒', 'el': '属性',
         'c_caveat': '触媒の名前と効果はゲームクライアント1.0.0.41版のもの。',
         'per': '{el}{k}種', 'per_any': '{el}{k}種', 'join': '、', 'last': '、',
+        'r_h': 'リアクター', 'r_rule': 'ルール', 'r_value': '値', 'r_per': 'キャラクター1人が装着できる異なる触媒', 'r_cost': '1つ目・2つ目・3つ目の触媒が消費する{rp}',
+        'r_once': '同じ触媒をチーム内で装着できる数', 'r_trig': '発動のタイミング', 'r_again': '再発動', 'r_again_v': '持続時間が更新され、強化効果はスタックしない',
+        'r_get': '入手方法', 'r_get_v': '昇格審査ミッション「{test}」、ミッションと各種報酬', 'r_cap_h': 'チームの{rp}上限', 'r_crisis': 'クライシスレベル', 'r_cap': '{rp}上限',
+        'rp': 'リアクターパワー', 'test': '心境突破',
+        'i_h': '装備の部位', 'i_slot': '部位', 'i_main': 'メインステータス',
         'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
         'fn_sp': 'バージョン{v}のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）', 'fn_arc': '',
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}', 'src_arc': '',
@@ -102,6 +131,11 @@ T = {
         'c_title': '촉매제', 'c_desc': '〈실버 팰리스〉 1.0 버전의 촉매제 {n}종: {per}.', 'c_col': '촉매제', 'el': '속성',
         'c_caveat': '촉매제의 이름과 효과는 게임 클라이언트 1.0.0.41 버전의 것이다.',
         'per': '{el} {k}종', 'per_any': '{el} {k}종', 'join': ', ', 'last': ', ',
+        'r_h': '리액터', 'r_rule': '규칙', 'r_value': '값', 'r_per': '캐릭터 한 명이 장착할 수 있는 서로 다른 촉매제', 'r_cost': '첫째·둘째·셋째 촉매제가 소모하는 {rp}',
+        'r_once': '같은 촉매제를 한 파티에 장착할 수 있는 수', 'r_trig': '발동 시점', 'r_again': '다시 발동', 'r_again_v': '지속시간만 초기화되고 버프는 중첩되지 않는다',
+        'r_get': '획득 방법', 'r_get_v': "진급 시험 퀘스트 '{test}', 퀘스트와 그 밖의 보상", 'r_cap_h': '파티의 {rp} 상한', 'r_crisis': '위기 등급', 'r_cap': '{rp} 상한',
+        'rp': '리액터 출력', 'test': '자아 극복',
+        'i_h': '장비 부위', 'i_slot': '부위', 'i_main': '주 능력치',
         'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
         'fn_sp': '{v} 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개)', 'fn_arc': '',
         'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki: {file}', 'src_arc': '',
@@ -179,8 +213,9 @@ def motives(g, lang, lab):
     write(lang, 'motives', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
-def gear_sets(g, lang, lab):
-    """One table of every set, by id. The count in the description is of the sets whose game data gives a
+def gear_sets(g, lang, lab, sysrec):
+    """One table of every set, by id, then the four Implement slots with the main stat of each
+    (records/systems.json). The count in the description is of the sets whose game data gives a
     stat threshold (records/gametext.json `threshold`, from release-suits.json)."""
     t = T[lang]
     notes = Notes(lang, 'release-suits.json', lab('release-suits.json'))
@@ -188,16 +223,36 @@ def gear_sets(g, lang, lab):
     for s in sorted(g['suits'], key=lambda s: int(s['id'])):
         n = notes.sp(s['sp']) if lang != 'zh-CN' else '[^1]'
         lines.append(f"| 「{inline(s['name'][lang])}」 | 「{inline(s['effect'][lang])}」{n} |")
+    imp = sysrec['implements']
+    n = notes.sp(imp['url'])
+    lines += ['', f"## {t['i_h']}\n", f"| {t['i_slot']}{n} | {t['i_main']}{n} |", '| --- | --- |']
+    for slot in imp['slots']:
+        lines.append(f"| {inline(slot['name'][lang])} | {inline(slot['mainName'][lang])} |")
     lines.append('')
     desc = t['s_desc'].format(n=len(g['suits']), k=sum(s['threshold'] for s in g['suits']))
     write(lang, 'gear-sets', frontmatter(t['s_title'], desc, lang, t['s_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
-def catalysts(g, lang, lab, elements):
-    """One table per element, in the order of records/terms.json, 通用 last; each by id."""
+def catalysts(g, lang, lab, elements, sysrec, words):
+    """The Reactor rules (records/systems.json: catalysts per character, the Reactor Power of each, the
+    team's cap per Crisis Level; the one-per-team, trigger and refresh rules and the Advancement Test
+    from the client's catalyst help text in reactor.json, in the site's words), then one table per
+    element, in the order of records/terms.json, 通用 last; each by id."""
     t = T[lang]
     notes = Notes(lang, 'release-catalysts.json', lab('release-catalysts.json'))
-    lines = []
+    r = sysrec['reactor']
+    n = notes.sp(r['url'])
+    rp = t['rp']
+    lines = [f"## {t['r_h']}\n", f"| {t['r_rule']} | {t['r_value']}{n} |", '| --- | --- |',
+             f"| {t['r_per']} | {r['perCharacter']} |",
+             f"| {t['r_cost'].format(rp=rp)} | {t['join'].join(str(c) for c in r['slotCosts'])} |",
+             f"| {t['r_once']} | 1 |",
+             f"| {t['r_trig']} | {words['奇袭技'][lang]} |",
+             f"| {t['r_again']} | {t['r_again_v']} |",
+             f"| {t['r_get']} | {t['r_get_v'].format(test=t['test'])} |",
+             '', f"### {t['r_cap_h'].format(rp=rp)}\n", f"| {t['r_crisis']}{n} | {t['r_cap'].format(rp=rp)} |", '| --- | --- |']
+    lines += [f"| {c['crisis']} | {c['power']} |" for c in r['powerCaps']]
+    lines.append('')
     for el in elements:
         cs = sorted((c for c in g['catalysts'] if c['element'] == el), key=lambda c: c['id'])
         if not cs:
@@ -236,6 +291,7 @@ P = {
         'm_caveat': "Ascension materials depend on the character; skill and talent materials depend on the character's class.",
         'm_asc': 'Ascension materials', 'm_conc': 'Concentrates', 'm_second': 'Second materials', 'm_third': 'Third materials',
         'm_skill': 'Skill and talent materials', 'm_items': 'Class and shared materials',
+        'obtain': 'Obtained from',
         'mat': 'Material', 'el': 'Element', 'other': 'Other names', 'chars': 'Characters', 'classes': 'Classes', 'all': 'All classes',
         'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
         'fn_sp': 'Game client data and text of version {v}, as the SilverPalaceWiki repository publishes it',
@@ -260,6 +316,7 @@ P = {
         'm_caveat': '突破材料依角色而定；技能與天賦材料依角色的身分而定。',
         'm_asc': '突破材料', 'm_conc': '原液', 'm_second': '第二種材料', 'm_third': '第三種材料',
         'm_skill': '技能與天賦材料', 'm_items': '身分材料與共通材料',
+        'obtain': '獲取途徑',
         'mat': '材料', 'el': '屬性', 'other': '其他語言名稱', 'chars': '角色', 'classes': '身分', 'all': '所有身分',
         'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
         'fn_sp': '{v} 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開',
@@ -284,6 +341,7 @@ P = {
         'm_caveat': '突破材料依角色而定；技能与天赋材料依角色的身份而定。',
         'm_asc': '突破材料', 'm_conc': '原液', 'm_second': '第二种材料', 'm_third': '第三种材料',
         'm_skill': '技能与天赋材料', 'm_items': '身份材料与通用材料',
+        'obtain': '获取途径',
         'mat': '材料', 'el': '属性', 'other': '其他语言名称', 'chars': '角色', 'classes': '身份', 'all': '所有身份',
         'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开',
         'fn_sp': '{v} 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开',
@@ -308,6 +366,7 @@ P = {
         'm_caveat': '突破素材はキャラクターごとに、スキル・天賦素材はキャラクターのクラスごとに決まる。',
         'm_asc': '突破素材', 'm_conc': '原液', 'm_second': '2つ目の素材', 'm_third': '3つ目の素材',
         'm_skill': 'スキル・天賦素材', 'm_items': 'クラス素材と共通素材',
+        'obtain': '入手方法',
         'mat': '素材', 'el': '属性', 'other': '他の言語での名前', 'chars': 'キャラクター', 'classes': 'クラス', 'all': '全クラス',
         'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
         'fn_sp': 'バージョン{v}のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）',
@@ -332,6 +391,7 @@ P = {
         'm_caveat': '돌파 재료는 캐릭터마다, 스킬·특성 재료는 캐릭터의 클래스마다 정해진다.',
         'm_asc': '돌파 재료', 'm_conc': '원액', 'm_second': '두 번째 재료', 'm_third': '세 번째 재료',
         'm_skill': '스킬·특성 재료', 'm_items': '클래스 재료와 공통 재료',
+        'obtain': '획득 경로',
         'mat': '재료', 'el': '속성', 'other': '다른 언어 이름', 'chars': '캐릭터', 'classes': '클래스', 'all': '모든 클래스',
         'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
         'fn_sp': '{v} 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개)',
@@ -453,7 +513,7 @@ def progression(prog, g, lang, lab, hand):
     write(lang, 'character-progression', frontmatter(t['p_title'], desc, lang, t['p_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
-def upgrade_materials(prog, g, lang, lab, elements):
+def upgrade_materials(prog, g, lang, lab, elements, sysrec):
     t = P[lang]
     names = char_names(lang)
     notes = SourceNotes(lang)
@@ -481,15 +541,21 @@ def upgrade_materials(prog, g, lang, lab, elements):
     def name_cell(i):
         url = M[str(i)]['sp']
         return mat(prog, i, lang) + notes.sp(url)
+    srcs = sysrec['materialSources']
+
+    def got(i):
+        # The client's access paths (获取途径) of the material, in its order.
+        return t['comma'].join(f"「{inline(x[lang])}」" for x in srcs['materials'][str(i)])
+    sm = notes.sp(srcs['url'])
     ids = sorted(M, key=int)
-    out = [f"## {t['m_asc']}\n", f"### {t['m_conc']}\n", f"| {t['mat']} | {t['el']}{lab_r} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+    out = [f"## {t['m_asc']}\n", f"### {t['m_conc']}\n", f"| {t['mat']} | {t['el']}{lab_r} | {t['other']} | {t['obtain']}{sm} | {t['chars']} |", '| --- | --- | --- | --- | --- |']
     order = list(elements)
     for i in sorted((i for i in ids if M[i]['kind'] == 'concentrate'), key=lambda i: order.index(M[i]['element'])):
-        out.append(f"| {name_cell(i)} | {elements[M[i]['element']][lang]} | {other(i)} | {who(M[i]['characters'], True)} |")
-    out += ['', f"### {t['m_second']}\n", f"| {t['mat']} | {t['other']} | {t['chars']} |", '| --- | --- | --- |']
+        out.append(f"| {name_cell(i)} | {elements[M[i]['element']][lang]} | {other(i)} | {got(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"### {t['m_second']}\n", f"| {t['mat']} | {t['other']} | {t['obtain']}{sm} | {t['chars']} |", '| --- | --- | --- | --- |']
     for i in (i for i in ids if M[i]['kind'] == 'second'):
-        out.append(f"| {name_cell(i)} | {other(i)} | {who(M[i]['characters'], True)} |")
-    out += ['', f"### {t['m_third']}\n", f"| {t['mat']} | {t['grade_col']} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+        out.append(f"| {name_cell(i)} | {other(i)} | {got(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"### {t['m_third']}\n", f"| {t['mat']} | {t['grade_col']} | {t['other']} | {t['obtain']}{sm} | {t['chars']} |", '| --- | --- | --- | --- | --- |']
     # Third materials: by family (the grade-1 material's id order), then grade.
     fams = []
     for i in ids:
@@ -498,15 +564,15 @@ def upgrade_materials(prog, g, lang, lab, elements):
     for f in fams:
         members = sorted((i for i in ids if M[i]['kind'] == 'third' and M[i]['characters'] == f), key=lambda i: M[i]['rank'])
         for i in members:
-            out.append(f"| {name_cell(i)} | {M[i]['rank']} | {other(i)} | {who(M[i]['characters'], True)} |")
-    out += ['', f"## {t['m_skill']}\n", f"| {t['mat']} | {t['cls']}{lab_r}{lab_t} | {t['grade_col']} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- | --- |']
+            out.append(f"| {name_cell(i)} | {M[i]['rank']} | {other(i)} | {got(i)} | {who(M[i]['characters'], True)} |")
+    out += ['', f"## {t['m_skill']}\n", f"| {t['mat']} | {t['cls']}{lab_r}{lab_t} | {t['grade_col']} | {t['other']} | {t['obtain']}{sm} | {t['chars']} |", '| --- | --- | --- | --- | --- | --- |']
     for cls, x in prog['classes'].items():
         for n, i in enumerate(x['family'], 1):
-            out.append(f"| {name_cell(i)} | {g['professions'][cls][lang]} | {n} | {other(i)} | {who(M[str(i)]['characters'], False)} |")
-    out += ['', f"### {t['m_items']}\n", f"| {t['mat']} | {t['classes']}{lab_r}{lab_t} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
+            out.append(f"| {name_cell(i)} | {g['professions'][cls][lang]} | {n} | {other(i)} | {got(i)} | {who(M[str(i)]['characters'], False)} |")
+    out += ['', f"### {t['m_items']}\n", f"| {t['mat']} | {t['classes']}{lab_r}{lab_t} | {t['other']} | {t['obtain']}{sm} | {t['chars']} |", '| --- | --- | --- | --- | --- |']
     for i in sorted({x['item'] for x in prog['classes'].values()}) + [int(SHARED)]:
         classes = [g['professions'][c][lang] for c, x in prog['classes'].items() if x['item'] == i]
-        out.append(f"| {name_cell(i)} | {t['comma'].join(classes) if str(i) != SHARED else t['all']} | {other(i)} | {who(M[str(i)]['characters'], False)} |")
+        out.append(f"| {name_cell(i)} | {t['comma'].join(classes) if str(i) != SHARED else t['all']} | {other(i)} | {got(i)} | {who(M[str(i)]['characters'], False)} |")
     out.append('')
     desc = t['m_desc'].format(n=len(M))
     write(lang, 'upgrade-materials', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
@@ -522,12 +588,13 @@ def main():
         return LAB.format(file=file, **pins)
     prog = json.loads((ROOT / 'records' / 'progression.json').read_text())
     hand = json.loads((ROOT / 'records' / 'community-names.json').read_text())
+    sysrec = systems_record()
     for lang in T:
         motives(g, lang, lab)
-        gear_sets(g, lang, lab)
-        catalysts(g, lang, lab, elements)
+        gear_sets(g, lang, lab, sysrec)
+        catalysts(g, lang, lab, elements, sysrec, hand['words'])
         progression(prog, g, lang, lab, hand)
-        upgrade_materials(prog, g, lang, lab, terms['element'])
+        upgrade_materials(prog, g, lang, lab, terms['element'], sysrec)
     print(f"{len(g['motives'])} Motives, {len(g['suits'])} gear sets, {len(g['catalysts'])} catalysts, "
           f"character progression, {len(prog['materials'])} upgrade materials, in {len(T)} languages")
 

@@ -1,6 +1,6 @@
 ---
 title: "시스템"
-description: "〈실버 팰리스〉 1.0 버전의 시스템: 전투, 속성, 공연과 독백, 탐정의 지령, 서버, 사양, 동기, 장비 세트, 촉매제, 육성, 육성 재료."
+description: "〈실버 팰리스〉 1.0 버전의 시스템: 일곱 속성의 전투, 공연과 독백, 탐정의 지령, 장비와 촉매제, 육성, 챌린지 156개, 선물."
 appliesTo: "1.0 버전"
 caveat: "공연·독백 기간과 「탐정의 지령」 수행 기록의 초기화 시각은 서버 시간이며, 네 서버마다 다르다."
 lastVerified: 2026-12-15
@@ -23,6 +23,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
+  - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/dungeons_wiki_data.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+  - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
 ---
 
 | 시스템 | 요약 |
@@ -38,8 +42,12 @@ sources:
 | [촉매제](/ko/systems/catalysts/) | 촉매제 21종: 연소 6종, 전격 5종, 중력 4종, 공통 6종[^3] |
 | [캐릭터 육성](/ko/systems/character-progression/) | 캐릭터마다 돌파 6회, 스킬 레벨 10까지, 특성 노드 12개[^4] |
 | [육성 재료](/ko/systems/upgrade-materials/) | 클래스별 스킬·특성 재료 27종과 캐릭터별 돌파 재료[^4] |
+| [챌린지](/ko/systems/challenges/) | 26개 그룹 156개 스테이지와 각 스테이지의 위기 등급·보상[^5] |
+| [선물](/ko/systems/gifts/) | 교감도를 올리는 선물 27종과 각 선물을 선호하는 캐릭터[^6] |
 
 [^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^4]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^5]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
+[^6]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)

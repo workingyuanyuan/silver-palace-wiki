@@ -11,6 +11,29 @@ sources:
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json
 ---
 
+## Reactor
+
+| Rule | Value[^2] |
+| --- | --- |
+| Different catalysts per character | 3 |
+| Reactor Power of the first, second and third catalyst | 1, 2, 4 |
+| Copies of one catalyst in a team | 1 |
+| Triggered by | Tactical Assault |
+| Triggered again | Its duration restarts; its buff does not stack |
+| Obtained from | The Advancement Test 「Mental Breakthrough」, quests and other rewards |
+
+### Reactor Power cap of a team
+
+| Crisis Level[^2] | Reactor Power cap |
+| --- | --- |
+| 1 | 1 |
+| 2 | 3 |
+| 3 | 7 |
+| 4 | 14 |
+| 5 | 14 |
+| 6 | 14 |
+| 7 | 14 |
+
 ## Ignis
 
 | Catalyst[^1] | Effect |

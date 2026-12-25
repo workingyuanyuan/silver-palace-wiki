@@ -30,5 +30,14 @@ sources:
 | 「Born With a Silver Spoon」 | 「Increases the holder's Ultimate Charge Efficiency by 18%. When the holder unleashes their Ultimate, increases the ATK of all characters in the team by 12% for 50s.」[^2] |
 | 「Flora and Fate」 | 「When the holder deals Ignis DMG, increases the ATK of all other characters in the team who share the same Reactor Attribute by 12% for 50s.」[^2] |
 
+## Implement slots
+
+| Slot[^2] | Main stat[^2] |
+| --- | --- |
+| Head | HP |
+| Neck | ATK |
+| Secondary Weapon | HP |
+| Accessory | DEF |
+
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json)

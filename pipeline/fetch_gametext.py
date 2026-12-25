@@ -9,7 +9,8 @@ global client data and text, every text a dict keyed zh, en, ko, zhtw, ja, ...),
 records/pins.json `sp`, through https://raw.githubusercontent.com/<repo>/<commit>/<path>/<file>:
   - each file of `sp.files` in `sp.path` (WikiOutput/): characters.json (skills, 本性, classes, stats,
     level-up, ascension and talent costs), motives.json, equipment.json (gear sets, the equipment
-    categories 行装 and 启示), reactor.json (catalysts), items.json (material names, item types)
+    categories 行装 and 启示), reactor.json (catalysts), items.json (material names, item types, access paths), dungeons_wiki_data.json (Challenges;
+    pipeline/build_wikidata.py)
     -> cache/gametext/sp/<commit>/<file>
   - wiki/public/version.json, whose `version` must equal `sp.gameVersion`
     -> cache/gametext/sp/<commit>/version.json

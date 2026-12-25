@@ -1,0 +1,6352 @@
+{
+ "commit": "fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88",
+ "gameVersion": "1.0.0.41",
+ "repo": "mc-ctrl/SilverPalaceWiki",
+ "path": "WikiOutput",
+ "file": "dungeons_wiki_data.json",
+ "tabs": [
+  {
+   "id": 3,
+   "name": {
+    "en": "Daily Routine",
+    "zh-TW": "日常鍛煉",
+    "zh-CN": "日常筹备",
+    "ja": "デイリータスク",
+    "ko": "일상 준비"
+   },
+   "groups": [
+    {
+     "id": 20101,
+     "name": {
+      "en": "Combat Training",
+      "zh-TW": "實戰鍛煉",
+      "zh-CN": "实战锻炼",
+      "ja": "実戦訓練",
+      "ko": "실전 훈련"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 201011,
+       "name": {
+        "en": "Combat Training I",
+        "zh-TW": "實戰鍛煉・一階",
+        "zh-CN": "实战锻炼·一阶",
+        "ja": "実戦訓練 Ⅰ",
+        "ko": "실전 훈련·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 5,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "11201001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 201012,
+       "name": {
+        "en": "Combat Training II",
+        "zh-TW": "實戰鍛煉・二階",
+        "zh-CN": "实战锻炼·二阶",
+        "ja": "実戦訓練 Ⅱ",
+        "ko": "실전 훈련·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 29,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "11201001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 201013,
+       "name": {
+        "en": "Combat Training III",
+        "zh-TW": "實戰鍛煉・三階",
+        "zh-CN": "实战锻炼·三阶",
+        "ja": "実戦訓練 Ⅲ",
+        "ko": "실전 훈련·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 35,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201004"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 201014,
+       "name": {
+        "en": "Combat Training IV",
+        "zh-TW": "實戰鍛煉・四階",
+        "zh-CN": "实战锻炼·四阶",
+        "ja": "実戦訓練 Ⅳ",
+        "ko": "실전 훈련·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 41,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201004"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 201015,
+       "name": {
+        "en": "Combat Training V",
+        "zh-TW": "實戰鍛煉・五階",
+        "zh-CN": "实战锻炼·五阶",
+        "ja": "実戦訓練 Ⅴ",
+        "ko": "실전 훈련·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 53,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201004"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 201016,
+       "name": {
+        "en": "Combat Training VI",
+        "zh-TW": "實戰鍛煉・六階",
+        "zh-CN": "实战锻炼·六阶",
+        "ja": "実戦訓練 Ⅵ",
+        "ko": "실전 훈련·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 61,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11201004"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20102,
+     "name": {
+      "en": "Motive Analysis",
+      "zh-TW": "動機分析",
+      "zh-CN": "动机分析",
+      "ja": "モーティヴ分析",
+      "ko": "동기 분석"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 201021,
+       "name": {
+        "en": "Motive Analysis I",
+        "zh-TW": "動機分析・一階",
+        "zh-CN": "动机分析·一阶",
+        "ja": "モーティヴ分析 Ⅰ",
+        "ko": "동기 분석·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 5,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "12220001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 201022,
+       "name": {
+        "en": "Motive Analysis II",
+        "zh-TW": "動機分析・二階",
+        "zh-CN": "动机分析·二阶",
+        "ja": "モーティヴ分析 Ⅱ",
+        "ko": "동기 분석·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 29,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "12220001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 201023,
+       "name": {
+        "en": "Motive Analysis III",
+        "zh-TW": "動機分析・三階",
+        "zh-CN": "动机分析·三阶",
+        "ja": "モーティヴ分析 Ⅲ",
+        "ko": "동기 분석·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 35,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12250001"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 201024,
+       "name": {
+        "en": "Motive Analysis IV",
+        "zh-TW": "動機分析・四階",
+        "zh-CN": "动机分析·四阶",
+        "ja": "モーティヴ分析 Ⅳ",
+        "ko": "동기 분석·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 41,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12250001"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 201025,
+       "name": {
+        "en": "Motive Analysis V",
+        "zh-TW": "動機分析・五階",
+        "zh-CN": "动机分析·五阶",
+        "ja": "モーティヴ分析 Ⅴ",
+        "ko": "동기 분석·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 53,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12250001"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 201026,
+       "name": {
+        "en": "Motive Analysis VI",
+        "zh-TW": "動機分析・六階",
+        "zh-CN": "动机分析·六阶",
+        "ja": "モーティヴ分析 Ⅵ",
+        "ko": "동기 분석·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 61,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "12250001"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20103,
+     "name": {
+      "en": "Funds Gathering",
+      "zh-TW": "資金籌集",
+      "zh-CN": "资金筹集",
+      "ja": "資金調達",
+      "ko": "자금 조달"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 201031,
+       "name": {
+        "en": "Funds Gathering I",
+        "zh-TW": "資金籌集・一階",
+        "zh-CN": "资金筹集·一阶",
+        "ja": "資金調達 Ⅰ",
+        "ko": "자금 조달·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 5,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 33000
+        }
+       ]
+      },
+      {
+       "id": 201032,
+       "name": {
+        "en": "Funds Gathering II",
+        "zh-TW": "資金籌集・二階",
+        "zh-CN": "资金筹集·二阶",
+        "ja": "資金調達 Ⅱ",
+        "ko": "자금 조달·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 29,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 46500
+        }
+       ]
+      },
+      {
+       "id": 201033,
+       "name": {
+        "en": "Funds Gathering III",
+        "zh-TW": "資金籌集・三階",
+        "zh-CN": "资金筹集·三阶",
+        "ja": "資金調達 Ⅲ",
+        "ko": "자금 조달·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 35,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 61500
+        }
+       ]
+      },
+      {
+       "id": 201034,
+       "name": {
+        "en": "Funds Gathering IV",
+        "zh-TW": "資金籌集・四階",
+        "zh-CN": "资金筹集·四阶",
+        "ja": "資金調達 Ⅳ",
+        "ko": "자금 조달·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 41,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 76500
+        }
+       ]
+      },
+      {
+       "id": 201035,
+       "name": {
+        "en": "Funds Gathering V",
+        "zh-TW": "資金籌集・五階",
+        "zh-CN": "资金筹集·五阶",
+        "ja": "資金調達 Ⅴ",
+        "ko": "자금 조달·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 53,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 90000
+        }
+       ]
+      },
+      {
+       "id": 201036,
+       "name": {
+        "en": "Funds Gathering VI",
+        "zh-TW": "資金籌集・六階",
+        "zh-CN": "资金筹集·六阶",
+        "ja": "資金調達 Ⅵ",
+        "ko": "자금 조달·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 61,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "1",
+         "count": 100000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": {
+    "en": "Potential Exploration",
+    "zh-TW": "潛質探索",
+    "zh-CN": "潜质探索",
+    "ja": "ポテンシャル探索",
+    "ko": "잠재 능력 탐색"
+   },
+   "groups": [
+    {
+     "id": 20601,
+     "name": {
+      "en": "Experimentum Ignis",
+      "zh-TW": "燃燒實驗",
+      "zh-CN": "燃烧实验",
+      "ja": "燃焼実験",
+      "ko": "연소 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206011,
+       "name": {
+        "en": "Experimentum Ignis I",
+        "zh-TW": "燃燒實驗・一階",
+        "zh-CN": "燃烧实验·一阶",
+        "ja": "燃焼実験 Ⅰ",
+        "ko": "연소 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206012,
+       "name": {
+        "en": "Experimentum Ignis II",
+        "zh-TW": "燃燒實驗・二階",
+        "zh-CN": "燃烧实验·二阶",
+        "ja": "燃焼実験 Ⅱ",
+        "ko": "연소 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206013,
+       "name": {
+        "en": "Experimentum Ignis III",
+        "zh-TW": "燃燒實驗・三階",
+        "zh-CN": "燃烧实验·三阶",
+        "ja": "燃焼実験 Ⅲ",
+        "ko": "연소 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206014,
+       "name": {
+        "en": "Experimentum Ignis IV",
+        "zh-TW": "燃燒實驗・四階",
+        "zh-CN": "燃烧实验·四阶",
+        "ja": "燃焼実験 Ⅳ",
+        "ko": "연소 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206015,
+       "name": {
+        "en": "Experimentum Ignis V",
+        "zh-TW": "燃燒實驗・五階",
+        "zh-CN": "燃烧实验·五阶",
+        "ja": "燃焼実験 Ⅴ",
+        "ko": "연소 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206016,
+       "name": {
+        "en": "Experimentum Ignis VI",
+        "zh-TW": "燃燒實驗・六階",
+        "zh-CN": "燃烧实验·六阶",
+        "ja": "燃焼実験 Ⅵ",
+        "ko": "연소 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20602,
+     "name": {
+      "en": "Experimentum Glaciei",
+      "zh-TW": "凝結實驗",
+      "zh-CN": "凝结实验",
+      "ja": "凍結実験",
+      "ko": "응결 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206021,
+       "name": {
+        "en": "Experimentum Glaciei I",
+        "zh-TW": "凝結實驗・一階",
+        "zh-CN": "凝结实验·一阶",
+        "ja": "凍結実験 Ⅰ",
+        "ko": "응결 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206022,
+       "name": {
+        "en": "Experimentum Glaciei II",
+        "zh-TW": "凝結實驗・二階",
+        "zh-CN": "凝结实验·二阶",
+        "ja": "凍結実験 Ⅱ",
+        "ko": "응결 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206023,
+       "name": {
+        "en": "Experimentum Glaciei III",
+        "zh-TW": "凝結實驗・三階",
+        "zh-CN": "凝结实验·三阶",
+        "ja": "凍結実験 Ⅲ",
+        "ko": "응결 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206024,
+       "name": {
+        "en": "Experimentum Glaciei IV",
+        "zh-TW": "凝結實驗・四階",
+        "zh-CN": "凝结实验·四阶",
+        "ja": "凍結実験 Ⅳ",
+        "ko": "응결 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206025,
+       "name": {
+        "en": "Experimentum Glaciei V",
+        "zh-TW": "凝結實驗・五階",
+        "zh-CN": "凝结实验·五阶",
+        "ja": "凍結実験 Ⅴ",
+        "ko": "응결 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206026,
+       "name": {
+        "en": "Experimentum Glaciei VI",
+        "zh-TW": "凝結實驗・六階",
+        "zh-CN": "凝结实验·六阶",
+        "ja": "凍結実験 Ⅵ",
+        "ko": "응결 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740002"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20603,
+     "name": {
+      "en": "Experimentum Fulminis",
+      "zh-TW": "電激實驗",
+      "zh-CN": "电激实验",
+      "ja": "電撃実験",
+      "ko": "전격 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206031,
+       "name": {
+        "en": "Experimentum Fulminis I",
+        "zh-TW": "電激實驗・一階",
+        "zh-CN": "电激实验·一阶",
+        "ja": "電撃実験 Ⅰ",
+        "ko": "전격 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206032,
+       "name": {
+        "en": "Experimentum Fulminis II",
+        "zh-TW": "電激實驗・二階",
+        "zh-CN": "电激实验·二阶",
+        "ja": "電撃実験 Ⅱ",
+        "ko": "전격 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206033,
+       "name": {
+        "en": "Experimentum Fulminis III",
+        "zh-TW": "電激實驗・三階",
+        "zh-CN": "电激实验·三阶",
+        "ja": "電撃実験 Ⅲ",
+        "ko": "전격 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206034,
+       "name": {
+        "en": "Experimentum Fulminis IV",
+        "zh-TW": "電激實驗・四階",
+        "zh-CN": "电激实验·四阶",
+        "ja": "電撃実験 Ⅳ",
+        "ko": "전격 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206035,
+       "name": {
+        "en": "Experimentum Fulminis V",
+        "zh-TW": "電激實驗・五階",
+        "zh-CN": "电激实验·五阶",
+        "ja": "電撃実験 Ⅴ",
+        "ko": "전격 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206036,
+       "name": {
+        "en": "Experimentum Fulminis VI",
+        "zh-TW": "電激實驗・六階",
+        "zh-CN": "电激实验·六阶",
+        "ja": "電撃実験 Ⅵ",
+        "ko": "전격 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740003"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20604,
+     "name": {
+      "en": "Experimentum Gravitatis",
+      "zh-TW": "重力實驗",
+      "zh-CN": "重力实验",
+      "ja": "重力実験",
+      "ko": "중력 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206041,
+       "name": {
+        "en": "Experimentum Gravitatis I",
+        "zh-TW": "重力實驗・一階",
+        "zh-CN": "重力实验·一阶",
+        "ja": "重力実験 Ⅰ",
+        "ko": "중력 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206042,
+       "name": {
+        "en": "Experimentum Gravitatis II",
+        "zh-TW": "重力實驗・二階",
+        "zh-CN": "重力实验·二阶",
+        "ja": "重力実験 Ⅱ",
+        "ko": "중력 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206043,
+       "name": {
+        "en": "Experimentum Gravitatis III",
+        "zh-TW": "重力實驗・三階",
+        "zh-CN": "重力实验·三阶",
+        "ja": "重力実験 Ⅲ",
+        "ko": "중력 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206044,
+       "name": {
+        "en": "Experimentum Gravitatis IV",
+        "zh-TW": "重力實驗・四階",
+        "zh-CN": "重力实验·四阶",
+        "ja": "重力実験 Ⅳ",
+        "ko": "중력 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206045,
+       "name": {
+        "en": "Experimentum Gravitatis V",
+        "zh-TW": "重力實驗・五階",
+        "zh-CN": "重力实验·五阶",
+        "ja": "重力実験 Ⅴ",
+        "ko": "중력 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206046,
+       "name": {
+        "en": "Experimentum Gravitatis VI",
+        "zh-TW": "重力實驗・六階",
+        "zh-CN": "重力实验·六阶",
+        "ja": "重力実験 Ⅵ",
+        "ko": "중력 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740004"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20605,
+     "name": {
+      "en": "Experimentum Radiationis",
+      "zh-TW": "輻射實驗",
+      "zh-CN": "辐射实验",
+      "ja": "輝核実験",
+      "ko": "방사 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206051,
+       "name": {
+        "en": "Experimentum Radiationis I",
+        "zh-TW": "輻射實驗・一階",
+        "zh-CN": "辐射实验·一阶",
+        "ja": "輝核実験 Ⅰ",
+        "ko": "방사 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206052,
+       "name": {
+        "en": "Experimentum Radiationis II",
+        "zh-TW": "輻射實驗・二階",
+        "zh-CN": "辐射实验·二阶",
+        "ja": "輝核実験 Ⅱ",
+        "ko": "방사 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206053,
+       "name": {
+        "en": "Experimentum Radiationis III",
+        "zh-TW": "輻射實驗・三階",
+        "zh-CN": "辐射实验·三阶",
+        "ja": "輝核実験 Ⅲ",
+        "ko": "방사 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206054,
+       "name": {
+        "en": "Experimentum Radiationis IV",
+        "zh-TW": "輻射實驗・四階",
+        "zh-CN": "辐射实验·四阶",
+        "ja": "輝核実験 Ⅳ",
+        "ko": "방사 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206055,
+       "name": {
+        "en": "Experimentum Radiationis V",
+        "zh-TW": "輻射實驗・五階",
+        "zh-CN": "辐射实验·五阶",
+        "ja": "輝核実験 Ⅴ",
+        "ko": "방사 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206056,
+       "name": {
+        "en": "Experimentum Radiationis VI",
+        "zh-TW": "輻射實驗・六階",
+        "zh-CN": "辐射实验·六阶",
+        "ja": "輝核実験 Ⅵ",
+        "ko": "방사 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740005"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20606,
+     "name": {
+      "en": "Experimentum Albi",
+      "zh-TW": "純化實驗",
+      "zh-CN": "纯化实验",
+      "ja": "純化実験",
+      "ko": "정화 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206061,
+       "name": {
+        "en": "Experimentum Albi I",
+        "zh-TW": "純化實驗・一階",
+        "zh-CN": "纯化实验·一阶",
+        "ja": "純化実験 Ⅰ",
+        "ko": "정화 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206062,
+       "name": {
+        "en": "Experimentum Albi II",
+        "zh-TW": "純化實驗・二階",
+        "zh-CN": "纯化实验·二阶",
+        "ja": "純化実験 Ⅱ",
+        "ko": "정화 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206063,
+       "name": {
+        "en": "Experimentum Albi III",
+        "zh-TW": "純化實驗・三階",
+        "zh-CN": "纯化实验·三阶",
+        "ja": "純化実験 Ⅲ",
+        "ko": "정화 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206064,
+       "name": {
+        "en": "Experimentum Albi IV",
+        "zh-TW": "純化實驗・四階",
+        "zh-CN": "纯化实验·四阶",
+        "ja": "純化実験 Ⅳ",
+        "ko": "정화 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206065,
+       "name": {
+        "en": "Experimentum Albi V",
+        "zh-TW": "純化實驗・五階",
+        "zh-CN": "纯化实验·五阶",
+        "ja": "純化実験 Ⅴ",
+        "ko": "정화 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206066,
+       "name": {
+        "en": "Experimentum Albi VI",
+        "zh-TW": "純化實驗・六階",
+        "zh-CN": "纯化实验·六阶",
+        "ja": "純化実験 Ⅵ",
+        "ko": "정화 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740006"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20607,
+     "name": {
+      "en": "Experimentum Ferruginis",
+      "zh-TW": "腐化實驗",
+      "zh-CN": "腐化实验",
+      "ja": "腐食実験",
+      "ko": "부식 실험"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 206071,
+       "name": {
+        "en": "Experimentum Ferruginis I",
+        "zh-TW": "腐化實驗・一階",
+        "zh-CN": "腐化实验·一阶",
+        "ja": "腐食実験 Ⅰ",
+        "ko": "부식 실험·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 20,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 206072,
+       "name": {
+        "en": "Experimentum Ferruginis II",
+        "zh-TW": "腐化實驗・二階",
+        "zh-CN": "腐化实验·二阶",
+        "ja": "腐食実験 Ⅱ",
+        "ko": "부식 실험·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 30,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 206073,
+       "name": {
+        "en": "Experimentum Ferruginis III",
+        "zh-TW": "腐化實驗・三階",
+        "zh-CN": "腐化实验·三阶",
+        "ja": "腐食実験 Ⅲ",
+        "ko": "부식 실험·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 206074,
+       "name": {
+        "en": "Experimentum Ferruginis IV",
+        "zh-TW": "腐化實驗・四階",
+        "zh-CN": "腐化实验·四阶",
+        "ja": "腐食実験 Ⅳ",
+        "ko": "부식 실험·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 50,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 206075,
+       "name": {
+        "en": "Experimentum Ferruginis V",
+        "zh-TW": "腐化實驗・五階",
+        "zh-CN": "腐化实验·五阶",
+        "ja": "腐食実験 Ⅴ",
+        "ko": "부식 실험·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 60,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 206076,
+       "name": {
+        "en": "Experimentum Ferruginis VI",
+        "zh-TW": "腐化實驗・六階",
+        "zh-CN": "腐化实验·六阶",
+        "ja": "腐食実験 Ⅵ",
+        "ko": "부식 실험·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 70,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11740007"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": {
+    "en": "Implement Overhaul",
+    "zh-TW": "行裝整理",
+    "zh-CN": "行装整顿",
+    "ja": "装備整備",
+    "ko": "장비 재정비"
+   },
+   "groups": [
+    {
+     "id": 20401,
+     "name": {
+      "en": "Wolf King's Hunt",
+      "zh-TW": "狼王的狩獵",
+      "zh-CN": "狼王的狩猎",
+      "ja": "狼王の狩猟",
+      "ko": "늑대왕의 사냥"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204011,
+       "name": {
+        "en": "Wolf King's Hunt I",
+        "zh-TW": "狼王的狩獵・一階",
+        "zh-CN": "狼王的狩猎·一阶",
+        "ja": "狼王の狩猟 Ⅰ",
+        "ko": "늑대왕의 사냥·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010013"
+        },
+        {
+         "item": "72010006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204012,
+       "name": {
+        "en": "Wolf King's Hunt II",
+        "zh-TW": "狼王的狩獵・二階",
+        "zh-CN": "狼王的狩猎·二阶",
+        "ja": "狼王の狩猟 Ⅱ",
+        "ko": "늑대왕의 사냥·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020013"
+        },
+        {
+         "item": "72020006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204013,
+       "name": {
+        "en": "Wolf King's Hunt III",
+        "zh-TW": "狼王的狩獵・三階",
+        "zh-CN": "狼王的狩猎·三阶",
+        "ja": "狼王の狩猟 Ⅲ",
+        "ko": "늑대왕의 사냥·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030013"
+        },
+        {
+         "item": "72030006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204014,
+       "name": {
+        "en": "Wolf King's Hunt IV",
+        "zh-TW": "狼王的狩獵・四階",
+        "zh-CN": "狼王的狩猎·四阶",
+        "ja": "狼王の狩猟 Ⅳ",
+        "ko": "늑대왕의 사냥·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040013"
+        },
+        {
+         "item": "72040006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204015,
+       "name": {
+        "en": "Wolf King's Hunt V",
+        "zh-TW": "狼王的狩獵・五階",
+        "zh-CN": "狼王的狩猎·五阶",
+        "ja": "狼王の狩猟 Ⅴ",
+        "ko": "늑대왕의 사냥·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050013"
+        },
+        {
+         "item": "72050006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204016,
+       "name": {
+        "en": "Wolf King's Hunt VI",
+        "zh-TW": "狼王的狩獵・六階",
+        "zh-CN": "狼王的狩猎·六阶",
+        "ja": "狼王の狩猟 Ⅵ",
+        "ko": "늑대왕의 사냥·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060013"
+        },
+        {
+         "item": "72060006"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20402,
+     "name": {
+      "en": "Superintendence",
+      "zh-TW": "督察的管制",
+      "zh-CN": "督察的管制",
+      "ja": "監察官の統制",
+      "ko": "감독관의 통제"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204021,
+       "name": {
+        "en": "Superintendence I",
+        "zh-TW": "督察的管制・一階",
+        "zh-CN": "督察的管制·一阶",
+        "ja": "監察官の統制 Ⅰ",
+        "ko": "감독관의 통제·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010010"
+        },
+        {
+         "item": "72010011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204022,
+       "name": {
+        "en": "Superintendence II",
+        "zh-TW": "督察的管制・二階",
+        "zh-CN": "督察的管制·二阶",
+        "ja": "監察官の統制 Ⅱ",
+        "ko": "감독관의 통제·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020010"
+        },
+        {
+         "item": "72020011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204023,
+       "name": {
+        "en": "Superintendence III",
+        "zh-TW": "督察的管制・三階",
+        "zh-CN": "督察的管制·三阶",
+        "ja": "監察官の統制 Ⅲ",
+        "ko": "감독관의 통제·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030010"
+        },
+        {
+         "item": "72030011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204024,
+       "name": {
+        "en": "Superintendence IV",
+        "zh-TW": "督察的管制・四階",
+        "zh-CN": "督察的管制·四阶",
+        "ja": "監察官の統制 Ⅳ",
+        "ko": "감독관의 통제·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040010"
+        },
+        {
+         "item": "72040011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204025,
+       "name": {
+        "en": "Superintendence V",
+        "zh-TW": "督察的管制・五階",
+        "zh-CN": "督察的管制·五阶",
+        "ja": "監察官の統制 Ⅴ",
+        "ko": "감독관의 통제·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050010"
+        },
+        {
+         "item": "72050011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204026,
+       "name": {
+        "en": "Superintendence VI",
+        "zh-TW": "督察的管制・六階",
+        "zh-CN": "督察的管制·六阶",
+        "ja": "監察官の統制 Ⅵ",
+        "ko": "감독관의 통제·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060010"
+        },
+        {
+         "item": "72060011"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20403,
+     "name": {
+      "en": "Rebels' Turmoil",
+      "zh-TW": "亂黨的騷動",
+      "zh-CN": "乱党的骚动",
+      "ja": "反逆者の騒動",
+      "ko": "불량아들의 소동"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204031,
+       "name": {
+        "en": "Rebels' Turmoil I",
+        "zh-TW": "亂黨的騷動・一階",
+        "zh-CN": "乱党的骚动·一阶",
+        "ja": "反逆者の騒動 Ⅰ",
+        "ko": "불량아들의 소동·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010002"
+        },
+        {
+         "item": "72010008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204032,
+       "name": {
+        "en": "Rebels' Turmoil II",
+        "zh-TW": "亂黨的騷動・二階",
+        "zh-CN": "乱党的骚动·二阶",
+        "ja": "反逆者の騒動 Ⅱ",
+        "ko": "불량아들의 소동·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020002"
+        },
+        {
+         "item": "72020008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204033,
+       "name": {
+        "en": "Rebels' Turmoil III",
+        "zh-TW": "亂黨的騷動・三階",
+        "zh-CN": "乱党的骚动·三阶",
+        "ja": "反逆者の騒動 Ⅲ",
+        "ko": "불량아들의 소동·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030002"
+        },
+        {
+         "item": "72030008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204034,
+       "name": {
+        "en": "Rebels' Turmoil IV",
+        "zh-TW": "亂黨的騷動・四階",
+        "zh-CN": "乱党的骚动·四阶",
+        "ja": "反逆者の騒動 Ⅳ",
+        "ko": "불량아들의 소동·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040002"
+        },
+        {
+         "item": "72040008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204035,
+       "name": {
+        "en": "Rebels' Turmoil V",
+        "zh-TW": "亂黨的騷動・五階",
+        "zh-CN": "乱党的骚动·五阶",
+        "ja": "反逆者の騒動 Ⅴ",
+        "ko": "불량아들의 소동·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050002"
+        },
+        {
+         "item": "72050008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204036,
+       "name": {
+        "en": "Rebels' Turmoil VI",
+        "zh-TW": "亂黨的騷動・六階",
+        "zh-CN": "乱党的骚动·六阶",
+        "ja": "反逆者の騒動 Ⅵ",
+        "ko": "불량아들의 소동·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060002"
+        },
+        {
+         "item": "72060008"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20404,
+     "name": {
+      "en": "Stonefall Artillery",
+      "zh-TW": "滾石的炮火",
+      "zh-CN": "滚石的炮火",
+      "ja": "ロアリングストーンズの砲火",
+      "ko": "볼더의 맹공"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204041,
+       "name": {
+        "en": "Stonefall Artillery I",
+        "zh-TW": "滾石的炮火・一階",
+        "zh-CN": "滚石的炮火·一阶",
+        "ja": "ロアリングストーンズの砲火 Ⅰ",
+        "ko": "볼더의 맹공·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010001"
+        },
+        {
+         "item": "72010007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204042,
+       "name": {
+        "en": "Stonefall Artillery II",
+        "zh-TW": "滾石的炮火・二階",
+        "zh-CN": "滚石的炮火·二阶",
+        "ja": "ロアリングストーンズの砲火 Ⅱ",
+        "ko": "볼더의 맹공·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020001"
+        },
+        {
+         "item": "72020007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204043,
+       "name": {
+        "en": "Stonefall Artillery III",
+        "zh-TW": "滾石的炮火・三階",
+        "zh-CN": "滚石的炮火·三阶",
+        "ja": "ロアリングストーンズの砲火 Ⅲ",
+        "ko": "볼더의 맹공·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030001"
+        },
+        {
+         "item": "72030007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204044,
+       "name": {
+        "en": "Stonefall Artillery IV",
+        "zh-TW": "滾石的炮火・四階",
+        "zh-CN": "滚石的炮火·四阶",
+        "ja": "ロアリングストーンズの砲火 Ⅳ",
+        "ko": "볼더의 맹공·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040001"
+        },
+        {
+         "item": "72040007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204045,
+       "name": {
+        "en": "Stonefall Artillery V",
+        "zh-TW": "滾石的炮火・五階",
+        "zh-CN": "滚石的炮火·五阶",
+        "ja": "ロアリングストーンズの砲火 Ⅴ",
+        "ko": "볼더의 맹공·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050001"
+        },
+        {
+         "item": "72050007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204046,
+       "name": {
+        "en": "Stonefall Artillery VI",
+        "zh-TW": "滾石的炮火・六階",
+        "zh-CN": "滚石的炮火·六阶",
+        "ja": "ロアリングストーンズの砲火 Ⅵ",
+        "ko": "볼더의 맹공·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060001"
+        },
+        {
+         "item": "72060007"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20405,
+     "name": {
+      "en": "Foreign Challenge",
+      "zh-TW": "異國的挑戰",
+      "zh-CN": "异国的挑战",
+      "ja": "異国での挑戦",
+      "ko": "이국의 도전"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204051,
+       "name": {
+        "en": "Foreign Challenge I",
+        "zh-TW": "異國的挑戰・一階",
+        "zh-CN": "异国的挑战·一阶",
+        "ja": "異国での挑戦 Ⅰ",
+        "ko": "이국의 도전·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010014"
+        },
+        {
+         "item": "72010003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204052,
+       "name": {
+        "en": "Foreign Challenge II",
+        "zh-TW": "異國的挑戰・二階",
+        "zh-CN": "异国的挑战·二阶",
+        "ja": "異国での挑戦 Ⅱ",
+        "ko": "이국의 도전·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020014"
+        },
+        {
+         "item": "72020003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204053,
+       "name": {
+        "en": "Foreign Challenge III",
+        "zh-TW": "異國的挑戰・三階",
+        "zh-CN": "异国的挑战·三阶",
+        "ja": "異国での挑戦 Ⅲ",
+        "ko": "이국의 도전·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030014"
+        },
+        {
+         "item": "72030003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204054,
+       "name": {
+        "en": "Foreign Challenge IV",
+        "zh-TW": "異國的挑戰・四階",
+        "zh-CN": "异国的挑战·四阶",
+        "ja": "異国での挑戦 Ⅳ",
+        "ko": "이국의 도전·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040014"
+        },
+        {
+         "item": "72040003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204055,
+       "name": {
+        "en": "Foreign Challenge V",
+        "zh-TW": "異國的挑戰・五階",
+        "zh-CN": "异国的挑战·五阶",
+        "ja": "異国での挑戦 Ⅴ",
+        "ko": "이국의 도전·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050014"
+        },
+        {
+         "item": "72050003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204056,
+       "name": {
+        "en": "Foreign Challenge VI",
+        "zh-TW": "異國的挑戰・六階",
+        "zh-CN": "异国的挑战·六阶",
+        "ja": "異国での挑戦 Ⅵ",
+        "ko": "이국의 도전·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060014"
+        },
+        {
+         "item": "72060003"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20406,
+     "name": {
+      "en": "Knightly Joust",
+      "zh-TW": "騎士的決鬥",
+      "zh-CN": "骑士的决斗",
+      "ja": "騎士の決闘",
+      "ko": "기사의 결투"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204061,
+       "name": {
+        "en": "Knightly Joust I",
+        "zh-TW": "騎士的決鬥・一階",
+        "zh-CN": "骑士的决斗·一阶",
+        "ja": "騎士の決闘 Ⅰ",
+        "ko": "기사의 결투·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010004"
+        },
+        {
+         "item": "72010005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204062,
+       "name": {
+        "en": "Knightly Joust II",
+        "zh-TW": "騎士的決鬥・二階",
+        "zh-CN": "骑士的决斗·二阶",
+        "ja": "騎士の決闘 Ⅱ",
+        "ko": "기사의 결투·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020004"
+        },
+        {
+         "item": "72020005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204063,
+       "name": {
+        "en": "Knightly Joust III",
+        "zh-TW": "騎士的決鬥・三階",
+        "zh-CN": "骑士的决斗·三阶",
+        "ja": "騎士の決闘 Ⅲ",
+        "ko": "기사의 결투·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030004"
+        },
+        {
+         "item": "72030005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204064,
+       "name": {
+        "en": "Knightly Joust IV",
+        "zh-TW": "騎士的決鬥・四階",
+        "zh-CN": "骑士的决斗·四阶",
+        "ja": "騎士の決闘 Ⅳ",
+        "ko": "기사의 결투·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040004"
+        },
+        {
+         "item": "72040005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204065,
+       "name": {
+        "en": "Knightly Joust V",
+        "zh-TW": "騎士的決鬥・五階",
+        "zh-CN": "骑士的决斗·五阶",
+        "ja": "騎士の決闘 Ⅴ",
+        "ko": "기사의 결투·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050004"
+        },
+        {
+         "item": "72050005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204066,
+       "name": {
+        "en": "Knightly Joust VI",
+        "zh-TW": "騎士的決鬥・六階",
+        "zh-CN": "骑士的决斗·六阶",
+        "ja": "騎士の決闘 Ⅵ",
+        "ko": "기사의 결투·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060004"
+        },
+        {
+         "item": "72060005"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20407,
+     "name": {
+      "en": "Fleeting Lamplight",
+      "zh-TW": "飛馳的燈影",
+      "zh-CN": "飞驰的灯影",
+      "ja": "疾走する灯影",
+      "ko": "질주하는 등불"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204071,
+       "name": {
+        "en": "Fleeting Lamplight I",
+        "zh-TW": "飛馳的燈影・一階",
+        "zh-CN": "飞驰的灯影·一阶",
+        "ja": "疾走する灯影 Ⅰ",
+        "ko": "질주하는 등불·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010009"
+        },
+        {
+         "item": "72010012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204072,
+       "name": {
+        "en": "Fleeting Lamplight II",
+        "zh-TW": "飛馳的燈影・二階",
+        "zh-CN": "飞驰的灯影·二阶",
+        "ja": "疾走する灯影 Ⅱ",
+        "ko": "질주하는 등불·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020009"
+        },
+        {
+         "item": "72020012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204073,
+       "name": {
+        "en": "Fleeting Lamplight III",
+        "zh-TW": "飛馳的燈影・三階",
+        "zh-CN": "飞驰的灯影·三阶",
+        "ja": "疾走する灯影 Ⅲ",
+        "ko": "질주하는 등불·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030009"
+        },
+        {
+         "item": "72030012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204074,
+       "name": {
+        "en": "Fleeting Lamplight IV",
+        "zh-TW": "飛馳的燈影・四階",
+        "zh-CN": "飞驰的灯影·四阶",
+        "ja": "疾走する灯影 Ⅳ",
+        "ko": "질주하는 등불·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040009"
+        },
+        {
+         "item": "72040012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204075,
+       "name": {
+        "en": "Fleeting Lamplight V",
+        "zh-TW": "飛馳的燈影・五階",
+        "zh-CN": "飞驰的灯影·五阶",
+        "ja": "疾走する灯影 Ⅴ",
+        "ko": "질주하는 등불·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050009"
+        },
+        {
+         "item": "72050012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204076,
+       "name": {
+        "en": "Fleeting Lamplight VI",
+        "zh-TW": "飛馳的燈影・六階",
+        "zh-CN": "飞驰的灯影·六阶",
+        "ja": "疾走する灯影 Ⅵ",
+        "ko": "질주하는 등불·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060009"
+        },
+        {
+         "item": "72060012"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20408,
+     "name": {
+      "en": "The Fugitive's Ploy",
+      "zh-TW": "逃犯的計謀",
+      "zh-CN": "逃犯的计谋",
+      "ja": "逃亡者の策略",
+      "ko": "도주범의 계략"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 204081,
+       "name": {
+        "en": "The Fugitive's Ploy I",
+        "zh-TW": "逃犯的計謀・一階",
+        "zh-CN": "逃犯的计谋·一阶",
+        "ja": "逃亡者の策略 Ⅰ",
+        "ko": "도주범의 계략·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72010016"
+        },
+        {
+         "item": "72010015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204082,
+       "name": {
+        "en": "The Fugitive's Ploy II",
+        "zh-TW": "逃犯的計謀・二階",
+        "zh-CN": "逃犯的计谋·二阶",
+        "ja": "逃亡者の策略 Ⅱ",
+        "ko": "도주범의 계략·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 40,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72020016"
+        },
+        {
+         "item": "72020015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204083,
+       "name": {
+        "en": "The Fugitive's Ploy III",
+        "zh-TW": "逃犯的計謀・三階",
+        "zh-CN": "逃犯的计谋·三阶",
+        "ja": "逃亡者の策略 Ⅲ",
+        "ko": "도주범의 계략·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 60,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72030016"
+        },
+        {
+         "item": "72030015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204084,
+       "name": {
+        "en": "The Fugitive's Ploy IV",
+        "zh-TW": "逃犯的計謀・四階",
+        "zh-CN": "逃犯的计谋·四阶",
+        "ja": "逃亡者の策略 Ⅳ",
+        "ko": "도주범의 계략·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 70,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72040016"
+        },
+        {
+         "item": "72040015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204085,
+       "name": {
+        "en": "The Fugitive's Ploy V",
+        "zh-TW": "逃犯的計謀・五階",
+        "zh-CN": "逃犯的计谋·五阶",
+        "ja": "逃亡者の策略 Ⅴ",
+        "ko": "도주범의 계략·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 80,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72050016"
+        },
+        {
+         "item": "72050015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      },
+      {
+       "id": 204086,
+       "name": {
+        "en": "The Fugitive's Ploy VI",
+        "zh-TW": "逃犯的計謀・六階",
+        "zh-CN": "逃犯的计谋·六阶",
+        "ja": "逃亡者の策略 Ⅵ",
+        "ko": "도주범의 계략·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 80,
+       "enemyLevel": 80,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "72060016"
+        },
+        {
+         "item": "72060015"
+        },
+        {
+         "item": "1",
+         "count": 500
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": {
+    "en": "Method Mastery",
+    "zh-TW": "手法累積",
+    "zh-CN": "手法积累",
+    "ja": "メソッド蓄積",
+    "ko": "수법 축적"
+   },
+   "groups": [
+    {
+     "id": 20301,
+     "name": {
+      "en": "Hero's Path",
+      "zh-TW": "英雄的道路",
+      "zh-CN": "英雄的道路",
+      "ja": "英雄の道",
+      "ko": "히어로의 길"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203011,
+       "name": {
+        "en": "Hero's Path I",
+        "zh-TW": "英雄的道路・一階",
+        "zh-CN": "英雄的道路·一阶",
+        "ja": "英雄の道 Ⅰ",
+        "ko": "히어로의 길·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203012,
+       "name": {
+        "en": "Hero's Path II",
+        "zh-TW": "英雄的道路・二階",
+        "zh-CN": "英雄的道路·二阶",
+        "ja": "英雄の道 Ⅱ",
+        "ko": "히어로의 길·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401002"
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203013,
+       "name": {
+        "en": "Hero's Path III",
+        "zh-TW": "英雄的道路・三階",
+        "zh-CN": "英雄的道路·三阶",
+        "ja": "英雄の道 Ⅲ",
+        "ko": "히어로의 길·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401003"
+        },
+        {
+         "item": "11401002"
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203014,
+       "name": {
+        "en": "Hero's Path IV",
+        "zh-TW": "英雄的道路・四階",
+        "zh-CN": "英雄的道路·四阶",
+        "ja": "英雄の道 Ⅳ",
+        "ko": "히어로의 길·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401003"
+        },
+        {
+         "item": "11401002"
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203015,
+       "name": {
+        "en": "Hero's Path V",
+        "zh-TW": "英雄的道路・五階",
+        "zh-CN": "英雄的道路·五阶",
+        "ja": "英雄の道 Ⅴ",
+        "ko": "히어로의 길·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401004"
+        },
+        {
+         "item": "11401003"
+        },
+        {
+         "item": "11401002"
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203016,
+       "name": {
+        "en": "Hero's Path VI",
+        "zh-TW": "英雄的道路・六階",
+        "zh-CN": "英雄的道路·六阶",
+        "ja": "英雄の道 Ⅵ",
+        "ko": "히어로의 길·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11401004"
+        },
+        {
+         "item": "11401003"
+        },
+        {
+         "item": "11401002"
+        },
+        {
+         "item": "11401001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20302,
+     "name": {
+      "en": "Guardian's Resilience",
+      "zh-TW": "護衛的剛韌",
+      "zh-CN": "护卫的刚韧",
+      "ja": "守護者の強靭",
+      "ko": "가디언의 강인함"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203021,
+       "name": {
+        "en": "Guardian's Resilience I",
+        "zh-TW": "護衛的剛韌・一階",
+        "zh-CN": "护卫的刚韧·一阶",
+        "ja": "守護者の強靭 Ⅰ",
+        "ko": "가디언의 강인함·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203022,
+       "name": {
+        "en": "Guardian's Resilience II",
+        "zh-TW": "護衛的剛韌・二階",
+        "zh-CN": "护卫的刚韧·二阶",
+        "ja": "守護者の強靭 Ⅱ",
+        "ko": "가디언의 강인함·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402002"
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203023,
+       "name": {
+        "en": "Guardian's Resilience III",
+        "zh-TW": "護衛的剛韌・三階",
+        "zh-CN": "护卫的刚韧·三阶",
+        "ja": "守護者の強靭 Ⅲ",
+        "ko": "가디언의 강인함·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402003"
+        },
+        {
+         "item": "11402002"
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203024,
+       "name": {
+        "en": "Guardian's Resilience IV",
+        "zh-TW": "護衛的剛韌・四階",
+        "zh-CN": "护卫的刚韧·四阶",
+        "ja": "守護者の強靭 Ⅳ",
+        "ko": "가디언의 강인함·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402003"
+        },
+        {
+         "item": "11402002"
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203025,
+       "name": {
+        "en": "Guardian's Resilience V",
+        "zh-TW": "護衛的剛韌・五階",
+        "zh-CN": "护卫的刚韧·五阶",
+        "ja": "守護者の強靭 Ⅴ",
+        "ko": "가디언의 강인함·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402004"
+        },
+        {
+         "item": "11402003"
+        },
+        {
+         "item": "11402002"
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203026,
+       "name": {
+        "en": "Guardian's Resilience VI",
+        "zh-TW": "護衛的剛韌・六階",
+        "zh-CN": "护卫的刚韧·六阶",
+        "ja": "守護者の強靭 Ⅵ",
+        "ko": "가디언의 강인함·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11402004"
+        },
+        {
+         "item": "11402003"
+        },
+        {
+         "item": "11402002"
+        },
+        {
+         "item": "11402001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20303,
+     "name": {
+      "en": "Outlaw's Determination",
+      "zh-TW": "兇手的執意",
+      "zh-CN": "凶手的执意",
+      "ja": "無法者の決意",
+      "ko": "아웃로의 집념"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203031,
+       "name": {
+        "en": "Outlaw's Determination I",
+        "zh-TW": "兇手的執意・一階",
+        "zh-CN": "凶手的执意·一阶",
+        "ja": "無法者の決意 Ⅰ",
+        "ko": "아웃로의 집념·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203032,
+       "name": {
+        "en": "Outlaw's Determination II",
+        "zh-TW": "兇手的執意・二階",
+        "zh-CN": "凶手的执意·二阶",
+        "ja": "無法者の決意 Ⅱ",
+        "ko": "아웃로의 집념·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403002"
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203033,
+       "name": {
+        "en": "Outlaw's Determination III",
+        "zh-TW": "兇手的執意・三階",
+        "zh-CN": "凶手的执意·三阶",
+        "ja": "無法者の決意 Ⅲ",
+        "ko": "아웃로의 집념·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403003"
+        },
+        {
+         "item": "11403002"
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203034,
+       "name": {
+        "en": "Outlaw's Determination IV",
+        "zh-TW": "兇手的執意・四階",
+        "zh-CN": "凶手的执意·四阶",
+        "ja": "無法者の決意 Ⅳ",
+        "ko": "아웃로의 집념·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403003"
+        },
+        {
+         "item": "11403002"
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203035,
+       "name": {
+        "en": "Outlaw's Determination V",
+        "zh-TW": "兇手的執意・五階",
+        "zh-CN": "凶手的执意·五阶",
+        "ja": "無法者の決意 Ⅴ",
+        "ko": "아웃로의 집념·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403004"
+        },
+        {
+         "item": "11403003"
+        },
+        {
+         "item": "11403002"
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203036,
+       "name": {
+        "en": "Outlaw's Determination VI",
+        "zh-TW": "兇手的執意・六階",
+        "zh-CN": "凶手的执意·六阶",
+        "ja": "無法者の決意 Ⅵ",
+        "ko": "아웃로의 집념·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11403004"
+        },
+        {
+         "item": "11403003"
+        },
+        {
+         "item": "11403002"
+        },
+        {
+         "item": "11403001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20304,
+     "name": {
+      "en": "Victim's Decree",
+      "zh-TW": "亡者的諭示",
+      "zh-CN": "亡者的谕示",
+      "ja": "亡者の託宣",
+      "ko": "빅팀의 계시"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203041,
+       "name": {
+        "en": "Victim's Decree I",
+        "zh-TW": "亡者的諭示・一階",
+        "zh-CN": "亡者的谕示·一阶",
+        "ja": "亡者の託宣 Ⅰ",
+        "ko": "빅팀의 계시·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203042,
+       "name": {
+        "en": "Victim's Decree II",
+        "zh-TW": "亡者的諭示・二階",
+        "zh-CN": "亡者的谕示·二阶",
+        "ja": "亡者の託宣 Ⅱ",
+        "ko": "빅팀의 계시·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404002"
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203043,
+       "name": {
+        "en": "Victim's Decree III",
+        "zh-TW": "亡者的諭示・三階",
+        "zh-CN": "亡者的谕示·三阶",
+        "ja": "亡者の託宣 Ⅲ",
+        "ko": "빅팀의 계시·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404003"
+        },
+        {
+         "item": "11404002"
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203044,
+       "name": {
+        "en": "Victim's Decree IV",
+        "zh-TW": "亡者的諭示・四階",
+        "zh-CN": "亡者的谕示·四阶",
+        "ja": "亡者の託宣 Ⅳ",
+        "ko": "빅팀의 계시·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404003"
+        },
+        {
+         "item": "11404002"
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203045,
+       "name": {
+        "en": "Victim's Decree V",
+        "zh-TW": "亡者的諭示・五階",
+        "zh-CN": "亡者的谕示·五阶",
+        "ja": "亡者の託宣 Ⅴ",
+        "ko": "빅팀의 계시·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404004"
+        },
+        {
+         "item": "11404003"
+        },
+        {
+         "item": "11404002"
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203046,
+       "name": {
+        "en": "Victim's Decree VI",
+        "zh-TW": "亡者的諭示・六階",
+        "zh-CN": "亡者的谕示·六阶",
+        "ja": "亡者の託宣 Ⅵ",
+        "ko": "빅팀의 계시·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11404004"
+        },
+        {
+         "item": "11404003"
+        },
+        {
+         "item": "11404002"
+        },
+        {
+         "item": "11404001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20305,
+     "name": {
+      "en": "Saviour's Aid",
+      "zh-TW": "救星的援手",
+      "zh-CN": "救星的援手",
+      "ja": "救世者の助力",
+      "ko": "세이비어의 손길"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203051,
+       "name": {
+        "en": "Saviour's Aid I",
+        "zh-TW": "救星的援手・一階",
+        "zh-CN": "救星的援手·一阶",
+        "ja": "救世者の助力 Ⅰ",
+        "ko": "세이비어의 손길·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203052,
+       "name": {
+        "en": "Saviour's Aid II",
+        "zh-TW": "救星的援手・二階",
+        "zh-CN": "救星的援手·二阶",
+        "ja": "救世者の助力 Ⅱ",
+        "ko": "세이비어의 손길·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405002"
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203053,
+       "name": {
+        "en": "Saviour's Aid III",
+        "zh-TW": "救星的援手・三階",
+        "zh-CN": "救星的援手·三阶",
+        "ja": "救世者の助力 Ⅲ",
+        "ko": "세이비어의 손길·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405003"
+        },
+        {
+         "item": "11405002"
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203054,
+       "name": {
+        "en": "Saviour's Aid IV",
+        "zh-TW": "救星的援手・四階",
+        "zh-CN": "救星的援手·四阶",
+        "ja": "救世者の助力 Ⅳ",
+        "ko": "세이비어의 손길·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405003"
+        },
+        {
+         "item": "11405002"
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203055,
+       "name": {
+        "en": "Saviour's Aid V",
+        "zh-TW": "救星的援手・五階",
+        "zh-CN": "救星的援手·五阶",
+        "ja": "救世者の助力 Ⅴ",
+        "ko": "세이비어의 손길·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405004"
+        },
+        {
+         "item": "11405003"
+        },
+        {
+         "item": "11405002"
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203056,
+       "name": {
+        "en": "Saviour's Aid VI",
+        "zh-TW": "救星的援手・六階",
+        "zh-CN": "救星的援手·六阶",
+        "ja": "救世者の助力 Ⅵ",
+        "ko": "세이비어의 손길·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11405004"
+        },
+        {
+         "item": "11405003"
+        },
+        {
+         "item": "11405002"
+        },
+        {
+         "item": "11405001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20306,
+     "name": {
+      "en": "Witness's Verdict",
+      "zh-TW": "證人的裁決",
+      "zh-CN": "证人的裁决",
+      "ja": "証人の裁決",
+      "ko": "윗니스의 심판"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 203061,
+       "name": {
+        "en": "Witness's Verdict I",
+        "zh-TW": "證人的裁決・一階",
+        "zh-CN": "证人的裁决·一阶",
+        "ja": "証人の裁決 Ⅰ",
+        "ko": "윗니스의 심판·1단계"
+       },
+       "crisis": 1,
+       "recommendedLevel": 10,
+       "enemyLevel": 10,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 1600
+        }
+       ]
+      },
+      {
+       "id": 203062,
+       "name": {
+        "en": "Witness's Verdict II",
+        "zh-TW": "證人的裁決・二階",
+        "zh-CN": "证人的裁决·二阶",
+        "ja": "証人の裁決 Ⅱ",
+        "ko": "윗니스의 심판·2단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406002"
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 2300
+        }
+       ]
+      },
+      {
+       "id": 203063,
+       "name": {
+        "en": "Witness's Verdict III",
+        "zh-TW": "證人的裁決・三階",
+        "zh-CN": "证人的裁决·三阶",
+        "ja": "証人の裁決 Ⅲ",
+        "ko": "윗니스의 심판·3단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 39,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406003"
+        },
+        {
+         "item": "11406002"
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 3000
+        }
+       ]
+      },
+      {
+       "id": 203064,
+       "name": {
+        "en": "Witness's Verdict IV",
+        "zh-TW": "證人的裁決・四階",
+        "zh-CN": "证人的裁决·四阶",
+        "ja": "証人の裁決 Ⅳ",
+        "ko": "윗니스의 심판·4단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 45,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406003"
+        },
+        {
+         "item": "11406002"
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 3800
+        }
+       ]
+      },
+      {
+       "id": 203065,
+       "name": {
+        "en": "Witness's Verdict V",
+        "zh-TW": "證人的裁決・五階",
+        "zh-CN": "证人的裁决·五阶",
+        "ja": "証人の裁決 Ⅴ",
+        "ko": "윗니스의 심판·5단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 57,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406004"
+        },
+        {
+         "item": "11406003"
+        },
+        {
+         "item": "11406002"
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 4500
+        }
+       ]
+      },
+      {
+       "id": 203066,
+       "name": {
+        "en": "Witness's Verdict VI",
+        "zh-TW": "證人的裁決・六階",
+        "zh-CN": "证人的裁决·六阶",
+        "ja": "証人の裁決 Ⅵ",
+        "ko": "윗니스의 심판·6단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 66,
+       "vitality": 30,
+       "weekly": null,
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 150
+        },
+        {
+         "item": "11406004"
+        },
+        {
+         "item": "11406003"
+        },
+        {
+         "item": "11406002"
+        },
+        {
+         "item": "11406001"
+        },
+        {
+         "item": "1",
+         "count": 5000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": {
+    "en": "Case Review",
+    "zh-TW": "重案回顧",
+    "zh-CN": "重案回顾",
+    "ja": "ケースファイル",
+    "ko": "사건 회고"
+   },
+   "groups": [
+    {
+     "id": 20201,
+     "name": {
+      "en": "Farewells and Cinders",
+      "zh-TW": "告別與焚毀",
+      "zh-CN": "告别与焚毁",
+      "ja": "離別と焼却",
+      "ko": "이별과 소각"
+     },
+     "unlock": {
+      "case": {
+       "en": "Major Case - Burned to Cinders",
+       "zh-TW": "重案追蹤・焚盡灰姑娘",
+       "zh-CN": "重案追踪-焚尽灰姑娘",
+       "ja": "重大事件「灰へと還るシンデレラ」",
+       "ko": "중대 사건-잿더미 신데렐라"
+      }
+     },
+     "stages": [
+      {
+       "id": 202011,
+       "name": {
+        "en": "Farewells and Cinders I",
+        "zh-TW": "告別與焚毀・一階",
+        "zh-CN": "告别与焚毁·一阶",
+        "ja": "離別と焼却 Ⅰ",
+        "ko": "이별과 소각·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 8750
+        }
+       ]
+      },
+      {
+       "id": 202012,
+       "name": {
+        "en": "Farewells and Cinders II",
+        "zh-TW": "告別與焚毀・二階",
+        "zh-CN": "告别与焚毁·二阶",
+        "ja": "離別と焼却 Ⅱ",
+        "ko": "이별과 소각·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 42,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 11500
+        }
+       ]
+      },
+      {
+       "id": 202013,
+       "name": {
+        "en": "Farewells and Cinders III",
+        "zh-TW": "告別與焚毀・三階",
+        "zh-CN": "告别与焚毁·三阶",
+        "ja": "離別と焼却 Ⅲ",
+        "ko": "이별과 소각·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 49,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 14500
+        }
+       ]
+      },
+      {
+       "id": 202014,
+       "name": {
+        "en": "Farewells and Cinders IV",
+        "zh-TW": "告別與焚毀・四階",
+        "zh-CN": "告别与焚毁·四阶",
+        "ja": "離別と焼却 Ⅳ",
+        "ko": "이별과 소각·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 62,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 16800
+        }
+       ]
+      },
+      {
+       "id": 202015,
+       "name": {
+        "en": "Farewells and Cinders V",
+        "zh-TW": "告別與焚毀・五階",
+        "zh-CN": "告别与焚毁·五阶",
+        "ja": "離別と焼却 Ⅴ",
+        "ko": "이별과 소각·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 70,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 18750
+        }
+       ]
+      },
+      {
+       "id": 202016,
+       "name": {
+        "en": "Farewells and Cinders VI",
+        "zh-TW": "告別與焚毀・六階",
+        "zh-CN": "告别与焚毁·六阶",
+        "ja": "離別と焼却 Ⅵ",
+        "ko": "이별과 소각·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 70,
+       "enemyLevel": 80,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300001"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 20000
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": 20202,
+     "name": {
+      "en": "The Eternal and the Ephemeral",
+      "zh-TW": "永恆與瞬息",
+      "zh-CN": "永恒与瞬息",
+      "ja": "永遠と瞬間",
+      "ko": "영원과 찰나"
+     },
+     "unlock": null,
+     "stages": [
+      {
+       "id": 202021,
+       "name": {
+        "en": "The Eternal and the Ephemeral I",
+        "zh-TW": "永恆與瞬息・一階",
+        "zh-CN": "永恒与瞬息·一阶",
+        "ja": "永遠と瞬間 Ⅰ",
+        "ko": "영원과 찰나·1단계"
+       },
+       "crisis": 2,
+       "recommendedLevel": 20,
+       "enemyLevel": 32,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 8750
+        }
+       ]
+      },
+      {
+       "id": 202022,
+       "name": {
+        "en": "The Eternal and the Ephemeral II",
+        "zh-TW": "永恆與瞬息・二階",
+        "zh-CN": "永恒与瞬息·二阶",
+        "ja": "永遠と瞬間 Ⅱ",
+        "ko": "영원과 찰나·2단계"
+       },
+       "crisis": 3,
+       "recommendedLevel": 30,
+       "enemyLevel": 42,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201002"
+        },
+        {
+         "item": "12230001"
+        },
+        {
+         "item": "1",
+         "count": 11500
+        }
+       ]
+      },
+      {
+       "id": 202023,
+       "name": {
+        "en": "The Eternal and the Ephemeral III",
+        "zh-TW": "永恆與瞬息・三階",
+        "zh-CN": "永恒与瞬息·三阶",
+        "ja": "永遠と瞬間 Ⅲ",
+        "ko": "영원과 찰나·3단계"
+       },
+       "crisis": 4,
+       "recommendedLevel": 40,
+       "enemyLevel": 49,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 14500
+        }
+       ]
+      },
+      {
+       "id": 202024,
+       "name": {
+        "en": "The Eternal and the Ephemeral IV",
+        "zh-TW": "永恆與瞬息・四階",
+        "zh-CN": "永恒与瞬息·四阶",
+        "ja": "永遠と瞬間 Ⅳ",
+        "ko": "영원과 찰나·4단계"
+       },
+       "crisis": 5,
+       "recommendedLevel": 50,
+       "enemyLevel": 62,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 16800
+        }
+       ]
+      },
+      {
+       "id": 202025,
+       "name": {
+        "en": "The Eternal and the Ephemeral V",
+        "zh-TW": "永恆與瞬息・五階",
+        "zh-CN": "永恒与瞬息·五阶",
+        "ja": "永遠と瞬間 Ⅴ",
+        "ko": "영원과 찰나·5단계"
+       },
+       "crisis": 6,
+       "recommendedLevel": 60,
+       "enemyLevel": 70,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 18750
+        }
+       ]
+      },
+      {
+       "id": 202026,
+       "name": {
+        "en": "The Eternal and the Ephemeral VI",
+        "zh-TW": "永恆與瞬息・六階",
+        "zh-CN": "永恒与瞬息·六阶",
+        "ja": "永遠と瞬間 Ⅵ",
+        "ko": "영원과 찰나·6단계"
+       },
+       "crisis": 7,
+       "recommendedLevel": 70,
+       "enemyLevel": 80,
+       "vitality": 60,
+       "weekly": {
+        "count": 3,
+        "shared": true
+       },
+       "rewards": [
+        {
+         "item": "770004",
+         "count": 300
+        },
+        {
+         "item": "11300002"
+        },
+        {
+         "item": "11201003"
+        },
+        {
+         "item": "12240001"
+        },
+        {
+         "item": "1",
+         "count": 20000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "items": {
+  "770004": {
+   "en": "Reputation",
+   "zh-TW": "聲望",
+   "zh-CN": "声望",
+   "ja": "名声値",
+   "ko": "명성"
+  },
+  "11201002": {
+   "en": "The Science of All Things: Volume II",
+   "zh-TW": "《萬物研究》進階篇",
+   "zh-CN": "《万物研究》进阶篇",
+   "ja": "『万物の研究』上級",
+   "ko": "<만물 연구> 진화편"
+  },
+  "11201001": {
+   "en": "The Science of All Things: Volume I",
+   "zh-TW": "《萬物研究》入門篇",
+   "zh-CN": "《万物研究》入门篇",
+   "ja": "『万物の研究』入門",
+   "ko": "<만물 연구> 입문편"
+  },
+  "1": {
+   "en": "Ounce",
+   "zh-TW": "盎司",
+   "zh-CN": "盎司",
+   "ja": "オンス",
+   "ko": "온스"
+  },
+  "11201003": {
+   "en": "The Science of All Things: Volume III",
+   "zh-TW": "《萬物研究》拓展篇",
+   "zh-CN": "《万物研究》拓展篇",
+   "ja": "『万物の研究』発展",
+   "ko": "<만물 연구> 확장편"
+  },
+  "11201004": {
+   "en": "The Science of All Things: Volume IV",
+   "zh-TW": "《萬物研究》精通篇",
+   "zh-CN": "《万物研究》精通篇",
+   "ja": "『万物の研究』応用",
+   "ko": "<만물 연구> 숙련편"
+  },
+  "12230001": {
+   "en": "Steel Bookmark of Deceit",
+   "zh-TW": "敘詭的藍鋼書籤",
+   "zh-CN": "叙诡的蓝钢书签",
+   "ja": "騙りの青鋼しおり",
+   "ko": "기교의 블루스틸 책갈피"
+  },
+  "12220001": {
+   "en": "Paper Bookmark of Conspiracy",
+   "zh-TW": "預謀的紙質書籤",
+   "zh-CN": "预谋的纸质书签",
+   "ja": "策謀の紙しおり",
+   "ko": "음모의 종이 책갈피"
+  },
+  "12240001": {
+   "en": "Gold Bookmark of Simulation",
+   "zh-TW": "演繹的鍍金書籤",
+   "zh-CN": "演绎的镀金书签",
+   "ja": "推理の金張りしおり",
+   "ko": "재연의 도금 책갈피"
+  },
+  "12250001": {
+   "en": "Crystal Bookmark of Provenance",
+   "zh-TW": "溯源的晶石書箋",
+   "zh-CN": "溯源的晶石书签",
+   "ja": "起源の結晶しおり",
+   "ko": "근원의 수정 책갈피"
+  },
+  "11740001": {
+   "en": "Rectified High-Temp Concentrate",
+   "zh-TW": "精餾高溫原液",
+   "zh-CN": "精馏高温原液",
+   "ja": "蒸留した高温原液",
+   "ko": "정제 고온 원액"
+  },
+  "11740002": {
+   "en": "Rectified Condensate Concentrate",
+   "zh-TW": "精餾冷凝原液",
+   "zh-CN": "精馏冷凝原液",
+   "ja": "蒸留した冷却原液",
+   "ko": "정제 응축 원액"
+  },
+  "11740003": {
+   "en": "Rectified Conductive Concentrate",
+   "zh-TW": "精餾電導原液",
+   "zh-CN": "精馏电导原液",
+   "ja": "蒸留した導電原液",
+   "ko": "정제 전도 원액"
+  },
+  "11740004": {
+   "en": "Rectified Darkmatter Concentrate",
+   "zh-TW": "精餾暗質原液",
+   "zh-CN": "精馏暗质原液",
+   "ja": "蒸留した闇質原液",
+   "ko": "정제 암질 원액"
+  },
+  "11740005": {
+   "en": "Rectified Decay Concentrate",
+   "zh-TW": "精餾衰變原液",
+   "zh-CN": "精馏衰变原液",
+   "ja": "蒸留した崩壊原液",
+   "ko": "정제 붕괴 원액"
+  },
+  "11740006": {
+   "en": "Rectified Essence Concentrate",
+   "zh-TW": "精餾純質原液",
+   "zh-CN": "精馏纯质原液",
+   "ja": "蒸留した純粋原液",
+   "ko": "정제 순질 원액"
+  },
+  "11740007": {
+   "en": "Rectified Ferrugo Concentrate",
+   "zh-TW": "精餾腐化原液",
+   "zh-CN": "精馏腐化原液",
+   "ja": "蒸留した腐食原液",
+   "ko": "정제 부식 원액"
+  },
+  "72010013": {
+   "en": "Embers and Flame (Lv. 20)",
+   "zh-TW": "火與燼（20級）",
+   "zh-CN": "火与烬（20级）",
+   "ja": "炎と灰（Lv20）",
+   "ko": "불꽃과 재(Lv.20)"
+  },
+  "72010006": {
+   "en": "Cogs of the City (Lv. 20)",
+   "zh-TW": "城市的螺絲（20級）",
+   "zh-CN": "城市的螺丝（20级）",
+   "ja": "街の歯車（Lv20）",
+   "ko": "도시의 나사(Lv.20)"
+  },
+  "72020013": {
+   "en": "Embers and Flame (Lv. 40)",
+   "zh-TW": "火與燼（40級）",
+   "zh-CN": "火与烬（40级）",
+   "ja": "炎と灰（Lv40）",
+   "ko": "불꽃과 재(Lv.40)"
+  },
+  "72020006": {
+   "en": "Cogs of the City (Lv. 40)",
+   "zh-TW": "城市的螺絲（40級）",
+   "zh-CN": "城市的螺丝（40级）",
+   "ja": "街の歯車（Lv40）",
+   "ko": "도시의 나사(Lv.40)"
+  },
+  "72030013": {
+   "en": "Embers and Flame (Lv. 60)",
+   "zh-TW": "火與燼（60級）",
+   "zh-CN": "火与烬（60级）",
+   "ja": "炎と灰（Lv60）",
+   "ko": "불꽃과 재(Lv.60)"
+  },
+  "72030006": {
+   "en": "Cogs of the City (Lv. 60)",
+   "zh-TW": "城市的螺絲（60級）",
+   "zh-CN": "城市的螺丝（60级）",
+   "ja": "街の歯車（Lv60）",
+   "ko": "도시의 나사(Lv.60)"
+  },
+  "72040013": {
+   "en": "Embers and Flame (Lv. 70)",
+   "zh-TW": "火與燼（70級）",
+   "zh-CN": "火与烬（70级）",
+   "ja": "炎と灰（Lv70）",
+   "ko": "불꽃과 재(Lv.70)"
+  },
+  "72040006": {
+   "en": "Cogs of the City (Lv. 70)",
+   "zh-TW": "城市的螺絲（70級）",
+   "zh-CN": "城市的螺丝（70级）",
+   "ja": "街の歯車（Lv70）",
+   "ko": "도시의 나사(Lv.70)"
+  },
+  "72050013": {
+   "en": "Embers and Flame (Lv. 70)",
+   "zh-TW": "火與燼（70級）",
+   "zh-CN": "火与烬（70级）",
+   "ja": "炎と灰（Lv70）",
+   "ko": "불꽃과 재(Lv.70)"
+  },
+  "72050006": {
+   "en": "Cogs of the City (Lv. 70)",
+   "zh-TW": "城市的螺絲（70級）",
+   "zh-CN": "城市的螺丝（70级）",
+   "ja": "街の歯車（Lv70）",
+   "ko": "도시의 나사(Lv.70)"
+  },
+  "72060013": {
+   "en": "Embers and Flame (Lv. 70)",
+   "zh-TW": "火與燼（70級）",
+   "zh-CN": "火与烬（70级）",
+   "ja": "炎と灰（Lv70）",
+   "ko": "불꽃과 재(Lv.70)"
+  },
+  "72060006": {
+   "en": "Cogs of the City (Lv. 70)",
+   "zh-TW": "城市的螺絲（70級）",
+   "zh-CN": "城市的螺丝（70级）",
+   "ja": "街の歯車（Lv70）",
+   "ko": "도시의 나사(Lv.70)"
+  },
+  "72010010": {
+   "en": "Hey, Jack (Lv. 20)",
+   "zh-TW": "嗨，方塊傑克（20級）",
+   "zh-CN": "嗨，方块杰克（20级）",
+   "ja": "よう、ダイヤのジャック（Lv20）",
+   "ko": "안녕, 다이아 잭(Lv.20)"
+  },
+  "72010011": {
+   "en": "The Hunter and the Hunted (Lv. 20)",
+   "zh-TW": "狩獵與被獵（20級）",
+   "zh-CN": "狩猎与被猎（20级）",
+   "ja": "狩る者と狩られる者（Lv20）",
+   "ko": "사냥과 사냥감(Lv.20)"
+  },
+  "72020010": {
+   "en": "Hey, Jack (Lv. 40)",
+   "zh-TW": "嗨，方塊傑克（40級）",
+   "zh-CN": "嗨，方块杰克（40级）",
+   "ja": "よう、ダイヤのジャック（Lv40）",
+   "ko": "안녕, 다이아 잭(Lv.40)"
+  },
+  "72020011": {
+   "en": "The Hunter and the Hunted (Lv. 40)",
+   "zh-TW": "狩獵與被獵（40級）",
+   "zh-CN": "狩猎与被猎（40级）",
+   "ja": "狩る者と狩られる者（Lv40）",
+   "ko": "사냥과 사냥감(Lv.40)"
+  },
+  "72030010": {
+   "en": "Hey, Jack (Lv. 60)",
+   "zh-TW": "嗨，方塊傑克（60級）",
+   "zh-CN": "嗨，方块杰克（60级）",
+   "ja": "よう、ダイヤのジャック（Lv60）",
+   "ko": "안녕, 다이아 잭(Lv.60)"
+  },
+  "72030011": {
+   "en": "The Hunter and the Hunted (Lv. 60)",
+   "zh-TW": "狩獵與被獵（60級）",
+   "zh-CN": "狩猎与被猎（60级）",
+   "ja": "狩る者と狩られる者（Lv60）",
+   "ko": "사냥과 사냥감(Lv.60)"
+  },
+  "72040010": {
+   "en": "Hey, Jack (Lv. 70)",
+   "zh-TW": "嗨，方塊傑克（70級）",
+   "zh-CN": "嗨，方块杰克（70级）",
+   "ja": "よう、ダイヤのジャック（Lv70）",
+   "ko": "안녕, 다이아 잭(Lv.70)"
+  },
+  "72040011": {
+   "en": "The Hunter and the Hunted (Lv. 70)",
+   "zh-TW": "狩獵與被獵（70級）",
+   "zh-CN": "狩猎与被猎（70级）",
+   "ja": "狩る者と狩られる者（Lv70）",
+   "ko": "사냥과 사냥감(Lv.70)"
+  },
+  "72050010": {
+   "en": "Hey, Jack (Lv. 70)",
+   "zh-TW": "嗨，方塊傑克（70級）",
+   "zh-CN": "嗨，方块杰克（70级）",
+   "ja": "よう、ダイヤのジャック（Lv70）",
+   "ko": "안녕, 다이아 잭(Lv.70)"
+  },
+  "72050011": {
+   "en": "The Hunter and the Hunted (Lv. 70)",
+   "zh-TW": "狩獵與被獵（70級）",
+   "zh-CN": "狩猎与被猎（70级）",
+   "ja": "狩る者と狩られる者（Lv70）",
+   "ko": "사냥과 사냥감(Lv.70)"
+  },
+  "72060010": {
+   "en": "Hey, Jack (Lv. 70)",
+   "zh-TW": "嗨，方塊傑克（70級）",
+   "zh-CN": "嗨，方块杰克（70级）",
+   "ja": "よう、ダイヤのジャック（Lv70）",
+   "ko": "안녕, 다이아 잭(Lv.70)"
+  },
+  "72060011": {
+   "en": "The Hunter and the Hunted (Lv. 70)",
+   "zh-TW": "狩獵與被獵（70級）",
+   "zh-CN": "狩猎与被猎（70级）",
+   "ja": "狩る者と狩られる者（Lv70）",
+   "ko": "사냥과 사냥감(Lv.70)"
+  },
+  "72010002": {
+   "en": "To Serve and Protect (Lv. 20)",
+   "zh-TW": "服務與保護（20級）",
+   "zh-CN": "服务与保护（20级）",
+   "ja": "奉仕と保護（Lv20）",
+   "ko": "봉사와 보호(Lv.20)"
+  },
+  "72010008": {
+   "en": "Elitism (Lv. 20)",
+   "zh-TW": "菁英主義（20級）",
+   "zh-CN": "精英主义（20级）",
+   "ja": "エリート主義（Lv20）",
+   "ko": "엘리트주의(Lv.20)"
+  },
+  "72020002": {
+   "en": "To Serve and Protect (Lv. 40)",
+   "zh-TW": "服務與保護（40級）",
+   "zh-CN": "服务与保护（40级）",
+   "ja": "奉仕と保護（Lv40）",
+   "ko": "봉사와 보호(Lv.40)"
+  },
+  "72020008": {
+   "en": "Elitism (Lv. 40)",
+   "zh-TW": "菁英主義（40級）",
+   "zh-CN": "精英主义（40级）",
+   "ja": "エリート主義（Lv40）",
+   "ko": "엘리트주의(Lv.40)"
+  },
+  "72030002": {
+   "en": "To Serve and Protect (Lv. 60)",
+   "zh-TW": "服務與保護（60級）",
+   "zh-CN": "服务与保护（60级）",
+   "ja": "奉仕と保護（Lv60）",
+   "ko": "봉사와 보호(Lv.60)"
+  },
+  "72030008": {
+   "en": "Elitism (Lv. 60)",
+   "zh-TW": "菁英主義（60級）",
+   "zh-CN": "精英主义（60级）",
+   "ja": "エリート主義（Lv60）",
+   "ko": "엘리트주의(Lv.60)"
+  },
+  "72040002": {
+   "en": "To Serve and Protect (Lv. 70)",
+   "zh-TW": "服務與保護（70級）",
+   "zh-CN": "服务与保护（70级）",
+   "ja": "奉仕と保護（Lv70）",
+   "ko": "봉사와 보호(Lv.70)"
+  },
+  "72040008": {
+   "en": "Elitism (Lv. 70)",
+   "zh-TW": "菁英主義（70級）",
+   "zh-CN": "精英主义（70级）",
+   "ja": "エリート主義（Lv70）",
+   "ko": "엘리트주의(Lv.70)"
+  },
+  "72050002": {
+   "en": "To Serve and Protect (Lv. 70)",
+   "zh-TW": "服務與保護（70級）",
+   "zh-CN": "服务与保护（70级）",
+   "ja": "奉仕と保護（Lv70）",
+   "ko": "봉사와 보호(Lv.70)"
+  },
+  "72050008": {
+   "en": "Elitism (Lv. 70)",
+   "zh-TW": "菁英主義（70級）",
+   "zh-CN": "精英主义（70级）",
+   "ja": "エリート主義（Lv70）",
+   "ko": "엘리트주의(Lv.70)"
+  },
+  "72060002": {
+   "en": "To Serve and Protect (Lv. 70)",
+   "zh-TW": "服務與保護（70級）",
+   "zh-CN": "服务与保护（70级）",
+   "ja": "奉仕と保護（Lv70）",
+   "ko": "봉사와 보호(Lv.70)"
+  },
+  "72060008": {
+   "en": "Elitism (Lv. 70)",
+   "zh-TW": "菁英主義（70級）",
+   "zh-CN": "精英主义（70级）",
+   "ja": "エリート主義（Lv70）",
+   "ko": "엘리트주의(Lv.70)"
+  },
+  "72010001": {
+   "en": "Queen's Divine Right (Lv. 20)",
+   "zh-TW": "天授君權（20級）",
+   "zh-CN": "天授君权（20级）",
+   "ja": "天より授かりし王権（Lv20）",
+   "ko": "왕권신수설(Lv.20)"
+  },
+  "72010007": {
+   "en": "Illusion of Life (Lv. 20)",
+   "zh-TW": "生命偽像（20級）",
+   "zh-CN": "生命伪像（20级）",
+   "ja": "偽りの命（Lv20）",
+   "ko": "생명 시뮬라크르(Lv.20)"
+  },
+  "72020001": {
+   "en": "Queen's Divine Right (Lv. 40)",
+   "zh-TW": "天授君權（40級）",
+   "zh-CN": "天授君权（40级）",
+   "ja": "天より授かりし王権（Lv40）",
+   "ko": "왕권신수설(Lv.40)"
+  },
+  "72020007": {
+   "en": "Illusion of Life (Lv. 40)",
+   "zh-TW": "生命偽像（40級）",
+   "zh-CN": "生命伪像（40级）",
+   "ja": "偽りの命（Lv40）",
+   "ko": "생명 시뮬라크르(Lv.40)"
+  },
+  "72030001": {
+   "en": "Queen's Divine Right (Lv. 60)",
+   "zh-TW": "天授君權（60級）",
+   "zh-CN": "天授君权（60级）",
+   "ja": "天より授かりし王権（Lv60）",
+   "ko": "왕권신수설(Lv.60)"
+  },
+  "72030007": {
+   "en": "Illusion of Life (Lv. 60)",
+   "zh-TW": "生命偽像（60級）",
+   "zh-CN": "生命伪像（60级）",
+   "ja": "偽りの命（Lv60）",
+   "ko": "생명 시뮬라크르(Lv.60)"
+  },
+  "72040001": {
+   "en": "Queen's Divine Right (Lv. 70)",
+   "zh-TW": "天授君權（70級）",
+   "zh-CN": "天授君权（70级）",
+   "ja": "天より授かりし王権（Lv70）",
+   "ko": "왕권신수설(Lv.70)"
+  },
+  "72040007": {
+   "en": "Illusion of Life (Lv. 70)",
+   "zh-TW": "生命偽像（70級）",
+   "zh-CN": "生命伪像（70级）",
+   "ja": "偽りの命（Lv70）",
+   "ko": "생명 시뮬라크르(Lv.70)"
+  },
+  "72050001": {
+   "en": "Queen's Divine Right (Lv. 70)",
+   "zh-TW": "天授君權（70級）",
+   "zh-CN": "天授君权（70级）",
+   "ja": "天より授かりし王権（Lv70）",
+   "ko": "왕권신수설(Lv.70)"
+  },
+  "72050007": {
+   "en": "Illusion of Life (Lv. 70)",
+   "zh-TW": "生命偽像（70級）",
+   "zh-CN": "生命伪像（70级）",
+   "ja": "偽りの命（Lv70）",
+   "ko": "생명 시뮬라크르(Lv.70)"
+  },
+  "72060001": {
+   "en": "Queen's Divine Right (Lv. 70)",
+   "zh-TW": "天授君權（70級）",
+   "zh-CN": "天授君权（70级）",
+   "ja": "天より授かりし王権（Lv70）",
+   "ko": "왕권신수설(Lv.70)"
+  },
+  "72060007": {
+   "en": "Illusion of Life (Lv. 70)",
+   "zh-TW": "生命偽像（70級）",
+   "zh-CN": "生命伪像（70级）",
+   "ja": "偽りの命（Lv70）",
+   "ko": "생명 시뮬라크르(Lv.70)"
+  },
+  "72010014": {
+   "en": "City Grime Alliance (Lv. 20)",
+   "zh-TW": "街頭泥土聯盟（20級）",
+   "zh-CN": "街头泥土联盟（20级）",
+   "ja": "街の泥んこ同盟（Lv20）",
+   "ko": "거리의 진흙 연맹(Lv.20)"
+  },
+  "72010003": {
+   "en": "Retainer's Code (Lv. 20)",
+   "zh-TW": "侍從的準則（20級）",
+   "zh-CN": "侍从的准则（20级）",
+   "ja": "従者の心得（Lv20）",
+   "ko": "시종의 규범(Lv.20)"
+  },
+  "72020014": {
+   "en": "City Grime Alliance (Lv. 40)",
+   "zh-TW": "街頭泥土聯盟（40級）",
+   "zh-CN": "街头泥土联盟（40级）",
+   "ja": "街の泥んこ同盟（Lv40）",
+   "ko": "거리의 진흙 연맹(Lv.40)"
+  },
+  "72020003": {
+   "en": "Retainer's Code (Lv. 40)",
+   "zh-TW": "侍從的準則（40級）",
+   "zh-CN": "侍从的准则（40级）",
+   "ja": "従者の心得（Lv40）",
+   "ko": "시종의 규범(Lv.40)"
+  },
+  "72030014": {
+   "en": "City Grime Alliance (Lv. 60)",
+   "zh-TW": "街頭泥土聯盟（60級）",
+   "zh-CN": "街头泥土联盟（60级）",
+   "ja": "街の泥んこ同盟（Lv60）",
+   "ko": "거리의 진흙 연맹(Lv.60)"
+  },
+  "72030003": {
+   "en": "Retainer's Code (Lv. 60)",
+   "zh-TW": "侍從的準則（60級）",
+   "zh-CN": "侍从的准则（60级）",
+   "ja": "従者の心得（Lv60）",
+   "ko": "시종의 규범(Lv.60)"
+  },
+  "72040014": {
+   "en": "City Grime Alliance (Lv. 70)",
+   "zh-TW": "街頭泥土聯盟（70級）",
+   "zh-CN": "街头泥土联盟（70级）",
+   "ja": "街の泥んこ同盟（Lv70）",
+   "ko": "거리의 진흙 연맹(Lv.70)"
+  },
+  "72040003": {
+   "en": "Retainer's Code (Lv. 70)",
+   "zh-TW": "侍從的準則（70級）",
+   "zh-CN": "侍从的准则（70级）",
+   "ja": "従者の心得（Lv70）",
+   "ko": "시종의 규범(Lv.70)"
+  },
+  "72050014": {
+   "en": "City Grime Alliance (Lv. 70)",
+   "zh-TW": "街頭泥土聯盟（70級）",
+   "zh-CN": "街头泥土联盟（70级）",
+   "ja": "街の泥んこ同盟（Lv70）",
+   "ko": "거리의 진흙 연맹(Lv.70)"
+  },
+  "72050003": {
+   "en": "Retainer's Code (Lv. 70)",
+   "zh-TW": "侍從的準則（70級）",
+   "zh-CN": "侍从的准则（70级）",
+   "ja": "従者の心得（Lv70）",
+   "ko": "시종의 규범(Lv.70)"
+  },
+  "72060014": {
+   "en": "City Grime Alliance (Lv. 70)",
+   "zh-TW": "街頭泥土聯盟（70級）",
+   "zh-CN": "街头泥土联盟（70级）",
+   "ja": "街の泥んこ同盟（Lv70）",
+   "ko": "거리의 진흙 연맹(Lv.70)"
+  },
+  "72060003": {
+   "en": "Retainer's Code (Lv. 70)",
+   "zh-TW": "侍從的準則（70級）",
+   "zh-CN": "侍从的准则（70级）",
+   "ja": "従者の心得（Lv70）",
+   "ko": "시종의 규범(Lv.70)"
+  },
+  "72010004": {
+   "en": "The Pre-Argent Light (Lv. 20)",
+   "zh-TW": "比銀河更早的光（20級）",
+   "zh-CN": "比银河更早的光（20级）",
+   "ja": "銀河よりも早き光（Lv20）",
+   "ko": "실버 스트림 이전의 빛(Lv.20)"
+  },
+  "72010005": {
+   "en": "Hippocratic Oath (Lv. 20)",
+   "zh-TW": "醫者的宣誓（20級）",
+   "zh-CN": "医者的宣誓（20级）",
+   "ja": "医師の誓い（Lv20）",
+   "ko": "의사의 선서(Lv.20)"
+  },
+  "72020004": {
+   "en": "The Pre-Argent Light (Lv. 40)",
+   "zh-TW": "比銀河更早的光（40級）",
+   "zh-CN": "比银河更早的光（40级）",
+   "ja": "銀河よりも早き光（Lv40）",
+   "ko": "실버 스트림 이전의 빛(Lv.40)"
+  },
+  "72020005": {
+   "en": "Hippocratic Oath (Lv. 40)",
+   "zh-TW": "醫者的宣誓（40級）",
+   "zh-CN": "医者的宣誓（40级）",
+   "ja": "医師の誓い（Lv40）",
+   "ko": "의사의 선서(Lv.40)"
+  },
+  "72030004": {
+   "en": "The Pre-Argent Light (Lv. 60)",
+   "zh-TW": "比銀河更早的光（60級）",
+   "zh-CN": "比银河更早的光（60级）",
+   "ja": "銀河よりも早き光（Lv60）",
+   "ko": "실버 스트림 이전의 빛(Lv.60)"
+  },
+  "72030005": {
+   "en": "Hippocratic Oath (Lv. 60)",
+   "zh-TW": "醫者的宣誓（60級）",
+   "zh-CN": "医者的宣誓（60级）",
+   "ja": "医師の誓い（Lv60）",
+   "ko": "의사의 선서(Lv.60)"
+  },
+  "72040004": {
+   "en": "The Pre-Argent Light (Lv. 70)",
+   "zh-TW": "比銀河更早的光（70級）",
+   "zh-CN": "比银河更早的光（70级）",
+   "ja": "銀河よりも早き光（Lv70）",
+   "ko": "실버 스트림 이전의 빛(Lv.70)"
+  },
+  "72040005": {
+   "en": "Hippocratic Oath (Lv. 70)",
+   "zh-TW": "醫者的宣誓（70級）",
+   "zh-CN": "医者的宣誓（70级）",
+   "ja": "医師の誓い（Lv70）",
+   "ko": "의사의 선서(Lv.70)"
+  },
+  "72050004": {
+   "en": "The Pre-Argent Light (Lv. 70)",
+   "zh-TW": "比銀河更早的光（70級）",
+   "zh-CN": "比银河更早的光（70级）",
+   "ja": "銀河よりも早き光（Lv70）",
+   "ko": "실버 스트림 이전의 빛(Lv.70)"
+  },
+  "72050005": {
+   "en": "Hippocratic Oath (Lv. 70)",
+   "zh-TW": "醫者的宣誓（70級）",
+   "zh-CN": "医者的宣誓（70级）",
+   "ja": "医師の誓い（Lv70）",
+   "ko": "의사의 선서(Lv.70)"
+  },
+  "72060004": {
+   "en": "The Pre-Argent Light (Lv. 70)",
+   "zh-TW": "比銀河更早的光（70級）",
+   "zh-CN": "比银河更早的光（70级）",
+   "ja": "銀河よりも早き光（Lv70）",
+   "ko": "실버 스트림 이전의 빛(Lv.70)"
+  },
+  "72060005": {
+   "en": "Hippocratic Oath (Lv. 70)",
+   "zh-TW": "醫者的宣誓（70級）",
+   "zh-CN": "医者的宣誓（70级）",
+   "ja": "医師の誓い（Lv70）",
+   "ko": "의사의 선서(Lv.70)"
+  },
+  "72010009": {
+   "en": "Centuries of Wisdom (Lv. 20)",
+   "zh-TW": "百年學術累積（20級）",
+   "zh-CN": "百年学术积累（20级）",
+   "ja": "百年にわたる学術の蓄積（Lv20）",
+   "ko": "백년의 지식(Lv.20)"
+  },
+  "72010012": {
+   "en": "Séance Whispers (Lv. 20)",
+   "zh-TW": "降靈的私語（20級）",
+   "zh-CN": "降灵的私语（20级）",
+   "ja": "降霊の囁き（Lv20）",
+   "ko": "영혼의 속삭임(Lv.20)"
+  },
+  "72020009": {
+   "en": "Centuries of Wisdom (Lv. 40)",
+   "zh-TW": "百年學術累積（40級）",
+   "zh-CN": "百年学术积累（40级）",
+   "ja": "百年にわたる学術の蓄積（Lv40）",
+   "ko": "백년의 지식(Lv.40)"
+  },
+  "72020012": {
+   "en": "Séance Whispers (Lv. 40)",
+   "zh-TW": "降靈的私語（40級）",
+   "zh-CN": "降灵的私语（40级）",
+   "ja": "降霊の囁き（Lv40）",
+   "ko": "영혼의 속삭임(Lv.40)"
+  },
+  "72030009": {
+   "en": "Centuries of Wisdom (Lv. 60)",
+   "zh-TW": "百年學術累積（60級）",
+   "zh-CN": "百年学术积累（60级）",
+   "ja": "百年にわたる学術の蓄積（Lv60）",
+   "ko": "백년의 지식(Lv.60)"
+  },
+  "72030012": {
+   "en": "Séance Whispers (Lv. 60)",
+   "zh-TW": "降靈的私語（60級）",
+   "zh-CN": "降灵的私语（60级）",
+   "ja": "降霊の囁き（Lv60）",
+   "ko": "영혼의 속삭임(Lv.60)"
+  },
+  "72040009": {
+   "en": "Centuries of Wisdom (Lv. 70)",
+   "zh-TW": "百年學術累積（70級）",
+   "zh-CN": "百年学术积累（70级）",
+   "ja": "百年にわたる学術の蓄積（Lv70）",
+   "ko": "백년의 지식(Lv.70)"
+  },
+  "72040012": {
+   "en": "Séance Whispers (Lv. 70)",
+   "zh-TW": "降靈的私語（70級）",
+   "zh-CN": "降灵的私语（70级）",
+   "ja": "降霊の囁き（Lv70）",
+   "ko": "영혼의 속삭임(Lv.70)"
+  },
+  "72050009": {
+   "en": "Centuries of Wisdom (Lv. 70)",
+   "zh-TW": "百年學術累積（70級）",
+   "zh-CN": "百年学术积累（70级）",
+   "ja": "百年にわたる学術の蓄積（Lv70）",
+   "ko": "백년의 지식(Lv.70)"
+  },
+  "72050012": {
+   "en": "Séance Whispers (Lv. 70)",
+   "zh-TW": "降靈的私語（70級）",
+   "zh-CN": "降灵的私语（70级）",
+   "ja": "降霊の囁き（Lv70）",
+   "ko": "영혼의 속삭임(Lv.70)"
+  },
+  "72060009": {
+   "en": "Centuries of Wisdom (Lv. 70)",
+   "zh-TW": "百年學術累積（70級）",
+   "zh-CN": "百年学术积累（70级）",
+   "ja": "百年にわたる学術の蓄積（Lv70）",
+   "ko": "백년의 지식(Lv.70)"
+  },
+  "72060012": {
+   "en": "Séance Whispers (Lv. 70)",
+   "zh-TW": "降靈的私語（70級）",
+   "zh-CN": "降灵的私语（70级）",
+   "ja": "降霊の囁き（Lv70）",
+   "ko": "영혼의 속삭임(Lv.70)"
+  },
+  "72010016": {
+   "en": "Flora and Fate (Lv. 20)",
+   "zh-TW": "群花與命運（20級）",
+   "zh-CN": "群花与命运（20级）",
+   "ja": "花々と運命（Lv20）",
+   "ko": "꽃들과 운명(Lv.20)"
+  },
+  "72010015": {
+   "en": "Born With a Silver Spoon (Lv. 20)",
+   "zh-TW": "天生銀湯匙（20級）",
+   "zh-CN": "天生银汤匙（20级）",
+   "ja": "生まれながらの銀の匙（Lv20）",
+   "ko": "타고난 은수저(Lv.20)"
+  },
+  "72020016": {
+   "en": "Flora and Fate (Lv. 40)",
+   "zh-TW": "群花與命運（40級）",
+   "zh-CN": "群花与命运（40级）",
+   "ja": "花々と運命（Lv40）",
+   "ko": "꽃들과 운명(Lv.40)"
+  },
+  "72020015": {
+   "en": "Born With a Silver Spoon (Lv. 40)",
+   "zh-TW": "天生銀湯匙（40級）",
+   "zh-CN": "天生银汤匙（40级）",
+   "ja": "生まれながらの銀の匙（Lv40）",
+   "ko": "타고난 은수저(Lv.40)"
+  },
+  "72030016": {
+   "en": "Flora and Fate (Lv. 60)",
+   "zh-TW": "群花與命運（60級）",
+   "zh-CN": "群花与命运（60级）",
+   "ja": "花々と運命（Lv60）",
+   "ko": "꽃들과 운명(Lv.60)"
+  },
+  "72030015": {
+   "en": "Born With a Silver Spoon (Lv. 60)",
+   "zh-TW": "天生銀湯匙（60級）",
+   "zh-CN": "天生银汤匙（60级）",
+   "ja": "生まれながらの銀の匙（Lv60）",
+   "ko": "타고난 은수저(Lv.60)"
+  },
+  "72040016": {
+   "en": "Flora and Fate (Lv. 70)",
+   "zh-TW": "群花與命運（70級）",
+   "zh-CN": "群花与命运（70级）",
+   "ja": "花々と運命（Lv70）",
+   "ko": "꽃들과 운명(Lv.70)"
+  },
+  "72040015": {
+   "en": "Born With a Silver Spoon (Lv. 70)",
+   "zh-TW": "天生銀湯匙（70級）",
+   "zh-CN": "天生银汤匙（70级）",
+   "ja": "生まれながらの銀の匙（Lv70）",
+   "ko": "타고난 은수저(Lv.70)"
+  },
+  "72050016": {
+   "en": "Flora and Fate (Lv. 70)",
+   "zh-TW": "群花與命運（70級）",
+   "zh-CN": "群花与命运（70级）",
+   "ja": "花々と運命（Lv70）",
+   "ko": "꽃들과 운명(Lv.70)"
+  },
+  "72050015": {
+   "en": "Born With a Silver Spoon (Lv. 70)",
+   "zh-TW": "天生銀湯匙（70級）",
+   "zh-CN": "天生银汤匙（70级）",
+   "ja": "生まれながらの銀の匙（Lv70）",
+   "ko": "타고난 은수저(Lv.70)"
+  },
+  "72060016": {
+   "en": "Flora and Fate (Lv. 70)",
+   "zh-TW": "群花與命運（70級）",
+   "zh-CN": "群花与命运（70级）",
+   "ja": "花々と運命（Lv70）",
+   "ko": "꽃들과 운명(Lv.70)"
+  },
+  "72060015": {
+   "en": "Born With a Silver Spoon (Lv. 70)",
+   "zh-TW": "天生銀湯匙（70級）",
+   "zh-CN": "天生银汤匙（70级）",
+   "ja": "生まれながらの銀の匙（Lv70）",
+   "ko": "타고난 은수저(Lv.70)"
+  },
+  "11401001": {
+   "en": "Hero's Instinct",
+   "zh-TW": "英雄的本能",
+   "zh-CN": "英雄的本能",
+   "ja": "英雄の本能",
+   "ko": "히어로의 본능"
+  },
+  "11401002": {
+   "en": "Hero's Insight",
+   "zh-TW": "英雄的心得",
+   "zh-CN": "英雄的心得",
+   "ja": "英雄の心得",
+   "ko": "히어로의 깨달음"
+  },
+  "11401003": {
+   "en": "Hero's Gauntlet",
+   "zh-TW": "英雄的歷練",
+   "zh-CN": "英雄的历练",
+   "ja": "英雄の試練",
+   "ko": "히어로의 챌린지"
+  },
+  "11401004": {
+   "en": "Hero's Legacy",
+   "zh-TW": "英雄的傳承",
+   "zh-CN": "英雄的传承",
+   "ja": "英雄の伝承",
+   "ko": "히어로의 계승"
+  },
+  "11402001": {
+   "en": "Guardian's Instinct",
+   "zh-TW": "護衛的本能",
+   "zh-CN": "护卫的本能",
+   "ja": "守護者の本能",
+   "ko": "가디언의 본능"
+  },
+  "11402002": {
+   "en": "Guardian's Insight",
+   "zh-TW": "護衛的心得",
+   "zh-CN": "护卫的心得",
+   "ja": "守護者の心得",
+   "ko": "가디언의 깨달음"
+  },
+  "11402003": {
+   "en": "Guardian's Gauntlet",
+   "zh-TW": "護衛的歷練",
+   "zh-CN": "护卫的历练",
+   "ja": "守護者の試練",
+   "ko": "가디언의 챌린지"
+  },
+  "11402004": {
+   "en": "Guardian's Legacy",
+   "zh-TW": "護衛的傳承",
+   "zh-CN": "护卫的传承",
+   "ja": "守護者の伝承",
+   "ko": "가디언의 계승"
+  },
+  "11403001": {
+   "en": "Outlaw's Instinct",
+   "zh-TW": "兇手的本能",
+   "zh-CN": "凶手的本能",
+   "ja": "無法者の本能",
+   "ko": "아웃로의 본능"
+  },
+  "11403002": {
+   "en": "Outlaw's Insight",
+   "zh-TW": "兇手的心得",
+   "zh-CN": "凶手的心得",
+   "ja": "無法者の心得",
+   "ko": "아웃로의 깨달음"
+  },
+  "11403003": {
+   "en": "Outlaw's Gauntlet",
+   "zh-TW": "兇手的歷練",
+   "zh-CN": "凶手的历练",
+   "ja": "無法者の試練",
+   "ko": "아웃로의 챌린지"
+  },
+  "11403004": {
+   "en": "Outlaw's Legacy",
+   "zh-TW": "兇手的傳承",
+   "zh-CN": "凶手的传承",
+   "ja": "無法者の伝承",
+   "ko": "아웃로의 계승"
+  },
+  "11404001": {
+   "en": "Victim's Instinct",
+   "zh-TW": "亡者的本能",
+   "zh-CN": "亡者的本能",
+   "ja": "亡者の本能",
+   "ko": "빅팀의 본능"
+  },
+  "11404002": {
+   "en": "Victim's Insight",
+   "zh-TW": "亡者的心得",
+   "zh-CN": "亡者的心得",
+   "ja": "亡者の心得",
+   "ko": "빅팀의 깨달음"
+  },
+  "11404003": {
+   "en": "Victim's Gauntlet",
+   "zh-TW": "亡者的歷練",
+   "zh-CN": "亡者的历练",
+   "ja": "亡者の試練",
+   "ko": "빅팀의 챌린지"
+  },
+  "11404004": {
+   "en": "Victim's Legacy",
+   "zh-TW": "亡者的傳承",
+   "zh-CN": "亡者的传承",
+   "ja": "亡者の伝承",
+   "ko": "빅팀의 계승"
+  },
+  "11405001": {
+   "en": "Saviour's Instinct",
+   "zh-TW": "救星的本能",
+   "zh-CN": "救星的本能",
+   "ja": "救世者の本能",
+   "ko": "세이비어의 본능"
+  },
+  "11405002": {
+   "en": "Saviour's Insight",
+   "zh-TW": "救星的心得",
+   "zh-CN": "救星的心得",
+   "ja": "救世者の心得",
+   "ko": "세이비어의 깨달음"
+  },
+  "11405003": {
+   "en": "Saviour's Gauntlet",
+   "zh-TW": "救星的歷練",
+   "zh-CN": "救星的历练",
+   "ja": "救世者の試練",
+   "ko": "세이비어의 챌린지"
+  },
+  "11405004": {
+   "en": "Saviour's Legacy",
+   "zh-TW": "救星的傳承",
+   "zh-CN": "救星的传承",
+   "ja": "救世者の伝承",
+   "ko": "세이비어의 계승"
+  },
+  "11406001": {
+   "en": "Witness's Instinct",
+   "zh-TW": "證人的本能",
+   "zh-CN": "证人的本能",
+   "ja": "証人の本能",
+   "ko": "윗니스의 본능"
+  },
+  "11406002": {
+   "en": "Witness's Insight",
+   "zh-TW": "證人的心得",
+   "zh-CN": "证人的心得",
+   "ja": "証人の心得",
+   "ko": "윗니스의 깨달음"
+  },
+  "11406003": {
+   "en": "Witness's Gauntlet",
+   "zh-TW": "證人的歷練",
+   "zh-CN": "证人的历练",
+   "ja": "証人の試練",
+   "ko": "윗니스의 챌린지"
+  },
+  "11406004": {
+   "en": "Witness's Legacy",
+   "zh-TW": "證人的傳承",
+   "zh-CN": "证人的传承",
+   "ja": "証人の伝承",
+   "ko": "윗니스의 계승"
+  },
+  "11300001": {
+   "en": "Everburning Chainsword",
+   "zh-TW": "不滅的淬火鏈劍",
+   "zh-CN": "不灭的淬火链剑",
+   "ja": "不滅チェーンソード",
+   "ko": "불멸의 담금질 체인소드"
+  },
+  "11300002": {
+   "en": "Embryo in a Bottle",
+   "zh-TW": "瓶中小人胚胎",
+   "zh-CN": "瓶中小人胚胎",
+   "ja": "ホムンクルスの胚",
+   "ko": "병 속의 호문쿨루스 배아"
+  }
+ },
+ "materialDrops": {
+  "11740001": [
+   20601
+  ],
+  "11740002": [
+   20602
+  ],
+  "11740003": [
+   20603
+  ],
+  "11740004": [
+   20604
+  ],
+  "11740005": [
+   20605
+  ],
+  "11740006": [
+   20606
+  ],
+  "11740007": [
+   20607
+  ],
+  "11401001": [
+   20301
+  ],
+  "11401002": [
+   20301
+  ],
+  "11401003": [
+   20301
+  ],
+  "11401004": [
+   20301
+  ],
+  "11402001": [
+   20302
+  ],
+  "11402002": [
+   20302
+  ],
+  "11402003": [
+   20302
+  ],
+  "11402004": [
+   20302
+  ],
+  "11403001": [
+   20303
+  ],
+  "11403002": [
+   20303
+  ],
+  "11403003": [
+   20303
+  ],
+  "11403004": [
+   20303
+  ],
+  "11404001": [
+   20304
+  ],
+  "11404002": [
+   20304
+  ],
+  "11404003": [
+   20304
+  ],
+  "11404004": [
+   20304
+  ],
+  "11405001": [
+   20305
+  ],
+  "11405002": [
+   20305
+  ],
+  "11405003": [
+   20305
+  ],
+  "11405004": [
+   20305
+  ],
+  "11406001": [
+   20306
+  ],
+  "11406002": [
+   20306
+  ],
+  "11406003": [
+   20306
+  ],
+  "11406004": [
+   20306
+  ],
+  "11300001": [
+   20201
+  ],
+  "11300002": [
+   20202
+  ]
+ },
+ "stageCount": 156
+}

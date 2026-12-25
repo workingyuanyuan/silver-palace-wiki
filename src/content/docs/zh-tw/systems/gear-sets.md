@@ -30,5 +30,14 @@ sources:
 | 「天生銀湯匙」 | 「使裝備角色絕技準備效率增加18%。當角色施放絕技時，全隊攻擊力提升12%，持續50秒。」[^2] |
 | 「群花與命運」 | 「造成燃燒屬性傷害時，裝備角色會使全隊與自身屬性相同的其他角色攻擊力提升12%，持續50秒。」[^2] |
 
+## 行裝部位
+
+| 部位[^2] | 主屬性[^2] |
+| --- | --- |
+| 頭部 | 生命值 |
+| 項鍊 | 攻擊力 |
+| 副武器 | 生命值 |
+| 飾品 | 防禦力 |
+
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.41 版遊戲用戶端文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json)

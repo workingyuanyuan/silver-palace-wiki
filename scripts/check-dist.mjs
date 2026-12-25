@@ -33,6 +33,9 @@
 // 14. Progression data: base stats, talents, ascension and skill materials on each character page,
 //     and the tables of systems/character-progression and systems/upgrade-materials, equal
 //     records/progression.json in every language (scripts/check-progression.mjs).
+// 14b. Challenges, gifts, each character's Gifting Guide, the Reactor rules, the Implement slots and
+//     the materials' access paths equal records/challenges.json, acquaintances.json and systems.json
+//     (scripts/check-systems.mjs).
 // 15. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
@@ -55,6 +58,7 @@ import { checkProse } from './prose-review.mjs';
 import { checkHeadings } from './check-headings.mjs';
 import { checkGametext, GAME_TEXT_SOURCE } from './check-gametext.mjs';
 import { checkProgression } from './check-progression.mjs';
+import { checkSystems } from './check-systems.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, fileHash, codeHash } from './check-pool.mjs';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -561,6 +565,9 @@ async function main() {
 
 	// 14. Progression data equals records/progression.json (scripts/check-progression.mjs).
 	checkProgression(fail);
+
+	// 14b. Data from records/challenges.json, acquaintances.json and systems.json (scripts/check-systems.mjs).
+	checkSystems((m) => fail('check-systems', m));
 
 	// 15. Prose ledger: text the site writes itself, read once by a reader.
 	const proseError = await proseDone;

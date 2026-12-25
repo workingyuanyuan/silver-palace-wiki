@@ -11,6 +11,6 @@
   "commit": "fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88",
   "path": "WikiOutput",
   "gameVersion": "1.0.0.41",
-  "files": ["characters.json", "motives.json", "equipment.json", "reactor.json", "items.json"]
+  "files": ["characters.json", "motives.json", "equipment.json", "reactor.json", "items.json", "dungeons_wiki_data.json"]
  }
 }

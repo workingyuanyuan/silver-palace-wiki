@@ -1,6 +1,6 @@
 ---
 title: "系統"
-description: "《白銀之城》1.0 版本的系統：戰鬥、屬性、卡池、偵探行令、伺服器、配備需求、動機、套裝、催化劑、角色養成與養成材料。"
+description: "《白銀之城》1.0 版本的系統：七種屬性的戰鬥、卡池、偵探行令、行裝與催化劑、角色養成、156 個歷練關卡與禮物。"
 appliesTo: "1.0 版本"
 caveat: "卡池期間與「偵探行令」行錄紀事的更新時間都是伺服器時間，四個伺服器各不相同。"
 lastVerified: 2026-12-15
@@ -23,6 +23,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
 ---
 
 | 系統 | 簡述 |
@@ -38,8 +42,12 @@ sources:
 | [催化劑](/zh-tw/systems/catalysts/) | 21 種催化劑：燃燒 6 種、電激 5 種、重力 4 種、通用 6 種[^3] |
 | [角色養成](/zh-tw/systems/character-progression/) | 每名角色六次突破、技能等級上限 10 與 12 個天賦節點[^4] |
 | [養成材料](/zh-tw/systems/upgrade-materials/) | 依身分區分的 27 種技能與天賦材料，以及各角色的突破材料[^4] |
+| [歷練](/zh-tw/systems/challenges/) | 26 組共 156 個關卡，各關的危情等級與獎勵[^5] |
+| [禮物](/zh-tw/systems/gifts/) | 27 種可提升默契的禮物，以及偏好各禮物的角色[^6] |
 
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
 [^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
 [^4]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
+[^5]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
+[^6]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)

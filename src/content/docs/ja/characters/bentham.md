@@ -201,6 +201,15 @@ art:
 
 スキルの各レベル、パッシブ、天賦の各ノードに必要な数とオンス：[キャラクター育成](/ja/systems/character-progression/)。
 
+## プレゼントガイド
+
+| プレゼント[^4] | レアリティ[^2] | 絆[^2] |
+| --- | --- | --- |
+| 「特注の箔押し名刺入れ」 | ★5 | 1,000 |
+| 「重要な情報」 | ★5 | 400 |
+| 「ヴィンテージ盤」 | ★4 | 200 |
+| 「エナメル懐中時計」 | ★4 | 200 |
+
 [^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
 [^2]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）。各突破前のHP・攻撃力・防御力は、その成長係数と release-roster.json の基礎値の積を四捨五入した計算値: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)

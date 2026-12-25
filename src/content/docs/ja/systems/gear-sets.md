@@ -30,5 +30,14 @@ sources:
 | 「生まれながらの銀の匙」 | 「装着者の必殺技エネルギーのチャージ効率が18%上昇する。装着者が必殺技を発動すると、チーム全員の攻撃力が12%上昇する（50秒間持続）。」[^2] |
 | 「花々と運命」 | 「燃焼ダメージを与えると、装着者と同じ属性のチームメンバーの攻撃力が12%上昇する（50秒間持続）。」[^2] |
 
+## 装備の部位
+
+| 部位[^2] | メインステータス[^2] |
+| --- | --- |
+| 頭 | HP |
+| 首飾り | 攻撃力 |
+| サブ武器 | HP |
+| アクセサリー | 防御力 |
+
 [^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
 [^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json)
