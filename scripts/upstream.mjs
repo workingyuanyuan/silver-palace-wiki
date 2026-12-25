@@ -94,9 +94,7 @@ async function main() {
 			if (BANNER_TITLE.test(n.title)) lines.push(`new banner notice: ${id}: posted ${day}`);
 			else if (VERSION_TITLE.test(n.title)) {
 				lines.push(`new version notice: ${id}: posted ${day}`);
-				if (existsSync(join(ROOT, 'records/community/sources.json'))) {
-					lines.push(`community section may be old: ${id}: look for guides of the new version (community/)`);
-				}
+				lines.push(`community section may be old: ${id}: look for guides of the new version (community/)`);
 			} else if (MAINTENANCE_TITLE.test(n.title)) lines.push(`new maintenance notice: ${id}: posted ${day}`);
 			else notes.push(`note: new notice: ${id}: posted ${day}`);
 		}
