@@ -1717,6 +1717,7 @@
   {
    "level": 20,
    "tier": 1,
+   "crisis": 1,
    "capBefore": 20,
    "capAfter": 30,
    "counts": [
@@ -1730,6 +1731,7 @@
   {
    "level": 30,
    "tier": 2,
+   "crisis": 2,
    "capBefore": 30,
    "capAfter": 40,
    "counts": [
@@ -1743,6 +1745,7 @@
   {
    "level": 40,
    "tier": 3,
+   "crisis": 3,
    "capBefore": 40,
    "capAfter": 50,
    "counts": [
@@ -1756,6 +1759,7 @@
   {
    "level": 50,
    "tier": 4,
+   "crisis": 4,
    "capBefore": 50,
    "capAfter": 60,
    "counts": [
@@ -1769,6 +1773,7 @@
   {
    "level": 60,
    "tier": 5,
+   "crisis": 5,
    "capBefore": 60,
    "capAfter": 70,
    "counts": [
@@ -1782,6 +1787,7 @@
   {
    "level": 70,
    "tier": 6,
+   "crisis": 6,
    "capBefore": 70,
    "capAfter": 80,
    "counts": [

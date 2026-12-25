@@ -155,10 +155,13 @@ export function checkGametext(fail) {
 					const m = order[i];
 					if (!m) return;
 					const r = rows(s.lines);
-					same(page, `${m.id} rarity, class and passive`, [r[0]?.[1], r[1]?.[1], quoted(r[2]?.[1] ?? '')], [STARS[lang].replace('{r}', m.rarity), g.professions[m.profession][lang], m.passive[lang]]);
-					same(page, `${m.id} refinements`, r.slice(4).map((x) => [x[0], quoted(x[1])]), m.refine.map((t, k) => [String(k + 1), cell(t[lang])]));
+					// A Deep Motive has two more rows after the class: its type and its highest refinement.
+					const k = m.type ? 2 : 0;
+					if (m.type) same(page, `${m.id} type and highest refinement`, [quoted(r[2]?.[1] ?? ''), r[3]?.[1]], [m.type[lang], String(m.refineCap)]);
+					same(page, `${m.id} rarity, class and passive`, [r[0]?.[1], r[1]?.[1], quoted(r[2 + k]?.[1] ?? '')], [STARS[lang].replace('{r}', m.rarity), g.professions[m.profession][lang], m.passive[lang]]);
+					same(page, `${m.id} refinements`, r.slice(4 + k).map((x) => [x[0], quoted(x[1])]), m.refine.map((t, k) => [String(k + 1), cell(t[lang])]));
 				});
-				sourcesOf(page, p.sources, [...(lang === 'zh-CN' ? [] : g.motives.map((m) => m.sp)), ...(lang === 'en' ? g.motives.map((m) => m.archive) : [])]);
+				sourcesOf(page, p.sources, lang === 'zh-CN' ? [] : g.motives.map((m) => m.sp));
 			}
 		}
 		for (const [slug, key] of [

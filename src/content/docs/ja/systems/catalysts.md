@@ -3,7 +3,7 @@ title: "触媒"
 description: "『白銀の城』バージョン1.0の触媒21種：燃焼6種、電撃5種、重力4種、共通6種。"
 appliesTo: "バージョン1.0"
 caveat: "触媒の名前と効果はゲームクライアント1.0.0.25版のもの。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json

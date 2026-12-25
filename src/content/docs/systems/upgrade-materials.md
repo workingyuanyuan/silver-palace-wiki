@@ -3,7 +3,7 @@ title: "Upgrade materials"
 description: "The 58 ascension, skill and talent materials of Silver Palace 1.0 and the characters that use each."
 appliesTo: "Version 1.0"
 caveat: "Ascension materials depend on the character; skill and talent materials depend on the character's class."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json

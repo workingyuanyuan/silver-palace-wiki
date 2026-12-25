@@ -3,7 +3,7 @@ title: "催化劑"
 description: "《白銀之城》1.0 版本的 21 種催化劑：燃燒 6 種、電激 5 種、重力 4 種、通用 6 種。"
 appliesTo: "1.0 版本"
 caveat: "催化劑的名稱與效果引自 1.0.0.25 版遊戲用戶端。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json

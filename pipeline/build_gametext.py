@@ -14,8 +14,10 @@ Per language (AGENTS.md, Decisions; owner, 2026-12-15):
     catalyst names and text, Motive names, passive names and professions (`page-i18n`; 0 = the
     zh-CN string). Where sp has no string: the Simplified name, on zh-TW its OpenCC s2tw conversion.
   - Gear sets: `threshold`, true where the lab gives the effect a stat threshold (`threshold`).
-  - Motive effects (refinement 1-5): en from silverpalacearchive.com, zh-TW the OpenCC s2tw
-    conversion of the lab text, ja and ko the lab's Simplified text.
+  - Motive effects (refinement 1-5): en, zh-TW, ja and ko from sp's refinement text (owner's decision
+    through advisors, 2026-12-25); silverpalacearchive.com's English is read for comparison
+    (`ARCHIVE` notes). A Deep Motive (深层动机, sp: 最高共感 1 阶) has only the levels sp shows, and
+    `type` and `refineCap` in its record.
 
 Text is verbatim: sp's HTML is read back to text (`<br>` -> newline, the flavour line's `<span>`
 dropped, entities decoded), then only leading and trailing whitespace is stripped and runs of
@@ -149,7 +151,7 @@ class Page:
 
 
 # Differences between sp's zh-CN and the lab that were read and kept (key: the check's `where`):
-# {"text": {where: sp string}, "refinements": {motive id: sp's number of levels}, each with a "why"}.
+# {"text": {where: {"sp": sp string, "why": ...}}}.
 KNOWN = json.loads((ROOT / 'records' / 'sp-differences.json').read_text())
 
 
@@ -386,7 +388,7 @@ def main():
     # a Motive the record lacks is matched by the client's English name, which the archive's own names
     # differ from for some Motives.
     by_slug = {v['slug']: v for v in archive.values()}
-    recorded = {x['id']: x['archive'].rsplit('/', 1)[1] for x in json.loads(OUT.read_text()).get('motives', [])} if OUT.exists() else {}
+    recorded = {x['id']: x['archive'].rsplit('/', 1)[1] for x in json.loads(OUT.read_text()).get('motives', []) if x.get('archive')} if OUT.exists() else {}
     archive_by_name = {}
     for v in archive.values():
         archive_by_name.setdefault(v['name'], []).append(v)
@@ -402,38 +404,42 @@ def main():
         passive_i = int(re.search(r'class="effect-name"[^>]*?\sdata-th?="(\d+)"', page.h).group(1))
         if len({r['name'] for r in refs}) != 1:
             notes.append(f'PASSIVE {where}: the refinement levels name the passive {sorted({r["name"] for r in refs})}')
-        # sp's zh-CN refinement text (no other language on sp) against the lab's
-        sp_desc = [from_html(x) for x in re.findall(r'<span class="effect-desc"[^>]*>(.*?)</span>', page.h, re.S)]
-        for r, d in zip(refs, sp_desc):
-            same(f'{where} R{r["level"]}', d, r['desc'])
-        if len(refs) == 5 and 0 < len(sp_desc) < 5 and KNOWN['refinements'].get(str(m['id']), {}).get('sp') == len(sp_desc):
-            notes.append(f'DIFFERS {where}: sp shows {len(sp_desc)} of the lab\'s 5 refinement levels; lab kept')
-        elif len(sp_desc) != len(refs) or len(refs) != 5:
-            fails.append(f'MISSING {where}: {len(refs)} lab and {len(sp_desc)} sp refinement levels')
+        # Each refinement level's text: sp's span (zh-CN checked against the lab), en, zh-TW, ja and ko as
+        # sp gives them (owner's decision through advisors, 2026-12-25). A 深层动机 (Deep Motive) shows
+        # "最高共感 N 阶" and only those N levels; the lab keeps all 5 rows of its table.
+        spans = [int(x) for x in re.findall(r'<span class="effect-desc"[^>]*?\sdata-th?="(\d+)"', page.h)]
+        cap = re.search(r'最高共感 (\d+) 阶', page.h)
+        cap = int(cap.group(1)) if cap else None
+        deep = page.find('深层动机')
+        if len(refs) != 5 or not ((len(spans) == 5 and cap is None and deep is None) or (cap == len(spans) and 0 < cap < 5 and deep is not None)):
+            fails.append(f'MISSING {where}: {len(refs)} lab and {len(spans)} sp refinement levels, sp cap {cap}, Deep Motive {deep is not None}')
         name = name_of(page.text(page.h1(), where), m['name'], where)
         found = archive.get(m['id']) or by_slug.get(recorded.get(m['id']))
         if found is None:
             named = archive_by_name.get(name['en'], [])
             found = named[0] if len(named) == 1 else None
-        if found is None:
-            fails.append(f'MISSING {where}: no silverpalacearchive.com page (none recorded, none named {name["en"]!r})')
-            found = {'slug': '', 'refine': []}
-        arc = {r['lv']: r for r in found['refine']}
+        arc = {r['lv']: r for r in (found or {'refine': []})['refine']}
         refine = []
-        for r in refs:
+        for r, i in zip(refs, spans):
+            w = f'{where} R{r["level"]}'
+            tx = text_of(page.text(i, w), r['desc'], w)
+            check_numbers(w, tx)
+            # silverpalacearchive.com's English, read for comparison only
             en = arc.get(r['level'])
-            if not en:
-                fails.append(f'MISSING {where} R{r["level"]} en: not on silverpalacearchive.com')
-            t = {'en': clean(en['desc']) if en else None, 'zh-TW': s2tw(clean(r['desc'])), 'zh-CN': clean(r['desc']),
-                 'ja': clean(r['desc']), 'ko': clean(r['desc'])}
-            check_numbers(f'{where} R{r["level"]}', t)
-            refine.append(t)
+            if en is None:
+                notes.append(f'ARCHIVE {w}: not on silverpalacearchive.com')
+            elif clean(en['desc']) != tx['en']:
+                notes.append(f'ARCHIVE {w}: sp {tx["en"]!r}, archive {clean(en["desc"])!r}')
+            refine.append(tx)
         out['motives'].append({
             'id': m['id'], 'rarity': m['rarity'], 'profession': m['profession'],
             'name': name,
             'passive': name_of(page.text(passive_i, where + ' passive'), refs[0]['name'], where + ' passive'),
             'refine': refine,
-            'sp': f'{SP_URL}/motives/{m["id"]}/', 'archive': f'https://silverpalacearchive.com/motives/{found["slug"]}',
+            **({'type': name_of(page.text(deep, where + ' type'), '深层动机', where + ' type'), 'refineCap': cap} if deep is not None else {}),
+            'sp': f'{SP_URL}/motives/{m["id"]}/',
+            # silverpalacearchive.com's page, kept for the next run's comparison (no page cites it)
+            **({'archive': f'https://silverpalacearchive.com/motives/{found["slug"]}'} if found else {}),
         })
 
     for s in json.loads((LAB / 'release-suits.json').read_text()):

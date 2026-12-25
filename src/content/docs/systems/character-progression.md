@@ -3,7 +3,7 @@ title: "Character progression"
 description: "Silver Palace 1.0 character progression: levels 1 to 80, six ascensions, skill levels to 10, 12 talent nodes."
 appliesTo: "Version 1.0"
 caveat: "Level-up costs count from the level a character is at: level 1 to 2 takes 1,000 EXP and 240 Ounce."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
@@ -113,15 +113,15 @@ sources:
 
 ## Ascension
 
-| Ascension[^2] | At level | Level cap after | Concentrate | Second material | Third material | Ounce |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | 20 | 30 | 1 | 3 | 3 (grade 1) | 6,000 |
-| 2 | 30 | 40 | 2 | 5 | 3 (grade 2) | 18,000 |
-| 3 | 40 | 50 | 4 | 10 | 5 (grade 2) | 30,000 |
-| 4 | 50 | 60 | 8 | 15 | 5 (grade 3) | 60,000 |
-| 5 | 60 | 70 | 12 | 25 | 8 (grade 3) | 96,000 |
-| 6 | 70 | 80 | 20 | 35 | 5 (grade 4) | 144,000 |
-| Total | — | — | 47 | 93 | 3 (grade 1), 8 (grade 2), 13 (grade 3), 5 (grade 4) | 354,000 |
+| Ascension[^2] | At level | Crisis Level needed[^1] | Level cap after | Concentrate | Second material | Third material | Ounce |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 20 | 1 | 30 | 1 | 3 | 3 (grade 1) | 6,000 |
+| 2 | 30 | 2 | 40 | 2 | 5 | 3 (grade 2) | 18,000 |
+| 3 | 40 | 3 | 50 | 4 | 10 | 5 (grade 2) | 30,000 |
+| 4 | 50 | 4 | 60 | 8 | 15 | 5 (grade 3) | 60,000 |
+| 5 | 60 | 5 | 70 | 12 | 25 | 8 (grade 3) | 96,000 |
+| 6 | 70 | 6 | 80 | 20 | 35 | 5 (grade 4) | 144,000 |
+| Total | — | — | — | 47 | 93 | 3 (grade 1), 8 (grade 2), 13 (grade 3), 5 (grade 4) | 354,000 |
 
 - Second material: one of four, by character.
 - Third material: one of five families of four grades, by character.

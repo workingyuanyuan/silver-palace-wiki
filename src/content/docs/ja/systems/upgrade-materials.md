@@ -3,7 +3,7 @@ title: "育成素材"
 description: "『白銀の城』バージョン1.0の突破・スキル・天賦素材58種と、各素材を使うキャラクター。"
 appliesTo: "バージョン1.0"
 caveat: "突破素材はキャラクターごとに、スキル・天賦素材はキャラクターのクラスごとに決まる。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json

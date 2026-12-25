@@ -3,7 +3,7 @@ title: "육성 재료"
 description: "〈실버 팰리스〉 1.0 버전의 돌파·스킬·특성 재료 58종과 각 재료를 쓰는 캐릭터."
 appliesTo: "1.0 버전"
 caveat: "돌파 재료는 캐릭터마다, 스킬·특성 재료는 캐릭터의 클래스마다 정해진다."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json

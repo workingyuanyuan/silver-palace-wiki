@@ -3,7 +3,7 @@ title: "장비 세트"
 description: "〈실버 팰리스〉 1.0 버전의 세트 효과 16종. 그중 6종은 효과 일부에 능력치 기준이 있다."
 appliesTo: "1.0 버전"
 caveat: "세트의 이름과 효과는 게임 클라이언트 1.0.0.25 버전의 것이다."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-suits.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json

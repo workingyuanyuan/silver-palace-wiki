@@ -3,7 +3,7 @@ title: "Catalysts"
 description: "The 21 catalysts of Silver Palace at version 1.0: 6 Ignis, 5 Fulmen, 4 Gravitas and 6 for any element."
 appliesTo: "Version 1.0"
 caveat: "The catalyst names and effects are quoted from game client version 1.0.0.25."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json

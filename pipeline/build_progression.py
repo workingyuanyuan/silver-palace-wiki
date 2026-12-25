@@ -63,8 +63,9 @@ OUNCE = 1  # sp's item id of 盎司
 STATS = (('hp', '生命值'), ('atk', '攻击力'), ('def', '防御力'), ('critRate', '暴击率'), ('critDmg', '暴击伤害'),
          ('ampRate', '谐振暴击'), ('ampMult', '谐振暴击倍率'), ('ultChargeEff', '提升绝技准备效率'), ('breakBoost', '击破增势'))
 CONSTANT = [k for k, _ in STATS[3:]]
-# The lab's characterBreaks (a world level per ascension tier) is left out: neither source says which
-# ascension a NeedWorldLevel belongs to, and sp does not show it.
+# The Crisis Level (危情等级) each ascension needs: sp's ascension rows (since 1.0.0.41) against the
+# lab's characterBreaks, whose BreakLevel is the tier before the ascension (owner's decision through
+# advisors, 2026-12-25).
 
 fails, notes = [], []
 
@@ -216,7 +217,7 @@ def char_page(rid, page, roster, growth, names):
     names.add(f'item:{OUNCE}', page, int(oz.group(1)), where)
     # Ascension
     sec = section(h, 'breakthroughLabel')
-    asc = []
+    asc, crisis = [], []
     # The step's head is the level ("20"; since 1.0.0.41 "Lv.20 · 0 → 1").
     for lv, body in re.findall(r'<tr>\s*<th>(?:Lv\.)?(\d+)\b[^<]*</th>(.*?)</tr>', sec, re.S):
         items = page.items(body)
@@ -225,7 +226,9 @@ def char_page(rid, page, roster, growth, names):
         for item, i, _ in items:
             names.add(f'item:{item}', page, i, where)
         asc.append([int(lv), [(a, c) for a, _, c in items]])
-    return {'tiers': tiers, 'stats': stats, 'constants': {k: v for k, v in zip(CONSTANT, want)}, 'exp': exp, 'expTotals': totals, 'ascension': asc}
+        cl = re.search(r'>危情等级 (\d+)<', body)
+        crisis.append(int(cl.group(1)) if cl else None)
+    return {'tiers': tiers, 'stats': stats, 'constants': {k: v for k, v in zip(CONSTANT, want)}, 'exp': exp, 'expTotals': totals, 'ascension': asc, 'crisis': crisis}
 
 
 def talents_page(rid, page, names):
@@ -355,12 +358,12 @@ def main():
             forms.append({'id': rid, 'element': lab['element'], 'profession': lab['profession'], 'stats': c['stats'],
                           'constants': c['constants'], 'tiers': c['tiers'], 'ascension': {'concentrate': mats[0][0], 'second': mats[0][1], 'third': third},
                           'skillRows': skill_rows, 'passive': passive, 'talents': talents,
-                          'sp': cp.url, 'spTalents': tp.url, 'ascRows': c['ascension'], 'exp': c['exp'], 'expTotals': c['expTotals']})
+                          'sp': cp.url, 'spTalents': tp.url, 'ascRows': c['ascension'], 'crisis': c['crisis'], 'exp': c['exp'], 'expTotals': c['expTotals']})
         if not forms:
             continue
         a = forms[0]
         for f in forms[1:]:
-            for k in ('stats', 'constants', 'ascension', 'skillRows', 'passive', 'talents'):
+            for k in ('stats', 'constants', 'ascension', 'skillRows', 'passive', 'talents', 'crisis'):
                 if f[k] != a[k]:
                     fails.append(f'MISMATCH {rec["slug"]}: form {f["id"]} {k} differs from form {a["id"]}; the pages need a table per form')
         lab = roster[a['id']]
@@ -395,6 +398,10 @@ def main():
     tiers = {t['tier']: t for t in a['tiers']}
     if [lv for lv, _ in a['ascRows']] != tal['stageMinLevels'][1:]:
         fails.append(f'MISMATCH ascension levels sp {[lv for lv, _ in a["ascRows"]]}, lab stageMinLevels {tal["stageMinLevels"]}')
+    need = {b['BreakLevel']: b.get('NeedWorldLevel') for b in tal['characterBreaks']}
+    for slug, c in per.items():
+        if c['crisis'] != a['crisis']:
+            fails.append(f'MISMATCH {slug}: Crisis Levels {c["crisis"]}, {next(iter(per))} {a["crisis"]}')
     asc = []
     for n, (lv, items) in enumerate(a['ascRows']):
         t = n  # the tier before this ascension
@@ -402,7 +409,9 @@ def main():
             fails.append(f'MISMATCH ascension at {lv}: sp tiers {tiers[t]} {tiers[t + 1]}')
         cnt = [c for i, c in items if i != OUNCE]
         third = a['ascension']['third'].index([i for i, _ in items if i != OUNCE][2]) + 1
-        asc.append({'level': lv, 'tier': t + 1, 'capBefore': tiers[t]['maxLevel'], 'capAfter': tiers[t + 1]['maxLevel'],
+        if a['crisis'][n] is None or a['crisis'][n] != need.get(t):
+            fails.append(f'MISMATCH ascension at {lv}: sp Crisis Level {a["crisis"][n]}, lab characterBreaks BreakLevel {t}: {need.get(t)}')
+        asc.append({'level': lv, 'tier': t + 1, 'crisis': a['crisis'][n], 'capBefore': tiers[t]['maxLevel'], 'capAfter': tiers[t + 1]['maxLevel'],
                     'counts': cnt, 'third': third, 'ounce': dict(items)[OUNCE]})
     out['ascension'] = asc
     # Skill schedule (slot 1, the same for slots 1-4) and the passive's unlock

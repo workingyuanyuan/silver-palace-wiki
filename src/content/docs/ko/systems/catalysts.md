@@ -3,7 +3,7 @@ title: "촉매제"
 description: "〈실버 팰리스〉 1.0 버전의 촉매제 21종: 연소 6종, 전격 5종, 중력 4종, 공통 6종."
 appliesTo: "1.0 버전"
 caveat: "촉매제의 이름과 효과는 게임 클라이언트 1.0.0.25 버전의 것이다."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json

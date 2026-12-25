@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-25: Motive effects from sp, Deep Motives, Crisis Level per ascension
+
+- Decided for the owner by three advisors (Claude Fable, Gemini via agy, GPT via Codex), all agreeing: Motive effects in en, zh-TW, ja and ko from sp 1.0.0.41's client text (zh-cn stays on the lab), and the Crisis Level each ascension needs on `character-progression`. The advisors would have kept refinements 2–5 of the two Motives sp shows with one level; `mc-ctrl/SilverPalaceWiki` (sp's source, `WikiOutput/motives.json`, client type name 深层动机 and `MaxRefineLevel` 1) and sp's own page (最高共感 1 阶) show they are Deep Motives that stop at refinement 1, so the pages show that level, the type and the highest refinement.
+- Claude Opus 5.5 changed `pipeline/build_gametext.py` (sp's refinement spans; silverpalacearchive.com read only for comparison: 0 differences from sp's English), `pipeline/build_progression.py` (Crisis Level read from sp's ascension rows, all 21 characters equal, checked against the lab's `characterBreaks`), `pipeline/build_items.py` and the two read-back checks. The header word is the client's (tutorial text: Crisis Level, 危情等級, 危情等级, クライシスレベル, 위기 등급); sp's own column label (Risk Level, 危機レベル) is not used.
+- Independent check (Claude Sonnet subagent, script over all cells): Motive effects 352 × 5 languages match sp (en, zh-TW, ja, ko) and the lab (zh-CN); the Crisis Levels match sp's 21 pages (126 rows) and the lab. Prose reader (Claude Sonnet via `claude -p`): 8 units, none flagged. `pnpm verify` passes.
+
 ## 2026-12-25: sp 1.0.0.41
 
 - sp.csxylic.com moved to client data 1.0.0.41 and changed its markup: the footer version sits in a link, paragraphs and tags carry `style` and `data-t`, 本性 cards are `<article>`s with an h3, character rows hold numbers with `formats`, ascension rows read "Lv.20 · 0 → 1" with a 危情等级 column, table cells carry `data-loc-num`. Claude Opus 5.5 fixed `scripts/upstream.mjs`, `pipeline/build_gametext.py` and `pipeline/build_progression.py` to read both forms.

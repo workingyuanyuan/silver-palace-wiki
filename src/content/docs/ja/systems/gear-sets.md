@@ -3,7 +3,7 @@ title: "装備セット"
 description: "『白銀の城』バージョン1.0のセット効果16種。うち6種は効果の一部に能力値のしきい値がある。"
 appliesTo: "バージョン1.0"
 caveat: "セットの名前と効果はゲームクライアント1.0.0.25版のもの。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json

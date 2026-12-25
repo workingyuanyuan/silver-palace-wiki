@@ -182,8 +182,8 @@ export function checkProgression(fail) {
 				same(page, 'level-up', lv ? lv.slice(1, -1).map((r) => [num(r[0]), dash(r[1]), num(r[2]), dash(r[3])]) : null, P.exp);
 				same(page, 'level-up total', lv ? [plain(lv.at(-1)[0]), num(lv.at(-1)[1]), num(lv.at(-1)[3])] : null, [h.total, P.expTotal, P.ounceTotal]);
 				const [as] = tables(sec(h.asc));
-				same(page, 'ascension', as ? as.slice(1, -1).map((r) => [num(r[0]), num(r[1]), num(r[2]), num(r[3]), num(r[4]), Number(/^\d+/.exec(plain(r[5]))[0]), num(r[6])]) : null,
-					P.ascension.map((s) => [s.tier, s.level, s.capAfter, ...s.counts, s.ounce]));
+				same(page, 'ascension', as ? as.slice(1, -1).map((r) => [num(r[0]), num(r[1]), num(r[2]), num(r[3]), num(r[4]), num(r[5]), Number(/^\d+/.exec(plain(r[6]))[0]), num(r[7])]) : null,
+					P.ascension.map((s) => [s.tier, s.level, s.crisis, s.capAfter, ...s.counts, s.ounce]));
 				const sub = sections(sec(h.skill), 3);
 				const [bc] = tables(sub.find((s) => s.head === h.byClass)?.lines ?? []);
 				same(page, 'materials by class', bc ? bc.slice(1).map((r) => [plain(r[0]), ...r.slice(1).map((x) => items(x)[0]?.[0])]) : null,

@@ -3,7 +3,7 @@ title: "养成材料"
 description: "《白银之城》1.0 版本的 58 种突破、技能与天赋材料，以及使用各材料的角色。"
 appliesTo: "1.0 版本"
 caveat: "突破材料依角色而定；技能与天赋材料依角色的身份而定。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
