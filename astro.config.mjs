@@ -75,7 +75,6 @@ export default defineConfig({
 					['community', ...guideSlugs.map((s) => `community/${s}`)],
 				),
 			],
-			// Placeholder skin: the frame every site shares and neutral colours. The look is designed later (../LOOK.md).
 			customCss: ['./src/styles/silver.css'],
 			components: {
 				// Three overrides: the site name with its links, the answer above the body with the page notes after it, and the theme buttons.
