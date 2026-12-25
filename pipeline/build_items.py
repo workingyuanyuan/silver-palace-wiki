@@ -30,11 +30,10 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_gametext import inline  # noqa: E402
+from build_gametext import LANGS, PASSIVE, SLOTS, inline  # noqa: E402
+from build_pages import fmt, link, write, yq  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DOCS = ROOT / 'src' / 'content' / 'docs'
-DIRS = {'en': '', 'zh-TW': 'zh-tw', 'zh-CN': 'zh-cn', 'ja': 'ja', 'ko': 'ko'}
 LAB = 'https://github.com/{repo}/blob/{commit}/{path}/{file}'
 SP_VERSION = json.loads((ROOT / 'records' / 'pins.json').read_text())['sp']['gameVersion']
 BLOB = 'https://github.com/{repo}/blob/{commit}/{path}/{file}'
@@ -143,10 +142,6 @@ T = {
 }
 
 
-def yq(s):
-    return json.dumps(s, ensure_ascii=False)
-
-
 def frontmatter(title, desc, lang, caveat, sources):
     if len(desc) > DESC_MAX[lang]:
         sys.exit(f'{lang} {title}: the description has {len(desc)} characters, more than {DESC_MAX[lang]}')
@@ -180,12 +175,6 @@ class Notes:
         return self.by[url]
 
 
-def write(lang, slug, text):
-    f = DOCS / DIRS[lang] / 'systems' / f'{slug}.md'
-    f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(text)
-
-
 def motives(g, lang, lab):
     t = T[lang]
     notes = Notes(lang, 'release-motives.json', lab('release-motives.json'))
@@ -210,7 +199,7 @@ def motives(g, lang, lab):
                 lines.append(f"| {i} | 「{inline(ref[lang])}」 |")
             lines.append('')
     desc = t['m_desc'].format(n=len(g['motives']), r5=len(by_r[5]), r4=len(by_r[4]), r3=len(by_r[3]))
-    write(lang, 'motives', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
+    write(lang, 'systems/motives', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
 def gear_sets(g, lang, lab, sysrec):
@@ -230,7 +219,7 @@ def gear_sets(g, lang, lab, sysrec):
         lines.append(f"| {inline(slot['name'][lang])} | {inline(slot['mainName'][lang])} |")
     lines.append('')
     desc = t['s_desc'].format(n=len(g['suits']), k=sum(s['threshold'] for s in g['suits']))
-    write(lang, 'gear-sets', frontmatter(t['s_title'], desc, lang, t['s_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
+    write(lang, 'systems/gear-sets', frontmatter(t['s_title'], desc, lang, t['s_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
 def catalysts(g, lang, lab, elements, sysrec, words):
@@ -267,7 +256,7 @@ def catalysts(g, lang, lab, elements, sysrec, words):
     per = [(t['per_any'] if el == '通用' else t['per']).format(el=elements[el][lang], k=sum(c['element'] == el for c in g['catalysts']))
            for el in elements if any(c['element'] == el for c in g['catalysts'])]
     desc = t['c_desc'].format(n=len(g['catalysts']), per=t['join'].join(per[:-1]) + t['last'] + per[-1])
-    write(lang, 'catalysts', frontmatter(t['c_title'], desc, lang, t['c_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
+    write(lang, 'systems/catalysts', frontmatter(t['c_title'], desc, lang, t['c_caveat'], notes.sources) + '\n'.join(lines) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
 # Character progression and upgrade materials: the site's words in each language.
@@ -393,15 +382,7 @@ P = {
         'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki: {file}',
     },
 }
-LANG_ORDER = ('en', 'zh-TW', 'zh-CN', 'ja', 'ko')
 SHARED = '11300000'
-PASSIVE = '被动技能'
-SKILL_SLOTS = ('普攻', '技能', '绝技', '奇袭技')
-
-
-def page_link(lang, path):
-    d = DIRS[lang]
-    return f'/{d}/{path}/' if d else f'/{path}/'
 
 
 class SourceNotes:
@@ -423,10 +404,6 @@ class SourceNotes:
 
     def sp(self, url):
         return self.cite(url, self.p['fn_sp'].format(v=SP_VERSION), (sp_file(url), self.p['src_sp'].format(file=sp_file(url))))
-
-
-def fmt(n):
-    return f'{n:,}'
 
 
 def char_names(lang):
@@ -464,7 +441,7 @@ def progression(prog, g, lang, lab, hand):
         out.append(f"| {a['tier']} | {a['level']} | {a['crisis']} | {a['capAfter']} | {c[0]} | {c[1]} | {c[2]} ({t['grade'].format(n=a['third'])}) | {fmt(a['ounce'])} |")
     third = t['comma'].join(f"{n} ({t['grade'].format(n=k)})" for k, n in sorted(tot[2].items()))
     out.append(f"| {t['total']} | — | — | — | {tot[0]} | {tot[1]} | {third} | {fmt(tot[3])} |")
-    out += [''] + ['- ' + x.format(title=P[lang]['m_title'], link=page_link(lang, 'systems/upgrade-materials')) for x in t['asc_list']]
+    out += [''] + ['- ' + x.format(title=P[lang]['m_title'], link=link(lang, 'systems/upgrade-materials')) for x in t['asc_list']]
     # Skill level-up
     cls_names = g['professions']
     lab_r = notes.lab('release-roster.json', lab('release-roster.json'))
@@ -489,7 +466,7 @@ def progression(prog, g, lang, lab, hand):
     out.append(f"| {t['total']} (1 → 10) | — | {fmt(total_oz)} | " + ' | '.join(str(sums[k] or '—') for k in cols) + ' |')
     pu = prog['passiveUnlock']
     out.append(f"| {hand['words'][PASSIVE][lang]} 0 → 1 | {pu['ascension']} | {fmt(pu['ounce'])} | " + ' | '.join(str(pu['counts'].get(k, '—')) for k in cols) + ' |')
-    slots = [hand['words'][s][lang] for s in SKILL_SLOTS]
+    slots = [hand['words'][s][lang] for s in SLOTS]
     out += ['', t['same'].format(slots=t['comma'].join(slots[:-1]) + t['and'] + slots[-1])]
     # Talents
     out += ['', f"## {t['tal_h']}\n",
@@ -505,7 +482,7 @@ def progression(prog, g, lang, lab, hand):
     out.append(f"| {t['total']} | — | — | {fmt(total_oz)} | " + ' | '.join(str(sums[k] or '—') for k in cols[:5]) + ' |')
     out += ['', t['tal_note'], '']
     desc = t['p_desc']
-    write(lang, 'character-progression', frontmatter(t['p_title'], desc, lang, t['p_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
+    write(lang, 'systems/character-progression', frontmatter(t['p_title'], desc, lang, t['p_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
 def upgrade_materials(prog, g, lang, lab, elements, sysrec):
@@ -520,7 +497,7 @@ def upgrade_materials(prog, g, lang, lab, elements, sysrec):
     def other(i):
         n = M[str(i)]['name']
         seen, xs = {n[lang]}, []
-        for k in LANG_ORDER:
+        for k in LANGS:
             if n[k] not in seen:
                 seen.add(n[k])
                 xs.append(inline(n[k]))
@@ -528,7 +505,7 @@ def upgrade_materials(prog, g, lang, lab, elements, sysrec):
 
     def who(slugs, cite):
         # One mark for the cell: every character's materials come from the same dataset file.
-        out = [f"[{names[s]}]({page_link(lang, 'characters/' + s)})" for s in slugs]
+        out = [f"[{names[s]}]({link(lang, 'characters/' + s)})" for s in slugs]
         marks = ''.join(dict.fromkeys(notes.sp(sp_char[s]) for s in slugs)) if cite else ''
         return t['comma'].join(out) + marks
 
@@ -569,7 +546,7 @@ def upgrade_materials(prog, g, lang, lab, elements, sysrec):
         out.append(f"| {name_cell(i)} | {t['comma'].join(classes) if str(i) != SHARED else t['all']} | {other(i)} | {got(i)} | {who(M[str(i)]['characters'], False)} |")
     out.append('')
     desc = t['m_desc'].format(n=len(M))
-    write(lang, 'upgrade-materials', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
+    write(lang, 'systems/upgrade-materials', frontmatter(t['m_title'], desc, lang, t['m_caveat'], notes.sources) + '\n'.join(out) + '\n' + '\n'.join(notes.lines) + '\n')
 
 
 def main():
