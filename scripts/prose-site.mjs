@@ -28,7 +28,6 @@ const lines = (texts) => texts.flatMap((t) => (t || '').split('\n')).map((t) => 
 const forms = (t) => (t ? [t, ...t.split('\n'), t.split('\n').filter((x) => x.trim()).join(' ')] : []);
 /** The game text of records/gametext.json that a page shows (pipeline/build_gametext.py page_texts). */
 function gametext(bare, key) {
-	if (!existsSync(new URL('../records/gametext.json', import.meta.url))) return [];
 	const g = json('records/gametext.json');
 	const out = [];
 	const add = (t) => out.push(...forms(t[key]));
@@ -50,9 +49,8 @@ function gametext(bare, key) {
 
 /** The client's names of records/progression.json that a page shows (pipeline/build_pages.py, build_items.py). */
 function progression(bare, key) {
-	if (!existsSync(new URL('../records/progression.json', import.meta.url))) return [];
 	const p = json('records/progression.json');
-	const g = existsSync(new URL('../records/gametext.json', import.meta.url)) ? json('records/gametext.json') : { professions: {} };
+	const g = json('records/gametext.json');
 	const out = [];
 	if (/^characters\/[a-z0-9-]+\/$/.test(bare) || bare === 'systems/character-progression/') {
 		for (const x of [...Object.values(p.labels), ...Object.values(p.talentStats)]) out.push(x[key]);
@@ -82,13 +80,9 @@ export default {
 			}
 			const hand = json('records/community-names.json');
 			for (const r of Object.values(hand.motives)) texts.push(r[key]);
-			if (existsSync(new URL('../records/gametext.json', import.meta.url))) {
-				const g = json('records/gametext.json');
-				for (const x of [...g.motives, ...g.suits, ...g.catalysts]) texts.push(x.name[key]);
-			}
-			if (existsSync(new URL('../records/community/sources.json', import.meta.url))) {
-				for (const s of json('records/community/sources.json').sources) texts.push(s.creator, s.title, s.conditions, ...(s.scale || []));
-			}
+			const g = json('records/gametext.json');
+			for (const x of [...g.motives, ...g.suits, ...g.catalysts]) texts.push(x.name[key]);
+			for (const s of json('records/community/sources.json').sources) texts.push(s.creator, s.title, s.conditions, ...(s.scale || []));
 			return lines(texts);
 		}
 		const one = /^characters\/([a-z0-9-]+)\/$/.exec(bare);
