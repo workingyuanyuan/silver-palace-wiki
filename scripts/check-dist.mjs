@@ -65,8 +65,7 @@ const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
-const SECTIONS = ['characters', 'versions', 'systems', 'community'].filter(hasPage);
+const SECTIONS = ['characters', 'versions', 'systems', 'community'];
 // Section index pages that the home page links within its first 5,000 extracted characters, in
 // every language where they exist; each lists the pages of its section. Add each index page as
 // its section is written.
@@ -534,9 +533,7 @@ async function main() {
 	for (const locale of LOCALES) {
 		const name = llmsPath(locale);
 		const head = llmsTxt.get(locale).slice(0, LIMIT);
-		// The community note (src/lib/llms.mjs) once the section has a page.
-		const notes = [...LLMS_NOTES[locale.lang].notes, ...(SECTIONS.includes('community') ? [LLMS_NOTES[locale.lang].community] : [])];
-		for (const note of notes) {
+		for (const note of [...LLMS_NOTES[locale.lang].notes, LLMS_NOTES[locale.lang].community]) {
 			if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
 		}
 		const links = [
