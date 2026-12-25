@@ -6,9 +6,9 @@ caveat: "重案回顧每次消耗 60 精力，兩組合計每週 3 次；其他�
 lastVerified: 2026-12-25
 sources:
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
 ---
 
 ## 分頁
@@ -319,5 +319,5 @@ sources:
 | 「永恆與瞬息・五階」 | 6 | 60 | 70 | 「聲望」 ×300、「瓶中小人胚胎」、「《萬物研究》拓展篇」、「演繹的鍍金書籤」、「盎司」 ×18,750 |
 | 「永恆與瞬息・六階」 | 7 | 70 | 80 | 「聲望」 ×300、「瓶中小人胚胎」、「《萬物研究》拓展篇」、「演繹的鍍金書籤」、「盎司」 ×20,000 |
 
-[^1]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
-[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
+[^1]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
+[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)

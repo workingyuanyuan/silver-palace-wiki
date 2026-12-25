@@ -6,9 +6,9 @@ caveat: "촉매제의 이름과 효과는 게임 클라이언트 1.0.0.41 버전
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-catalysts.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/reactor.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/reactor.json
 ---
 
 ## 리액터
@@ -75,5 +75,5 @@ sources:
 | 「우라니나이트」 | 「기습기가 대상에게 적중하면 \[상처\]를 부여한다. \[상처\]: 받는 피해가 3% 증가한다, 지속시간: 20초.」[^2] |
 | 「형광 우라늄」 | 「\[상처\]와 함께 장착하면 \[상처\]의 지속시간이 50초로 증가한다.」[^2] |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
-[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-catalysts.json)
+[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/reactor.json)
