@@ -386,7 +386,6 @@ starlight-toc a[aria-current='true'] {
 	padding-top: 0;
 }
 .content-panel + .content-panel > .sl-container {
-	border-top: 1px solid var(--sl-color-hairline);
 	padding-top: 1.5rem;
 }
 
@@ -541,7 +540,6 @@ h1#_top {
 /* The rule under the title: the filigree of the difficulty screen's top edge, a gold diamond
    with a hairline running out of it and a fainter second line under the first. */
 .content-panel + .content-panel > .sl-container {
-	border-top: 0;
 	--sp-rule-diamond: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 .7 10.3 5.5 5.5 10.3 .7 5.5Z' fill='%23090b1a' stroke='%23d8b878'/%3E%3Cpath d='M5.5 3.4 7.6 5.5 5.5 7.6 3.4 5.5Z' fill='%23d8b878'/%3E%3C/svg%3E");
 	background:
 		var(--sp-rule-diamond) left top / 11px 11px no-repeat,
