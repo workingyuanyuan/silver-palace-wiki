@@ -11,10 +11,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com：汀思黎"
-    url: https://sp.csxylic.com/characters/1509/
-  - title: "sp.csxylic.com：汀思黎：天赋"
-    url: https://sp.csxylic.com/characters/1509/talents/
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 art:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
@@ -172,7 +172,7 @@ art:
 
 ## 天赋
 
-| 节点[^3] | 解锁等级 | 项目[^4] | 数值 | 盎司 | 材料 |
+| 节点[^3] | 解锁等级 | 项目[^2] | 数值 | 盎司 | 材料 |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 1 | 击破增势 | 50 | 4,500 | 「护卫的本能」 ×2 |
 | 7 | 10 | 击破增势 | 50 | 6,750 | 「护卫的本能」 ×4 |
@@ -187,13 +187,11 @@ art:
 | 16 | 75 | 纯化伤害加成 | 4.00% | 55,000 | 「护卫的传承」 ×4、「不灭的淬火链剑」 ×3 |
 | 17 | 80 | 纯化伤害加成 | 4.00% | 62,500 | 「护卫的传承」 ×5、「不灭的淬火链剑」 ×3 |
 
-sp.csxylic.com 将每个击破增势节点显示为 0.50%，而非 50。
-
 ## 突破与技能材料
 
 ### 突破
 
-| 等级 | 材料[^2] | 盎司 |
+| 等级 | 材料[^2][^4] | 盎司 |
 | --- | --- | --- |
 | 20 | 「精馏纯质原液」 ×1、「可回收白砂」 ×3、「损坏的接信器」 ×3 | 6,000 |
 | 30 | 「精馏纯质原液」 ×2、「可回收白砂」 ×5、「完好的接信器」 ×3 | 18,000 |
@@ -205,7 +203,7 @@ sp.csxylic.com 将每个击破增势节点显示为 0.50%，而非 50。
 
 ### 技能升级
 
-| 种类 | 材料[^4] |
+| 种类 | 材料[^2][^4] |
 | --- | --- |
 | 1 阶 | 「护卫的本能」 |
 | 2 阶 | 「护卫的心得」 |
@@ -217,6 +215,6 @@ sp.csxylic.com 将每个击破增势节点显示为 0.50%，而非 50。
 各技能等级、被动技能与各天赋节点所需的数量与盎司：[角色养成](/zh-cn/systems/character-progression/)。
 
 [^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^2]: 1.0.0.25 版游戏客户端数据与文字，由 sp.csxylic.com 公开: [汀思黎](https://sp.csxylic.com/characters/1509/)
+[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^4]: 1.0.0.25 版游戏客户端数据，由 sp.csxylic.com 公开: [汀思黎：天赋](https://sp.csxylic.com/characters/1509/talents/)
+[^4]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

@@ -2,6 +2,26 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-25: game text read from SilverPalaceWiki's WikiOutput JSON
+
+- The pipeline reads the client text and progression data from the WikiOutput JSON of mc-ctrl/SilverPalaceWiki (the datasets sp.csxylic.com is built from), pinned at commit fafb3bf4 (records/pins.json `sp`, client 1.0.0.41), instead of sp's HTML; `pnpm upstream` section 5 compares the newest WikiOutput commit with the pin. Written by a Claude Opus 5.5 subagent (effort high), reviewed by diff.
+- Values unchanged: records/gametext.json and records/progression.json equal the HTML-read records outside the source-naming fields; page text differs only in footnotes, sources and the caveats, which now name 1.0.0.41 on en, zh-tw, ja and ko (zh-cn keeps the lab's 1.0.0.25). The five cited WikiOutput files answer 200 at the pinned commit.
+- Prose reader (Sonnet): 34 units, none flagged. `pnpm verify` passes (295 pages).
+
+## 2026-12-25: Motive effects from sp, Deep Motives, Crisis Level per ascension
+
+- Decided for the owner by three advisors (Claude Fable, Gemini via agy, GPT via Codex), all agreeing: Motive effects in en, zh-TW, ja and ko from sp 1.0.0.41's client text (zh-cn stays on the lab), and the Crisis Level each ascension needs on `character-progression`. The advisors would have kept refinements 2–5 of the two Motives sp shows with one level; `mc-ctrl/SilverPalaceWiki` (sp's source, `WikiOutput/motives.json`, client type name 深层动机 and `MaxRefineLevel` 1) and sp's own page (最高共感 1 阶) show they are Deep Motives that stop at refinement 1, so the pages show that level, the type and the highest refinement.
+- Claude Opus 5.5 changed `pipeline/build_gametext.py` (sp's refinement spans; silverpalacearchive.com read only for comparison: 0 differences from sp's English), `pipeline/build_progression.py` (Crisis Level read from sp's ascension rows, all 21 characters equal, checked against the lab's `characterBreaks`), `pipeline/build_items.py` and the two read-back checks. The header word is the client's (tutorial text: Crisis Level, 危情等級, 危情等级, クライシスレベル, 위기 등급); sp's own column label (Risk Level, 危機レベル) is not used.
+- Independent check (Claude Sonnet subagent, script over all cells): Motive effects 352 × 5 languages match sp (en, zh-TW, ja, ko) and the lab (zh-CN); the Crisis Levels match sp's 21 pages (126 rows) and the lab. Prose reader (Claude Sonnet via `claude -p`): 8 units, none flagged. `pnpm verify` passes.
+
+## 2026-12-25: sp 1.0.0.41
+
+- sp.csxylic.com moved to client data 1.0.0.41 and changed its markup: the footer version sits in a link, paragraphs and tags carry `style` and `data-t`, 本性 cards are `<article>`s with an h3, character rows hold numbers with `formats`, ascension rows read "Lv.20 · 0 → 1" with a 危情等级 column, table cells carry `data-loc-num`. Claude Opus 5.5 fixed `scripts/upstream.mjs`, `pipeline/build_gametext.py` and `pipeline/build_progression.py` to read both forms.
+- Full refetch: `records/gametext.json` rebuilt byte for byte. In `records/progression.json` sp now shows Break Exploit nodes 6–10 of Lorin, Captain Kaboom, Cordelia and Tinsley as 50, as the lab does; the 20 `sp` notes and the sentence on those four pages (five languages) are gone.
+- Six differences read and kept in the new `records/sp-differences.json`: sp's zh-CN of four catalysts (金榍石, 电锡石, 异火矿, 荧光铀) names the partner catalyst where the lab (1.0.0.25) names its buff, with en, zh-TW, ja and ko unchanged; sp shows one refinement level of 焚尽灰姑娘之谜 and 死体苏生之谜, the lab five. The pages keep the lab's text.
+- The lab's data commits since 2026-12-21 touch one pinned file, `release-talents.json` (`skillReactorAffixes`, which no page uses); the pin stays. Notice 388 (fixes) is not page content.
+- `pnpm verify` passes; no prose unit to read (only lines removed).
+
 ## 2026-12-21: draw rates from the 2026-12-19 studio letter
 
 - Claude Opus 5.5 added the letter's draw rules to `systems/banners` in five languages, each from that language's edition (en 376, zh-tw 375, zh-cn 374, ja 377, ko 378): 5★ base and overall rates of all four banners, the rate that rises from the 66th Revelation, the guarantees, the 200-Revelation pick, and the 90/70 guarantee-counter defect fixed by 2026-12-19. The rate columns moved from the kinds table to a new table. The letter's rewards and planned changes are left out (timed or not yet in the game).

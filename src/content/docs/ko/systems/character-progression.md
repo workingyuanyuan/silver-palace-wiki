@@ -3,26 +3,16 @@ title: "캐릭터 육성"
 description: "〈실버 팰리스〉 1.0 버전의 캐릭터 육성. 레벨 1~80, 돌파 6회, 스킬 레벨 1~10, 특성 노드 12개."
 appliesTo: "1.0 버전"
 caveat: "레벨업 비용은 현재 레벨 기준이다. 레벨 1에서 2로 올리려면 경험치 1,000과 온스 240이 필요하다."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com: 탐정"
-    url: https://sp.csxylic.com/characters/1001/
+  - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
-  - title: "sp.csxylic.com: 모르가네: 특성"
-    url: https://sp.csxylic.com/characters/1507/talents/
-  - title: "sp.csxylic.com: 아르고스: 특성"
-    url: https://sp.csxylic.com/characters/1007/talents/
-  - title: "sp.csxylic.com: 탐정: 특성"
-    url: https://sp.csxylic.com/characters/1001/talents/
-  - title: "sp.csxylic.com: 신데렐라: 특성"
-    url: https://sp.csxylic.com/characters/1501/talents/
-  - title: "sp.csxylic.com: 퍼소: 특성"
-    url: https://sp.csxylic.com/characters/1003/talents/
-  - title: "sp.csxylic.com: 붉은 장미: 특성"
-    url: https://sp.csxylic.com/characters/1504/talents/
+  - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 ---
 
 ## 레벨업
@@ -113,15 +103,15 @@ sources:
 
 ## 돌파
 
-| 돌파[^2] | 돌파 레벨 | 돌파 후 레벨 상한 | 원액 | 두 번째 재료 | 세 번째 재료 | 온스 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | 20 | 30 | 1 | 3 | 3 (1단계) | 6,000 |
-| 2 | 30 | 40 | 2 | 5 | 3 (2단계) | 18,000 |
-| 3 | 40 | 50 | 4 | 10 | 5 (2단계) | 30,000 |
-| 4 | 50 | 60 | 8 | 15 | 5 (3단계) | 60,000 |
-| 5 | 60 | 70 | 12 | 25 | 8 (3단계) | 96,000 |
-| 6 | 70 | 80 | 20 | 35 | 5 (4단계) | 144,000 |
-| 합계 | — | — | 47 | 93 | 3 (1단계), 8 (2단계), 13 (3단계), 5 (4단계) | 354,000 |
+| 돌파[^2] | 돌파 레벨 | 필요 위기 등급[^1] | 돌파 후 레벨 상한 | 원액 | 두 번째 재료 | 세 번째 재료 | 온스 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 20 | 1 | 30 | 1 | 3 | 3 (1단계) | 6,000 |
+| 2 | 30 | 2 | 40 | 2 | 5 | 3 (2단계) | 18,000 |
+| 3 | 40 | 3 | 50 | 4 | 10 | 5 (2단계) | 30,000 |
+| 4 | 50 | 4 | 60 | 8 | 15 | 5 (3단계) | 60,000 |
+| 5 | 60 | 5 | 70 | 12 | 25 | 8 (3단계) | 96,000 |
+| 6 | 70 | 6 | 80 | 20 | 35 | 5 (4단계) | 144,000 |
+| 합계 | — | — | — | 47 | 93 | 3 (1단계), 8 (2단계), 13 (3단계), 5 (4단계) | 354,000 |
 
 - 두 번째 재료: 네 종류 중 하나로, 캐릭터마다 다르다.
 - 세 번째 재료: 4단계씩인 다섯 계열 중 하나로, 캐릭터마다 다르다.
@@ -132,12 +122,12 @@ sources:
 
 | 클래스 | 1단계 | 2단계 | 3단계 | 4단계 | 클래스 재료 | 공통 재료 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 빅팀[^3][^1] | 「빅팀의 본능」[^4] | 「빅팀의 깨달음」[^4] | 「빅팀의 챌린지」[^4] | 「빅팀의 계승」[^4] | 「병 속의 호문쿨루스 배아」[^5] | 「쌍둥이 실버 스트림」[^6] |
-| 아웃로[^3][^1] | 「아웃로의 본능」[^7] | 「아웃로의 깨달음」[^7] | 「아웃로의 챌린지」[^7] | 「아웃로의 계승」[^7] | 「불멸의 담금질 체인소드」[^6] | 「쌍둥이 실버 스트림」[^6] |
-| 가디언[^3][^1] | 「가디언의 본능」[^8] | 「가디언의 깨달음」[^8] | 「가디언의 챌린지」[^8] | 「가디언의 계승」[^8] | 「불멸의 담금질 체인소드」[^6] | 「쌍둥이 실버 스트림」[^6] |
-| 세이비어[^3][^1] | 「세이비어의 본능」[^9] | 「세이비어의 깨달음」[^9] | 「세이비어의 챌린지」[^9] | 「세이비어의 계승」[^9] | 「병 속의 호문쿨루스 배아」[^5] | 「쌍둥이 실버 스트림」[^6] |
-| 히어로[^3][^1] | 「히어로의 본능」[^6] | 「히어로의 깨달음」[^6] | 「히어로의 챌린지」[^6] | 「히어로의 계승」[^6] | 「불멸의 담금질 체인소드」[^6] | 「쌍둥이 실버 스트림」[^6] |
-| 윗니스[^3][^1] | 「윗니스의 본능」[^5] | 「윗니스의 깨달음」[^5] | 「윗니스의 챌린지」[^5] | 「윗니스의 계승」[^5] | 「병 속의 호문쿨루스 배아」[^5] | 「쌍둥이 실버 스트림」[^6] |
+| 빅팀[^3][^1] | 「빅팀의 본능」[^4] | 「빅팀의 깨달음」[^4] | 「빅팀의 챌린지」[^4] | 「빅팀의 계승」[^4] | 「병 속의 호문쿨루스 배아」[^4] | 「쌍둥이 실버 스트림」[^4] |
+| 아웃로[^3][^1] | 「아웃로의 본능」[^4] | 「아웃로의 깨달음」[^4] | 「아웃로의 챌린지」[^4] | 「아웃로의 계승」[^4] | 「불멸의 담금질 체인소드」[^4] | 「쌍둥이 실버 스트림」[^4] |
+| 가디언[^3][^1] | 「가디언의 본능」[^4] | 「가디언의 깨달음」[^4] | 「가디언의 챌린지」[^4] | 「가디언의 계승」[^4] | 「불멸의 담금질 체인소드」[^4] | 「쌍둥이 실버 스트림」[^4] |
+| 세이비어[^3][^1] | 「세이비어의 본능」[^4] | 「세이비어의 깨달음」[^4] | 「세이비어의 챌린지」[^4] | 「세이비어의 계승」[^4] | 「병 속의 호문쿨루스 배아」[^4] | 「쌍둥이 실버 스트림」[^4] |
+| 히어로[^3][^1] | 「히어로의 본능」[^4] | 「히어로의 깨달음」[^4] | 「히어로의 챌린지」[^4] | 「히어로의 계승」[^4] | 「불멸의 담금질 체인소드」[^4] | 「쌍둥이 실버 스트림」[^4] |
+| 윗니스[^3][^1] | 「윗니스의 본능」[^4] | 「윗니스의 깨달음」[^4] | 「윗니스의 챌린지」[^4] | 「윗니스의 계승」[^4] | 「병 속의 호문쿨루스 배아」[^4] | 「쌍둥이 실버 스트림」[^4] |
 
 ### 스킬 하나의 소모량
 
@@ -178,11 +168,6 @@ sources:
 노드 1~4는 네 스킬, 노드 5는 패시브 스킬이다. 노드 6~17의 능력치와 수치는 캐릭터마다 다르며, 각 캐릭터 페이지에 있다.
 
 [^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^2]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [탐정](https://sp.csxylic.com/characters/1001/)
+[^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^4]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [모르가네: 특성](https://sp.csxylic.com/characters/1507/talents/)
-[^5]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [아르고스: 특성](https://sp.csxylic.com/characters/1007/talents/)
-[^6]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [탐정: 특성](https://sp.csxylic.com/characters/1001/talents/)
-[^7]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [신데렐라: 특성](https://sp.csxylic.com/characters/1501/talents/)
-[^8]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [퍼소: 특성](https://sp.csxylic.com/characters/1003/talents/)
-[^9]: 1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개): [붉은 장미: 특성](https://sp.csxylic.com/characters/1504/talents/)
+[^4]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

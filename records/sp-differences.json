@@ -1,0 +1,29 @@
+{
+ "_about": "Differences between the zh-CN text that SilverPalaceWiki's WikiOutput publishes at the pinned commit and the pinned lab data, read and kept (pipeline/build_gametext.py, KNOWN). A listed difference is reported as DIFFERS instead of failing the build, only while WikiOutput's string is exactly the one listed.",
+ "text": {
+  "catalyst 21501029 金榍石": {
+   "sp": "与【金托帕】一同携带时，每秒额外获得1层【星屑】。若触发时拥有12层【星屑】，则触发后重新获得1层【木星】。",
+   "read": "2026-12-25",
+   "sp_version": "1.0.0.41",
+   "why": "WikiOutput's zh-CN names the partner catalyst where the lab (1.0.0.25) names its buff; the en, zh-TW, ja and ko strings in WikiOutput are unchanged. The zh-cn page keeps the lab's text."
+  },
+  "catalyst 21501032 电锡石": {
+   "sp": "与【电气石】一同携带时，触发【雷击】所需的【导电】层数需求减半。触发【雷击】后，重置【引雷】的持续时间。",
+   "read": "2026-12-25",
+   "sp_version": "1.0.0.41",
+   "why": "WikiOutput's zh-CN names the partner catalyst where the lab (1.0.0.25) names its buff; the en, zh-TW, ja and ko strings in WikiOutput are unchanged. The zh-cn page keeps the lab's text."
+  },
+  "catalyst 21501035 异火矿": {
+   "sp": "与【异火盐】一同携带时，【识破】的获取速率翻倍。触发【炎爆】后，重置【灼烧】的持续时间。",
+   "read": "2026-12-25",
+   "sp_version": "1.0.0.41",
+   "why": "WikiOutput's zh-CN names the partner catalyst where the lab (1.0.0.25) names its buff; the en, zh-TW, ja and ko strings in WikiOutput are unchanged. The zh-cn page keeps the lab's text."
+  },
+  "catalyst 21501038 荧光铀": {
+   "sp": "与【沥青铀】一同携带时，【创伤】的持续时间增加至50秒。",
+   "read": "2026-12-25",
+   "sp_version": "1.0.0.41",
+   "why": "WikiOutput's zh-CN names the partner catalyst where the lab (1.0.0.25) names its buff; the en, zh-TW, ja and ko strings in WikiOutput are unchanged. The zh-cn page keeps the lab's text."
+  }
+ }
+}

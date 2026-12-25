@@ -13,15 +13,17 @@ Character progression (design review, 2026-12-15): the schedules every character
 EXP and 盎司 (a row: from that level to the next), the ascensions with their level caps,
 the skill level-up costs with each class's materials, and the talent nodes' unlock levels and costs.
 Upgrade materials: each ascension, skill and talent material, its names in the five languages and the
-characters that use it. Material, stat and 盎司 names are the client's strings (sp.csxylic.com), in 「」;
+characters that use it. Material, stat and 盎司 names are the client's strings (the SilverPalaceWiki
+datasets that sp.csxylic.com is built from), in 「」;
 the words of the tables are the site's own (SOURCES.md).
 
 Game text is shown as given (AGENTS.md, Decisions): names and effects in 「」, on one line in a
 table cell. Motives under their rarity, catalysts under their element (one table each: a single
-long table of game text is what a readability-style extractor keeps instead of the page). Sources, one footnote each: on en, zh-TW, ja and ko each Motive's, gear set's and
-catalyst's sp.csxylic.com page (names; gear set and catalyst effects), on en each Motive's
-silverpalacearchive.com page (effects); everything else, and every text on zh-CN, the pinned game
-data file.
+long table of game text is what a readability-style extractor keeps instead of the page). Sources, one footnote each: on en, zh-TW, ja and ko the
+SilverPalaceWiki dataset file of the names and effects (motives.json, with a Deep Motive's type and
+highest refinement, and characters.json for the class names; equipment.json; reactor.json);
+everything else, and every text on zh-CN, the pinned game data file. The progression pages cite
+characters.json for the schedules and the characters of each material, items.json for the material names.
 """
 import json
 import pathlib
@@ -34,39 +36,40 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
 DIRS = {'en': '', 'zh-TW': 'zh-tw', 'zh-CN': 'zh-cn', 'ja': 'ja', 'ko': 'ko'}
 LAB = 'https://github.com/{repo}/blob/{commit}/{path}/{file}'
-VERIFIED = '2026-12-15'
+SP_VERSION = json.loads((ROOT / 'records' / 'pins.json').read_text())['sp']['gameVersion']
+VERIFIED = '2026-12-25'
 DESC_MAX = {'en': 110, 'zh-TW': 70, 'zh-CN': 70, 'ja': 70, 'ko': 90}  # src/lib/site.mjs LOCALES
 
 T = {
     'en': {
-        'applies': 'Version 1.0', 'rarity': 'Rarity', 'stars': '{r}★', 'cls': 'Class', 'passive': 'Passive', 'refine': 'Refinement', 'effect': 'Effect',
+        'applies': 'Version 1.0', 'rarity': 'Rarity', 'stars': '{r}★', 'cls': 'Class', 'passive': 'Passive', 'refine': 'Refinement', 'effect': 'Effect', 'type': 'Type', 'cap': 'Highest refinement',
         'm_title': 'Motives', 'm_desc': 'The {n} Motives of Silver Palace at version 1.0: {r5} 5-star, {r4} 4-star and {r3} 3-star.',
         'm_caveat': "Each refinement level gives the passive its own numbers; the passive's name is the same at every level.",
         's_title': 'Gear sets', 's_desc': 'The {n} gear set effects of Silver Palace at version 1.0; {k} of them depend partly on a stat threshold.', 's_col': 'Gear set',
-        's_caveat': 'The gear set names and effects are quoted from game client version 1.0.0.25.',
+        's_caveat': 'The gear set names and effects are quoted from game client version 1.0.0.41.',
         'c_title': 'Catalysts', 'c_desc': 'The {n} catalysts of Silver Palace at version 1.0: {per}.', 'c_col': 'Catalyst', 'el': 'Element',
-        'c_caveat': 'The catalyst names and effects are quoted from game client version 1.0.0.25.',
+        'c_caveat': 'The catalyst names and effects are quoted from game client version 1.0.0.41.',
         'per': '{k} {el}', 'per_any': '{k} for any element', 'join': ', ', 'last': ' and ',
         'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
-        'fn_sp': 'Game client text of version 1.0.0.25, as sp.csxylic.com publishes it',
+        'fn_sp': 'Game client text of version {v}, as the SilverPalaceWiki repository publishes it',
         'fn_arc': 'English game text, as silverpalacearchive.com publishes it',
-        'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'sp.csxylic.com, {name}', 'src_arc': 'silverpalacearchive.com, {name}',
+        'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki, {file}', 'src_arc': 'silverpalacearchive.com, {name}',
     },
     'zh-TW': {
-        'applies': '1.0 版本', 'rarity': '稀有度', 'stars': '{r}★', 'cls': '身分', 'passive': '被動', 'refine': '共感', 'effect': '效果',
+        'applies': '1.0 版本', 'rarity': '稀有度', 'stars': '{r}★', 'cls': '身分', 'passive': '被動', 'refine': '共感', 'effect': '效果', 'type': '類型', 'cap': '最高共感',
         'm_title': '動機', 'm_desc': '《白銀之城》1.0 版本的 {n} 種動機：五星 {r5} 種、四星 {r4} 種、三星 {r3} 種。',
-        'm_caveat': '效果文字是 1.0.0.25 版遊戲資料的簡體中文，以繁體字形呈現，並非繁體中文版的文字。',
+        'm_caveat': '被動在每個共感階段的數值不同，名稱則都相同。',
         's_title': '套裝', 's_desc': '《白銀之城》1.0 版本的 {n} 種套裝效果，其中 {k} 種有部分效果須某項數值達到門檻。', 's_col': '套裝',
-        's_caveat': '套裝的名稱與效果引自 1.0.0.25 版遊戲用戶端。',
+        's_caveat': '套裝的名稱與效果引自 1.0.0.41 版遊戲用戶端。',
         'c_title': '催化劑', 'c_desc': '《白銀之城》1.0 版本的 {n} 種催化劑：{per}。', 'c_col': '催化劑', 'el': '屬性',
-        'c_caveat': '催化劑的名稱與效果引自 1.0.0.25 版遊戲用戶端。',
+        'c_caveat': '催化劑的名稱與效果引自 1.0.0.41 版遊戲用戶端。',
         'per': '{el} {k} 種', 'per_any': '{el} {k} 種', 'join': '、', 'last': '、',
         'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
-        'fn_sp': '1.0.0.25 版遊戲用戶端文字，由 sp.csxylic.com 公開', 'fn_arc': '',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'src_arc': '',
+        'fn_sp': '{v} 版遊戲用戶端文字，由 SilverPalaceWiki 儲存庫公開', 'fn_arc': '',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}', 'src_arc': '',
     },
     'zh-CN': {
-        'applies': '1.0 版本', 'rarity': '稀有度', 'stars': '{r}★', 'cls': '身份', 'passive': '被动', 'refine': '共感', 'effect': '效果',
+        'applies': '1.0 版本', 'rarity': '稀有度', 'stars': '{r}★', 'cls': '身份', 'passive': '被动', 'refine': '共感', 'effect': '效果', 'type': '类型', 'cap': '最高共感',
         'm_title': '动机', 'm_desc': '《白银之城》1.0 版本的 {n} 种动机：五星 {r5} 种、四星 {r4} 种、三星 {r3} 种。',
         'm_caveat': '被动在每个共感阶段的数值不同，名称则都相同。',
         's_title': '套装', 's_desc': '《白银之城》1.0 版本的 {n} 种套装效果，其中 {k} 种有部分效果须某项数值达到门槛。', 's_col': '套装',
@@ -78,30 +81,30 @@ T = {
         'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': '', 'src_arc': '',
     },
     'ja': {
-        'applies': 'バージョン1.0', 'rarity': 'レアリティ', 'stars': '★{r}', 'cls': 'クラス', 'passive': 'パッシブ', 'refine': '段階', 'effect': '効果',
+        'applies': 'バージョン1.0', 'rarity': 'レアリティ', 'stars': '★{r}', 'cls': 'クラス', 'passive': 'パッシブ', 'refine': '段階', 'effect': '効果', 'type': '種類', 'cap': '最高段階',
         'm_title': 'モーティヴ', 'm_desc': '『白銀の城』バージョン1.0のモーティヴ{n}種。★5が{r5}種、★4が{r4}種、★3が{r3}種。',
-        'm_caveat': '効果のテキストは1.0.0.25版ゲームデータの簡体字中国語で、日本語版のテキストではない。',
+        'm_caveat': 'パッシブの数値は段階ごとに異なり、名前はどの段階でも同じ。',
         's_title': '装備セット', 's_desc': '『白銀の城』バージョン1.0のセット効果{n}種。うち{k}種は効果の一部に能力値のしきい値がある。', 's_col': 'セット',
-        's_caveat': 'セットの名前と効果はゲームクライアント1.0.0.25版のもの。',
+        's_caveat': 'セットの名前と効果はゲームクライアント1.0.0.41版のもの。',
         'c_title': '触媒', 'c_desc': '『白銀の城』バージョン1.0の触媒{n}種：{per}。', 'c_col': '触媒', 'el': '属性',
-        'c_caveat': '触媒の名前と効果はゲームクライアント1.0.0.25版のもの。',
+        'c_caveat': '触媒の名前と効果はゲームクライアント1.0.0.41版のもの。',
         'per': '{el}{k}種', 'per_any': '{el}{k}種', 'join': '、', 'last': '、',
         'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
-        'fn_sp': 'バージョン1.0.0.25のゲームクライアントのテキスト（sp.csxylic.com が公開）', 'fn_arc': '',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'src_arc': '',
+        'fn_sp': 'バージョン{v}のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）', 'fn_arc': '',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}', 'src_arc': '',
     },
     'ko': {
-        'applies': '1.0 버전', 'rarity': '등급', 'stars': '{r}성', 'cls': '클래스', 'passive': '패시브', 'refine': '단계', 'effect': '효과',
+        'applies': '1.0 버전', 'rarity': '등급', 'stars': '{r}성', 'cls': '클래스', 'passive': '패시브', 'refine': '단계', 'effect': '효과', 'type': '종류', 'cap': '최고 단계',
         'm_title': '동기', 'm_desc': '〈실버 팰리스〉 1.0 버전의 동기 {n}종. 5성 {r5}종, 4성 {r4}종, 3성 {r3}종.',
-        'm_caveat': '효과 텍스트는 1.0.0.25 버전 게임 데이터의 간체 중국어이며, 한국어판 텍스트가 아니다.',
+        'm_caveat': '패시브의 수치는 단계마다 다르며, 이름은 모든 단계에서 같다.',
         's_title': '장비 세트', 's_desc': '〈실버 팰리스〉 1.0 버전의 세트 효과 {n}종. 그중 {k}종은 효과 일부에 능력치 기준이 있다.', 's_col': '세트',
-        's_caveat': '세트의 이름과 효과는 게임 클라이언트 1.0.0.25 버전의 것이다.',
+        's_caveat': '세트의 이름과 효과는 게임 클라이언트 1.0.0.41 버전의 것이다.',
         'c_title': '촉매제', 'c_desc': '〈실버 팰리스〉 1.0 버전의 촉매제 {n}종: {per}.', 'c_col': '촉매제', 'el': '속성',
-        'c_caveat': '촉매제의 이름과 효과는 게임 클라이언트 1.0.0.25 버전의 것이다.',
+        'c_caveat': '촉매제의 이름과 효과는 게임 클라이언트 1.0.0.41 버전의 것이다.',
         'per': '{el} {k}종', 'per_any': '{el} {k}종', 'join': ', ', 'last': ', ',
         'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
-        'fn_sp': '1.0.0.25 버전 게임 클라이언트 텍스트(sp.csxylic.com 공개)', 'fn_arc': '',
-        'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'sp.csxylic.com: {name}', 'src_arc': '',
+        'fn_sp': '{v} 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개)', 'fn_arc': '',
+        'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki: {file}', 'src_arc': '',
     },
 }
 
@@ -120,6 +123,11 @@ def frontmatter(title, desc, lang, caveat, sources):
     return '\n'.join(out + ['---', '', ''])
 
 
+def sp_file(url):
+    """A dataset file's path in its repository, from its address at the pinned commit (WikiOutput/<file>)."""
+    return url.split('/blob/', 1)[1].split('/', 1)[1]
+
+
 class Notes:
     """Footnotes, one per source, numbered in the order the page cites them; [^1] is the game data file."""
 
@@ -127,12 +135,15 @@ class Notes:
         self.t = T[lang]
         self.lines = [f"[^1]: {self.t['fn_lab']}: [{lab_file}]({lab_url})"]
         self.sources = [(self.t['src_lab'].format(file=lab_file), lab_url)]
+        self.by = {}
 
-    def add(self, kind, name, url):
-        n = len(self.lines) + 1
-        self.lines.append(f"[^{n}]: {self.t['fn_' + kind]}: [{name}]({url})")
-        self.sources.append((self.t['src_' + kind].format(name=name), url))
-        return f'[^{n}]'
+    def sp(self, url):
+        """The note of a SilverPalaceWiki dataset file, added the first time the page cites it."""
+        if url not in self.by:
+            self.by[url] = f'[^{len(self.lines) + 1}]'
+            self.lines.append(f"{self.by[url]}: {self.t['fn_sp'].format(v=SP_VERSION)}: [{sp_file(url)}]({url})")
+            self.sources.append((self.t['src_sp'].format(file=sp_file(url)), url))
+        return self.by[url]
 
 
 def write(lang, slug, text):
@@ -150,13 +161,17 @@ def motives(g, lang, lab):
         lines.append(f"## {t['stars'].format(r=r)}\n")
         for m in ms:
             name = m['name'][lang]
-            sp = notes.add('sp', name, m['sp']) if lang != 'zh-CN' else '[^1]'
-            arc = notes.add('arc', name, m['archive']) if lang == 'en' else '[^1]'
+            sp = notes.sp(m['sp']) if lang != 'zh-CN' else '[^1]'
+            # The class names are characters.json's (`identities`); which class, motives.json's.
+            cls = sp + notes.sp(g['professionsSp']) if lang != 'zh-CN' else '[^1]'
             lines.append(f"### {inline(name)}\n")
             lines.append(f"| {t['rarity']} | {t['stars'].format(r=m['rarity'])}[^1] |\n| --- | --- |")
-            lines.append(f"| {t['cls']} | {g['professions'][m['profession']][lang]}{sp} |")
+            lines.append(f"| {t['cls']} | {g['professions'][m['profession']][lang]}{cls} |")
+            if m.get('type'):
+                lines.append(f"| {t['type']} | 「{inline(m['type'][lang])}」{sp} |")
+                lines.append(f"| {t['cap']} | {m['refineCap']}{sp} |")
             lines.append(f"| {t['passive']} | 「{inline(m['passive'][lang])}」 |\n")
-            lines.append(f"| {t['refine']} | {t['effect']}{arc} |\n| --- | --- |")
+            lines.append(f"| {t['refine']} | {t['effect']}{sp} |\n| --- | --- |")
             for i, ref in enumerate(m['refine'], 1):
                 lines.append(f"| {i} | 「{inline(ref[lang])}」 |")
             lines.append('')
@@ -171,7 +186,7 @@ def gear_sets(g, lang, lab):
     notes = Notes(lang, 'release-suits.json', lab('release-suits.json'))
     lines = [f"| {t['s_col']}[^1] | {t['effect']} |", '| --- | --- |']
     for s in sorted(g['suits'], key=lambda s: int(s['id'])):
-        n = notes.add('sp', s['name'][lang], s['sp']) if lang != 'zh-CN' else '[^1]'
+        n = notes.sp(s['sp']) if lang != 'zh-CN' else '[^1]'
         lines.append(f"| 「{inline(s['name'][lang])}」 | 「{inline(s['effect'][lang])}」{n} |")
     lines.append('')
     desc = t['s_desc'].format(n=len(g['suits']), k=sum(s['threshold'] for s in g['suits']))
@@ -189,7 +204,7 @@ def catalysts(g, lang, lab, elements):
             continue
         lines += [f"## {elements[el][lang]}\n", f"| {t['c_col']}[^1] | {t['effect']} |", '| --- | --- |']
         for c in cs:
-            n = notes.add('sp', c['name'][lang], c['sp']) if lang != 'zh-CN' else '[^1]'
+            n = notes.sp(c['sp']) if lang != 'zh-CN' else '[^1]'
             lines.append(f"| 「{inline(c['name'][lang])}」 | 「{inline(c['effect'][lang])}」{n} |")
         lines.append('')
     if sum(1 for line in lines if line.startswith('| 「')) != len(g['catalysts']):
@@ -208,7 +223,7 @@ P = {
         'p_desc': 'Silver Palace 1.0 character progression: levels 1 to 80, six ascensions, skill levels to 10, 12 talent nodes.',
         'p_caveat': 'Level-up costs count from the level a character is at: level 1 to 2 takes 1,000 EXP and 240 Ounce.',
         'levelup': 'Level-up', 'exp_next': 'EXP to the next level', 'exp_cum': 'EXP from level 1',
-        'asc_h': 'Ascension', 'asc': 'Ascension', 'at': 'At level', 'cap': 'Level cap after',
+        'asc_h': 'Ascension', 'asc': 'Ascension', 'at': 'At level', 'crisis': 'Crisis Level needed', 'cap': 'Level cap after',
         'conc': 'Concentrate', 'second': 'Second material', 'third': 'Third material', 'grade': 'grade {n}', 'grade_h': 'Grade {n}', 'grade_col': 'Grade',
         'asc_list': ['Second material: one of four, by character.', 'Third material: one of five families of four grades, by character.'],
         'skill_h': 'Skill level-up', 'by_class': 'Materials by class', 'costs': 'Costs of each skill', 'cls': 'Class',
@@ -223,8 +238,8 @@ P = {
         'm_skill': 'Skill and talent materials', 'm_items': 'Class and shared materials',
         'mat': 'Material', 'el': 'Element', 'other': 'Other names', 'chars': 'Characters', 'classes': 'Classes', 'all': 'All classes',
         'fn_lab': 'Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it',
-        'fn_sp': 'Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it',
-        'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'sp.csxylic.com, {name}', 'talents_of': '{name}, talents',
+        'fn_sp': 'Game client data and text of version {v}, as the SilverPalaceWiki repository publishes it',
+        'src_lab': 'AmicBeam/silver_palace_lab, {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki, {file}',
     },
     'zh-TW': {
         'applies': '1.0 版本', 'total': '合計', 'lvl': '等級', 'oz_next': '升至下一級的{oz}',
@@ -232,7 +247,7 @@ P = {
         'p_desc': '《白銀之城》1.0 版本的角色養成：等級 1 至 80、六次突破、技能等級 1 至 10 與 12 個天賦節點。',
         'p_caveat': '升級消耗按目前等級計算：1 級升到 2 級需要 1,000 經驗值與 240 盎司。',
         'levelup': '升級', 'exp_next': '升至下一級的經驗值', 'exp_cum': '自 1 級起的累計經驗值',
-        'asc_h': '突破', 'asc': '突破', 'at': '突破時等級', 'cap': '突破後等級上限',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破時等級', 'crisis': '所需危情等級', 'cap': '突破後等級上限',
         'conc': '原液', 'second': '第二種材料', 'third': '第三種材料', 'grade': '{n} 階', 'grade_h': '{n} 階', 'grade_col': '品階',
         'asc_list': ['第二種材料：共四種，依角色而定。', '第三種材料：共五個系列，各分四階，依角色而定。'],
         'skill_h': '技能升級', 'by_class': '各身分的材料', 'costs': '每個技能的消耗', 'cls': '身分',
@@ -247,8 +262,8 @@ P = {
         'm_skill': '技能與天賦材料', 'm_items': '身分材料與共通材料',
         'mat': '材料', 'el': '屬性', 'other': '其他語言名稱', 'chars': '角色', 'classes': '身分', 'all': '所有身分',
         'fn_lab': '1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開',
-        'fn_sp': '1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天賦',
+        'fn_sp': '{v} 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
     'zh-CN': {
         'applies': '1.0 版本', 'total': '合计', 'lvl': '等级', 'oz_next': '升至下一级的{oz}',
@@ -256,7 +271,7 @@ P = {
         'p_desc': '《白银之城》1.0 版本的角色养成：等级 1 至 80、六次突破、技能等级 1 至 10 与 12 个天赋节点。',
         'p_caveat': '升级消耗按当前等级计算：1 级升到 2 级需要 1,000 经验值与 240 盎司。',
         'levelup': '升级', 'exp_next': '升至下一级的经验值', 'exp_cum': '自 1 级起的累计经验值',
-        'asc_h': '突破', 'asc': '突破', 'at': '突破时等级', 'cap': '突破后等级上限',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破时等级', 'crisis': '所需危情等级', 'cap': '突破后等级上限',
         'conc': '原液', 'second': '第二种材料', 'third': '第三种材料', 'grade': '{n} 阶', 'grade_h': '{n} 阶', 'grade_col': '品阶',
         'asc_list': ['第二种材料：共四种，依角色而定。', '第三种材料：共五个系列，各分四阶，依角色而定。'],
         'skill_h': '技能升级', 'by_class': '各身份的材料', 'costs': '每个技能的消耗', 'cls': '身份',
@@ -271,8 +286,8 @@ P = {
         'm_skill': '技能与天赋材料', 'm_items': '身份材料与通用材料',
         'mat': '材料', 'el': '属性', 'other': '其他语言名称', 'chars': '角色', 'classes': '身份', 'all': '所有身份',
         'fn_lab': '1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开',
-        'fn_sp': '1.0.0.25 版游戏客户端数据与文字，由 sp.csxylic.com 公开',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天赋',
+        'fn_sp': '{v} 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
     'ja': {
         'applies': 'バージョン1.0', 'total': '合計', 'lvl': 'レベル', 'oz_next': '次のレベルまでの{oz}',
@@ -280,7 +295,7 @@ P = {
         'p_desc': '『白銀の城』バージョン1.0のキャラクター育成。レベル1〜80、突破6回、スキルレベル1〜10、天賦ノード12個。',
         'p_caveat': 'レベルアップの消費は今のレベルで数える。レベル1から2には経験値1,000とオンス240が必要。',
         'levelup': 'レベルアップ', 'exp_next': '次のレベルまでの経験値', 'exp_cum': 'レベル1からの累計経験値',
-        'asc_h': '突破', 'asc': '突破', 'at': '突破時レベル', 'cap': '突破後のレベル上限',
+        'asc_h': '突破', 'asc': '突破', 'at': '突破時レベル', 'crisis': '必要なクライシスレベル', 'cap': '突破後のレベル上限',
         'conc': '原液', 'second': '2つ目の素材', 'third': '3つ目の素材', 'grade': '{n}段階', 'grade_h': '{n}段階', 'grade_col': '段階',
         'asc_list': ['2つ目の素材：4種のうち1種で、キャラクターごとに異なる。', '3つ目の素材：4段階ずつの5系統のうち1系統で、キャラクターごとに異なる。'],
         'skill_h': 'スキルレベルアップ', 'by_class': 'クラス別の素材', 'costs': 'スキル1つあたりの消費', 'cls': 'クラス',
@@ -295,8 +310,8 @@ P = {
         'm_skill': 'スキル・天賦素材', 'm_items': 'クラス素材と共通素材',
         'mat': '素材', 'el': '属性', 'other': '他の言語での名前', 'chars': 'キャラクター', 'classes': 'クラス', 'all': '全クラス',
         'fn_lab': 'バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）',
-        'fn_sp': 'バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）',
-        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'sp.csxylic.com：{name}', 'talents_of': '{name}：天賦',
+        'fn_sp': 'バージョン{v}のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）',
+        'src_lab': 'AmicBeam/silver_palace_lab：{file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki：{file}',
     },
     'ko': {
         'applies': '1.0 버전', 'total': '합계', 'lvl': '레벨', 'oz_next': '다음 레벨까지의 {oz}',
@@ -304,7 +319,7 @@ P = {
         'p_desc': '〈실버 팰리스〉 1.0 버전의 캐릭터 육성. 레벨 1~80, 돌파 6회, 스킬 레벨 1~10, 특성 노드 12개.',
         'p_caveat': '레벨업 비용은 현재 레벨 기준이다. 레벨 1에서 2로 올리려면 경험치 1,000과 온스 240이 필요하다.',
         'levelup': '레벨업', 'exp_next': '다음 레벨까지의 경험치', 'exp_cum': '레벨 1부터의 누적 경험치',
-        'asc_h': '돌파', 'asc': '돌파', 'at': '돌파 레벨', 'cap': '돌파 후 레벨 상한',
+        'asc_h': '돌파', 'asc': '돌파', 'at': '돌파 레벨', 'crisis': '필요 위기 등급', 'cap': '돌파 후 레벨 상한',
         'conc': '원액', 'second': '두 번째 재료', 'third': '세 번째 재료', 'grade': '{n}단계', 'grade_h': '{n}단계', 'grade_col': '단계',
         'asc_list': ['두 번째 재료: 네 종류 중 하나로, 캐릭터마다 다르다.', '세 번째 재료: 4단계씩인 다섯 계열 중 하나로, 캐릭터마다 다르다.'],
         'skill_h': '스킬 레벨업', 'by_class': '클래스별 재료', 'costs': '스킬 하나의 소모량', 'cls': '클래스',
@@ -319,8 +334,8 @@ P = {
         'm_skill': '스킬·특성 재료', 'm_items': '클래스 재료와 공통 재료',
         'mat': '재료', 'el': '속성', 'other': '다른 언어 이름', 'chars': '캐릭터', 'classes': '클래스', 'all': '모든 클래스',
         'fn_lab': '1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개)',
-        'fn_sp': '1.0.0.25 버전 게임 클라이언트 데이터와 텍스트(sp.csxylic.com 공개)',
-        'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'sp.csxylic.com: {name}', 'talents_of': '{name}: 특성',
+        'fn_sp': '{v} 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개)',
+        'src_lab': 'AmicBeam/silver_palace_lab: {file}', 'src_sp': 'mc-ctrl/SilverPalaceWiki: {file}',
     },
 }
 LANG_ORDER = ('en', 'zh-TW', 'zh-CN', 'ja', 'ko')
@@ -351,8 +366,8 @@ class SourceNotes:
     def lab(self, file, url):
         return self.cite(url, self.p['fn_lab'], (file, self.p['src_lab'].format(file=file)))
 
-    def sp(self, name, url):
-        return self.cite(url, self.p['fn_sp'], (name, self.p['src_sp'].format(name=name)))
+    def sp(self, url):
+        return self.cite(url, self.p['fn_sp'].format(v=SP_VERSION), (sp_file(url), self.p['src_sp'].format(file=sp_file(url))))
 
 
 def fmt(n):
@@ -364,29 +379,17 @@ def char_names(lang):
     return {r['slug']: r['name'][lang].strip('『』“”"\'') for r in recs}
 
 
-def sp_page_name(prog, url, lang, names, g):
-    """The name of the character whose sp page (or talents page) `url` is."""
-    for slug, c in prog['characters'].items():
-        for rid in c['ids']:
-            if url == f'https://sp.csxylic.com/characters/{rid}/':
-                return names[slug]
-            if url == f'https://sp.csxylic.com/characters/{rid}/talents/':
-                return P[lang]['talents_of'].format(name=names[slug])
-    raise SystemExit(f'no character for {url}')
-
-
 def mat(prog, i, lang):
     return f"「{inline(prog['materials'][str(i)]['name'][lang])}」"
 
 
 def progression(prog, g, lang, lab, hand):
     t = P[lang]
-    names = char_names(lang)
     notes = SourceNotes(lang)
     oz = prog['labels']['ounce'][lang]
     first = next(iter(prog['characters'].values()))
     lab_t = notes.lab('release-talents.json', lab('release-talents.json'))
-    sp1 = notes.sp(sp_page_name(prog, first['sp'], lang, names, g), first['sp'])
+    sp1 = notes.sp(first['sp'])
     out = [f"## {t['levelup']}\n",
            f"| {t['lvl']}{sp1} | {t['exp_next']} | {t['exp_cum']} | {t['oz_next'].format(oz=oz)} |", '| --- | --- | --- | --- |']
     for lv, exp, cum, o in prog['exp']:
@@ -394,8 +397,8 @@ def progression(prog, g, lang, lab, hand):
     out.append(f"| {t['total']} | {fmt(prog['expTotal'])} | — | {fmt(prog['ounceTotal'])} |")
     # Ascension
     out += ['', f"## {t['asc_h']}\n",
-            f"| {t['asc']}{sp1} | {t['at']} | {t['cap']} | {t['conc']} | {t['second']} | {t['third']} | {oz} |",
-            '| --- | --- | --- | --- | --- | --- | --- |']
+            f"| {t['asc']}{sp1} | {t['at']} | {t['crisis']}{lab_t} | {t['cap']} | {t['conc']} | {t['second']} | {t['third']} | {oz} |",
+            '| --- | --- | --- | --- | --- | --- | --- | --- |']
     tot = [0, 0, {}, 0]
     for a in prog['ascension']:
         c = a['counts']
@@ -403,9 +406,9 @@ def progression(prog, g, lang, lab, hand):
         tot[1] += c[1]
         tot[2][a['third']] = tot[2].get(a['third'], 0) + c[2]
         tot[3] += a['ounce']
-        out.append(f"| {a['tier']} | {a['level']} | {a['capAfter']} | {c[0]} | {c[1]} | {c[2]} ({t['grade'].format(n=a['third'])}) | {fmt(a['ounce'])} |")
+        out.append(f"| {a['tier']} | {a['level']} | {a['crisis']} | {a['capAfter']} | {c[0]} | {c[1]} | {c[2]} ({t['grade'].format(n=a['third'])}) | {fmt(a['ounce'])} |")
     third = t['comma'].join(f"{n} ({t['grade'].format(n=k)})" for k, n in sorted(tot[2].items()))
-    out.append(f"| {t['total']} | — | — | {tot[0]} | {tot[1]} | {third} | {fmt(tot[3])} |")
+    out.append(f"| {t['total']} | — | — | — | {tot[0]} | {tot[1]} | {third} | {fmt(tot[3])} |")
     out += [''] + ['- ' + x.format(title=P[lang]['m_title'], link=page_link(lang, 'systems/upgrade-materials')) for x in t['asc_list']]
     # Skill level-up
     cls_names = g['professions']
@@ -415,7 +418,7 @@ def progression(prog, g, lang, lab, hand):
     out += [f"| {t['cls']} | {' | '.join(grades)} | {t['cls_mat']} | {t['shared_mat']} |", '| --- | --- | --- | --- | --- | --- | --- |']
     def cell(i):
         url = prog['materials'][str(i)]['sp']
-        return mat(prog, i, lang) + notes.sp(sp_page_name(prog, url, lang, names, g), url)
+        return mat(prog, i, lang) + notes.sp(url)
     for cls, x in prog['classes'].items():
         out.append(f"| {cls_names[cls][lang]}{lab_r}{lab_t} | " + ' | '.join(cell(i) for i in [*x['family'], x['item'], SHARED]) + ' |')
     cols = ['1', '2', '3', '4', 'item', 'shared']
@@ -470,15 +473,14 @@ def upgrade_materials(prog, g, lang, lab, elements):
         return ' / '.join(xs)
 
     def who(slugs, cite):
-        out = []
-        for s in slugs:
-            mark = notes.sp(sp_page_name(prog, sp_char[s], lang, names, g), sp_char[s]) if cite else ''
-            out.append(f"[{names[s]}]({page_link(lang, 'characters/' + s)}){mark}")
-        return t['comma'].join(out)
+        # One mark for the cell: every character's materials come from the same dataset file.
+        out = [f"[{names[s]}]({page_link(lang, 'characters/' + s)})" for s in slugs]
+        marks = ''.join(dict.fromkeys(notes.sp(sp_char[s]) for s in slugs)) if cite else ''
+        return t['comma'].join(out) + marks
 
     def name_cell(i):
         url = M[str(i)]['sp']
-        return mat(prog, i, lang) + notes.sp(sp_page_name(prog, url, lang, names, g), url)
+        return mat(prog, i, lang) + notes.sp(url)
     ids = sorted(M, key=int)
     out = [f"## {t['m_asc']}\n", f"### {t['m_conc']}\n", f"| {t['mat']} | {t['el']}{lab_r} | {t['other']} | {t['chars']} |", '| --- | --- | --- | --- |']
     order = list(elements)

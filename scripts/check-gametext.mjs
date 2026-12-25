@@ -8,9 +8,11 @@
 // effect, in the order the pipeline writes them). Every text in 「」 or a block quote must equal the
 // record for the page's language, with Markdown escapes removed and line breaks of a table cell as
 // spaces (pipeline/build_gametext.py inline and quoted). Also: a page's sources list the
-// sp.csxylic.com and silverpalacearchive.com pages of its game text, and no other page of those
-// sites (the language parity check of check-dist.mjs leaves those sources out, since each language
-// takes its game text from another edition: AGENTS.md, Decisions).
+// SilverPalaceWiki dataset files (github.com/mc-ctrl/SilverPalaceWiki) of its game text and, on a
+// character page, of its stats and material names (records/progression.json), each once, and no other
+// file of that repository or page of sp.csxylic.com or silverpalacearchive.com (the language parity
+// check of check-dist.mjs leaves those sources out, since each language takes its game text from
+// another edition: AGENTS.md, Decisions).
 //
 //   node scripts/check-gametext.mjs     # alone; exit 1 on a difference
 
@@ -29,7 +31,7 @@ const LANGS = [
 const SKILLS = { en: 'Skills', 'zh-TW': '技能組', 'zh-CN': '技能组', ja: 'スキル一覧', ko: '스킬 목록' };
 const CLS = { en: 'Class', 'zh-TW': '身分', 'zh-CN': '身份', ja: 'クラス', ko: '클래스' };
 const STARS = { en: '{r}★', 'zh-TW': '{r}★', 'zh-CN': '{r}★', ja: '★{r}', ko: '{r}성' }; // pipeline/build_items.py T stars
-export const GAME_TEXT_SOURCE = /^https:\/\/(sp\.csxylic\.com|silverpalacearchive\.com)\//;
+export const GAME_TEXT_SOURCE = /^https:\/\/(sp\.csxylic\.com\/|silverpalacearchive\.com\/|github\.com\/mc-ctrl\/SilverPalaceWiki\/)/;
 
 const json = (rel) => JSON.parse(readFileSync(new URL(rel, ROOT), 'utf8'));
 /** Markdown escapes removed: a backslash before ASCII punctuation. */
@@ -110,7 +112,7 @@ export function checkGametext(fail) {
 		return existsSync(f) ? parse(readFileSync(f, 'utf8')) : null;
 	};
 	const sourcesOf = (page, got, want) =>
-		same(page, 'sources on sp.csxylic.com and silverpalacearchive.com', got.filter((u) => GAME_TEXT_SOURCE.test(u)).sort(), [...want].sort());
+		same(page, 'sources in mc-ctrl/SilverPalaceWiki, sp.csxylic.com and silverpalacearchive.com', got.filter((u) => GAME_TEXT_SOURCE.test(u)).sort(), [...new Set(want)].sort());
 
 	for (const [dir, lang] of LANGS) {
 		for (const rec of characters) {
@@ -132,10 +134,12 @@ export function checkGametext(fail) {
 			const want = shown.flatMap((f) => f.dupes.map((d) => [String(d.level), d.name[lang], cell(d.text[lang])]));
 			const got = du ? rows(du.lines).filter((r) => /^\d+$/.test(r[0])).map((r) => [r[0], quoted(r[1]), quoted(r[2])]) : null;
 			same(page, '本性', got, want);
-			// The sp pages of the game text, and (records/progression.json) the talents page; zh-CN takes its
-			// game text from the lab, and the stats and materials from the same sp pages.
-			const prog = existsSync(new URL('records/progression.json', ROOT)) ? json('records/progression.json').characters[rec.slug] : null;
-			sourcesOf(page, p.sources, [...shown.map((f) => c.sp[c.ids.indexOf(f.id)]), ...(prog ? [prog.spTalents] : [])]);
+			// The dataset file of the game text, and (records/progression.json) those of the stats, talents and
+			// material names; zh-CN takes its game text from the lab, and the rest from the same files.
+			const P = existsSync(new URL('records/progression.json', ROOT)) ? json('records/progression.json') : null;
+			const prog = P?.characters[rec.slug];
+			const mats = prog ? Object.values(P.materials).filter((m) => m.characters.includes(rec.slug)).map((m) => m.sp) : [];
+			sourcesOf(page, p.sources, [...shown.map((f) => c.sp[c.ids.indexOf(f.id)]), ...(prog ? [prog.sp, prog.spTalents] : []), ...mats]);
 			if (shown.length > 1) {
 				const heads = sections(du.lines, 3).map((s) => s.head);
 				same(page, '本性 forms', heads, shown.map((f) => rec.forms[formOf[f.id]].epithet[lang]));
@@ -155,10 +159,14 @@ export function checkGametext(fail) {
 					const m = order[i];
 					if (!m) return;
 					const r = rows(s.lines);
-					same(page, `${m.id} rarity, class and passive`, [r[0]?.[1], r[1]?.[1], quoted(r[2]?.[1] ?? '')], [STARS[lang].replace('{r}', m.rarity), g.professions[m.profession][lang], m.passive[lang]]);
-					same(page, `${m.id} refinements`, r.slice(4).map((x) => [x[0], quoted(x[1])]), m.refine.map((t, k) => [String(k + 1), cell(t[lang])]));
+					// A Deep Motive has two more rows after the class: its type and its highest refinement.
+					const k = m.type ? 2 : 0;
+					if (m.type) same(page, `${m.id} type and highest refinement`, [quoted(r[2]?.[1] ?? ''), r[3]?.[1]], [m.type[lang], String(m.refineCap)]);
+					same(page, `${m.id} rarity, class and passive`, [r[0]?.[1], r[1]?.[1], quoted(r[2 + k]?.[1] ?? '')], [STARS[lang].replace('{r}', m.rarity), g.professions[m.profession][lang], m.passive[lang]]);
+					same(page, `${m.id} refinements`, r.slice(4 + k).map((x) => [x[0], quoted(x[1])]), m.refine.map((t, k) => [String(k + 1), cell(t[lang])]));
 				});
-				sourcesOf(page, p.sources, [...(lang === 'zh-CN' ? [] : g.motives.map((m) => m.sp)), ...(lang === 'en' ? g.motives.map((m) => m.archive) : [])]);
+				// The class names on en, zh-TW, ja and ko are those of the file of g.professionsSp.
+				sourcesOf(page, p.sources, lang === 'zh-CN' ? [] : [...g.motives.map((m) => m.sp), g.professionsSp]);
 			}
 		}
 		for (const [slug, key] of [

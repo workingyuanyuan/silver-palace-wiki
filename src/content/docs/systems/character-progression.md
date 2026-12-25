@@ -3,26 +3,16 @@ title: "Character progression"
 description: "Silver Palace 1.0 character progression: levels 1 to 80, six ascensions, skill levels to 10, 12 talent nodes."
 appliesTo: "Version 1.0"
 caveat: "Level-up costs count from the level a character is at: level 1 to 2 takes 1,000 EXP and 240 Ounce."
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com, Detective"
-    url: https://sp.csxylic.com/characters/1001/
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
-  - title: "sp.csxylic.com, Morgane, talents"
-    url: https://sp.csxylic.com/characters/1507/talents/
-  - title: "sp.csxylic.com, Argos, talents"
-    url: https://sp.csxylic.com/characters/1007/talents/
-  - title: "sp.csxylic.com, Detective, talents"
-    url: https://sp.csxylic.com/characters/1001/talents/
-  - title: "sp.csxylic.com, Cinderella, talents"
-    url: https://sp.csxylic.com/characters/1501/talents/
-  - title: "sp.csxylic.com, Firtho, talents"
-    url: https://sp.csxylic.com/characters/1003/talents/
-  - title: "sp.csxylic.com, Red Rose, talents"
-    url: https://sp.csxylic.com/characters/1504/talents/
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 ---
 
 ## Level-up
@@ -113,15 +103,15 @@ sources:
 
 ## Ascension
 
-| Ascension[^2] | At level | Level cap after | Concentrate | Second material | Third material | Ounce |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | 20 | 30 | 1 | 3 | 3 (grade 1) | 6,000 |
-| 2 | 30 | 40 | 2 | 5 | 3 (grade 2) | 18,000 |
-| 3 | 40 | 50 | 4 | 10 | 5 (grade 2) | 30,000 |
-| 4 | 50 | 60 | 8 | 15 | 5 (grade 3) | 60,000 |
-| 5 | 60 | 70 | 12 | 25 | 8 (grade 3) | 96,000 |
-| 6 | 70 | 80 | 20 | 35 | 5 (grade 4) | 144,000 |
-| Total | — | — | 47 | 93 | 3 (grade 1), 8 (grade 2), 13 (grade 3), 5 (grade 4) | 354,000 |
+| Ascension[^2] | At level | Crisis Level needed[^1] | Level cap after | Concentrate | Second material | Third material | Ounce |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 20 | 1 | 30 | 1 | 3 | 3 (grade 1) | 6,000 |
+| 2 | 30 | 2 | 40 | 2 | 5 | 3 (grade 2) | 18,000 |
+| 3 | 40 | 3 | 50 | 4 | 10 | 5 (grade 2) | 30,000 |
+| 4 | 50 | 4 | 60 | 8 | 15 | 5 (grade 3) | 60,000 |
+| 5 | 60 | 5 | 70 | 12 | 25 | 8 (grade 3) | 96,000 |
+| 6 | 70 | 6 | 80 | 20 | 35 | 5 (grade 4) | 144,000 |
+| Total | — | — | — | 47 | 93 | 3 (grade 1), 8 (grade 2), 13 (grade 3), 5 (grade 4) | 354,000 |
 
 - Second material: one of four, by character.
 - Third material: one of five families of four grades, by character.
@@ -132,12 +122,12 @@ sources:
 
 | Class | Grade 1 | Grade 2 | Grade 3 | Grade 4 | Class material | Shared material |
 | --- | --- | --- | --- | --- | --- | --- |
-| Victim[^3][^1] | 「Victim's Instinct」[^4] | 「Victim's Insight」[^4] | 「Victim's Gauntlet」[^4] | 「Victim's Legacy」[^4] | 「Embryo in a Bottle」[^5] | 「Twin Argent Strands」[^6] |
-| Outlaw[^3][^1] | 「Outlaw's Instinct」[^7] | 「Outlaw's Insight」[^7] | 「Outlaw's Gauntlet」[^7] | 「Outlaw's Legacy」[^7] | 「Everburning Chainsword」[^6] | 「Twin Argent Strands」[^6] |
-| Guardian[^3][^1] | 「Guardian's Instinct」[^8] | 「Guardian's Insight」[^8] | 「Guardian's Gauntlet」[^8] | 「Guardian's Legacy」[^8] | 「Everburning Chainsword」[^6] | 「Twin Argent Strands」[^6] |
-| Saviour[^3][^1] | 「Saviour's Instinct」[^9] | 「Saviour's Insight」[^9] | 「Saviour's Gauntlet」[^9] | 「Saviour's Legacy」[^9] | 「Embryo in a Bottle」[^5] | 「Twin Argent Strands」[^6] |
-| Hero[^3][^1] | 「Hero's Instinct」[^6] | 「Hero's Insight」[^6] | 「Hero's Gauntlet」[^6] | 「Hero's Legacy」[^6] | 「Everburning Chainsword」[^6] | 「Twin Argent Strands」[^6] |
-| Witness[^3][^1] | 「Witness's Instinct」[^5] | 「Witness's Insight」[^5] | 「Witness's Gauntlet」[^5] | 「Witness's Legacy」[^5] | 「Embryo in a Bottle」[^5] | 「Twin Argent Strands」[^6] |
+| Victim[^3][^1] | 「Victim's Instinct」[^4] | 「Victim's Insight」[^4] | 「Victim's Gauntlet」[^4] | 「Victim's Legacy」[^4] | 「Embryo in a Bottle」[^4] | 「Twin Argent Strands」[^4] |
+| Outlaw[^3][^1] | 「Outlaw's Instinct」[^4] | 「Outlaw's Insight」[^4] | 「Outlaw's Gauntlet」[^4] | 「Outlaw's Legacy」[^4] | 「Everburning Chainsword」[^4] | 「Twin Argent Strands」[^4] |
+| Guardian[^3][^1] | 「Guardian's Instinct」[^4] | 「Guardian's Insight」[^4] | 「Guardian's Gauntlet」[^4] | 「Guardian's Legacy」[^4] | 「Everburning Chainsword」[^4] | 「Twin Argent Strands」[^4] |
+| Saviour[^3][^1] | 「Saviour's Instinct」[^4] | 「Saviour's Insight」[^4] | 「Saviour's Gauntlet」[^4] | 「Saviour's Legacy」[^4] | 「Embryo in a Bottle」[^4] | 「Twin Argent Strands」[^4] |
+| Hero[^3][^1] | 「Hero's Instinct」[^4] | 「Hero's Insight」[^4] | 「Hero's Gauntlet」[^4] | 「Hero's Legacy」[^4] | 「Everburning Chainsword」[^4] | 「Twin Argent Strands」[^4] |
+| Witness[^3][^1] | 「Witness's Instinct」[^4] | 「Witness's Insight」[^4] | 「Witness's Gauntlet」[^4] | 「Witness's Legacy」[^4] | 「Embryo in a Bottle」[^4] | 「Twin Argent Strands」[^4] |
 
 ### Costs of each skill
 
@@ -178,11 +168,6 @@ The four skills, Standard Attack, Skill, Ultimate and Tactical Assault, each cos
 Nodes 1 to 4 are the four skills and node 5 the passive skill. The stat and value of nodes 6 to 17 depend on the character: its page.
 
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective](https://sp.csxylic.com/characters/1001/)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^4]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Morgane, talents](https://sp.csxylic.com/characters/1507/talents/)
-[^5]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Argos, talents](https://sp.csxylic.com/characters/1007/talents/)
-[^6]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Detective, talents](https://sp.csxylic.com/characters/1001/talents/)
-[^7]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Cinderella, talents](https://sp.csxylic.com/characters/1501/talents/)
-[^8]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Firtho, talents](https://sp.csxylic.com/characters/1003/talents/)
-[^9]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Red Rose, talents](https://sp.csxylic.com/characters/1504/talents/)
+[^4]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

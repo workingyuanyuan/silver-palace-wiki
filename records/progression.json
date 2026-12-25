@@ -1,8 +1,13 @@
 {
- "_about": "Written by pipeline/build_progression.py; do not edit. Character progression of game data 1.0.0.25: base stats, level-up EXP and 盎司, ascension, skill and talent costs (sp.csxylic.com, global client data, and the pinned Silver Palace Lab data, cross-checked), and the names of materials and stats in each page language (sp's client strings). Rows: stats [level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, cumulative EXP from level 1, 盎司 to the next level]. `sp`: the page a fact or name was read from.",
+ "_about": "Written by pipeline/build_progression.py; do not edit. Character progression of game data 1.0.0.25: base stats, level-up EXP and 盎司, ascension, skill and talent costs (the SilverPalaceWiki datasets that sp.csxylic.com is built from, global client data, records/pins.json sp, `spData`, and the pinned Silver Palace Lab data, cross-checked), and the names of materials and stats in each page language (the client's strings). Rows: stats [level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, cumulative EXP from level 1, 盎司 to the next level]. `sp`, `spTalents`: the dataset file a fact or name was read from.",
  "gameVersion": "1.0.0.25",
  "commit": "c363fb4df588f95ec4259b55fb92a135dc12196b",
  "read": "2026-12-15",
+ "spData": {
+  "repo": "mc-ctrl/SilverPalaceWiki",
+  "commit": "fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88",
+  "gameVersion": "1.0.0.41"
+ },
  "labels": {
   "hp": {
    "en": "HP",
@@ -191,7 +196,7 @@
     "ja": "双子のシルバーストリーム",
     "ko": "쌍둥이 실버 스트림"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "shared",
    "characters": [
     "detective",
@@ -224,7 +229,7 @@
     "ja": "不滅チェーンソード",
     "ko": "불멸의 담금질 체인소드"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "item",
    "characters": [
     "detective",
@@ -249,7 +254,7 @@
     "ja": "ホムンクルスの胚",
     "ko": "병 속의 호문쿨루스 배아"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "item",
    "characters": [
     "argos",
@@ -270,7 +275,7 @@
     "ja": "英雄の本能",
     "ko": "히어로의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -287,7 +292,7 @@
     "ja": "英雄の心得",
     "ko": "히어로의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -304,7 +309,7 @@
     "ja": "英雄の試練",
     "ko": "히어로의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -321,7 +326,7 @@
     "ja": "英雄の伝承",
     "ko": "히어로의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -338,7 +343,7 @@
     "ja": "守護者の本能",
     "ko": "가디언의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -358,7 +363,7 @@
     "ja": "守護者の心得",
     "ko": "가디언의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -378,7 +383,7 @@
     "ja": "守護者の試練",
     "ko": "가디언의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -398,7 +403,7 @@
     "ja": "守護者の伝承",
     "ko": "가디언의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -418,7 +423,7 @@
     "ja": "無法者の本能",
     "ko": "아웃로의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -435,7 +440,7 @@
     "ja": "無法者の心得",
     "ko": "아웃로의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -452,7 +457,7 @@
     "ja": "無法者の試練",
     "ko": "아웃로의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -469,7 +474,7 @@
     "ja": "無法者の伝承",
     "ko": "아웃로의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1501/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -486,7 +491,7 @@
     "ja": "亡者の本能",
     "ko": "빅팀의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -502,7 +507,7 @@
     "ja": "亡者の心得",
     "ko": "빅팀의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -518,7 +523,7 @@
     "ja": "亡者の試練",
     "ko": "빅팀의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -534,7 +539,7 @@
     "ja": "亡者の伝承",
     "ko": "빅팀의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1507/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -550,7 +555,7 @@
     "ja": "救世者の本能",
     "ko": "세이비어의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -567,7 +572,7 @@
     "ja": "救世者の心得",
     "ko": "세이비어의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -584,7 +589,7 @@
     "ja": "救世者の試練",
     "ko": "세이비어의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -601,7 +606,7 @@
     "ja": "救世者の伝承",
     "ko": "세이비어의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1504/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -618,7 +623,7 @@
     "ja": "証人の本能",
     "ko": "윗니스의 본능"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 1,
    "characters": [
@@ -635,7 +640,7 @@
     "ja": "証人の心得",
     "ko": "윗니스의 깨달음"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 2,
    "characters": [
@@ -652,7 +657,7 @@
     "ja": "証人の試練",
     "ko": "윗니스의 챌린지"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 3,
    "characters": [
@@ -669,7 +674,7 @@
     "ja": "証人の伝承",
     "ko": "윗니스의 계승"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/talents/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "skill",
    "rank": 4,
    "characters": [
@@ -686,7 +691,7 @@
     "ja": "蒸留した高温原液",
     "ko": "정제 고온 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1004/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "alf",
@@ -704,7 +709,7 @@
     "ja": "蒸留した冷却原液",
     "ko": "정제 응축 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "argos",
@@ -721,7 +726,7 @@
     "ja": "蒸留した導電原液",
     "ko": "정제 전도 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "lorin",
@@ -738,7 +743,7 @@
     "ja": "蒸留した闇質原液",
     "ko": "정제 암질 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "detective",
@@ -755,7 +760,7 @@
     "ja": "蒸留した崩壊原液",
     "ko": "정제 붕괴 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "firtho",
@@ -772,7 +777,7 @@
     "ja": "蒸留した純粋原液",
     "ko": "정제 순질 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1505/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "cynthia-ii",
@@ -789,7 +794,7 @@
     "ja": "蒸留した腐食原液",
     "ko": "정제 부식 원액"
    },
-   "sp": "https://sp.csxylic.com/characters/1507/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "concentrate",
    "characters": [
     "morgane"
@@ -804,7 +809,7 @@
     "ja": "粗製・血鉄の爪牙",
     "ko": "조잡한 메탈 블러드 이빨과 발톱"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 1,
    "characters": [
@@ -823,7 +828,7 @@
     "ja": "見習いメイドの名札",
     "ko": "견습 메이드의 명찰"
    },
-   "sp": "https://sp.csxylic.com/characters/1505/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 1,
    "characters": [
@@ -842,7 +847,7 @@
     "ja": "壊れた受信機",
     "ko": "파손된 수신기"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 1,
    "characters": [
@@ -859,7 +864,7 @@
     "ja": "古びた鎖",
     "ko": "낡은 쇠사슬"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 1,
    "characters": [
@@ -878,7 +883,7 @@
     "ja": "壊れた電力コア",
     "ko": "손상된 전력 코어"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 1,
    "characters": [
@@ -894,7 +899,7 @@
     "ja": "精製・血鉄の爪牙",
     "ko": "완전한 메탈 블러드 이빨과 발톱"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 2,
    "characters": [
@@ -913,7 +918,7 @@
     "ja": "正式なメイドの名札",
     "ko": "정식 메이드의 명찰"
    },
-   "sp": "https://sp.csxylic.com/characters/1505/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 2,
    "characters": [
@@ -932,7 +937,7 @@
     "ja": "正常な受信機",
     "ko": "정상 작동하는 수신기"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 2,
    "characters": [
@@ -949,7 +954,7 @@
     "ja": "量産型の鎖",
     "ko": "양산형 쇠사슬"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 2,
    "characters": [
@@ -968,7 +973,7 @@
     "ja": "短絡した電力コア",
     "ko": "합선된 전력 코어"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 2,
    "characters": [
@@ -984,7 +989,7 @@
     "ja": "希少・血鉄の爪牙",
     "ko": "희귀한 메탈 블러드 이빨과 발톱"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 3,
    "characters": [
@@ -1003,7 +1008,7 @@
     "ja": "ベテランメイドの名札",
     "ko": "고급 메이드의 명찰"
    },
-   "sp": "https://sp.csxylic.com/characters/1505/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 3,
    "characters": [
@@ -1022,7 +1027,7 @@
     "ja": "特製の受信機",
     "ko": "특제 수신기"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 3,
    "characters": [
@@ -1039,7 +1044,7 @@
     "ja": "新しい鎖",
     "ko": "새로 주조한 사슬"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 3,
    "characters": [
@@ -1058,7 +1063,7 @@
     "ja": "完全な電力コア",
     "ko": "온전한 전력 코어"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 3,
    "characters": [
@@ -1074,7 +1079,7 @@
     "ja": "伝説・血鉄の爪牙",
     "ko": "계승된 메탈 블러드 이빨과 발톱"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 4,
    "characters": [
@@ -1093,7 +1098,7 @@
     "ja": "王室メイドの名札",
     "ko": "왕실 메이드의 명찰"
    },
-   "sp": "https://sp.csxylic.com/characters/1505/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 4,
    "characters": [
@@ -1112,7 +1117,7 @@
     "ja": "特注の受信機",
     "ko": "맞춤 제작 수신기"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 4,
    "characters": [
@@ -1129,7 +1134,7 @@
     "ja": "精巧な鎖",
     "ko": "정교한 쇠사슬"
    },
-   "sp": "https://sp.csxylic.com/characters/1003/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 4,
    "characters": [
@@ -1148,7 +1153,7 @@
     "ja": "特製の電力コア",
     "ko": "특제 전력 코어"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "third",
    "rank": 4,
    "characters": [
@@ -1164,7 +1169,7 @@
     "ja": "氷銀のヤドリギ",
     "ko": "금빛 겨우살이"
    },
-   "sp": "https://sp.csxylic.com/characters/1001/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "second",
    "characters": [
     "detective",
@@ -1180,7 +1185,7 @@
     "ja": "回収可能な白砂",
     "ko": "재활용 백사"
    },
-   "sp": "https://sp.csxylic.com/characters/1006/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "second",
    "characters": [
     "lorin",
@@ -1197,7 +1202,7 @@
     "ja": "低残量電気コア",
     "ko": "가용 전격 코어"
    },
-   "sp": "https://sp.csxylic.com/characters/1004/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "second",
    "characters": [
     "alf",
@@ -1216,7 +1221,7 @@
     "ja": "缶つむり",
     "ko": "캔뱅이"
    },
-   "sp": "https://sp.csxylic.com/characters/1007/",
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json",
    "kind": "second",
    "characters": [
     "argos",
@@ -1717,6 +1722,7 @@
   {
    "level": 20,
    "tier": 1,
+   "crisis": 1,
    "capBefore": 20,
    "capAfter": 30,
    "counts": [
@@ -1730,6 +1736,7 @@
   {
    "level": 30,
    "tier": 2,
+   "crisis": 2,
    "capBefore": 30,
    "capAfter": 40,
    "counts": [
@@ -1743,6 +1750,7 @@
   {
    "level": 40,
    "tier": 3,
+   "crisis": 3,
    "capBefore": 40,
    "capAfter": 50,
    "counts": [
@@ -1756,6 +1764,7 @@
   {
    "level": 50,
    "tier": 4,
+   "crisis": 4,
    "capBefore": 50,
    "capAfter": 60,
    "counts": [
@@ -1769,6 +1778,7 @@
   {
    "level": 60,
    "tier": 5,
+   "crisis": 5,
    "capBefore": 60,
    "capAfter": 70,
    "counts": [
@@ -1782,6 +1792,7 @@
   {
    "level": 70,
    "tier": 6,
+   "crisis": 6,
    "capBefore": 70,
    "capAfter": 80,
    "counts": [
@@ -2275,8 +2286,8 @@
      "value": "3.60%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1001/",
-   "spTalents": "https://sp.csxylic.com/characters/1001/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "alf": {
    "ids": [
@@ -2479,8 +2490,8 @@
      "value": "3.60%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1004/",
-   "spTalents": "https://sp.csxylic.com/characters/1004/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "argos": {
    "ids": [
@@ -2683,8 +2694,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1007/",
-   "spTalents": "https://sp.csxylic.com/characters/1007/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "cinderella": {
    "ids": [
@@ -2887,8 +2898,8 @@
      "value": "3.60%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1501/",
-   "spTalents": "https://sp.csxylic.com/characters/1501/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "cynthia-ii": {
    "ids": [
@@ -3091,8 +3102,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1505/",
-   "spTalents": "https://sp.csxylic.com/characters/1505/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "firtho": {
    "ids": [
@@ -3295,8 +3306,8 @@
      "value": "2.40%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1003/",
-   "spTalents": "https://sp.csxylic.com/characters/1003/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "lorin": {
    "ids": [
@@ -3441,32 +3452,27 @@
     {
      "node": 6,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 7,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 8,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 9,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 10,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 11,
@@ -3504,8 +3510,8 @@
      "value": "4.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1006/",
-   "spTalents": "https://sp.csxylic.com/characters/1006/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "red-rose": {
    "ids": [
@@ -3708,8 +3714,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1504/",
-   "spTalents": "https://sp.csxylic.com/characters/1504/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "gratia": {
    "ids": [
@@ -3912,8 +3918,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1502/",
-   "spTalents": "https://sp.csxylic.com/characters/1502/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "rex": {
    "ids": [
@@ -4116,8 +4122,8 @@
      "value": "3.60%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1503/",
-   "spTalents": "https://sp.csxylic.com/characters/1503/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "bentham": {
    "ids": [
@@ -4320,8 +4326,8 @@
      "value": "3.60%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1008/",
-   "spTalents": "https://sp.csxylic.com/characters/1008/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "grimm": {
    "ids": [
@@ -4524,8 +4530,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1005/",
-   "spTalents": "https://sp.csxylic.com/characters/1005/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "captain-kaboom": {
    "ids": [
@@ -4670,32 +4676,27 @@
     {
      "node": 6,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 7,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 8,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 9,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 10,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 11,
@@ -4733,8 +4734,8 @@
      "value": "4.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1009/",
-   "spTalents": "https://sp.csxylic.com/characters/1009/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "gucia": {
    "ids": [
@@ -4937,8 +4938,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1016/",
-   "spTalents": "https://sp.csxylic.com/characters/1016/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "morgane": {
    "ids": [
@@ -5141,8 +5142,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1507/",
-   "spTalents": "https://sp.csxylic.com/characters/1507/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "cordelia": {
    "ids": [
@@ -5287,32 +5288,27 @@
     {
      "node": 6,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 7,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 8,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 9,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 10,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 11,
@@ -5350,8 +5346,8 @@
      "value": "4.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1011/",
-   "spTalents": "https://sp.csxylic.com/characters/1011/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "susan": {
    "ids": [
@@ -5554,8 +5550,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1013/",
-   "spTalents": "https://sp.csxylic.com/characters/1013/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "feys": {
    "ids": [
@@ -5758,8 +5754,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1014/",
-   "spTalents": "https://sp.csxylic.com/characters/1014/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "skink": {
    "ids": [
@@ -5962,8 +5958,8 @@
      "value": "3.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1010/",
-   "spTalents": "https://sp.csxylic.com/characters/1010/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   },
   "tinsley": {
    "ids": [
@@ -6108,32 +6104,27 @@
     {
      "node": 6,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 7,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 8,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 9,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 10,
      "stat": "breakBoost",
-     "value": "50",
-     "sp": "0.50%"
+     "value": "50"
     },
     {
      "node": 11,
@@ -6171,8 +6162,8 @@
      "value": "4.00%"
     }
    ],
-   "sp": "https://sp.csxylic.com/characters/1509/",
-   "spTalents": "https://sp.csxylic.com/characters/1509/talents/"
+   "sp": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json",
+   "spTalents": "https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json"
   }
  }
 }

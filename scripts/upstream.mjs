@@ -22,9 +22,10 @@
 //   4. The game data (AmicBeam/silver_palace_lab): the newest commit that touches the pinned
 //      path against the last one that touched it at the commit in records/pins.json (every file of
 //      the path, release-talents.json included).
-//   5. The game client data version sp.csxylic.com publishes (the footer of one character page)
-//      against the version the pages were written from (records/pins.json gameVersion): the skill,
-//      本性, stat, ascension, talent and material pages read there (pipeline/fetch_gametext.py).
+//   5. The client data and text (mc-ctrl/SilverPalaceWiki, the datasets sp.csxylic.com is built
+//      from): the newest commit that touches the pinned path (WikiOutput) against the last one that
+//      touched it at the commit in records/pins.json `sp` (pipeline/fetch_gametext.py reads its
+//      files: skills, 本性, Motives, gear sets, catalysts, stats, ascension, talents, materials).
 
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -68,20 +69,6 @@ async function get(url) {
 		}
 	}
 	throw new NotMade(`${url}: ${last.message}`);
-}
-
-async function getText(url) {
-	let last;
-	for (let attempt = 0; attempt < 2; attempt++) {
-		try {
-			const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60_000) });
-			if (!res.ok) throw new Error(`answered ${res.status}`);
-			return await res.text();
-		} catch (e) {
-			last = e;
-		}
-	}
-	throw new Error(last.message);
 }
 
 async function main() {
@@ -161,17 +148,19 @@ async function main() {
 	if (!head || !atPin) throw new NotMade(`GitHub returned no commit for ${pins.repo}/${pins.path}`);
 	if (head !== atPin && head !== manifest?.dataHead) lines.push(`new game data: ${head.slice(0, 10)}: pinned ${pins.commit.slice(0, 10)}`);
 
-	// 5. sp.csxylic.com's client data version. A failed read is a line, not `check not made`: the
-	// official sources above were compared, and the fan site may refuse a runner's address.
+	// 5. The client data and text (mc-ctrl/SilverPalaceWiki). A failed read is a line, not `check not
+	// made`: the official sources above were compared. The line stays until the pin moves.
 	{
-		const roster = json(join(ROOT, 'records/characters.json'), []);
-		const page = `https://sp.csxylic.com/characters/${roster[0]?.id ?? '1503'}/`;
+		const sp = json(join(ROOT, 'records/pins.json'), {}).sp;
 		try {
-			const v = /data-i18n="footerDataVersion">[^<]*<\/span>\s*v([0-9.]+)/.exec(await getText(page))?.[1];
-			if (!v) lines.push(`game text source not read: sp.csxylic.com: no data version on ${page}`);
-			else if (v !== pins.gameVersion) lines.push(`game text source moved: sp.csxylic.com: data ${v}, pages written from ${pins.gameVersion}`);
+			if (!sp?.repo || !sp?.commit || !sp?.path) throw new Error('records/pins.json has no sp pin');
+			const commits = (q) => get(`https://api.github.com/repos/${sp.repo}/commits?path=${sp.path}&per_page=1${q}`);
+			const head = (await commits(''))?.[0]?.sha;
+			const atPin = (await commits(`&sha=${sp.commit}`))?.[0]?.sha;
+			if (!head || !atPin) lines.push(`game text source not read: ${sp.repo}: GitHub returned no commit for ${sp.path}`);
+			else if (head !== atPin) lines.push(`game text source moved: ${head.slice(0, 10)}: pinned ${sp.commit.slice(0, 10)}`);
 		} catch (e) {
-			lines.push(`game text source not read: sp.csxylic.com: ${page} ${e.message}`);
+			lines.push(`game text source not read: ${sp?.repo ?? 'mc-ctrl/SilverPalaceWiki'}: ${e.message}`);
 		}
 	}
 

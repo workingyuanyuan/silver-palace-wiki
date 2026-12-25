@@ -2,7 +2,7 @@
 title: "Tinsley"
 description: "Tinsley is a 5-star Alba character whose occupation is Star Student."
 appliesTo: "Version 1.0"
-caveat: "The skill and 本性 text is quoted from game client version 1.0.0.25."
+caveat: "The skill and 本性 text is quoted from game client version 1.0.0.41."
 lastVerified: 2026-12-15
 sources:
   - title: "Official site, Characters (text table)"
@@ -11,10 +11,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com, Tinsley"
-    url: https://sp.csxylic.com/characters/1509/
-  - title: "sp.csxylic.com, Tinsley, talents"
-    url: https://sp.csxylic.com/characters/1509/talents/
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -171,7 +171,7 @@ art:
 
 ## Talents
 
-| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| Node[^3] | Unlock level | Stat[^2] | Value | Ounce | Materials |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 1 | Break Exploit | 50 | 4,500 | 「Guardian's Instinct」 ×2 |
 | 7 | 10 | Break Exploit | 50 | 6,750 | 「Guardian's Instinct」 ×4 |
@@ -186,13 +186,11 @@ art:
 | 16 | 75 | Alba DMG Bonus | 4.00% | 55,000 | 「Guardian's Legacy」 ×4, 「Everburning Chainsword」 ×3 |
 | 17 | 80 | Alba DMG Bonus | 4.00% | 62,500 | 「Guardian's Legacy」 ×5, 「Everburning Chainsword」 ×3 |
 
-sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
-
 ## Ascension and skill materials
 
 ### Ascension
 
-| Level | Materials[^2] | Ounce |
+| Level | Materials[^2][^4] | Ounce |
 | --- | --- | --- |
 | 20 | 「Rectified Essence Concentrate」 ×1, 「Recyclable Whitesand」 ×3, 「Broken Signal Receiver」 ×3 | 6,000 |
 | 30 | 「Rectified Essence Concentrate」 ×2, 「Recyclable Whitesand」 ×5, 「Intact Signal Receiver」 ×3 | 18,000 |
@@ -204,7 +202,7 @@ sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
 
 ### Skill level-up
 
-| Kind | Material[^4] |
+| Kind | Material[^2][^4] |
 | --- | --- |
 | Grade 1 | 「Guardian's Instinct」 |
 | Grade 2 | 「Guardian's Insight」 |
@@ -216,6 +214,6 @@ sp.csxylic.com shows each Break Exploit node as 0.50% instead of 50.
 The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
 
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Tinsley](https://sp.csxylic.com/characters/1509/)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Tinsley, talents](https://sp.csxylic.com/characters/1509/talents/)
+[^4]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

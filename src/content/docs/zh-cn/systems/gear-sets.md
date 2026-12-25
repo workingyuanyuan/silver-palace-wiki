@@ -3,7 +3,7 @@ title: "套装"
 description: "《白银之城》1.0 版本的 16 种套装效果，其中 6 种有部分效果须某项数值达到门槛。"
 appliesTo: "1.0 版本"
 caveat: "套装的名称与效果引自 1.0.0.25 版游戏客户端。"
-lastVerified: 2026-12-15
+lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json

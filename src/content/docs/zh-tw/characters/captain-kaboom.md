@@ -2,7 +2,7 @@
 title: "咯噔隊長"
 description: "「咯噔隊長」是四星輻射屬性角色，職業為維修工。"
 appliesTo: "1.0 版本"
-caveat: "技能與本性的文字引自 1.0.0.25 版遊戲用戶端。"
+caveat: "技能與本性的文字引自 1.0.0.41 版遊戲用戶端。"
 lastVerified: 2026-12-15
 sources:
   - title: "官方網站：角色介紹（文字表）"
@@ -11,10 +11,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com：咯噔隊長"
-    url: https://sp.csxylic.com/characters/1009/
-  - title: "sp.csxylic.com：咯噔隊長：天賦"
-    url: https://sp.csxylic.com/characters/1009/talents/
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 art:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
@@ -152,7 +152,7 @@ art:
 
 ## 天賦
 
-| 節點[^3] | 解鎖等級 | 項目[^4] | 數值 | 盎司 | 材料 |
+| 節點[^3] | 解鎖等級 | 項目[^2] | 數值 | 盎司 | 材料 |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 1 | 擊破增勢 | 50 | 4,500 | 「救星的本能」 ×2 |
 | 7 | 10 | 擊破增勢 | 50 | 6,750 | 「救星的本能」 ×4 |
@@ -167,13 +167,11 @@ art:
 | 16 | 75 | 輻射傷害加成 | 4.00% | 55,000 | 「救星的傳承」 ×4、「瓶中小人胚胎」 ×3 |
 | 17 | 80 | 輻射傷害加成 | 4.00% | 62,500 | 「救星的傳承」 ×5、「瓶中小人胚胎」 ×3 |
 
-sp.csxylic.com 將每個擊破增勢節點顯示為 0.50%，而非 50。
-
 ## 突破與技能材料
 
 ### 突破
 
-| 等級 | 材料[^2] | 盎司 |
+| 等級 | 材料[^2][^4] | 盎司 |
 | --- | --- | --- |
 | 20 | 「精餾衰變原液」 ×1、「可回收白砂」 ×3、「老舊鎖鏈」 ×3 | 6,000 |
 | 30 | 「精餾衰變原液」 ×2、「可回收白砂」 ×5、「量產鎖鏈」 ×3 | 18,000 |
@@ -185,7 +183,7 @@ sp.csxylic.com 將每個擊破增勢節點顯示為 0.50%，而非 50。
 
 ### 技能升級
 
-| 種類 | 材料[^4] |
+| 種類 | 材料[^2][^4] |
 | --- | --- |
 | 1 階 | 「救星的本能」 |
 | 2 階 | 「救星的心得」 |
@@ -197,6 +195,6 @@ sp.csxylic.com 將每個擊破增勢節點顯示為 0.50%，而非 50。
 各技能等級、被動技能與各天賦節點所需的數量與盎司：[角色養成](/zh-tw/systems/character-progression/)。
 
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^2]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [咯噔隊長](https://sp.csxylic.com/characters/1009/)
+[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開；每次突破前的生命值、攻擊力與防禦力，由其成長係數與 release-roster.json 的基礎值相乘、四捨五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^4]: 1.0.0.25 版遊戲用戶端資料，由 sp.csxylic.com 公開: [咯噔隊長：天賦](https://sp.csxylic.com/characters/1009/talents/)
+[^4]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
