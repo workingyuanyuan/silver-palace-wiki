@@ -88,7 +88,6 @@ FIELDS = {
     'build': {'motive', 'suit', 'catalyst', 'stats', 'revelation', 'skills', 'dupes', 'note'},
 }
 VOC = [('影片', '视频'), ('伺服器', '服务器'), ('機率', '概率')]  # Taiwan wording -> mainland, before tw2s
-GAME = {'en': 'Silver Palace', 'zh-tw': '《白銀之城》', 'zh-cn': '《白银之城》', 'ja': '『白銀の城』', 'ko': '〈실버 팰리스〉'}
 
 T = {
     'en': dict(
