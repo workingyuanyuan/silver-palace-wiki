@@ -84,6 +84,8 @@ const sections = sidebar
 		font-weight: 600;
 		letter-spacing: 0.03em;
 		white-space: nowrap;
+		position: relative;
+		isolation: isolate;
 	}
 	@media (min-width: 72rem) {
 		.sections {
@@ -93,10 +95,6 @@ const sections = sidebar
 	/* The section links as the trial screen's tab bar: slate tabs edged by a cream hairline,
 	   each with a small diamond before its label, a hairline running behind them, and the
 	   current tab pale silver with dark ink. */
-	.sections {
-		position: relative;
-		isolation: isolate;
-	}
 	.sections::before {
 		content: '';
 		position: absolute;
@@ -124,7 +122,6 @@ const sections = sidebar
 		height: 0.36rem;
 		transform: rotate(45deg);
 		border: 1px solid var(--sp-gold-dim);
-		background: transparent;
 	}
 	.sections a:hover {
 		color: var(--sl-color-white);
