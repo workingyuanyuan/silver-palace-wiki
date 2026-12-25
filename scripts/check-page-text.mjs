@@ -60,9 +60,8 @@ export function checkSelfReference(doc, id, fail) {
 	for (const el of copy.querySelectorAll('pre, script, style')) el.remove();
 	// A blockquote shows the source's own text as given (a story, a voice line), which may speak of
 	// its own page or book; it is not the site's text.
-	const unquoted = copy.cloneNode(true);
-	for (const el of unquoted.querySelectorAll('blockquote')) el.remove();
-	const text = unquoted.textContent.replace(/\s+/g, ' ');
+	for (const el of copy.querySelectorAll('blockquote')) el.remove();
+	const text = copy.textContent.replace(/\s+/g, ' ');
 	for (const pattern of SELF_REFERENCE) {
 		const m = text.match(pattern);
 		if (m) {
@@ -70,13 +69,11 @@ export function checkSelfReference(doc, id, fail) {
 			fail(id, `text about the site or the page: …${text.slice(at, m.index + m[0].length + 30).trim()}…`);
 		}
 	}
-	for (const el of copy.querySelectorAll('blockquote')) el.remove();
-	const prose = copy.textContent.replace(/\s+/g, ' ');
 	for (const pattern of SOURCE_NAMING) {
-		const m = prose.match(pattern);
+		const m = text.match(pattern);
 		if (m) {
 			const at = Math.max(0, m.index - 30);
-			fail(id, `prose names its source instead of stating the fact: …${prose.slice(at, m.index + m[0].length + 30).trim()}…`);
+			fail(id, `prose names its source instead of stating the fact: …${text.slice(at, m.index + m[0].length + 30).trim()}…`);
 		}
 	}
 }
