@@ -564,7 +564,6 @@ h1#_top {
 	display: flex;
 	align-items: center;
 	gap: 0.7rem;
-	margin-top: 2.25rem;
 	padding: 0.3rem 0.6rem 0.3rem 0.3rem;
 	/* The band of the difficulty headers over a hairline that fades out, as under their labels. */
 	background:
