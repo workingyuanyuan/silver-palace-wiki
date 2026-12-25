@@ -7,22 +7,12 @@ lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com：偵探"
-    url: https://sp.csxylic.com/characters/1001/
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
-  - title: "sp.csxylic.com：摩戈：天賦"
-    url: https://sp.csxylic.com/characters/1507/talents/
-  - title: "sp.csxylic.com：爾閣：天賦"
-    url: https://sp.csxylic.com/characters/1007/talents/
-  - title: "sp.csxylic.com：偵探：天賦"
-    url: https://sp.csxylic.com/characters/1001/talents/
-  - title: "sp.csxylic.com：灰姑娘：天賦"
-    url: https://sp.csxylic.com/characters/1501/talents/
-  - title: "sp.csxylic.com：法索：天賦"
-    url: https://sp.csxylic.com/characters/1003/talents/
-  - title: "sp.csxylic.com：紅薔薇：天賦"
-    url: https://sp.csxylic.com/characters/1504/talents/
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 ---
 
 ## 升級
@@ -132,12 +122,12 @@ sources:
 
 | 身分 | 1 階 | 2 階 | 3 階 | 4 階 | 身分材料 | 共通材料 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 亡者[^3][^1] | 「亡者的本能」[^4] | 「亡者的心得」[^4] | 「亡者的歷練」[^4] | 「亡者的傳承」[^4] | 「瓶中小人胚胎」[^5] | 「孿生銀河」[^6] |
-| 兇手[^3][^1] | 「兇手的本能」[^7] | 「兇手的心得」[^7] | 「兇手的歷練」[^7] | 「兇手的傳承」[^7] | 「不滅的淬火鏈劍」[^6] | 「孿生銀河」[^6] |
-| 護衛[^3][^1] | 「護衛的本能」[^8] | 「護衛的心得」[^8] | 「護衛的歷練」[^8] | 「護衛的傳承」[^8] | 「不滅的淬火鏈劍」[^6] | 「孿生銀河」[^6] |
-| 救星[^3][^1] | 「救星的本能」[^9] | 「救星的心得」[^9] | 「救星的歷練」[^9] | 「救星的傳承」[^9] | 「瓶中小人胚胎」[^5] | 「孿生銀河」[^6] |
-| 英雄[^3][^1] | 「英雄的本能」[^6] | 「英雄的心得」[^6] | 「英雄的歷練」[^6] | 「英雄的傳承」[^6] | 「不滅的淬火鏈劍」[^6] | 「孿生銀河」[^6] |
-| 證人[^3][^1] | 「證人的本能」[^5] | 「證人的心得」[^5] | 「證人的歷練」[^5] | 「證人的傳承」[^5] | 「瓶中小人胚胎」[^5] | 「孿生銀河」[^6] |
+| 亡者[^3][^1] | 「亡者的本能」[^4] | 「亡者的心得」[^4] | 「亡者的歷練」[^4] | 「亡者的傳承」[^4] | 「瓶中小人胚胎」[^4] | 「孿生銀河」[^4] |
+| 兇手[^3][^1] | 「兇手的本能」[^4] | 「兇手的心得」[^4] | 「兇手的歷練」[^4] | 「兇手的傳承」[^4] | 「不滅的淬火鏈劍」[^4] | 「孿生銀河」[^4] |
+| 護衛[^3][^1] | 「護衛的本能」[^4] | 「護衛的心得」[^4] | 「護衛的歷練」[^4] | 「護衛的傳承」[^4] | 「不滅的淬火鏈劍」[^4] | 「孿生銀河」[^4] |
+| 救星[^3][^1] | 「救星的本能」[^4] | 「救星的心得」[^4] | 「救星的歷練」[^4] | 「救星的傳承」[^4] | 「瓶中小人胚胎」[^4] | 「孿生銀河」[^4] |
+| 英雄[^3][^1] | 「英雄的本能」[^4] | 「英雄的心得」[^4] | 「英雄的歷練」[^4] | 「英雄的傳承」[^4] | 「不滅的淬火鏈劍」[^4] | 「孿生銀河」[^4] |
+| 證人[^3][^1] | 「證人的本能」[^4] | 「證人的心得」[^4] | 「證人的歷練」[^4] | 「證人的傳承」[^4] | 「瓶中小人胚胎」[^4] | 「孿生銀河」[^4] |
 
 ### 每個技能的消耗
 
@@ -178,11 +168,6 @@ sources:
 節點 1 至 4 是四個技能，節點 5 是被動技能。節點 6 至 17 的項目與數值依角色而定，見各角色頁面。
 
 [^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^2]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [偵探](https://sp.csxylic.com/characters/1001/)
+[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^4]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [摩戈：天賦](https://sp.csxylic.com/characters/1507/talents/)
-[^5]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [爾閣：天賦](https://sp.csxylic.com/characters/1007/talents/)
-[^6]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [偵探：天賦](https://sp.csxylic.com/characters/1001/talents/)
-[^7]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [灰姑娘：天賦](https://sp.csxylic.com/characters/1501/talents/)
-[^8]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [法索：天賦](https://sp.csxylic.com/characters/1003/talents/)
-[^9]: 1.0.0.25 版遊戲用戶端資料與文字，由 sp.csxylic.com 公開: [紅薔薇：天賦](https://sp.csxylic.com/characters/1504/talents/)
+[^4]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

@@ -4,44 +4,47 @@ Usage: python3 -I pipeline/build_gametext.py   (after pipeline/fetch_official.py
 pipeline/fetch_gametext.py; without the opencc module it runs itself again under
 `uv run --with opencc-python-reimplemented`)
 
-Reads cache/lab/ (the pinned game data, records/pins.json), cache/gametext/sp/ (sp.csxylic.com, the
-global client text of version 1.0.0.25) and cache/gametext/archive/ (silverpalacearchive.com).
+Reads cache/lab/ (the pinned game data, records/pins.json `lab`), cache/gametext/sp/<commit>/ (the
+SilverPalaceWiki datasets that sp.csxylic.com is built from, at records/pins.json `sp`: global client
+text of version 1.0.0.41; characters.json, motives.json, equipment.json, reactor.json, items.json) and
+cache/gametext/archive/ (silverpalacearchive.com). Every dataset text is a dict keyed zh (zh-CN), en,
+zhtw (zh-TW), ja, ko.
 Per language (AGENTS.md, Decisions; owner, 2026-12-15):
   - zh-CN: the lab's Simplified text, everywhere.
-  - Skills: the four slots and the passive skill (sp's fifth tab, 被动技能; its zh-CN text from the
-    lab's release-talents.json `passives`, 2026-12-15).
-  - en, zh-TW, ja, ko: sp.csxylic.com's string of that language for skill, 本性, gear set and
-    catalyst names and text, Motive names, passive names and professions (`page-i18n`; 0 = the
-    zh-CN string). Where sp has no string: the Simplified name, on zh-TW its OpenCC s2tw conversion.
+  - Skills: the four slots and the passive skill (characters.json `skills`, skill_type 1-4 and 6,
+    被动技能; its zh-CN text from the lab's release-talents.json `passives`, 2026-12-15).
+  - en, zh-TW, ja, ko: the dataset's string of that language for skill, 本性, gear set and catalyst
+    names and text, Motive names, passive names and professions (characters.json `identities`).
+    Where it has no string: the Simplified name, on zh-TW its OpenCC s2tw conversion.
   - Gear sets: `threshold`, true where the lab gives the effect a stat threshold (`threshold`).
-  - Motive effects (refinement 1-5): en, zh-TW, ja and ko from sp's refinement text (owner's decision
-    through advisors, 2026-12-25); silverpalacearchive.com's English is read for comparison
-    (`ARCHIVE` notes). A Deep Motive (深层动机, sp: 最高共感 1 阶) has only the levels sp shows, and
-    `type` and `refineCap` in its record.
+  - Motive effects (refinement 1-5, motives.json `Effects` `EffectDescriptionFilled`): en, zh-TW, ja
+    and ko from the dataset (owner's decision through advisors, 2026-12-25); silverpalacearchive.com's
+    English is read for comparison (`ARCHIVE` notes). A Deep Motive (深层动机, MotiveType 2, the type
+    name from `motive_type_names`) has only the levels the dataset gives (`MaxRefineLevel`), and `type`
+    and `refineCap` in its record.
 
-Text is verbatim: sp's HTML is read back to text (`<br>` -> newline, the flavour line's `<span>`
-dropped, entities decoded), then only leading and trailing whitespace is stripped and runs of
-3+ newlines are collapsed to one blank line. The client's plural template is resolved and nothing
-else changed. The grammar found in sp's en strings (39 occurrences, 2026-12-15; no other language
-has one): `<n>|plural(one=<singular>,other=<plural>)`, where <n> is a count the template does not
-display (the count itself is written before it: `1 1|plural(one=stack,other=stacks)`,
+Text is verbatim: the client's rich-text tags (`<S_White22_0.3>` ... `</>`, the flavour line) are
+dropped, then only leading and trailing whitespace is stripped and runs of 3+ newlines are collapsed
+to one blank line. The client's plural template is resolved and nothing else changed. The grammar
+found in sp's en strings (39 occurrences, 2026-12-15; no other language has one; none in the
+datasets at 1.0.0.41): `<n>|plural(one=<singular>,other=<plural>)`, where <n> is a count the
+template does not display (the count itself is written before it: `1 1|plural(one=stack,other=stacks)`,
 `2 Short 2|plural(one=Dart,other=Darts)`); it shows <singular> when <n> is 1, else <plural>:
 `1 stack`, `2 Short Darts`. silverpalacearchive.com shows the same text resolved ("1 stack").
 
 Checks; the script reports every failure and exits 1 (nothing written) on any of the first two:
-  - sp's zh-CN string must equal the lab's text for every skill, 本性, gear set and catalyst, and
-    the name of each (`MISMATCH`), unless records/sp-differences.json lists that exact sp string
-    (`DIFFERS`, reported without failing): sp follows newer clients than the pin, and the pages keep
-    the lab's text.
+  - The dataset's zh string must equal the lab's text for every skill, 本性, gear set and catalyst,
+    and the name of each (`MISMATCH`), unless records/sp-differences.json lists that exact string
+    (`DIFFERS`, reported without failing): the dataset follows newer clients than the pin, and the
+    pages keep the lab's text.
   - The Detective's two forms (lab 1001, 1002) share their skills in every language (`MISMATCH`).
 Reported without failing (the text stays as given; never fix it by hand):
   - `NUMBERS`: a text whose numbers (as a multiset) differ from the zh-CN text's.
   - `NAME`: an official name in records/community-names.json (`motives`; `words` 普攻 技能 绝技 奇袭技
-    被动技能 against the skill tabs, 动机 催化剂 against item type tags, 行装 启示 against the /equipment/ tabs) that
-    differs from sp's string.
+    被动技能 against the skill slots' type names, 动机 催化剂 against the item types of items.json,
+    行装 启示 against equipment.json `display_names`) that differs from the dataset's string.
   - `FALLBACK`: a name with no string in a language (the Simplified name is used).
 """
-import html
 import json
 import os
 import pathlib
@@ -53,15 +56,32 @@ from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAB = ROOT / 'cache' / 'lab'
-SP = ROOT / 'cache' / 'gametext' / 'sp'
 ARCHIVE = ROOT / 'cache' / 'gametext' / 'archive'
 OUT = ROOT / 'records' / 'gametext.json'
 LANGS = ('en', 'zh-TW', 'zh-CN', 'ja', 'ko')
 SP_KEY = {'en': 'en', 'zh-TW': 'zhtw', 'ja': 'ja', 'ko': 'ko'}
 SLOTS = ('普攻', '技能', '绝技', '奇袭技')
 PASSIVE = '被动技能'  # the fifth skill tab: its key in records/community-names.json `words` and in a record's `slot`
-SP_URL = 'https://sp.csxylic.com'
+SKILL_TYPE = {1: '普攻', 2: '技能', 3: '绝技', 4: '奇袭技', 6: PASSIVE}  # characters.json skill_type
 PLURAL = re.compile(r'(\d+(?:\.\d+)?)\|plural\(one=([^,()]*),other=([^()]*)\)')
+# The client's rich-text tags: an opening `<Name>` (ASCII, such as <S_White22_0.3>) and the closing `</>`.
+# Other angle brackets are text (ko writes a title as <신데렐라>).
+TAG = re.compile(r'<[A-Za-z_][A-Za-z0-9_.]*>|</>')
+PIN = json.loads((ROOT / 'records' / 'pins.json').read_text())['sp']
+SP = ROOT / 'cache' / 'gametext' / 'sp' / PIN['commit']
+
+
+def sp_url(file):
+    """The dataset file at the pinned commit, as pages cite it."""
+    return f"https://github.com/{PIN['repo']}/blob/{PIN['commit']}/{PIN['path']}/{file}"
+
+
+def sp_load(file):
+    path = SP / file
+    if not path.exists():
+        sys.exit(f'{path.relative_to(ROOT)} is missing: run python3 -I pipeline/fetch_gametext.py first')
+    return json.loads(path.read_text())
+
 
 _CC = {}
 fails, notes = [], []
@@ -97,12 +117,12 @@ def clean(s):
     return re.sub(r'\n{3,}', '\n\n', s.strip())
 
 
-def from_html(s):
-    s = re.sub(r'<br\s*/?>', '\n', s)
-    s = re.sub(r'</?span[^>]*>', '', s)
-    if re.search(r'<[a-zA-Z/][^>]*>', s):
-        fails.append(f'MARKUP  a tag left in: {s[:80]!r}')
-    return clean(html.unescape(s))
+def from_client(s, where):
+    """A dataset string as the game shows it: rich-text tags dropped, then clean()."""
+    out = TAG.sub('', s)
+    if re.search(r'</?[A-Za-z_][^>]*>', out):
+        fails.append(f'MARKUP  {where}: a tag left in: {out[:80]!r}')
+    return clean(out)
 
 
 def unplural(s, where):
@@ -115,43 +135,18 @@ def unplural(s, where):
     return out
 
 
-class Page:
-    """One sp.csxylic.com page: the zh-CN text of each `data-t`/`data-th` element and its i18n strings."""
-
-    def __init__(self, path):
-        self.path = path
-        self.h = path.read_text()
-        self.i18n = json.loads(re.search(r'<script id="page-i18n" type="application/json">(.*?)</script>', self.h, re.S).group(1))
-        self.zh = {}
-        for m in re.finditer(r'<(\w+)\b[^>]*?\sdata-th?="(\d+)"[^>]*>(.*?)</\1>', self.h, re.S):
-            self.zh.setdefault(int(m.group(2)), m.group(3))
-
-    def text(self, i, where):
-        """{lang: text}: zh-CN from the HTML, the others from page-i18n; a missing string is None."""
-        out = {'zh-CN': from_html(self.zh[i])}
-        for lang, key in SP_KEY.items():
-            v = self.i18n[key][i] if i < len(self.i18n[key]) else None
-            if v == 0:
-                v = self.zh[i]
-            out[lang] = unplural(from_html(v), f'{where} {lang}') if isinstance(v, str) and v.strip() else None
-        return out
-
-    def h1(self):
-        return int(re.search(r'<h1\b[^>]*\sdata-th?="(\d+)"', self.h).group(1))
-
-    def find(self, zh):
-        """The first element whose zh-CN text is `zh`."""
-        for i, v in self.zh.items():
-            if from_html(v) == zh:
-                return i
-        return None
-
-    def first_prose(self):
-        return int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', self.h).group(1))
+def texts(d, where):
+    """{lang: text} of a dataset text dict: zh-CN from `zh`, the others from their keys (plural templates
+    resolved); a missing or empty string is None."""
+    out = {'zh-CN': from_client(d.get('zh') or '', f'{where} zh-CN')}
+    for lang, key in SP_KEY.items():
+        v = d.get(key)
+        out[lang] = unplural(from_client(v, f'{where} {lang}'), f'{where} {lang}') if isinstance(v, str) and v.strip() else None
+    return out
 
 
-# Differences between sp's zh-CN and the lab that were read and kept (key: the check's `where`):
-# {"text": {where: {"sp": sp string, "why": ...}}}.
+# Differences between the dataset's zh and the lab that were read and kept (key: the check's `where`):
+# {"text": {where: {"sp": the dataset string, "why": ...}}}.
 KNOWN = json.loads((ROOT / 'records' / 'sp-differences.json').read_text())
 
 
@@ -183,6 +178,8 @@ def text_of(texts, lab_zh, where):
             fails.append(f'MISSING {where} {lang}: no string')
         out[lang] = texts[lang]
     return {k: out[k] for k in LANGS}
+
+
 
 
 # ---------------------------------------------------------------- Markdown
@@ -277,63 +274,64 @@ def check_numbers(where, texts):
                 ([f'+{" ".join(sorted(extra.elements()))}'] if extra else []) + ([f'-{" ".join(sorted(lack.elements()))}'] if lack else [])))
 
 
-def character(rid, lab, passive):
-    page = Page(SP / 'characters' / f'{rid}.html')
+
+
+def identity_names(ident, zh, where):
+    """A class (profession) in every language, from characters.json `identities`."""
+    if ident is None:
+        fails.append(f'MISSING {where}: no identity in characters.json')
+        return None
+    if from_client(ident['names']['zh'], where) != zh:
+        fails.append(f'MISMATCH {where}: identity {ident["id"]} is {ident["names"]["zh"]!r}, lab profession {zh!r}')
+        return None
+    return name_of(texts(ident['names'], where), zh, f'{where} profession')
+
+
+def character(rid, lab, passive, c, identities):
+    """Profession, skills and 本性 of one character (lab id `rid`) from its characters.json record `c`."""
     where = f'character {rid} {lab["name"]}'
-    same(f'{where} h1', from_html(page.zh[page.h1()]), lab['name'])
-    prof = page.find(lab['profession'])
-    if prof is None:
-        fails.append(f'MISSING {where}: no element with the profession {lab["profession"]}')
-    profession = name_of(page.text(prof, where), lab['profession'], f'{where} profession') if prof is not None else None
-    # Skills: the tab panels 0-3 in the order 普攻, 技能, 绝技, 奇袭技; 4 is the passive skill, whose
-    # zh-CN name and text are in the lab's release-talents.json `passives`.
+    same(f'{where} h1', from_client(c['names']['zh'], where), lab['name'])
+    profession = identity_names(identities.get(c['identity_id']), lab['profession'], where)
+    # Skills: skill_type 1-4 are 普攻, 技能, 绝技, 奇袭技; 6 is the passive skill, whose zh-CN name and
+    # text are in the lab's release-talents.json `passives`.
     skills = []
     lab_skills = {s['category']: s for s in lab['skills']}
     if set(lab_skills) != set(SLOTS):
         fails.append(f'MISMATCH {where}: lab skill categories {sorted(lab_skills)}')
-    panels = re.split(r'<div class="skill-panel-card\b[^"]*" id="skill-panel-', page.h)[1:]
-    for n, slot in enumerate(SLOTS):
-        p = panels[n]
-        if not p.startswith(f'{n}"'):
-            fails.append(f'MISSING {where}: skill panel {n}')
+    by_type = {}
+    for s in c['skills']:
+        if s['skill_type'] in by_type:
+            fails.append(f'MISMATCH {where}: two skills of skill_type {s["skill_type"]}')
+        by_type[s['skill_type']] = s
+    if sorted(by_type) != sorted(SKILL_TYPE):
+        fails.append(f'MISSING {where}: skill types {sorted(by_type)}, not {sorted(SKILL_TYPE)}')
+    for t, slot in SKILL_TYPE.items():
+        s = by_type.get(t)
+        if s is None:
             continue
-        name_i = int(re.search(r'class="skill-panel-name"[^>]*?\sdata-th?="(\d+)"', p).group(1))
-        text_i = int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', p).group(1))
         w = f'{where} {slot}'
+        if slot == PASSIVE:
+            if from_client(s['type_names']['zh'], w) != PASSIVE:
+                fails.append(f'MISMATCH {where}: skill_type {t} is {s["type_names"]["zh"]!r}, not {PASSIVE}')
+            if passive is None:
+                fails.append(f'MISSING {where}: no passive in release-talents.json')
+                continue
+            lab_name, lab_text = passive['name'], passive['description']
+        else:
+            lab_name, lab_text = lab_skills[slot]['name'], lab_skills[slot]['description']
         skills.append({'slot': slot,
-                       'name': name_of(page.text(name_i, w + ' name'), lab_skills[slot]['name'], w),
-                       'text': text_of(page.text(text_i, w), lab_skills[slot]['description'], w)})
-    if len(panels) != 5 or not panels[4].startswith('4"'):
-        fails.append(f'MISSING {where}: skill panel 4 (the passive skill)')
-    elif passive is None:
-        fails.append(f'MISSING {where}: no passive in release-talents.json')
-    else:
-        p = panels[4]
-        badge = int(re.search(r'class="skill-panel-type-badge"[^>]*?\sdata-th?="(\d+)"', p).group(1))
-        if from_html(page.zh[badge]) != PASSIVE:
-            fails.append(f'MISMATCH {where}: skill panel 4 is {from_html(page.zh[badge])!r}, not {PASSIVE}')
-        name_i = int(re.search(r'class="skill-panel-name"[^>]*?\sdata-th?="(\d+)"', p).group(1))
-        text_i = int(re.search(r'<p class="prose"[^>]*?\sdata-th?="(\d+)"', p).group(1))
-        w = f'{where} {PASSIVE}'
-        skills.append({'slot': PASSIVE,
-                       'name': name_of(page.text(name_i, w + ' name'), passive['name'], w),
-                       'text': text_of(page.text(text_i, w), passive['description'], w)})
-    # 本性: the cards after the h2 personaLabel, I to VI.
-    sec = page.h.split('data-i18n="personaLabel">本性</h2>', 1)
-    if len(sec) != 2:
-        fails.append(f'MISSING {where}: no 本性 section')
-        return profession, skills, []
-    sec = sec[1].split('</section>', 1)[0]
-    # Each 本性 card is an <article>: its title an h3, its text the prose paragraph after it.
-    cards = re.findall(r'<h3 class="persona-item__title"[^>]*?\sdata-th?="(\d+)".*?<p class="prose\b[^"]*"[^>]*?\sdata-th?="(\d+)"', sec, re.S)
+                       'name': name_of(texts(s['name'], w + ' name'), lab_name, w),
+                       'text': text_of(texts(s['intro'], w), lab_text, w)})
+    # 本性: `persona`, points 1 to 6.
+    cards = sorted(c['persona'], key=lambda p: p['point'])
     lab_d = sorted(lab['constellations'], key=lambda c: c['level'])
-    if len(cards) != 6 or [c['level'] for c in lab_d] != [1, 2, 3, 4, 5, 6]:
-        fails.append(f'MISSING {where}: {len(cards)} 本性 cards, lab levels {[c["level"] for c in lab_d]}')
+    if [p['point'] for p in cards] != [1, 2, 3, 4, 5, 6] or [c['level'] for c in lab_d] != [1, 2, 3, 4, 5, 6]:
+        fails.append(f'MISSING {where}: 本性 points {[p["point"] for p in cards]}, lab levels {[c["level"] for c in lab_d]}')
     dupes = []
-    for (ni, ti), c in zip(cards, lab_d):
-        w = f'{where} 本性 {c["level"]}'
-        dupes.append({'level': c['level'], 'name': name_of(page.text(int(ni), w + ' name'), c['name'], w),
-                      'text': text_of(page.text(int(ti), w), c['desc'], w)})
+    for p, d in zip(cards, lab_d):
+        w = f'{where} 本性 {d["level"]}'
+        dupes.append({'level': d['level'], 'name': name_of(texts(p['names'], w + ' name'), d['name'], w),
+                      'text': text_of(texts(p['descriptions'], w), d['desc'], w)})
     return profession, skills, dupes
 
 
@@ -344,14 +342,23 @@ def main():
     hand = json.loads((ROOT / 'records' / 'community-names.json').read_text())
     passives = json.loads((LAB / 'release-talents.json').read_text())['passives']
     forms = {k: v for k, v in hand['detective_forms'].items() if not k.startswith('_')}
+    chars = sp_load('characters.json')
+    motives_data = sp_load('motives.json')
+    equipment = sp_load('equipment.json')
+    reactor = sp_load('reactor.json')
+    items = {x['id']: x for x in sp_load('items.json')['items']}
+    by_char = {str(c['id']): c for c in chars['characters']}
+    identities = {x['id']: x for x in chars['identities']}
     out = {
         '_about': 'Written by pipeline/build_gametext.py; do not edit. Game text in every page language (en, zh-TW, zh-CN, ja, ko): '
-                  'zh-CN the pinned game data (records/pins.json), en/zh-TW/ja/ko the global client text as sp.csxylic.com publishes it '
-                  '(data version 1.0.0.25), Motive effects en from silverpalacearchive.com, zh-TW the OpenCC s2tw conversion of the '
-                  'Simplified text, ja and ko the Simplified text (AGENTS.md, Decisions). Names with no string in a language: the '
-                  'Simplified name, zh-TW its s2tw conversion. `sp`/`archive`: the page each record was read from.',
+                  'zh-CN the pinned game data (records/pins.json lab), en/zh-TW/ja/ko the global client text of the SilverPalaceWiki '
+                  'datasets that sp.csxylic.com is built from (records/pins.json sp, `spData`), Motive effects included '
+                  '(AGENTS.md, Decisions). Names with no string in a language: the Simplified name, zh-TW its s2tw conversion. '
+                  '`sp`: the dataset file each record was read from; `professionsSp`: the file of the class names; `archive`: '
+                  'the silverpalacearchive.com page a Motive was compared with.',
         'gameVersion': pins['gameVersion'], 'commit': pins['commit'], 'read': '2026-12-15',
-        'professions': {}, 'characters': {}, 'motives': [], 'suits': [], 'catalysts': [],
+        'spData': {'repo': PIN['repo'], 'commit': PIN['commit'], 'gameVersion': PIN['gameVersion']},
+        'professions': {}, 'professionsSp': sp_url('characters.json'), 'characters': {}, 'motives': [], 'suits': [], 'catalysts': [],
     }
     profs = {}
 
@@ -366,7 +373,10 @@ def main():
         ids = [rec['id']] if len(rec['forms']) == 1 else sorted((i for i in forms), key=lambda i: forms[i])
         entry = {'ids': ids, 'profession': None, 'skills': None, 'forms': [], 'sp': []}
         for rid in ids:
-            profession, skills, dupes = character(rid, roster[rid], passives.get(rid))
+            if rid not in by_char:
+                fails.append(f'MISSING character {rid}: not in characters.json')
+                continue
+            profession, skills, dupes = character(rid, roster[rid], passives.get(rid), by_char[rid], identities)
             prof_add(roster[rid]['profession'], profession, f'character {rid}')
             entry['profession'] = roster[rid]['profession']
             if entry['skills'] is None:
@@ -374,8 +384,8 @@ def main():
             elif skills != entry['skills']:
                 fails.append(f'MISMATCH {rec["slug"]}: the skills of form {rid} differ from form {ids[0]}')
             entry['forms'].append({'id': rid, 'dupes': dupes})
-            entry['sp'].append(f'{SP_URL}/characters/{rid}/')
-        for s in entry['skills']:
+            entry['sp'].append(sp_url('characters.json'))
+        for s in entry['skills'] or []:
             check_numbers(f'{rec["slug"]} {s["slot"]}', s['text'])
         for f in entry['forms']:
             for d in f['dupes']:
@@ -392,37 +402,38 @@ def main():
     archive_by_name = {}
     for v in archive.values():
         archive_by_name.setdefault(v['name'], []).append(v)
+    by_motive = {str(x['ID']): x for x in motives_data['motives']}
     for m in json.loads((LAB / 'release-motives.json').read_text())['items']:
-        page = Page(SP / 'motives' / f'{m["id"]}.html')
         where = f'motive {m["id"]} {m["name"]}'
-        prof = page.find(m['profession'])
-        if prof is None:
-            fails.append(f'MISSING {where}: no element with the profession {m["profession"]}')
-        else:
-            prof_add(m['profession'], name_of(page.text(prof, where), m['profession'], f'{where} profession'), where)
+        x = by_motive.get(m['id'])
+        if x is None:
+            fails.append(f'MISSING {where}: not in motives.json')
+            continue
+        prof_add(m['profession'], identity_names(identities.get(x['Identity']), m['profession'], where), where)
         refs = sorted(m['refinements'], key=lambda r: r['level'])
-        passive_i = int(re.search(r'class="effect-name"[^>]*?\sdata-th?="(\d+)"', page.h).group(1))
         if len({r['name'] for r in refs}) != 1:
             notes.append(f'PASSIVE {where}: the refinement levels name the passive {sorted({r["name"] for r in refs})}')
-        # Each refinement level's text: sp's span (zh-CN checked against the lab), en, zh-TW, ja and ko as
-        # sp gives them (owner's decision through advisors, 2026-12-25). A 深层动机 (Deep Motive) shows
-        # "最高共感 N 阶" and only those N levels; the lab keeps all 5 rows of its table.
-        spans = [int(x) for x in re.findall(r'<span class="effect-desc"[^>]*?\sdata-th?="(\d+)"', page.h)]
-        cap = re.search(r'最高共感 (\d+) 阶', page.h)
-        cap = int(cap.group(1)) if cap else None
-        deep = page.find('深层动机')
-        if len(refs) != 5 or not ((len(spans) == 5 and cap is None and deep is None) or (cap == len(spans) and 0 < cap < 5 and deep is not None)):
-            fails.append(f'MISSING {where}: {len(refs)} lab and {len(spans)} sp refinement levels, sp cap {cap}, Deep Motive {deep is not None}')
-        name = name_of(page.text(page.h1(), where), m['name'], where)
+        # Each refinement level's text: the dataset's filled effect (zh checked against the lab), en, zh-TW,
+        # ja and ko as given (owner's decision through advisors, 2026-12-25). A 深层动机 (Deep Motive,
+        # MotiveType 2) has MaxRefineLevel N and only those N levels; the lab keeps all 5 rows of its table.
+        effects = sorted(x['Effects'], key=lambda e: e['RefineLevel'])
+        deep = x['MotiveType'] == 2
+        cap = x['MaxRefineLevel']
+        levels = [e['RefineLevel'] for e in effects]
+        if x['MotiveType'] not in (1, 2) or levels != list(range(1, len(effects) + 1)) or x['AllowedRefineLevels'] != levels:
+            fails.append(f'MISMATCH {where}: MotiveType {x["MotiveType"]}, effect levels {levels}, allowed {x["AllowedRefineLevels"]}')
+        if len(refs) != 5 or not ((len(effects) == 5 and cap == 5 and not deep) or (deep and cap == len(effects) and 0 < cap < 5)):
+            fails.append(f'MISSING {where}: {len(refs)} lab and {len(effects)} dataset refinement levels, MaxRefineLevel {cap}, Deep Motive {deep}')
+        name = name_of(texts(x['Name'], where), m['name'], where)
         found = archive.get(m['id']) or by_slug.get(recorded.get(m['id']))
         if found is None:
             named = archive_by_name.get(name['en'], [])
             found = named[0] if len(named) == 1 else None
         arc = {r['lv']: r for r in (found or {'refine': []})['refine']}
         refine = []
-        for r, i in zip(refs, spans):
+        for r, e in zip(refs, effects):
             w = f'{where} R{r["level"]}'
-            tx = text_of(page.text(i, w), r['desc'], w)
+            tx = text_of(texts(e['EffectDescriptionFilled'], w), r['desc'], w)
             check_numbers(w, tx)
             # silverpalacearchive.com's English, read for comparison only
             en = arc.get(r['level'])
@@ -431,69 +442,81 @@ def main():
             elif clean(en['desc']) != tx['en']:
                 notes.append(f'ARCHIVE {w}: sp {tx["en"]!r}, archive {clean(en["desc"])!r}')
             refine.append(tx)
+        passive = effects[0]['EffectName'] if effects else {}
+        if any(e['EffectName'] != passive for e in effects):
+            notes.append(f'PASSIVE {where}: the dataset names the passive differently by level')
+        type_names = motives_data['motive_type_names'].get(str(x['MotiveType']), {})
+        if deep and from_client(type_names.get('zh', ''), where) != '深层动机':
+            fails.append(f'MISMATCH {where}: motive_type_names {x["MotiveType"]} is {type_names.get("zh")!r}, not 深层动机')
         out['motives'].append({
             'id': m['id'], 'rarity': m['rarity'], 'profession': m['profession'],
             'name': name,
-            'passive': name_of(page.text(passive_i, where + ' passive'), refs[0]['name'], where + ' passive'),
+            'passive': name_of(texts(passive, where + ' passive'), refs[0]['name'], where + ' passive'),
             'refine': refine,
-            **({'type': name_of(page.text(deep, where + ' type'), '深层动机', where + ' type'), 'refineCap': cap} if deep is not None else {}),
-            'sp': f'{SP_URL}/motives/{m["id"]}/',
+            **({'type': name_of(texts(type_names, where + ' type'), '深层动机', where + ' type'), 'refineCap': cap} if deep else {}),
+            'sp': sp_url('motives.json'),
             # silverpalacearchive.com's page, kept for the next run's comparison (no page cites it)
             **({'archive': f'https://silverpalacearchive.com/motives/{found["slug"]}'} if found else {}),
         })
 
+    suits = {str(s['SuitID']): s for s in equipment['Suits']}
     for s in json.loads((LAB / 'release-suits.json').read_text()):
         n = int(s['id'])
-        page = Page(SP / 'suits' / f'{n}.html')
         where = f'suit {n} {s["name"]}'
-        effect = text_of(page.text(page.first_prose(), where), s['effectText'], where)
+        x = suits.get(str(n))
+        if x is None:
+            fails.append(f'MISSING {where}: not in equipment.json')
+            continue
+        if len(x['Descriptions']) != 1 or x['Descriptions'][0] != x['Description']:
+            fails.append(f'MISMATCH {where}: equipment.json gives {len(x["Descriptions"])} effects ({x["PieceCounts"]} pieces)')
+        effect = text_of(texts(x['Description'], where), s['effectText'], where)
         check_numbers(where, effect)
-        # sp has a set page (/equipment/suit/<n>/) for sets 1-13 and only the set's item page for 14-16.
-        out['suits'].append({'id': s['id'], 'threshold': bool(s.get('threshold')), 'name': name_of(page.text(page.h1(), where), s['name'], where), 'effect': effect,
-                             'sp': f'{SP_URL}/equipment/suit/{n}/' if n <= 13 else f'{SP_URL}/items/{72000000 + n}/'})
+        out['suits'].append({'id': s['id'], 'threshold': bool(s.get('threshold')), 'name': name_of(texts(x['Name'], where), s['name'], where), 'effect': effect,
+                             'sp': sp_url('equipment.json')})
 
+    cats = {str(c['id']): c for c in reactor['catalysts']}
     for c in json.loads((LAB / 'release-catalysts.json').read_text()):
-        page = Page(SP / 'catalysts' / f'{c["id"]}.html')
         where = f'catalyst {c["id"]} {c["name"]}'
-        effect = text_of(page.text(page.first_prose(), where), c['desc'], where)
+        x = cats.get(c['id'])
+        if x is None:
+            fails.append(f'MISSING {where}: not in reactor.json')
+            continue
+        effect = text_of(texts(x['descriptions'], where), c['desc'], where)
         check_numbers(where, effect)
-        out['catalysts'].append({'id': c['id'], 'element': c['element'], 'name': name_of(page.text(page.h1(), where), c['name'], where),
-                                 'effect': effect, 'sp': f'{SP_URL}/items/{c["id"]}/'})
+        out['catalysts'].append({'id': c['id'], 'element': c['element'], 'name': name_of(texts(x['names'], where), c['name'], where),
+                                 'effect': effect, 'sp': sp_url('reactor.json')})
 
     out['professions'] = {k: profs[k] for k in sorted(profs)}
 
-    # Official names kept by hand must agree with sp's strings.
+    # Official names kept by hand must agree with the dataset's strings.
     by_id = {m['id']: m for m in out['motives']}
     for mid, names in hand['motives'].items():
         for lang in SP_KEY:
             if lang in names and by_id[mid]['name'][lang] != names[lang]:
-                notes.append(f'NAME    motive {mid} {lang}: community-names.json {names[lang]!r}, sp {by_id[mid]["name"][lang]!r}')
-    rex = Page(SP / 'characters' / f"{recs[0]['id']}.html")
-    panels = re.split(r'<div class="skill-panel-card\b[^"]*" id="skill-panel-', rex.h)[1:]
-    for n, slot in enumerate((*SLOTS, PASSIVE)):
-        i = int(re.search(r'class="skill-panel-type-badge"[^>]*?\sdata-th?="(\d+)"', panels[n]).group(1))
-        label = rex.text(i, 'slot label')
+                notes.append(f'NAME    motive {mid} {lang}: community-names.json {names[lang]!r}, dataset {by_id[mid]["name"][lang]!r}')
+    rex = {s['skill_type']: s for s in by_char[recs[0]['id']]['skills']}
+    for t, slot in SKILL_TYPE.items():
+        label = texts(rex[t]['type_names'], 'slot label')
         for lang in ('zh-CN', *SP_KEY):
             if label[lang] != hand['words'][slot][lang]:
-                notes.append(f'NAME    words {slot} {lang}: community-names.json {hand["words"][slot][lang]!r}, sp slot label {label[lang]!r} (zh-CN {label["zh-CN"]!r})')
+                notes.append(f'NAME    words {slot} {lang}: community-names.json {hand["words"][slot][lang]!r}, dataset slot label {label[lang]!r} (zh-CN {label["zh-CN"]!r})')
 
-    # Category words the client names (an item's type tag, the equipment page's tabs).
-    for key, path, i in (('动机', SP / 'items' / f"{out['motives'][0]['id']}.html", None),
-                         ('催化剂', SP / 'catalysts' / f"{out['catalysts'][0]['id']}.html", None),
-                         ('行装', SP / 'equipment.html', 0),
-                         ('启示', SP / 'equipment.html', 1)):
-        if not path.exists():
-            notes.append(f'NAME    words {key}: {path.relative_to(ROOT)} not fetched')
+    # Category words the client names: the item type of a Motive and of a catalyst (items.json), and the
+    # equipment categories (equipment.json `display_names`: sub 行装, main 启示).
+    first_cat = out['catalysts'][0]['id'] if out['catalysts'] else None
+    for key, d, what in (('动机', items.get(int(out['motives'][0]['id']), {}).get('type', {}).get('names'), f"items.json {out['motives'][0]['id']} type"),
+                         ('催化剂', items.get(int(first_cat), {}).get('type', {}).get('names') if first_cat else None, f'items.json {first_cat} type'),
+                         ('行装', equipment['display_names'].get('sub'), 'equipment.json display_names.sub'),
+                         ('启示', equipment['display_names'].get('main'), 'equipment.json display_names.main')):
+        if not d:
+            fails.append(f'MISSING words {key}: no {what}')
             continue
-        pg = Page(path)
-        if i is None:
-            i = int(re.search(r'<span class="tag"[^>]*?\sdata-th?="(\d+)"', pg.h).group(1))
-        label = pg.text(i, f'label {key}')
+        label = texts(d, f'label {key}')
         if label['zh-CN'] != key:
-            fails.append(f'MISMATCH words {key}: sp {path.name} element {i} is {label["zh-CN"]!r}')
+            fails.append(f'MISMATCH words {key}: {what} is {label["zh-CN"]!r}')
         for lang in SP_KEY:
             if label[lang] != hand['words'][key][lang]:
-                notes.append(f'NAME    words {key} {lang}: community-names.json {hand["words"][key][lang]!r}, sp {label[lang]!r}')
+                notes.append(f'NAME    words {key} {lang}: community-names.json {hand["words"][key][lang]!r}, dataset {label[lang]!r}')
     for n in notes:
         print(n)
     print(f'plural templates resolved: {sum(plurals.values())} in {len(plurals)} strings')

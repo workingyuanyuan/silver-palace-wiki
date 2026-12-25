@@ -7,150 +7,10 @@ lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-motives.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
-  - title: "sp.csxylic.com, The Doppelganger Mystery"
-    url: https://sp.csxylic.com/motives/12051001/
-  - title: "sp.csxylic.com, The Ordinance Mystery"
-    url: https://sp.csxylic.com/motives/12051002/
-  - title: "sp.csxylic.com, The Peter Pan Mystery"
-    url: https://sp.csxylic.com/motives/12051003/
-  - title: "sp.csxylic.com, The Chivalry Mystery"
-    url: https://sp.csxylic.com/motives/12052001/
-  - title: "sp.csxylic.com, The Cinderella Mystery"
-    url: https://sp.csxylic.com/motives/12052002/
-  - title: "sp.csxylic.com, The Burning Stone Mystery"
-    url: https://sp.csxylic.com/motives/12053001/
-  - title: "sp.csxylic.com, The Little Red Riding Hood Mystery"
-    url: https://sp.csxylic.com/motives/12053002/
-  - title: "sp.csxylic.com, The Unrecognised Gear Mystery"
-    url: https://sp.csxylic.com/motives/12053003/
-  - title: "sp.csxylic.com, The Little Mermaid Mystery"
-    url: https://sp.csxylic.com/motives/12054001/
-  - title: "sp.csxylic.com, The Bloodbath Mystery"
-    url: https://sp.csxylic.com/motives/12055001/
-  - title: "sp.csxylic.com, The Love and Death Mystery"
-    url: https://sp.csxylic.com/motives/12055002/
-  - title: "sp.csxylic.com, The Snow White Mystery"
-    url: https://sp.csxylic.com/motives/12055003/
-  - title: "sp.csxylic.com, The Daydream Mystery"
-    url: https://sp.csxylic.com/motives/12056001/
-  - title: "sp.csxylic.com, The Sleeping Beauty Mystery"
-    url: https://sp.csxylic.com/motives/12056002/
-  - title: "sp.csxylic.com, The Curiosity Mystery"
-    url: https://sp.csxylic.com/motives/12041001/
-  - title: "sp.csxylic.com, The Lucidity Mystery"
-    url: https://sp.csxylic.com/motives/12041002/
-  - title: "sp.csxylic.com, The Lucidity Mystery"
-    url: https://sp.csxylic.com/motives/12041003/
-  - title: "sp.csxylic.com, The Stolen Silver Mystery"
-    url: https://sp.csxylic.com/motives/12041005/
-  - title: "sp.csxylic.com, The Hunted Hunter Mystery"
-    url: https://sp.csxylic.com/motives/12041007/
-  - title: "sp.csxylic.com, The Withering Violets Mystery"
-    url: https://sp.csxylic.com/motives/12041008/
-  - title: "sp.csxylic.com, The Hatching Fledgling Mystery"
-    url: https://sp.csxylic.com/motives/12041009/
-  - title: "sp.csxylic.com, The Heart Rate Mystery"
-    url: https://sp.csxylic.com/motives/12042001/
-  - title: "sp.csxylic.com, The Formalism Mystery"
-    url: https://sp.csxylic.com/motives/12042002/
-  - title: "sp.csxylic.com, The Wild Ones Mystery"
-    url: https://sp.csxylic.com/motives/12042003/
-  - title: "sp.csxylic.com, The Resurrection Mystery"
-    url: https://sp.csxylic.com/motives/12042004/
-  - title: "sp.csxylic.com, The Silent Rain Mystery"
-    url: https://sp.csxylic.com/motives/12042005/
-  - title: "sp.csxylic.com, The Entwined Fates Mystery"
-    url: https://sp.csxylic.com/motives/12042006/
-  - title: "sp.csxylic.com, The Remembered Figure Mystery"
-    url: https://sp.csxylic.com/motives/12042008/
-  - title: "sp.csxylic.com, The Conjuring Mystery"
-    url: https://sp.csxylic.com/motives/12042009/
-  - title: "sp.csxylic.com, The Office Mystery"
-    url: https://sp.csxylic.com/motives/12043001/
-  - title: "sp.csxylic.com, The Mechanical Creations Mystery"
-    url: https://sp.csxylic.com/motives/12043002/
-  - title: "sp.csxylic.com, The Undying Flesh Mystery"
-    url: https://sp.csxylic.com/motives/12043003/
-  - title: "sp.csxylic.com, The Toiling Bees Mystery"
-    url: https://sp.csxylic.com/motives/12043004/
-  - title: "sp.csxylic.com, The Scaled Sojourner Mystery"
-    url: https://sp.csxylic.com/motives/12043005/
-  - title: "sp.csxylic.com, The Buried Coffin Mystery"
-    url: https://sp.csxylic.com/motives/12043007/
-  - title: "sp.csxylic.com, The Prosperity Mystery"
-    url: https://sp.csxylic.com/motives/12044001/
-  - title: "sp.csxylic.com, The Adolescence Mystery"
-    url: https://sp.csxylic.com/motives/12044002/
-  - title: "sp.csxylic.com, The Bygone Saint Mystery"
-    url: https://sp.csxylic.com/motives/12044003/
-  - title: "sp.csxylic.com, The Wingbeats Among Towers Mystery"
-    url: https://sp.csxylic.com/motives/12044005/
-  - title: "sp.csxylic.com, The Rite of Awakening Mystery"
-    url: https://sp.csxylic.com/motives/12044006/
-  - title: "sp.csxylic.com, The Burned to Cinders Mystery"
-    url: https://sp.csxylic.com/motives/12044008/
-  - title: "sp.csxylic.com, The Ivory Tower Mystery"
-    url: https://sp.csxylic.com/motives/12045001/
-  - title: "sp.csxylic.com, The Would-Be Adult Mystery"
-    url: https://sp.csxylic.com/motives/12045002/
-  - title: "sp.csxylic.com, The Fine Stitches Mystery"
-    url: https://sp.csxylic.com/motives/12045003/
-  - title: "sp.csxylic.com, The Empty Armour Mystery"
-    url: https://sp.csxylic.com/motives/12045004/
-  - title: "sp.csxylic.com, The Mind Palace Mystery"
-    url: https://sp.csxylic.com/motives/12045005/
-  - title: "sp.csxylic.com, The Primordial Mother Mystery"
-    url: https://sp.csxylic.com/motives/12045006/
-  - title: "sp.csxylic.com, The Evermore Mystery"
-    url: https://sp.csxylic.com/motives/12045007/
-  - title: "sp.csxylic.com, The Duplicity Mystery"
-    url: https://sp.csxylic.com/motives/12046001/
-  - title: "sp.csxylic.com, The Flashbulb Mystery"
-    url: https://sp.csxylic.com/motives/12046002/
-  - title: "sp.csxylic.com, The Festival Drinks Mystery"
-    url: https://sp.csxylic.com/motives/12046003/
-  - title: "sp.csxylic.com, The Clever Tricks Mystery"
-    url: https://sp.csxylic.com/motives/12046004/
-  - title: "sp.csxylic.com, The Soulless Mystery"
-    url: https://sp.csxylic.com/motives/12046005/
-  - title: "sp.csxylic.com, The Hunting Eye Mystery"
-    url: https://sp.csxylic.com/motives/12046008/
-  - title: "sp.csxylic.com, The Coin Mystery"
-    url: https://sp.csxylic.com/motives/12031001/
-  - title: "sp.csxylic.com, The Bellowing Mystery"
-    url: https://sp.csxylic.com/motives/12031002/
-  - title: "sp.csxylic.com, The Unsung Merit Mystery"
-    url: https://sp.csxylic.com/motives/12031003/
-  - title: "sp.csxylic.com, The Richness Mystery"
-    url: https://sp.csxylic.com/motives/12032001/
-  - title: "sp.csxylic.com, The Pincers Mystery"
-    url: https://sp.csxylic.com/motives/12032002/
-  - title: "sp.csxylic.com, The Sealed Fortune Mystery"
-    url: https://sp.csxylic.com/motives/12032003/
-  - title: "sp.csxylic.com, The Aberrant Mystery"
-    url: https://sp.csxylic.com/motives/12033001/
-  - title: "sp.csxylic.com, The Furious Speed Mystery"
-    url: https://sp.csxylic.com/motives/12033002/
-  - title: "sp.csxylic.com, The Tailbreak Mystery"
-    url: https://sp.csxylic.com/motives/12033003/
-  - title: "sp.csxylic.com, The Protection Mystery"
-    url: https://sp.csxylic.com/motives/12034001/
-  - title: "sp.csxylic.com, The Soft Songs Mystery"
-    url: https://sp.csxylic.com/motives/12034002/
-  - title: "sp.csxylic.com, The Shadowed Cult Mystery"
-    url: https://sp.csxylic.com/motives/12034003/
-  - title: "sp.csxylic.com, The Bullet Mystery"
-    url: https://sp.csxylic.com/motives/12035001/
-  - title: "sp.csxylic.com, The Blade Wind Mystery"
-    url: https://sp.csxylic.com/motives/12035002/
-  - title: "sp.csxylic.com, The Cannon Fire Mystery"
-    url: https://sp.csxylic.com/motives/12035003/
-  - title: "sp.csxylic.com, The Fatuity Mystery"
-    url: https://sp.csxylic.com/motives/12036001/
-  - title: "sp.csxylic.com, The Rich Fragrance Mystery"
-    url: https://sp.csxylic.com/motives/12036002/
-  - title: "sp.csxylic.com, The Treasure Casket Mystery"
-    url: https://sp.csxylic.com/motives/12036003/
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/motives.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/motives.json
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
 ---
 
 ## 5★
@@ -159,7 +19,7 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Hero[^2] |
+| Class | Hero[^2][^3] |
 | Passive | 「Doppelganger」 |
 
 | Refinement | Effect[^2] |
@@ -174,10 +34,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Hero[^3] |
+| Class | Hero[^2][^3] |
 | Passive | 「Ordinance」 |
 
-| Refinement | Effect[^3] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 24% Resonance CRIT. Upon unleashing a Tactical Assault, they gain 24% Resonance CRIT Multiplier for 18s. If this character is on the battlefield, their Resonance CRIT Multiplier is further increased by 48%.」 |
 | 2 | 「The character using this Motive gains 30% Resonance CRIT. Upon unleashing a Tactical Assault, they gain 30% Resonance CRIT Multiplier for 18s. If this character is on the battlefield, their Resonance CRIT Multiplier is further increased by 60%.」 |
@@ -189,10 +49,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Hero[^4] |
+| Class | Hero[^2][^3] |
 | Passive | 「Peter Pan」 |
 
-| Refinement | Effect[^4] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon unleashing a Tactical Assault, they gain 4 stacks of Innocence. Each stack increases their Skill DMG by 6% for 16s. Lose 1 stack every 4s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon unleashing a Tactical Assault, they gain 4 stacks of Innocence. Each stack increases their Skill DMG by 7.5% for 16s. Lose 1 stack every 4s.」 |
@@ -204,10 +64,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Guardian[^5] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Chivalry」 |
 
-| Refinement | Effect[^5] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 16% Max HP. Whenever they grant a shield, the ATK of all characters in the team is increased by 5%, the Ultimate Charge Efficiency is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 20% Max HP. Whenever they grant a shield, the ATK of all characters in the team is increased by 6.25%, the Ultimate Charge Efficiency is increased by 6.25% for 50s.」 |
@@ -219,10 +79,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Guardian[^6] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Cinderella」 |
 
-| Refinement | Effect[^6] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. They deal 20% increased DMG to enemies with HP below 50%.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. They deal 25% increased DMG to enemies with HP below 50%.」 |
@@ -234,10 +94,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Outlaw[^7] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Burning Stone」 |
 
-| Refinement | Effect[^7] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 24% CRIT Rate. Using a Basic Attack increases their Ignis DMG by 2.4% for 6s, stacking up to 10 times. Additional stacks refresh the duration. After using an Ultimate, immediately gain 10 stacks. Upon reaching 10 stacks, gain an additional 33.6% CRIT DMG.」 |
 | 2 | 「The character using this Motive gains 30% CRIT Rate. Using a Basic Attack increases their Ignis DMG by 3% for 6s, stacking up to 10 times. Additional stacks refresh the duration. After using an Ultimate, immediately gain 10 stacks. Upon reaching 10 stacks, gain an additional 42% CRIT DMG.」 |
@@ -249,10 +109,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Outlaw[^8] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Little Red Riding Hood」 |
 
-| Refinement | Effect[^8] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. For 16s after using their Ultimate, each time they deal DMG, they gain 2% ATK, stacking up to 8 times.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. For 16s after using their Ultimate, each time they deal DMG, they gain 2.5% ATK, stacking up to 8 times.」 |
@@ -264,10 +124,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Guardian[^9] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Unrecognised Gear」 |
 
-| Refinement | Effect[^9] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive deals 20% more Break DMG. Upon landing a Charged Attack, their Break DMG is increased by 10% for 20s. Upon landing a skill hit, their Alba DMG is increased by 3% for 5s, stacking up to 9 times.」 |
 | 2 | 「The character using this Motive deals 25% more Break DMG. Upon landing a Charged Attack, their Break DMG is increased by 12.5% for 20s. Upon landing a skill hit, their Alba DMG is increased by 3.75% for 5s, stacking up to 9 times.」 |
@@ -279,10 +139,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Victim[^10] |
+| Class | Victim[^2][^3] |
 | Passive | 「Little Mermaid」 |
 
-| Refinement | Effect[^10] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. After unleashing a Tactical Assault or an Ultimate, they gain 1 stack of Hopeless Love. Each stack increases the ATK of all characters in the team by 4% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. After unleashing a Tactical Assault or an Ultimate, they gain 1 stack of Hopeless Love. Each stack increases the ATK of all characters in the team by 5% for 50s, stacking up to 2 times.」 |
@@ -294,10 +154,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Saviour[^11] |
+| Class | Saviour[^2][^3] |
 | Passive | 「The Bloodbath」 |
 
-| Refinement | Effect[^11] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 22% ATK. When the character unleashes a Tactical Assault, their Ignis DMG is increased by 12% for 16s. Skill use increases the Ignis DMG of all characters in the team by 10% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 27.5% ATK. When the character unleashes a Tactical Assault, their Ignis DMG is increased by 15% for 16s. Skill use increases the Ignis DMG of all characters in the team by 12.5% for 50s, stacking up to 2 times.」 |
@@ -309,10 +169,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Victim[^12] |
+| Class | Victim[^2][^3] |
 | Passive | 「Love and Death」 |
 
-| Refinement | Effect[^12] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 30% Ultimate Charge Efficiency. After using a Tactical Assault, their Ferrugo DMG is increased by 10% for 16s. Each time they deal skill damage, the ATK of all characters in the team is increased by 2% for 50s, stacking up to 5 times.」 |
 | 2 | 「The character using this Motive gains 37.5% Ultimate Charge Efficiency. After using a Tactical Assault, their Ferrugo DMG is increased by 12.5% for 16s. Each time they deal skill damage, the ATK of all characters in the team is increased by 2.5% for 50s, stacking up to 5 times.」 |
@@ -324,10 +184,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Saviour[^13] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Snow White」 |
 
-| Refinement | Effect[^13] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When using an Ultimate, the ATK of all characters in the team is increased by 8% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When using an Ultimate, the ATK of all characters in the team is increased by 10% for 50s.」 |
@@ -339,10 +199,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Witness[^14] |
+| Class | Witness[^2][^3] |
 | Passive | 「Daydreaming」 |
 
-| Refinement | Effect[^14] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 30% Ultimate Charge Efficiency. When the character unleashes a Tactical Assault, their ATK is also increased by 10% for 16s. When the character unleashes their Ultimate, the ATK of all characters in the team is increased by 10% for 50s.」 |
 | 2 | 「The character using this Motive gains 37.5% Ultimate Charge Efficiency. When the character unleashes a Tactical Assault, their ATK is also increased by 12.5% for 16s. When the character unleashes their Ultimate, the ATK of all characters in the team is increased by 12.5% for 50s.」 |
@@ -354,10 +214,10 @@ sources:
 
 | Rarity | 5★[^1] |
 | --- | --- |
-| Class | Witness[^15] |
+| Class | Witness[^2][^3] |
 | Passive | 「Sleeping Beauty」 |
 
-| Refinement | Effect[^15] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. Upon unleashing a Tactical Assault, the DMG of all other characters in the team is increased by 8% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. Upon unleashing a Tactical Assault, the DMG of all other characters in the team is increased by 10% for 50s.」 |
@@ -371,10 +231,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^16] |
+| Class | Hero[^2][^3] |
 | Passive | 「Curiosity」 |
 
-| Refinement | Effect[^16] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon using a Skill, their Ignis DMG is increased by 18% for 16s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon using a Skill, their Ignis DMG is increased by 22.5% for 16s.」 |
@@ -386,10 +246,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^17] |
+| Class | Hero[^2][^3] |
 | Passive | 「Lucidity」 |
 
-| Refinement | Effect[^17] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 15% Ultimate Charge Efficiency. When the character is on the field, they gain 15% ATK.」 |
 | 2 | 「The character using this Motive gains 18.75% Ultimate Charge Efficiency. When the character is on the field, they gain 18.75% ATK.」 |
@@ -401,10 +261,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^18] |
+| Class | Hero[^2][^3] |
 | Passive | 「Lucidity」 |
 
-| Refinement | Effect[^18] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 15% Ultimate Charge Efficiency. When the character is on the field, they gain 15% ATK.」 |
 | 2 | 「The character using this Motive gains 18.75% Ultimate Charge Efficiency. When the character is on the field, they gain 18.75% ATK.」 |
@@ -416,10 +276,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^19] |
+| Class | Hero[^2][^3] |
 | Passive | 「Stolen Silver」 |
 
-| Refinement | Effect[^19] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon dealing Resonance Effect DMG, their DMG dealt is increased by 18% for 10s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon dealing Resonance Effect DMG, their DMG dealt is increased by 22.5% for 10s.」 |
@@ -431,10 +291,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^20] |
+| Class | Hero[^2][^3] |
 | Passive | 「Hunted Hunter」 |
 
-| Refinement | Effect[^20] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. When a Basic Attack hits, their DMG is increased by 18% for 5s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. When a Basic Attack hits, their DMG is increased by 22.5% for 5s. Additional stacks refresh the duration.」 |
@@ -446,10 +306,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^21] |
+| Class | Hero[^2][^3] |
 | Passive | 「Withering Violets」 |
 
-| Refinement | Effect[^21] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency, and when they use a Tactical Assault, the ATK of all characters in the team is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency, and when they use a Tactical Assault, the ATK of all characters in the team is increased by 6.25% for 50s.」 |
@@ -461,10 +321,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Hero[^22] |
+| Class | Hero[^2][^3] |
 | Passive | 「Hatching Fledgling」 |
 
-| Refinement | Effect[^22] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK and deals 25% more Skill DMG.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK and deals 31.25% more Skill DMG.」 |
@@ -476,10 +336,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^23] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Heartbeat」 |
 
-| Refinement | Effect[^23] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「Increases the Max HP of the character using this Motive by 14%. When providing healing, all characters in the team gain 1% ATK and 1.6% Ultimate Charge Efficiency for 50s, stacking up to 3 times.」 |
 | 2 | 「Increases the Max HP of the character using this Motive by 17.5%. When providing healing, all characters in the team gain 1.25% ATK and 2% Ultimate Charge Efficiency for 50s, stacking up to 3 times.」 |
@@ -491,10 +351,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^24] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Formalism」 |
 
-| Refinement | Effect[^24] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% Break DMG. After each Dodge, Fulmen DMG increases by 9% for 5s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 17.5% Break DMG. After each Dodge, Fulmen DMG increases by 11.25% for 5s, stacking up to 2 times.」 |
@@ -506,10 +366,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^25] |
+| Class | Guardian[^2][^3] |
 | Passive | 「The Wild Ones」 |
 
-| Refinement | Effect[^25] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When they grant a shield to their team members, the ATK of all characters in the team is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When they grant a shield to their team members, the ATK of all characters in the team is increased by 6.25% for 50s.」 |
@@ -521,12 +381,12 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^26] |
-| Type | 「Deep Motive」[^26] |
-| Highest refinement | 1[^26] |
+| Class | Guardian[^2][^3] |
+| Type | 「Deep Motive」[^2] |
+| Highest refinement | 1[^2] |
 | Passive | 「Scholars' Alliance」 |
 
-| Refinement | Effect[^26] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 12% Ultimate Charge Efficiency. When battle begins, their Ultimate Charge Efficiency is increased by 15% for 60s.」 |
 
@@ -534,10 +394,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^27] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Silent Rain」 |
 
-| Refinement | Effect[^27] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency, and when they use a Skill, the Gravitas DMG of all characters in the team is increased by 3% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency, and when they use a Skill, the Gravitas DMG of all characters in the team is increased by 3.75% for 50s, stacking up to 2 times.」 |
@@ -549,10 +409,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^28] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Entwined Fates」 |
 
-| Refinement | Effect[^28] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon unleashing a Tactical Assault, their DMG is increased by 18% for 20s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon unleashing a Tactical Assault, their DMG is increased by 22.5% for 20s.」 |
@@ -564,10 +424,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^29] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Remembered Figure」 |
 
-| Refinement | Effect[^29] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After being off-field for over 10s, the next Tactical Assault increases Skill DMG by 25.2% for 20s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After being off-field for over 10s, the next Tactical Assault increases Skill DMG by 31.5% for 20s.」 |
@@ -579,10 +439,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^30] |
+| Class | Guardian[^2][^3] |
 | Passive | 「The Conjuring」 |
 
-| Refinement | Effect[^30] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. After unleashing an Ultimate, the character gains 18% ATK for 16s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. After unleashing an Ultimate, the character gains 22.5% ATK for 16s.」 |
@@ -594,10 +454,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^31] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Office」 |
 
-| Refinement | Effect[^31] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon unleashing a skill, their Glacies damage is increased by 6%, stacking up to 3 times for 10s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon unleashing a skill, their Glacies damage is increased by 7.5%, stacking up to 3 times for 10s.」 |
@@ -609,10 +469,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^32] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Mechanical Creations」 |
 
-| Refinement | Effect[^32] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When the character unleashes a Skill, the ATK of all characters in the team is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When the character unleashes a Skill, the ATK of all characters in the team is increased by 6.25% for 50s.」 |
@@ -624,10 +484,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^33] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Undying Flesh」 |
 
-| Refinement | Effect[^33] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After unleashing a Skill, they deal 18% more DMG for 20s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After unleashing a Skill, they deal 22.5% more DMG for 20s. Additional stacks refresh the duration.」 |
@@ -639,10 +499,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^34] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Toiling Bees」 |
 
-| Refinement | Effect[^34] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Upon unleashing an Ultimate, their Basic Attack DMG is increased by 25.2% for 16s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Upon unleashing an Ultimate, their Basic Attack DMG is increased by 31.5% for 16s.」 |
@@ -654,10 +514,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^35] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Scaled Sojourner」 |
 
-| Refinement | Effect[^35] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When the character unleashes an Ultimate, all characters in the team deal 6% more Radiatio DMG for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When the character unleashes an Ultimate, all characters in the team deal 7.5% more Radiatio DMG for 50s.」 |
@@ -669,10 +529,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^36] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Buried Coffin」 |
 
-| Refinement | Effect[^36] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After unleashing an Ultimate, the character gains 18% ATK for 16s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After unleashing an Ultimate, the character gains 22.5% ATK for 16s.」 |
@@ -684,10 +544,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Victim[^37] |
+| Class | Victim[^2][^3] |
 | Passive | 「Prosperity」 |
 
-| Refinement | Effect[^37] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When the character deals damage, the ATK of all characters in the team is increased by 1% for 50s, stacking up to 5 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When the character deals damage, the ATK of all characters in the team is increased by 1.25% for 50s, stacking up to 5 times.」 |
@@ -699,10 +559,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Victim[^38] |
+| Class | Victim[^2][^3] |
 | Passive | 「Adolescence」 |
 
-| Refinement | Effect[^38] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. Each time they expend Stamina, their Ignis DMG increases by 3% for 16s, stacking up to 6 times.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. Each time they expend Stamina, their Ignis DMG increases by 3.75% for 16s, stacking up to 6 times.」 |
@@ -714,10 +574,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Victim[^39] |
+| Class | Victim[^2][^3] |
 | Passive | 「Bygone Saint」 |
 
-| Refinement | Effect[^39] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. Whenever the character provides healing, all characters in the team gain 5% ATK for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. Whenever the character provides healing, all characters in the team gain 6.25% ATK for 50s.」 |
@@ -729,10 +589,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Victim[^40] |
+| Class | Victim[^2][^3] |
 | Passive | 「Wingbeats Among Towers」 |
 
-| Refinement | Effect[^40] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After a Skill deals DMG 20 times, Charged Attack DMG is increased by 25.2% for 20s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After a Skill deals DMG 20 times, Charged Attack DMG is increased by 31.5% for 20s.」 |
@@ -744,10 +604,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Victim[^41] |
+| Class | Victim[^2][^3] |
 | Passive | 「Rite of Awakening」 |
 
-| Refinement | Effect[^41] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency and their DMG is increased by 18%.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency and their DMG is increased by 22.5%.」 |
@@ -759,12 +619,12 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Outlaw[^42] |
-| Type | 「Deep Motive」[^42] |
-| Highest refinement | 1[^42] |
+| Class | Outlaw[^2][^3] |
+| Type | 「Deep Motive」[^2] |
+| Highest refinement | 1[^2] |
 | Passive | 「Burned to Cinders」 |
 
-| Refinement | Effect[^42] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After unleashing a Tactical Assault, the character deals 10% more Ignis DMG for 16s.」 |
 
@@ -772,10 +632,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^43] |
+| Class | Saviour[^2][^3] |
 | Passive | 「The Ivory Tower」 |
 
-| Refinement | Effect[^43] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. Upon unleashing a Tactical Assault or a skill, all characters in the team gain 1 stacks of Concentration. Each stack increases each character's ATK by 3% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. Upon unleashing a Tactical Assault or a skill, all characters in the team gain 1 stacks of Concentration. Each stack increases each character's ATK by 3.75% for 50s, stacking up to 2 times.」 |
@@ -787,10 +647,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^44] |
+| Class | Saviour[^2][^3] |
 | Passive | 「The Would-Be Adult」 |
 
-| Refinement | Effect[^44] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% Break DMG. When a Charged Attack hits, Radiatio DMG increases by 3% for 5s, stacking up to 6 times. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 17.5% Break DMG. When a Charged Attack hits, Radiatio DMG increases by 3.75% for 5s, stacking up to 6 times. Additional stacks refresh the duration.」 |
@@ -802,10 +662,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^45] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Fine Stitches」 |
 
-| Refinement | Effect[^45] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When the character provides healing, the ATK of all characters in the team is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When the character provides healing, the ATK of all characters in the team is increased by 6.25% for 50s.」 |
@@ -817,10 +677,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^46] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Empty Armour」 |
 
-| Refinement | Effect[^46] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. After using a Tactical Assault, gain 4 stacks of Soulless and Heartless. Whenever a character uses a Tactical Assault, expend 1 stack of Soulless and Heartless to grant that character 5% ATK for 20s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. After using a Tactical Assault, gain 4 stacks of Soulless and Heartless. Whenever a character uses a Tactical Assault, expend 1 stack of Soulless and Heartless to grant that character 6.25% ATK for 20s.」 |
@@ -832,10 +692,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^47] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Mind Palace」 |
 
-| Refinement | Effect[^47] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After using a Charged Attack, Basic Attack DMG and Skill DMG are increased by 18% for 6s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After using a Charged Attack, Basic Attack DMG and Skill DMG are increased by 22.5% for 6s.」 |
@@ -847,10 +707,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^48] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Primordial Mother」 |
 
-| Refinement | Effect[^48] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency and deals 25.2% more Skill DMG.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency and deals 31.5% more Skill DMG.」 |
@@ -862,10 +722,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Saviour[^49] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Evermore」 |
 
-| Refinement | Effect[^49] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK. After using a Basic Attack, their Charged Attack DMG is increased by 25.2% for 16s.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK. After using a Basic Attack, their Charged Attack DMG is increased by 31.5% for 16s.」 |
@@ -877,10 +737,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Witness[^50] |
+| Class | Witness[^2][^3] |
 | Passive | 「Duplicity」 |
 
-| Refinement | Effect[^50] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When they deal Ultimate DMG, the ATK of all characters in the team is increased by 3% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When they deal Ultimate DMG, the ATK of all characters in the team is increased by 3.75% for 50s, stacking up to 2 times.」 |
@@ -892,10 +752,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Witness[^51] |
+| Class | Witness[^2][^3] |
 | Passive | 「Flashbulb」 |
 
-| Refinement | Effect[^51] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. Upon unleashing a Skill, Fulmen DMG of all characters in the team is increased by 3% for 50s, stacking up to 2 times.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. Upon unleashing a Skill, Fulmen DMG of all characters in the team is increased by 3.75% for 50s, stacking up to 2 times.」 |
@@ -907,10 +767,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Witness[^52] |
+| Class | Witness[^2][^3] |
 | Passive | 「Festival Drinks」 |
 
-| Refinement | Effect[^52] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. When the character unleashes an Ultimate, the ATK of all characters in the team is increased by 5% for 50s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. When the character unleashes an Ultimate, the ATK of all characters in the team is increased by 6.25% for 50s.」 |
@@ -922,10 +782,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Guardian[^53] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Clever Tricks」 |
 
-| Refinement | Effect[^53] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% DEF. After they enter battle, all characters in the team gain 4% Ultimate Charge Efficiency. When the character gains a shield, the ATK of all characters in the team is increased by 3% for 50s.」 |
 | 2 | 「The character using this Motive gains 17.5% DEF. After they enter battle, all characters in the team gain 5% Ultimate Charge Efficiency. When the character gains a shield, the ATK of all characters in the team is increased by 3.75% for 50s.」 |
@@ -937,10 +797,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Witness[^54] |
+| Class | Witness[^2][^3] |
 | Passive | 「The Soulless」 |
 
-| Refinement | Effect[^54] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 21% Ultimate Charge Efficiency. Other characters in the team gain 1% ATK after using a Tactical Assault. This bonus increases by 1% per second, up to 5%. This effect lasts 30s.」 |
 | 2 | 「The character using this Motive gains 26.25% Ultimate Charge Efficiency. Other characters in the team gain 1.25% ATK after using a Tactical Assault. This bonus increases by 1.25% per second, up to 6.25%. This effect lasts 30s.」 |
@@ -952,10 +812,10 @@ sources:
 
 | Rarity | 4★[^1] |
 | --- | --- |
-| Class | Witness[^55] |
+| Class | Witness[^2][^3] |
 | Passive | 「Hunting Eye」 |
 
-| Refinement | Effect[^55] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 14% ATK and deals 18% more DMG.」 |
 | 2 | 「The character using this Motive gains 17.5% ATK and deals 22.5% more DMG.」 |
@@ -969,10 +829,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Hero[^56] |
+| Class | Hero[^2][^3] |
 | Passive | 「Coins」 |
 
-| Refinement | Effect[^56] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -984,10 +844,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Hero[^57] |
+| Class | Hero[^2][^3] |
 | Passive | 「Bellowing」 |
 
-| Refinement | Effect[^57] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. When a Charged Attack hits, they deal 10% more DMG for 20s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 10% ATK. When a Charged Attack hits, they deal 12.5% more DMG for 20s. Additional stacks refresh the duration.」 |
@@ -999,10 +859,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Hero[^58] |
+| Class | Hero[^2][^3] |
 | Passive | 「Unsung Merit」 |
 
-| Refinement | Effect[^58] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK, and their Fulmen DMG is increased by 10%.」 |
 | 2 | 「The character using this Motive gains 10% ATK, and their Fulmen DMG is increased by 12.5%.」 |
@@ -1014,10 +874,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Guardian[^59] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Richness」 |
 
-| Refinement | Effect[^59] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 12% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 15% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -1029,10 +889,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Guardian[^60] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Pincers」 |
 
-| Refinement | Effect[^60] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After defeating an enemy, their DMG is increased by 2% for 20s, stacking up to 5 times. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After defeating an enemy, their DMG is increased by 2.5% for 20s, stacking up to 5 times. Additional stacks refresh the duration.」 |
@@ -1044,10 +904,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Guardian[^61] |
+| Class | Guardian[^2][^3] |
 | Passive | 「Sealed Fortune」 |
 
-| Refinement | Effect[^61] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK, and their Alba DMG is increased by 10%.」 |
 | 2 | 「The character using this Motive gains 10% ATK, and their Alba DMG is increased by 12.5%.」 |
@@ -1059,10 +919,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Outlaw[^62] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Aberrant」 |
 
-| Refinement | Effect[^62] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -1074,10 +934,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Outlaw[^63] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Furious Speed」 |
 
-| Refinement | Effect[^63] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After a successful Dodge, they deal 10% more DMG for 20s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After a successful Dodge, they deal 12.5% more DMG for 20s. Additional stacks refresh the duration.」 |
@@ -1089,10 +949,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Outlaw[^64] |
+| Class | Outlaw[^2][^3] |
 | Passive | 「Tailbreak」 |
 
-| Refinement | Effect[^64] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK, and their Glacies DMG is increased by 10%.」 |
 | 2 | 「The character using this Motive gains 10% ATK, and their Glacies DMG is increased by 12.5%.」 |
@@ -1104,10 +964,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Victim[^65] |
+| Class | Victim[^2][^3] |
 | Passive | 「Protection」 |
 
-| Refinement | Effect[^65] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 12% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 15% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -1119,10 +979,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Victim[^66] |
+| Class | Victim[^2][^3] |
 | Passive | 「Soft Songs」 |
 
-| Refinement | Effect[^66] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After a successful Parry, they deal 10% more DMG for 20s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After a successful Parry, they deal 12.5% more DMG for 20s. Additional stacks refresh the duration.」 |
@@ -1134,10 +994,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Victim[^67] |
+| Class | Victim[^2][^3] |
 | Passive | 「Shadowed Cult」 |
 
-| Refinement | Effect[^67] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK, and their Ignis DMG is increased by 10%.」 |
 | 2 | 「The character using this Motive gains 10% ATK, and their Ignis DMG is increased by 12.5%.」 |
@@ -1149,10 +1009,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Saviour[^68] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Bullets」 |
 
-| Refinement | Effect[^68] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 12% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 15% Ultimate Charge Efficiency. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -1164,10 +1024,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Saviour[^69] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Blade Wind」 |
 
-| Refinement | Effect[^69] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. While at full HP, they deal 10% more DMG.」 |
 | 2 | 「The character using this Motive gains 10% ATK. While at full HP, they deal 12.5% more DMG.」 |
@@ -1179,10 +1039,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Saviour[^70] |
+| Class | Saviour[^2][^3] |
 | Passive | 「Cannon Fire」 |
 
-| Refinement | Effect[^70] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK, and their Radiatio DMG is increased by 10%.」 |
 | 2 | 「The character using this Motive gains 10% ATK, and their Radiatio DMG is increased by 12.5%.」 |
@@ -1194,10 +1054,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Witness[^71] |
+| Class | Witness[^2][^3] |
 | Passive | 「Fatuity」 |
 
-| Refinement | Effect[^71] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. After using a Tactical Assault, their DMG is increased by 10% for 6s.」 |
 | 2 | 「The character using this Motive gains 10% ATK. After using a Tactical Assault, their DMG is increased by 12.5% for 6s.」 |
@@ -1209,10 +1069,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Witness[^72] |
+| Class | Witness[^2][^3] |
 | Passive | 「Rich Fragrance」 |
 
-| Refinement | Effect[^72] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK. Upon taking damage, they deal 10% more DMG for 20s. Additional stacks refresh the duration.」 |
 | 2 | 「The character using this Motive gains 10% ATK. Upon taking damage, they deal 12.5% more DMG for 20s. Additional stacks refresh the duration.」 |
@@ -1224,10 +1084,10 @@ sources:
 
 | Rarity | 3★[^1] |
 | --- | --- |
-| Class | Witness[^73] |
+| Class | Witness[^2][^3] |
 | Passive | 「Treasure Casket」 |
 
-| Refinement | Effect[^73] |
+| Refinement | Effect[^2] |
 | --- | --- |
 | 1 | 「The character using this Motive gains 8% ATK and deals 10% more Ferrugo DMG.」 |
 | 2 | 「The character using this Motive gains 10% ATK and deals 12.5% more Ferrugo DMG.」 |
@@ -1236,75 +1096,5 @@ sources:
 | 5 | 「The character using this Motive gains 16% ATK and deals 20% more Ferrugo DMG.」 |
 
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
-[^2]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Doppelganger Mystery](https://sp.csxylic.com/motives/12051001/)
-[^3]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Ordinance Mystery](https://sp.csxylic.com/motives/12051002/)
-[^4]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Peter Pan Mystery](https://sp.csxylic.com/motives/12051003/)
-[^5]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Chivalry Mystery](https://sp.csxylic.com/motives/12052001/)
-[^6]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Cinderella Mystery](https://sp.csxylic.com/motives/12052002/)
-[^7]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Burning Stone Mystery](https://sp.csxylic.com/motives/12053001/)
-[^8]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Little Red Riding Hood Mystery](https://sp.csxylic.com/motives/12053002/)
-[^9]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Unrecognised Gear Mystery](https://sp.csxylic.com/motives/12053003/)
-[^10]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Little Mermaid Mystery](https://sp.csxylic.com/motives/12054001/)
-[^11]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Bloodbath Mystery](https://sp.csxylic.com/motives/12055001/)
-[^12]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Love and Death Mystery](https://sp.csxylic.com/motives/12055002/)
-[^13]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Snow White Mystery](https://sp.csxylic.com/motives/12055003/)
-[^14]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Daydream Mystery](https://sp.csxylic.com/motives/12056001/)
-[^15]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Sleeping Beauty Mystery](https://sp.csxylic.com/motives/12056002/)
-[^16]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Curiosity Mystery](https://sp.csxylic.com/motives/12041001/)
-[^17]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Lucidity Mystery](https://sp.csxylic.com/motives/12041002/)
-[^18]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Lucidity Mystery](https://sp.csxylic.com/motives/12041003/)
-[^19]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Stolen Silver Mystery](https://sp.csxylic.com/motives/12041005/)
-[^20]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Hunted Hunter Mystery](https://sp.csxylic.com/motives/12041007/)
-[^21]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Withering Violets Mystery](https://sp.csxylic.com/motives/12041008/)
-[^22]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Hatching Fledgling Mystery](https://sp.csxylic.com/motives/12041009/)
-[^23]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Heart Rate Mystery](https://sp.csxylic.com/motives/12042001/)
-[^24]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Formalism Mystery](https://sp.csxylic.com/motives/12042002/)
-[^25]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Wild Ones Mystery](https://sp.csxylic.com/motives/12042003/)
-[^26]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Resurrection Mystery](https://sp.csxylic.com/motives/12042004/)
-[^27]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Silent Rain Mystery](https://sp.csxylic.com/motives/12042005/)
-[^28]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Entwined Fates Mystery](https://sp.csxylic.com/motives/12042006/)
-[^29]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Remembered Figure Mystery](https://sp.csxylic.com/motives/12042008/)
-[^30]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Conjuring Mystery](https://sp.csxylic.com/motives/12042009/)
-[^31]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Office Mystery](https://sp.csxylic.com/motives/12043001/)
-[^32]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Mechanical Creations Mystery](https://sp.csxylic.com/motives/12043002/)
-[^33]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Undying Flesh Mystery](https://sp.csxylic.com/motives/12043003/)
-[^34]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Toiling Bees Mystery](https://sp.csxylic.com/motives/12043004/)
-[^35]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Scaled Sojourner Mystery](https://sp.csxylic.com/motives/12043005/)
-[^36]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Buried Coffin Mystery](https://sp.csxylic.com/motives/12043007/)
-[^37]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Prosperity Mystery](https://sp.csxylic.com/motives/12044001/)
-[^38]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Adolescence Mystery](https://sp.csxylic.com/motives/12044002/)
-[^39]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Bygone Saint Mystery](https://sp.csxylic.com/motives/12044003/)
-[^40]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Wingbeats Among Towers Mystery](https://sp.csxylic.com/motives/12044005/)
-[^41]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Rite of Awakening Mystery](https://sp.csxylic.com/motives/12044006/)
-[^42]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Burned to Cinders Mystery](https://sp.csxylic.com/motives/12044008/)
-[^43]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Ivory Tower Mystery](https://sp.csxylic.com/motives/12045001/)
-[^44]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Would-Be Adult Mystery](https://sp.csxylic.com/motives/12045002/)
-[^45]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Fine Stitches Mystery](https://sp.csxylic.com/motives/12045003/)
-[^46]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Empty Armour Mystery](https://sp.csxylic.com/motives/12045004/)
-[^47]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Mind Palace Mystery](https://sp.csxylic.com/motives/12045005/)
-[^48]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Primordial Mother Mystery](https://sp.csxylic.com/motives/12045006/)
-[^49]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Evermore Mystery](https://sp.csxylic.com/motives/12045007/)
-[^50]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Duplicity Mystery](https://sp.csxylic.com/motives/12046001/)
-[^51]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Flashbulb Mystery](https://sp.csxylic.com/motives/12046002/)
-[^52]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Festival Drinks Mystery](https://sp.csxylic.com/motives/12046003/)
-[^53]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Clever Tricks Mystery](https://sp.csxylic.com/motives/12046004/)
-[^54]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Soulless Mystery](https://sp.csxylic.com/motives/12046005/)
-[^55]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Hunting Eye Mystery](https://sp.csxylic.com/motives/12046008/)
-[^56]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Coin Mystery](https://sp.csxylic.com/motives/12031001/)
-[^57]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Bellowing Mystery](https://sp.csxylic.com/motives/12031002/)
-[^58]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Unsung Merit Mystery](https://sp.csxylic.com/motives/12031003/)
-[^59]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Richness Mystery](https://sp.csxylic.com/motives/12032001/)
-[^60]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Pincers Mystery](https://sp.csxylic.com/motives/12032002/)
-[^61]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Sealed Fortune Mystery](https://sp.csxylic.com/motives/12032003/)
-[^62]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Aberrant Mystery](https://sp.csxylic.com/motives/12033001/)
-[^63]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Furious Speed Mystery](https://sp.csxylic.com/motives/12033002/)
-[^64]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Tailbreak Mystery](https://sp.csxylic.com/motives/12033003/)
-[^65]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Protection Mystery](https://sp.csxylic.com/motives/12034001/)
-[^66]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Soft Songs Mystery](https://sp.csxylic.com/motives/12034002/)
-[^67]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Shadowed Cult Mystery](https://sp.csxylic.com/motives/12034003/)
-[^68]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Bullet Mystery](https://sp.csxylic.com/motives/12035001/)
-[^69]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Blade Wind Mystery](https://sp.csxylic.com/motives/12035002/)
-[^70]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Cannon Fire Mystery](https://sp.csxylic.com/motives/12035003/)
-[^71]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Fatuity Mystery](https://sp.csxylic.com/motives/12036001/)
-[^72]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Rich Fragrance Mystery](https://sp.csxylic.com/motives/12036002/)
-[^73]: Game client text of version 1.0.0.25, as sp.csxylic.com publishes it: [The Treasure Casket Mystery](https://sp.csxylic.com/motives/12036003/)
+[^2]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/motives.json)
+[^3]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)

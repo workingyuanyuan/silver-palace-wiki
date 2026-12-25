@@ -2,7 +2,7 @@
 title: "探偵"
 description: "「探偵」は★5・重力属性のキャラクター。"
 appliesTo: "バージョン1.0"
-caveat: "スキルと本性のテキストはゲームクライアント1.0.0.25版のもの。"
+caveat: "スキルと本性のテキストはゲームクライアント1.0.0.41版のもの。"
 lastVerified: 2026-12-15
 sources:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
@@ -11,10 +11,10 @@ sources:
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com：探偵"
-    url: https://sp.csxylic.com/characters/1001/
-  - title: "sp.csxylic.com：探偵：天賦"
-    url: https://sp.csxylic.com/characters/1001/talents/
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 art:
   - title: "公式サイト：キャラクター紹介（テキスト表）"
     url: https://silverpalace.elementagames.com/ja-jp/roles
@@ -158,7 +158,7 @@ art:
 
 ## 天賦
 
-| ノード[^3] | 解放レベル | ステータス[^4] | 数値 | オンス | 素材 |
+| ノード[^3] | 解放レベル | ステータス[^2] | 数値 | オンス | 素材 |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 1 | 攻撃力 | 1.60% | 4,500 | 「英雄の本能」 ×2 |
 | 7 | 10 | 攻撃力 | 1.60% | 6,750 | 「英雄の本能」 ×4 |
@@ -177,7 +177,7 @@ art:
 
 ### 突破
 
-| レベル | 素材[^2] | オンス |
+| レベル | 素材[^2][^4] | オンス |
 | --- | --- | --- |
 | 20 | 「蒸留した闇質原液」 ×1、「氷銀のヤドリギ」 ×3、「粗製・血鉄の爪牙」 ×3 | 6,000 |
 | 30 | 「蒸留した闇質原液」 ×2、「氷銀のヤドリギ」 ×5、「精製・血鉄の爪牙」 ×3 | 18,000 |
@@ -189,7 +189,7 @@ art:
 
 ### スキルレベルアップ
 
-| 種類 | 素材[^4] |
+| 種類 | 素材[^2][^4] |
 | --- | --- |
 | 1段階 | 「英雄の本能」 |
 | 2段階 | 「英雄の心得」 |
@@ -201,6 +201,6 @@ art:
 スキルの各レベル、パッシブ、天賦の各ノードに必要な数とオンス：[キャラクター育成](/ja/systems/character-progression/)。
 
 [^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^2]: バージョン1.0.0.25のゲームクライアントのデータとテキスト（sp.csxylic.com が公開）: [探偵](https://sp.csxylic.com/characters/1001/)
+[^2]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）。各突破前のHP・攻撃力・防御力は、その成長係数と release-roster.json の基礎値の積を四捨五入した計算値: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^4]: バージョン1.0.0.25のゲームクライアントのデータ（sp.csxylic.com が公開）: [探偵：天賦](https://sp.csxylic.com/characters/1001/talents/)
+[^4]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)

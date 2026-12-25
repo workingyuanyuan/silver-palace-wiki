@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-25: game text read from SilverPalaceWiki's WikiOutput JSON
+
+- The pipeline reads the client text and progression data from the WikiOutput JSON of mc-ctrl/SilverPalaceWiki (the datasets sp.csxylic.com is built from), pinned at commit fafb3bf4 (records/pins.json `sp`, client 1.0.0.41), instead of sp's HTML; `pnpm upstream` section 5 compares the newest WikiOutput commit with the pin. Written by a Claude Opus 5.5 subagent (effort high), reviewed by diff.
+- Values unchanged: records/gametext.json and records/progression.json equal the HTML-read records outside the source-naming fields; page text differs only in footnotes, sources and the caveats, which now name 1.0.0.41 on en, zh-tw, ja and ko (zh-cn keeps the lab's 1.0.0.25). The five cited WikiOutput files answer 200 at the pinned commit.
+- Prose reader (Sonnet): 34 units, none flagged. `pnpm verify` passes (295 pages).
+
 ## 2026-12-25: Motive effects from sp, Deep Motives, Crisis Level per ascension
 
 - Decided for the owner by three advisors (Claude Fable, Gemini via agy, GPT via Codex), all agreeing: Motive effects in en, zh-TW, ja and ko from sp 1.0.0.41's client text (zh-cn stays on the lab), and the Crisis Level each ascension needs on `character-progression`. The advisors would have kept refinements 2–5 of the two Motives sp shows with one level; `mc-ctrl/SilverPalaceWiki` (sp's source, `WikiOutput/motives.json`, client type name 深层动机 and `MaxRefineLevel` 1) and sp's own page (最高共感 1 阶) show they are Deep Motives that stop at refinement 1, so the pages show that level, the type and the highest refinement.

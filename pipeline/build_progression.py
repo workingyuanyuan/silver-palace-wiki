@@ -4,67 +4,72 @@ Usage: python3 -I pipeline/build_progression.py   (after pipeline/fetch_official
 and pipeline/build_gametext.py; without the opencc module it runs itself again under uv, as
 build_gametext.py does)
 
-Reads cache/lab/release-roster.json and release-talents.json (the pinned game data, records/pins.json),
-cache/gametext/sp/characters/<id>.html, talents/<id>.html, items/<id>.html and motives/<id>.html
-(sp.csxylic.com, global client data 1.0.0.25), records/characters.json and records/gametext.json
-(each character's lab ids). What each page shows, and from which source (owner and design review,
-2026-12-15):
-  - Base stats: HP, ATK and DEF at levels 1, 20, 30, ... 80, before and after each ascension, from
-    sp's stat table by level (`<script id="char-<id>-data">`), which at 20, 30, ... 70 holds the value
-    after the ascension. The value before it is computed: the lab's `rawBase` (release-roster.json)
-    times `characterGrowth[level][tier]` (release-talents.json), rounded half up. The six stats that
-    do not change with level as sp gives them.
-  - Level-up EXP and 盎司 (sp's level-up table, the same on every character page): the row of level N
-    is the EXP and 盎司 to go from N to N+1; the cumulative EXP is what reaching N takes from level 1.
-  - Ascension (sp's 潜质突破 table): at levels 20 ... 70, three materials and 盎司; the level cap
-    before and after each ascension from sp's `tiers`.
+Reads cache/lab/release-roster.json and release-talents.json (the pinned game data, records/pins.json `lab`),
+cache/gametext/sp/<commit>/characters.json and items.json (the SilverPalaceWiki datasets that
+sp.csxylic.com is built from, records/pins.json `sp`: global client data 1.0.0.41), records/characters.json
+and records/gametext.json (each character's lab ids). What each page shows, and from which source (owner
+and design review, 2026-12-15):
+  - Base stats: HP, ATK and DEF at levels 1, 20, 30, ... 80, before and after each ascension, as sp
+    shows them: the character's `stats` base times the shared `level_growth_table` scale of its tier
+    (the higher one at 20, 30, ... 70: the value after the ascension), divided by 10,000 and rounded
+    half up (`shown`). The value before an ascension is computed: the lab's `rawBase`
+    (release-roster.json) times `characterGrowth[level][tier]` (release-talents.json), rounded half up.
+    The six stats that do not change with level as sp shows them (percent: base / 100, two decimals).
+  - Level-up EXP and 盎司 (`level_up_costs` of the character's rarity, the same for every character):
+    the row of level N is the EXP and 盎司 to go from N to N+1; the cumulative EXP is what reaching N
+    takes from level 1.
+  - Ascension (`breakthrough_steps`): at levels 20 ... 70, three materials and 盎司 (`money`) and the
+    Crisis Level needed (`need_world_level`); the level cap before and after each ascension from the
+    tiers of `level_growth_table`.
   - Skill level-up and the passive skill's unlock (lab `costs`): per level, the ascension needed,
-    盎司 and the materials; checked against sp's talents page.
+    盎司 and the materials; checked against the dataset's skill nodes (`talent_nodes` 1-5).
   - Talents (lab `attributes` and `nodes`): 12 stat nodes per character, with the stat, value, unlock
-    level, prerequisite and cost; checked against sp's talents page.
-  - Names of materials, stats and 盎司: sp's client string in each language (`page-i18n`; 0 = the
-    zh-CN string), the zh-CN string of the HTML; a name with no string: the Simplified name, on zh-TW
-    its OpenCC s2tw conversion (AGENTS.md, Decisions).
+    level, prerequisite and cost; checked against the dataset's attribute nodes.
+  - Names of materials (items.json), stats (characters.json `attributes` and each talent node's
+    attribute) and 盎司 (items.json item 1): the client's string in each language; a name with no
+    string: the Simplified name, on zh-TW its OpenCC s2tw conversion (AGENTS.md, Decisions).
 
 Checks; the script reports every failure and exits 1 (nothing written) on any of them:
-  - sp's HP, ATK and DEF at every level of every character equal rawBase x growth (sp's tier, the
-    higher one at a boundary), rounded half up.
-  - sp's six constant stats equal the lab's baseCombatStats, at every level.
-  - The level-up table and the ascension counts and 盎司 are the same on every sp page; the level-up
-    totals equal sp's sums; each element has one concentrate.
+  - The dataset's HP, ATK and DEF at every level of every character equal rawBase x growth (the
+    dataset's tier, the higher one at a boundary), rounded half up.
+  - The dataset's six constant stats equal the lab's baseCombatStats.
+  - The level-up table and the ascension counts and 盎司 are the same for every character; the
+    tiers agree with the ascension levels; each element has one concentrate.
   - The skill costs (counts, 盎司, ascension) are the same for every slot and character in the lab;
-    each class has one material family and one class item; the lab's costs equal sp's talents pages.
-  - The talent nodes: the lab's stat, unlock level, prerequisites and cost equal sp's talents page;
+    each class has one material family and one class item; the lab's costs equal the dataset's.
+  - The talent nodes: the lab's stat, unlock level, prerequisites and cost equal the dataset's;
     their costs and unlock levels are the same for every character.
   - The Detective's two forms (lab 1001, 1002) have the same stats, ascension, costs and talents
     (the pages show one table; a difference stops the script).
-  - A material's name is the same on every sp page that shows it; the lab's Simplified names equal sp's.
+  - A stat's name is the same in the stat table and on every talent node; the lab's Simplified
+    material names equal the dataset's.
 Reported without failing (the page says where the sources disagree):
-  - `DIFFERS`: a talent value that sp shows otherwise than the lab gives it (sp's display is kept
-    in `sp` beside the lab's value).
+  - `DIFFERS`: a talent value that the dataset gives otherwise than the lab (the dataset's value,
+    shown as sp shows it, is kept in `sp` beside the lab's value).
   - `FALLBACK`: a name with no string in a language.
 """
 import json
 import pathlib
-import re
 import sys
-from collections import Counter
 from decimal import Decimal, ROUND_HALF_UP
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_gametext import from_html, s2tw, LANGS, SP_KEY, SP_URL  # noqa: E402
+import build_gametext  # noqa: E402
+from build_gametext import texts, s2tw, sp_load, sp_url, LANGS, SP_KEY, PIN  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LAB = ROOT / 'cache' / 'lab'
-SP = ROOT / 'cache' / 'gametext' / 'sp'
 OUT = ROOT / 'records' / 'progression.json'
-OUNCE = 1  # sp's item id of 盎司
-# The stat rows of sp's stat table, in its order, with the lab's baseCombatStats key of each constant one.
-STATS = (('hp', '生命值'), ('atk', '攻击力'), ('def', '防御力'), ('critRate', '暴击率'), ('critDmg', '暴击伤害'),
-         ('ampRate', '谐振暴击'), ('ampMult', '谐振暴击倍率'), ('ultChargeEff', '提升绝技准备效率'), ('breakBoost', '击破增势'))
-CONSTANT = [k for k, _ in STATS[3:]]
-# The Crisis Level (危情等级) each ascension needs: sp's ascension rows (since 1.0.0.41) against the
-# lab's characterBreaks, whose BreakLevel is the tier before the ascension (owner's decision through
+OUNCE = 1  # the item id of 盎司
+# The stat rows of sp's stat table, in its order (the character's `stats`), with the Simplified label and
+# the dataset's attribute key of each; the last six are constant, keyed as the lab's baseCombatStats.
+STATS = (('hp', '生命值', 'MAXHP'), ('atk', '攻击力', 'ATK'), ('def', '防御力', 'DEF'), ('critRate', '暴击率', 'ATK_CriticalChance'),
+         ('critDmg', '暴击伤害', 'ATK_CriticalDamage'), ('ampRate', '谐振暴击', 'ATK_Abn_CriticalChance'),
+         ('ampMult', '谐振暴击倍率', 'ATK_Abn_CriticalDamage'), ('ultChargeEff', '提升绝技准备效率', 'Liquid_AbsorbRate'),
+         ('breakBoost', '击破增势', 'ATK_Pursue_BreakDEF'))
+CONSTANT = [k for k, _, _ in STATS[3:]]
+# The Crisis Level (危情等级) each ascension needs: the dataset's `need_world_level` against the lab's
+# characterBreaks, whose BreakLevel is the tier before the ascension (owner's decision through
 # advisors, 2026-12-25).
 
 fails, notes = [], []
@@ -79,7 +84,8 @@ def num(s):
 
 
 def shown(v, fmt, i):
-    """One of sp's numeric row values as its table displays it."""
+    """One of sp's numeric row values as its table displays it (flat: the first three rounded half up with
+    a thousands comma; percent: hundredths, two decimals)."""
     d = Decimal(str(v))
     if fmt == 'percent':
         return f'{d / 100:.2f}%'
@@ -95,33 +101,6 @@ def flat(v):
     return str(int(v)) if float(v).is_integer() else str(v)
 
 
-class Page:
-    """An sp page: its zh-CN strings by `data-t` index and its page-i18n arrays."""
-
-    def __init__(self, path, url):
-        self.path, self.url = path, url
-        self.h = path.read_text()
-        self.i18n = json.loads(re.search(r'<script id="page-i18n" type="application/json">(.*?)</script>', self.h, re.S).group(1))
-        self.zh = {}
-        for m in re.finditer(r'<(\w+)\b[^>]*?\sdata-th?="(\d+)"[^>]*>(.*?)</\1>', self.h, re.S):
-            self.zh.setdefault(int(m.group(2)), m.group(3))
-
-    def names(self, i):
-        """{lang: string} for element i; None where the language has no string."""
-        out = {'zh-CN': from_html(self.zh[i])}
-        for lang, key in SP_KEY.items():
-            v = self.i18n[key][i] if i < len(self.i18n[key]) else None
-            if v == 0:
-                v = self.zh[i]
-            out[lang] = from_html(v) if isinstance(v, str) and v.strip() else None
-        return out
-
-    def items(self, html):
-        """[(item id, data-t index, count)] of the item links in a piece of this page."""
-        return [(int(a), int(t), num(c)) for a, t, c in re.findall(
-            r'href="/items/(\d+)/".*?<span class="item-link-name" data-t="(\d+)">[^<]*</span><span class="item-link-count">× ([\d,]+)</span>', html, re.S)]
-
-
 def full(names, where):
     """Every language filled: a missing string is the Simplified name (zh-TW: s2tw)."""
     out = dict(names)
@@ -133,67 +112,67 @@ def full(names, where):
 
 
 class Names:
-    """Names read from sp pages, each kept with the first page it was read from; every later page must agree."""
+    """Names read from the datasets, each kept with the file it was read from; a name read again (a stat
+    in the stat table and on a talent node) must agree."""
 
     def __init__(self):
         self.by = {}
 
-    def add(self, key, page, i, where):
-        n = page.names(i)
+    def add(self, key, d, url, where):
+        n = texts(d, f'{where} {key}')
         if key in self.by:
             if self.by[key]['raw'] != n:
-                fails.append(f'NAME    {key}: {page.url} gives {n}, {self.by[key]["sp"]} gives {self.by[key]["raw"]}')
+                fails.append(f'NAME    {key}: {where} gives {n}, {self.by[key]["where"]} gives {self.by[key]["raw"]}')
             return
-        self.by[key] = {'raw': n, 'sp': page.url, 'where': where}
+        self.by[key] = {'raw': n, 'sp': url, 'where': where}
 
     def get(self, key):
         x = self.by[key]
         return {'name': full(x['raw'], f'{x["where"]} {key}'), 'sp': x['sp']}
 
 
-def section(h, label):
-    parts = h.split(f'<h2 data-i18n="{label}">', 1)
-    if len(parts) != 2:
-        return None
-    return parts[1].split('</section>', 1)[0]
+def item_names(items, i, where):
+    x = items.get(i)
+    if x is None:
+        fails.append(f'MISSING item {i} ({where}): not in items.json')
+        return {'zh': str(i)}
+    return x['names']
 
 
-def char_page(rid, page, roster, growth, names):
-    """Stats, constants, level-up table and ascension rows of one sp character page."""
+def char_data(rid, c, roster, growth, tiers, scale, levelup, attrs, items, names):
+    """Stats, constants, level-up table and ascension rows of one characters.json record."""
     where = f'character {rid}'
-    h = page.h
-    data = json.loads(re.search(rf'<script id="char-{rid}-data" type="application/json">(.*?)</script>', h, re.S).group(1))
-    tiers = data['tiers']
-    table = re.search(rf'<table class="attr-table" id="char-{rid}-table">(.*?)</table>', h, re.S).group(1)
-    label_i = [int(x) for x in re.findall(r'<span class="attr-label">.*?<span data-t="(\d+)">', table, re.S)]
-    if [from_html(page.zh[i]) for i in label_i] != [zh for _, zh in STATS]:
-        fails.append(f'MISMATCH {where}: stat rows {[from_html(page.zh[i]) for i in label_i]}')
+    url = sp_url('characters.json')
+    keys = [s['attribute'] for s in c['stats']]
+    if keys != [k for _, _, k in STATS] or [attrs[k]['names']['zh'] for k in keys] != [zh for _, zh, _ in STATS]:
+        fails.append(f'MISMATCH {where}: stat rows {keys}')
         return None
-    for (key, _), i in zip(STATS, label_i):
-        names.add(f'stat:{key}', page, i, where)
+    if [s['scales_with_level'] for s in c['stats']] != [True] * 3 + [False] * 6:
+        fails.append(f'MISMATCH {where}: scales_with_level {[s["scales_with_level"] for s in c["stats"]]}')
+        return None
+    for key, _, k in STATS:
+        names.add(f'stat:{key}', attrs[k]['names'], url, where)
+    names.add(f'item:{OUNCE}', item_names(items, OUNCE, where), sp_url('items.json'), where)
     raw = roster['rawBase']
     rows = {}
-    if data.get('numeric'):
-        # Since sp 1.0.0.41 the rows hold numbers and `formats`; read them back to the strings the
-        # table shows (flat: rounded half up, thousands comma; percent: hundredths, two decimals).
-        for row in data['levels']:
-            row['values'] = [shown(v, f, i) for i, (v, f) in enumerate(zip(row['values'], data['formats']))]
-    for row in data['levels']:
-        lv = row['level']
+    for lv in range(1, c['max_level'] + 1):
         tier = max(t['tier'] for t in tiers if t['minLevel'] <= lv <= t['maxLevel'])
+        # sp's numeric row: base x scale / 10,000 for HP, ATK and DEF, the base for the others.
+        vals = [Decimal(s['base']) * Decimal(scale[(tier, lv)][n]) / Decimal(10000) if n < 3 else Decimal(s['base']) for n, s in enumerate(c['stats'])]
+        values = [shown(v, s['format'], n) for n, (v, s) in enumerate(zip(vals, c['stats']))]
         g = growth[str(lv)][str(tier)]
         calc = [rnd(Decimal(str(raw[k])) * Decimal(str(g[n]))) for n, k in enumerate(('hp', 'atk', 'def'))]
-        got = [num(v) for v in row['values'][:3]]
+        got = [num(v) for v in values[:3]]
         if calc != got:
-            fails.append(f'MISMATCH {where} level {lv} tier {tier}: sp {got}, rawBase x growth {calc}')
-        rows[lv] = (tier, got, row['values'][3:])
+            fails.append(f'MISMATCH {where} level {lv} tier {tier}: dataset {got}, rawBase x growth {calc}')
+        rows[lv] = (tier, got, values[3:])
     if sorted(rows) != list(range(1, 81)):
-        fails.append(f'MISSING {where}: sp levels {sorted(rows)[:3]}...')
+        fails.append(f'MISSING {where}: levels {sorted(rows)[:3]}...')
     base = roster['baseCombatStats']
     want = [pct(base[k]) if k != 'breakBoost' else flat(base[k]) for k in CONSTANT]
     for lv, (_, _, const) in rows.items():
         if const != want:
-            fails.append(f'MISMATCH {where} level {lv}: constant stats sp {const}, lab {want}')
+            fails.append(f'MISMATCH {where} level {lv}: constant stats dataset {const}, lab {want}')
             break
     stats = []
     for t in tiers:
@@ -207,52 +186,51 @@ def char_page(rid, page, roster, growth, names):
         else:
             g = growth[str(hi)][str(t['tier'])]
             stats.append([hi, t['tier'], *[rnd(Decimal(str(raw[k])) * Decimal(str(g[n]))) for n, k in enumerate(('hp', 'atk', 'def'))], True])
-    # Level-up EXP and 盎司
-    sec = section(h, 'levelUpCostLabel')
-    wrap = sec.split('id="lv-cost-wrap"', 1)[1]
-    exp = [[num(x) for x in r] for r in re.findall(
-        r'<th>(\d+)</th>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>\s*<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>', wrap)]
-    totals = [num(x) for x in re.findall(r'<td class="mono-num"[^>]*>\s*([\d,]+)\s*</td>', sec.split('id="lv-cost-wrap"', 1)[0])[:2]]
-    oz = re.search(r'<th data-t="(\d+)">盎司</th>', sec)
-    names.add(f'item:{OUNCE}', page, int(oz.group(1)), where)
-    # Ascension
-    sec = section(h, 'breakthroughLabel')
+    # Level-up EXP and 盎司: [level, EXP to the next level, cumulative EXP from level 1, 盎司 to the next level]
+    exp, cum = [], 0
+    for r in sorted(levelup[str(c['rarity'])], key=lambda r: r['Level']):
+        exp.append([r['Level'], r['MaxExp'], cum, r['Money']])
+        cum += r['MaxExp']
+    totals = [sum(r[1] for r in exp), sum(r[3] for r in exp)]
+    # Ascension: the steps in order, each at the level cap of the tier before it.
     asc, crisis = [], []
-    # The step's head is the level ("20"; since 1.0.0.41 "Lv.20 · 0 → 1").
-    for lv, body in re.findall(r'<tr>\s*<th>(?:Lv\.)?(\d+)\b[^<]*</th>(.*?)</tr>', sec, re.S):
-        items = page.items(body)
-        if not items:
-            continue
-        for item, i, _ in items:
-            names.add(f'item:{item}', page, i, where)
-        asc.append([int(lv), [(a, c) for a, _, c in items]])
-        cl = re.search(r'>危情等级 (\d+)<', body)
-        crisis.append(int(cl.group(1)) if cl else None)
+    steps = sorted(c['breakthrough_steps'], key=lambda s: s['from_break'])
+    if [(s['from_break'], s['to_break']) for s in steps] != [(n, n + 1) for n in range(len(steps))] or len(steps) != c['max_break_level']:
+        fails.append(f'MISMATCH {where}: breakthrough steps {[(s["from_break"], s["to_break"]) for s in steps]}')
+    for s in steps:
+        if s['at_level'] != tiers[s['from_break']]['maxLevel']:
+            fails.append(f'MISMATCH {where}: the ascension from tier {s["from_break"]} is at level {s["at_level"]}, the tier ends at {tiers[s["from_break"]]["maxLevel"]}')
+        its = [(x['id'], x['count']) for x in s['items']]
+        for i, _ in its:
+            names.add(f'item:{i}', item_names(items, i, where), sp_url('items.json'), where)
+        asc.append([s['at_level'], its + [(OUNCE, s['money'])]])
+        crisis.append(s.get('need_world_level'))
     return {'tiers': tiers, 'stats': stats, 'constants': {k: v for k, v in zip(CONSTANT, want)}, 'exp': exp, 'expTotals': totals, 'ascension': asc, 'crisis': crisis}
 
 
-def talents_page(rid, page, names):
-    """The talent nodes (stat label, shown value, unlock level, prerequisites, items) and the
-    skill nodes' cost rows (node, level reached, ascension shown, items) of an sp talents page."""
-    h = page.h
-    nodes = {}
-    for m in re.finditer(r'<div class="card" id="node-(\d+)">(.*?)(?=<div class="card" id="node-|<nav class="pager">)', h, re.S):
-        b = m.group(2)
-        st = re.search(r'<span data-t="(\d+)">[^<]*</span>\s*<span class="tag"(?: data-t="(\d+)")?>([^<]*)</span>', b)
-        lv = int(re.search(r'data-i18n="characterLevelLabel">[^<]*</span>\s*(\d+)', b).group(1))
-        pre = [int(x) for x in re.findall(r'href="#node-(\d+)"', b)]
-        items = page.items(b)
-        for item, i, _ in items:
-            names.add(f'item:{item}', page, i, f'talents {rid}')
-        nodes[int(m.group(1))] = {'label': int(st.group(1)), 'shown': st.group(3).strip(), 'level': lv, 'pre': pre,
-                                  'items': [(a, c) for a, _, c in items]}
-    costs = []
-    for m in re.finditer(r'<details class="abyss-layer" id="node-(\d+)">(.*?)</details>', h, re.S):
-        for lv, tier, body in re.findall(r'<tr>\s*<th>(\d+)</th>\s*<td class="mono-num"[^>]*>([^<]*)</td>(.*?)</tr>', m.group(2), re.S):
-            items = page.items(body)
-            for item, i, _ in items:
-                names.add(f'item:{item}', page, i, f'talents {rid}')
-            costs.append([int(m.group(1)), int(lv), tier.strip(), [(a, c) for a, _, c in items]])
+def talents_data(rid, c, items, names):
+    """The talent nodes (stat names, shown value, unlock level, prerequisites, items) and the skill
+    nodes' cost rows (node, level, ascension needed, items) of one characters.json record."""
+    nodes, costs = {}, []
+    for n in c['talent_nodes']:
+        cost = n.get('costs') or {}
+        if n['node_kind'] == 'attribute':
+            a = n['attribute']
+            its = [(x['id'], x['count']) for x in cost.get('items', [])]
+            for i, _ in its:
+                names.add(f'item:{i}', item_names(items, i, f'talents {rid}'), sp_url('items.json'), f'talents {rid}')
+            value = f'{Decimal(a["value"]) / 100:.2f}%' if a['format'] == 'percent' else flat(a['value'])
+            nodes[n['node_id']] = {'label': a['names'], 'shown': value, 'level': n['unlock_level'], 'pre': n['parent_ids'],
+                                   'items': [(OUNCE, cost.get('money', 0))] + its}
+        elif n['node_kind'] == 'skill':
+            for lv in n['levels']:
+                its = [(x['id'], x['count']) for x in lv['costs']['items']]
+                for i, _ in its:
+                    names.add(f'item:{i}', item_names(items, i, f'talents {rid}'), sp_url('items.json'), f'talents {rid}')
+                # The passive skill's unlock needs no ascension: the dataset gives null, the lab 0.
+                costs.append([n['node_id'], lv['level'], lv['break_level'] or 0, [(OUNCE, lv['costs']['money'])] + its])
+        else:
+            fails.append(f'MISMATCH talents {rid}: node {n["node_id"]} of kind {n["node_kind"]}')
     return nodes, costs
 
 
@@ -265,13 +243,26 @@ def main():
     growth = tal['characterGrowth']
     lab_nodes = {n[0]: {'level': n[1], 'pre': n[2]} for n in tal['nodes']}
     names = Names()
+    chars = sp_load('characters.json')
+    by_char = {str(c['id']): c for c in chars['characters']}
+    stat_attrs = {a['key']: a for a in chars['attributes']}
+    item_table = {x['id']: x for x in sp_load('items.json')['items']}
+    # The tiers (ascension levels 0-6) and their level ranges, from the shared growth table.
+    scale = {(r['break_level'], r['level']): (r['scale_maxhp'], r['scale_atk'], r['scale_def']) for r in chars['level_growth_table']}
+    tiers = [{'tier': b, 'minLevel': min(lv for t, lv in scale if t == b), 'maxLevel': max(lv for t, lv in scale if t == b)}
+             for b in sorted({t for t, _ in scale})]
+    if [t['tier'] for t in tiers] != list(range(len(tiers))) or any(tiers[n]['maxLevel'] != tiers[n + 1]['minLevel'] for n in range(len(tiers) - 1)):
+        fails.append(f'MISMATCH level_growth_table tiers {tiers}')
+    url = sp_url('characters.json')
     out = {
         '_about': 'Written by pipeline/build_progression.py; do not edit. Character progression of game data 1.0.0.25: base stats, '
-                  'level-up EXP and 盎司, ascension, skill and talent costs (sp.csxylic.com, global client data, and the pinned '
-                  'Silver Palace Lab data, cross-checked), and the names of materials and stats in each page language (sp\'s client '
-                  'strings). Rows: stats [level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, '
-                  'cumulative EXP from level 1, 盎司 to the next level]. `sp`: the page a fact or name was read from.',
+                  'level-up EXP and 盎司, ascension, skill and talent costs (the SilverPalaceWiki datasets that sp.csxylic.com is '
+                  'built from, global client data, records/pins.json sp, `spData`, and the pinned Silver Palace Lab data, '
+                  'cross-checked), and the names of materials and stats in each page language (the client\'s strings). Rows: stats '
+                  '[level, ascension tier, HP, ATK, DEF, computed]; exp [level, EXP to the next level, cumulative EXP from level 1, '
+                  '盎司 to the next level]. `sp`, `spTalents`: the dataset file a fact or name was read from.',
         'gameVersion': pins['gameVersion'], 'commit': pins['commit'], 'read': '2026-12-15',
+        'spData': {'repo': PIN['repo'], 'commit': PIN['commit'], 'gameVersion': PIN['gameVersion']},
         'labels': {}, 'talentStats': {}, 'materials': {}, 'exp': None, 'expTotal': None, 'ounceTotal': None,
         'ascension': None, 'skill': None, 'passiveUnlock': None, 'talentNodes': None, 'classes': {}, 'characters': {},
     }
@@ -283,9 +274,11 @@ def main():
         forms = []
         for rid in ids:
             lab = roster[rid]
-            cp = Page(SP / 'characters' / f'{rid}.html', f'{SP_URL}/characters/{rid}/')
-            tp = Page(SP / 'talents' / f'{rid}.html', f'{SP_URL}/characters/{rid}/talents/')
-            c = char_page(rid, cp, lab, growth, names)
+            if rid not in by_char:
+                fails.append(f'MISSING character {rid}: not in characters.json')
+                continue
+            cr = by_char[rid]
+            c = char_data(rid, cr, lab, growth, tiers, scale, chars['level_up_costs'], stat_attrs, item_table, names)
             if c is None:
                 continue
             where = f'character {rid} {lab["name"]}'
@@ -303,12 +296,12 @@ def main():
                     third.append(m[2])
             if concentrate.setdefault(lab['element'], mats[0][0]) != mats[0][0]:
                 fails.append(f'MISMATCH {where}: element {lab["element"]} concentrate {mats[0][0]}, another character {concentrate[lab["element"]]}')
-            # Skill costs (lab) against sp's talents page.
-            nodes, sp_costs = talents_page(rid, tp, names)
+            # Skill costs (lab) against the dataset's skill nodes.
+            nodes, sp_costs = talents_data(rid, cr, item_table, names)
             lab_costs = tal['costs'][rid]
-            want = [[r[0], r[1] + 1 if r[0] <= 4 else r[1], str(r[2]) if r[2] else '—', [(OUNCE, r[3])] + [tuple(x) for x in r[4]]] for r in lab_costs]
+            want = [[r[0], r[1], r[2], [(OUNCE, r[3])] + [tuple(x) for x in r[4]]] for r in lab_costs]
             if json.dumps(want) != json.dumps([[a, b, c_, [tuple(x) for x in d]] for a, b, c_, d in sp_costs]):
-                fails.append(f'MISMATCH {where}: skill costs of release-talents.json and the sp talents page differ')
+                fails.append(f'MISMATCH {where}: skill costs of release-talents.json and characters.json differ')
             fam = []
             for r in lab_costs:
                 for i, _ in r[4]:
@@ -336,7 +329,7 @@ def main():
                 if [r[1:] for r in skill_rows if r[0] == s] != [r[1:] for r in skill_rows if r[0] == 1]:
                     fails.append(f'MISMATCH {where}: skill slot {s} costs differ from slot 1')
             passive = [r for r in skill_rows if r[0] == 5]
-            # Talents: lab attributes against the sp page.
+            # Talents: lab attributes against the dataset's attribute nodes.
             talents = []
             attrs = tal['attributes'][rid]
             tal_cost_seen.add(json.dumps([[a[0], a[3], counts(a[4])] for a in attrs]))
@@ -344,21 +337,21 @@ def main():
                 s = nodes.get(nid)
                 ln = lab_nodes[nid]
                 if not s:
-                    fails.append(f'MISSING {where}: talent node {nid} on the sp page')
+                    fails.append(f'MISSING {where}: talent node {nid} in characters.json')
                     continue
                 if s['level'] != ln['level'] or s['pre'] != ln['pre'] or s['items'] != [(OUNCE, oz)] + [tuple(x) for x in items]:
-                    fails.append(f'MISMATCH {where}: talent node {nid}: sp {s}, lab {ln} {oz} {items}')
-                names.add(f'stat:{stat}', tp, s['label'], where)
+                    fails.append(f'MISMATCH {where}: talent node {nid}: dataset {s}, lab {ln} {oz} {items}')
+                names.add(f'stat:{stat}', s['label'], url, f'{where} node {nid}')
                 shown = flat(value) if stat == 'breakBoost' else pct(value)
                 if s['shown'] != shown:
-                    notes.append(f'DIFFERS {where}: talent node {nid} {stat}: lab {value} ({shown}), sp shows {s["shown"]}')
+                    notes.append(f'DIFFERS {where}: talent node {nid} {stat}: lab {value} ({shown}), dataset {s["shown"]}')
                 talents.append({'node': nid, 'stat': stat, 'value': shown, **({'sp': s['shown']} if s['shown'] != shown else {})})
             if sorted(set(nodes) - {n[0] for n in attrs}):
-                fails.append(f'MISMATCH {where}: sp talent nodes {sorted(nodes)}')
+                fails.append(f'MISMATCH {where}: dataset talent nodes {sorted(nodes)}')
             forms.append({'id': rid, 'element': lab['element'], 'profession': lab['profession'], 'stats': c['stats'],
                           'constants': c['constants'], 'tiers': c['tiers'], 'ascension': {'concentrate': mats[0][0], 'second': mats[0][1], 'third': third},
                           'skillRows': skill_rows, 'passive': passive, 'talents': talents,
-                          'sp': cp.url, 'spTalents': tp.url, 'ascRows': c['ascension'], 'crisis': c['crisis'], 'exp': c['exp'], 'expTotals': c['expTotals']})
+                          'sp': url, 'spTalents': url, 'ascRows': c['ascension'], 'crisis': c['crisis'], 'exp': c['exp'], 'expTotals': c['expTotals']})
         if not forms:
             continue
         a = forms[0]
@@ -374,9 +367,9 @@ def main():
             'talents': a['talents'], 'sp': a['sp'], 'spTalents': a['spTalents'],
         }
     if len(exp_seen) != 1:
-        fails.append(f'MISMATCH the level-up table differs between sp pages ({len(exp_seen)} versions)')
+        fails.append(f'MISMATCH the level-up table differs between characters ({len(exp_seen)} versions)')
     if len(asc_seen) != 1:
-        fails.append(f'MISMATCH the ascension counts differ between sp pages ({len(asc_seen)} versions)')
+        fails.append(f'MISMATCH the ascension counts differ between characters ({len(asc_seen)} versions)')
     if len(skill_seen) != 1:
         fails.append(f'MISMATCH the skill costs differ between characters ({len(skill_seen)} versions)')
     if len(tal_cost_seen) != 1:
@@ -397,7 +390,7 @@ def main():
     # Ascension schedule
     tiers = {t['tier']: t for t in a['tiers']}
     if [lv for lv, _ in a['ascRows']] != tal['stageMinLevels'][1:]:
-        fails.append(f'MISMATCH ascension levels sp {[lv for lv, _ in a["ascRows"]]}, lab stageMinLevels {tal["stageMinLevels"]}')
+        fails.append(f'MISMATCH ascension levels dataset {[lv for lv, _ in a["ascRows"]]}, lab stageMinLevels {tal["stageMinLevels"]}')
     need = {b['BreakLevel']: b.get('NeedWorldLevel') for b in tal['characterBreaks']}
     for slug, c in per.items():
         if c['crisis'] != a['crisis']:
@@ -406,11 +399,11 @@ def main():
     for n, (lv, items) in enumerate(a['ascRows']):
         t = n  # the tier before this ascension
         if tiers[t]['maxLevel'] != lv or tiers[t + 1]['minLevel'] != lv:
-            fails.append(f'MISMATCH ascension at {lv}: sp tiers {tiers[t]} {tiers[t + 1]}')
+            fails.append(f'MISMATCH ascension at {lv}: dataset tiers {tiers[t]} {tiers[t + 1]}')
         cnt = [c for i, c in items if i != OUNCE]
         third = a['ascension']['third'].index([i for i, _ in items if i != OUNCE][2]) + 1
         if a['crisis'][n] is None or a['crisis'][n] != need.get(t):
-            fails.append(f'MISMATCH ascension at {lv}: sp Crisis Level {a["crisis"][n]}, lab characterBreaks BreakLevel {t}: {need.get(t)}')
+            fails.append(f'MISMATCH ascension at {lv}: dataset Crisis Level {a["crisis"][n]}, lab characterBreaks BreakLevel {t}: {need.get(t)}')
         asc.append({'level': lv, 'tier': t + 1, 'crisis': a['crisis'][n], 'capBefore': tiers[t]['maxLevel'], 'capAfter': tiers[t + 1]['maxLevel'],
                     'counts': cnt, 'third': third, 'ounce': dict(items)[OUNCE]})
     out['ascension'] = asc
@@ -430,7 +423,7 @@ def main():
     out['talentNodes'] = [{'node': x[0], 'level': lab_nodes[x[0]]['level'], 'requires': lab_nodes[x[0]]['pre'], 'ounce': x[3],
                            'counts': {str(ranks[i]): c for i, c in x[4]}} for x in tal['attributes'][a['id']]]
     # Names
-    for k, _ in STATS:
+    for k, _, _ in STATS:
         out['labels'][k] = names.get(f'stat:{k}')['name']
     out['labels']['ounce'] = names.get(f'item:{OUNCE}')['name']
     stats_used = sorted({t['stat'] for c in out['characters'].values() for t in c['talents']})
@@ -450,18 +443,12 @@ def main():
     for i, u in sorted(used.items()):
         n = names.get(f'item:{i}')
         if str(i) in tal['materials'] and n['name']['zh-CN'] != tal['materials'][str(i)]:
-            fails.append(f'MISMATCH material {i}: sp {n["name"]["zh-CN"]!r}, lab {tal["materials"][str(i)]!r}')
+            fails.append(f'MISMATCH material {i}: dataset {n["name"]["zh-CN"]!r}, lab {tal["materials"][str(i)]!r}')
         u['element'] = next((e for e, x in concentrate.items() if x == i), None)
         out['materials'][str(i)] = {**n, **{k: v for k, v in u.items() if v is not None}}
     missing = set(tal['materials']) - set(out['materials'])
     if missing:
         fails.append(f'MISSING lab skill materials no character uses: {sorted(missing)}')
-    # The three class and shared items: their item pages give the same names.
-    for i in (11300000, 11300001, 11300002):
-        ip = Page(SP / 'items' / f'{i}.html', f'{SP_URL}/items/{i}/')
-        h1 = int(re.search(r'<h1 data-th?="(\d+)"', ip.h).group(1))
-        if full(ip.names(h1), f'item page {i}') != out['materials'][str(i)]['name']:
-            fails.append(f'MISMATCH item {i}: the item page names it {ip.names(h1)}, the talents page {out["materials"][str(i)]["name"]}')
     out['classes'] = {k: out['classes'][k] for k in sorted(out['classes'])}
     report()
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
@@ -470,6 +457,7 @@ def main():
 
 
 def report():
+    fails.extend(build_gametext.fails)  # a rich-text tag left in a name
     for n in notes:
         print(n)
     if fails:

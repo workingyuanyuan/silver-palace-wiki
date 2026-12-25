@@ -6,8 +6,8 @@
 // Reads the Markdown sources in src/content/docs/ of every language:
 //   - each character page: the Base stats tables (level, ascension, HP, ATK, DEF; a footnote mark on
 //     exactly the computed pre-ascension rows; the six constant stats), the Talents table (node,
-//     unlock level, stat, value, 盎司, materials) with the sentence that names a value sp.csxylic.com
-//     shows otherwise, the ascension table (each ascension's materials and 盎司, and the total) and
+//     unlock level, stat, value, 盎司, materials) with the sentence that names a value the
+//     SilverPalaceWiki data gives otherwise, the ascension table (each ascension's materials and 盎司, and the total) and
 //     the skill materials; its sources include release-talents.json;
 //   - systems/character-progression: the level-up, ascension, skill and talent tables, and the class
 //     materials;
@@ -38,7 +38,8 @@ const H = {
 };
 const SKILLS = { en: 'Skills', 'zh-TW': '技能組', 'zh-CN': '技能组', ja: 'スキル一覧', ko: '스킬 목록' }; // pipeline/build_pages.py T skills
 const LAB_TALENTS = /\/release-talents\.json$/;
-const SP = /^https:\/\/sp\.csxylic\.com\//;
+const SP = /^https:\/\/(sp\.csxylic\.com|github\.com\/mc-ctrl\/SilverPalaceWiki)\//; // the client data's sources (records/progression.json `sp`)
+const SP_NAME = 'SilverPalaceWiki'; // how the differs sentence names the dataset (pipeline/build_pages.py T differs)
 const SHARED = '11300000';
 
 const json = (rel) => JSON.parse(readFileSync(new URL(rel, ROOT), 'utf8'));
@@ -143,10 +144,10 @@ export function checkProgression(fail) {
 			const differs = [...new Set(c.talents.filter((x) => x.sp).map((x) => `${x.stat}|${x.sp}`))].map((k) => k.split('|'));
 			const prose = (ts?.lines ?? []).filter((l) => l.trim() && !l.startsWith('|')).join('\n');
 			for (const [stat, sp] of differs) {
-				if (!prose.includes('sp.csxylic.com') || !prose.includes(P.talentStats[stat][lang]) || !prose.includes(sp))
-					fail(page, `the Talents section does not say that sp.csxylic.com shows ${stat} as ${sp}`);
+				if (!prose.includes(SP_NAME) || !prose.includes(P.talentStats[stat][lang]) || !prose.includes(sp))
+					fail(page, `the Talents section does not say that ${SP_NAME} gives ${stat} as ${sp}`);
 			}
-			if (!differs.length && prose.includes('sp.csxylic.com')) fail(page, 'the Talents section names sp.csxylic.com, but the record has no difference');
+			if (!differs.length && prose.includes(SP_NAME)) fail(page, `the Talents section names ${SP_NAME}, but the record has no difference`);
 			// Ascension and skill materials
 			const ms = sections(sec(h.mats)?.lines ?? [], 3);
 			const [at_] = tables(ms.find((s) => s.head === h.asc)?.lines ?? []);
@@ -202,7 +203,7 @@ export function checkProgression(fail) {
 				if (!p.sources.some((u) => LAB_TALENTS.test(u))) fail(page, 'sources lack release-talents.json');
 				const first = Object.values(P.characters)[0];
 				const wantSp = [first.sp, ...new Set(Object.values(P.classes).flatMap((x) => [...x.family, x.item, SHARED].map((i) => P.materials[String(i)].sp)))];
-				same(page, 'sources on sp.csxylic.com', p.sources.filter((u) => SP.test(u)).sort(), [...new Set(wantSp)].sort());
+				same(page, 'sources in mc-ctrl/SilverPalaceWiki', p.sources.filter((u) => SP.test(u)).sort(), [...new Set(wantSp)].sort());
 			}
 		}
 
@@ -225,7 +226,7 @@ export function checkProgression(fail) {
 				}
 				const wantSp = new Set(Object.values(P.materials).map((m) => m.sp));
 				for (const m of Object.values(P.materials)) if (m.kind === 'concentrate' || m.kind === 'second' || m.kind === 'third') for (const s of m.characters) wantSp.add(P.characters[s].sp);
-				same(page, 'sources on sp.csxylic.com', p.sources.filter((u) => SP.test(u)).sort(), [...wantSp].sort());
+				same(page, 'sources in mc-ctrl/SilverPalaceWiki', p.sources.filter((u) => SP.test(u)).sort(), [...wantSp].sort());
 			}
 		}
 	}

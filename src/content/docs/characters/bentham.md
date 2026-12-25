@@ -2,7 +2,7 @@
 title: "Bentham"
 description: "Bentham is a 4-star Glacies character whose occupation is Secretary."
 appliesTo: "Version 1.0"
-caveat: "The skill and 本性 text is quoted from game client version 1.0.0.25."
+caveat: "The skill and 本性 text is quoted from game client version 1.0.0.41."
 lastVerified: 2026-12-15
 sources:
   - title: "Official site, Characters (text table)"
@@ -13,10 +13,10 @@ sources:
     url: https://silverpalace.elementagames.com/en-us/newsDetail?id=256
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
     url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
-  - title: "sp.csxylic.com, Bentham"
-    url: https://sp.csxylic.com/characters/1008/
-  - title: "sp.csxylic.com, Bentham, talents"
-    url: https://sp.csxylic.com/characters/1008/talents/
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/characters.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
 art:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
@@ -159,7 +159,7 @@ art:
 
 ## Talents
 
-| Node[^3] | Unlock level | Stat[^4] | Value | Ounce | Materials |
+| Node[^3] | Unlock level | Stat[^2] | Value | Ounce | Materials |
 | --- | --- | --- | --- | --- | --- |
 | 6 | 1 | ATK % | 1.60% | 4,500 | 「Outlaw's Instinct」 ×2 |
 | 7 | 10 | ATK % | 1.60% | 6,750 | 「Outlaw's Instinct」 ×4 |
@@ -178,7 +178,7 @@ art:
 
 ### Ascension
 
-| Level | Materials[^2] | Ounce |
+| Level | Materials[^2][^4] | Ounce |
 | --- | --- | --- |
 | 20 | 「Rectified Condensate Concentrate」 ×1, 「Ephemeral Electrified Core」 ×3, 「Crude Metal-Blooded Claw」 ×3 | 6,000 |
 | 30 | 「Rectified Condensate Concentrate」 ×2, 「Ephemeral Electrified Core」 ×5, 「Intact Metal-Blooded Claw」 ×3 | 18,000 |
@@ -190,7 +190,7 @@ art:
 
 ### Skill level-up
 
-| Kind | Material[^4] |
+| Kind | Material[^2][^4] |
 | --- | --- |
 | Grade 1 | 「Outlaw's Instinct」 |
 | Grade 2 | 「Outlaw's Insight」 |
@@ -202,6 +202,6 @@ art:
 The counts and Ounce of each skill level, the passive skill and each talent node: [Character progression](/systems/character-progression/).
 
 [^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^2]: Game client data and text of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham](https://sp.csxylic.com/characters/1008/)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
 [^3]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it; the HP, ATK and DEF before each ascension are computed from its growth factors and the base values of release-roster.json, rounded half up: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^4]: Game client data of version 1.0.0.25, as sp.csxylic.com publishes it: [Bentham, talents](https://sp.csxylic.com/characters/1008/talents/)
+[^4]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
