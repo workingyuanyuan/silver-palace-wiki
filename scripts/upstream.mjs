@@ -53,8 +53,6 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const json = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
 const hash = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex').slice(0, 16);
 
-class NotMade extends Error {}
-
 async function get(url) {
 	const headers = { 'User-Agent': url.startsWith('https://api.github.com/') ? 'docs-site-upstream-check' : UA };
 	if (url.startsWith('https://api.github.com/') && process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -62,19 +60,19 @@ async function get(url) {
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
 			const res = await fetch(url, { headers, signal: AbortSignal.timeout(60_000) });
-			if (!res.ok) throw new NotMade(`${url} answered ${res.status}`);
+			if (!res.ok) throw new Error(`${url} answered ${res.status}`);
 			return await res.json();
 		} catch (e) {
 			last = e;
 		}
 	}
-	throw new NotMade(`${url}: ${last.message}`);
+	throw new Error(`${url}: ${last.message}`);
 }
 
 async function main() {
 	const manifest = json(MANIFEST, null);
 	const held = json(HELD, {});
-	if (!manifest && !write) throw new NotMade('upstream/manifest.json is missing; run --write once the pages agree with the sources');
+	if (!manifest && !write) throw new Error('upstream/manifest.json is missing; run --write once the pages agree with the sources');
 	const notices = json(join(ROOT, 'records/notices.json'), {});
 	const pins = json(join(ROOT, 'records/pins.json'), {}).lab;
 	const lines = [];
@@ -86,7 +84,7 @@ async function main() {
 	const seen = [];
 	for (let page = 1; page <= MAX_PAGES; page++) {
 		const batch = (await get(LIST(page)))?.data?.list;
-		if (!Array.isArray(batch)) throw new NotMade(`the notice list page ${page} has no list`);
+		if (!Array.isArray(batch)) throw new Error(`the notice list page ${page} has no list`);
 		if (!batch.length) break;
 		for (const n of batch) {
 			const id = String(n.id);
@@ -103,7 +101,7 @@ async function main() {
 			else notes.push(`note: new notice: ${id}: posted ${day}`);
 		}
 	}
-	if (!seen.length) throw new NotMade('the notice list returned no notices');
+	if (!seen.length) throw new Error('the notice list returned no notices');
 
 	// 2. The cited notices' text
 	const noticeHash = {};
@@ -112,7 +110,7 @@ async function main() {
 		for (const lang of LANGS) {
 			if (!n[lang]) continue;
 			const d = (await get(DETAIL(lang, n[lang])))?.data;
-			if (!d || typeof d.content !== 'string') throw new NotMade(`notice ${lang} ${n[lang]} has no text`);
+			if (!d || typeof d.content !== 'string') throw new Error(`notice ${lang} ${n[lang]} has no text`);
 			const h = hash([d.title, d.content]);
 			noticeHash[`${lang}/${n[lang]}`] = h;
 			const before = manifest?.noticeHash?.[`${lang}/${n[lang]}`];
@@ -129,7 +127,7 @@ async function main() {
 			const m = /^characters\.(\d+)\.(\w+)$/.exec(k);
 			if (m) (byIndex[m[1]] ||= {})[m[2]] = v;
 		}
-		if (!Object.keys(byIndex).length) throw new NotMade(`latest.json ${lang} has no characters`);
+		if (!Object.keys(byIndex).length) throw new Error(`latest.json ${lang} has no characters`);
 		for (const [i, fields] of Object.entries(byIndex)) {
 			const h = hash(fields);
 			charHash[`${lang}/${i}`] = h;
@@ -145,7 +143,7 @@ async function main() {
 	const commits = (q) => get(`https://api.github.com/repos/${pins.repo}/commits?path=${pins.path}&per_page=1${q}`);
 	const head = (await commits(''))?.[0]?.sha;
 	const atPin = (await commits(`&sha=${pins.commit}`))?.[0]?.sha;
-	if (!head || !atPin) throw new NotMade(`GitHub returned no commit for ${pins.repo}/${pins.path}`);
+	if (!head || !atPin) throw new Error(`GitHub returned no commit for ${pins.repo}/${pins.path}`);
 	if (head !== atPin && head !== manifest?.dataHead) lines.push(`new game data: ${head.slice(0, 10)}: pinned ${pins.commit.slice(0, 10)}`);
 
 	// 5. The client data and text (mc-ctrl/SilverPalaceWiki). A failed read is a line, not `check not
