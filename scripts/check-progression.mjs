@@ -19,15 +19,8 @@
 
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { ROOT, LANGS, SKILLS, json, unesc, parse, sections } from './check-gametext.mjs';
 
-const ROOT = new URL('../', import.meta.url);
-const LANGS = [
-	['', 'en'],
-	['zh-tw/', 'zh-TW'],
-	['zh-cn/', 'zh-CN'],
-	['ja/', 'ja'],
-	['ko/', 'ko'],
-];
 // The headings pipeline/build_pages.py and pipeline/build_items.py write (their T and P).
 const H = {
 	en: { base: 'Base stats', talents: 'Talents', mats: 'Ascension and skill materials', asc: 'Ascension', skill: 'Skill level-up', levelup: 'Level-up', byClass: 'Materials by class', costs: 'Costs of each skill', mAsc: 'Ascension materials', mSkill: 'Skill and talent materials', total: 'Total' },
@@ -36,38 +29,16 @@ const H = {
 	ja: { base: '基礎ステータス', talents: '天賦', mats: '突破・スキル素材', asc: '突破', skill: 'スキルレベルアップ', levelup: 'レベルアップ', byClass: 'クラス別の素材', costs: 'スキル1つあたりの消費', mAsc: '突破素材', mSkill: 'スキル・天賦素材', total: '合計' },
 	ko: { base: '기본 능력치', talents: '특성', mats: '돌파 및 스킬 재료', asc: '돌파', skill: '스킬 레벨업', levelup: '레벨업', byClass: '클래스별 재료', costs: '스킬 하나의 소모량', mAsc: '돌파 재료', mSkill: '스킬·특성 재료', total: '합계' },
 };
-const SKILLS = { en: 'Skills', 'zh-TW': '技能組', 'zh-CN': '技能组', ja: 'スキル一覧', ko: '스킬 목록' }; // pipeline/build_pages.py T skills
 const LAB_TALENTS = /\/release-talents\.json$/;
 const SP = /^https:\/\/(sp\.csxylic\.com|github\.com\/mc-ctrl\/SilverPalaceWiki)\//; // the client data's sources (records/progression.json `sp`)
 const SP_NAME = 'SilverPalaceWiki'; // how the differs sentence names the dataset (pipeline/build_pages.py T differs)
 const SHARED = '11300000';
 
-const json = (rel) => JSON.parse(readFileSync(new URL(rel, ROOT), 'utf8'));
-const unesc = (s) => s.replace(/\\([!-/:-@[-`{-~])/g, '$1');
 const MARK = /(\[\^\d+\])+/g;
 const plain = (c) => unesc(c.replace(MARK, '').trim());
 const num = (c) => Number(plain(c).replace(/,/g, ''));
 const hasMark = (c) => /\[\^\d+\]/.test(c);
 
-function parse(text) {
-	const m = /^---\n([\s\S]*?)\n---\n/.exec(text);
-	const front = m ? m[1] : '';
-	const body = m ? text.slice(m[0].length) : text;
-	const sources = [...front.matchAll(/^\s+url: (\S+)/gm)].map((u) => u[1]).filter((u, i, a) => a.indexOf(u) === i);
-	return { body: body.split('\n'), sources };
-}
-/** Sections under each heading of `level`, by heading text, until a heading of that level or higher. */
-function sections(lines, level) {
-	const out = [];
-	let cur = null;
-	for (const line of lines) {
-		const h = /^(#{1,6}) (.*)$/.exec(line);
-		if (h && h[1].length === level) out.push((cur = { head: h[2].trim(), lines: [] }));
-		else if (h && h[1].length < level) cur = null;
-		else if (cur) cur.lines.push(line);
-	}
-	return out;
-}
 const cells = (line) =>
 	line
 		.replace(/^\|\s?|\s?\|$/g, '')
