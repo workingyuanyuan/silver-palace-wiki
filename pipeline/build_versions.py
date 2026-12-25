@@ -11,7 +11,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pages import LANGS, VERIFIED, bare, frontmatter, link, notice_title, notice_url, write  # noqa: E402
+from build_pages import LANGS, VERIFIED, bare, frontmatter, join, link, notice_title, notice_url, write  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -129,12 +129,10 @@ def main():
                 for b in banners[key]:
                     if key == 'characters':
                         top = f"[{bare(chars[b['limited']]['name'][lang])}]({link(lang, 'characters/' + b['limited'])})"
-                        ups = '、'.join if lang in ('zh-TW', 'zh-CN', 'ja') else ', '.join
-                        up = ups(f"[{bare(chars[s]['name'][lang])}]({link(lang, 'characters/' + s)})" for s in b['rateUp'])
+                        up = join(lang, (f"[{bare(chars[s]['name'][lang])}]({link(lang, 'characters/' + s)})" for s in b['rateUp']))
                     else:
                         top = f"「{b['limited'][lang]}」"
-                        sep = '、' if lang in ('zh-TW', 'zh-CN', 'ja') else ', '
-                        up = sep.join(f'「{x}」' for x in b['rateUp'][lang])
+                        up = join(lang, (f'「{x}」' for x in b['rateUp'][lang]))
                     body.append(f"| 「{b['name'][lang]}」 | 「{b['kind'][lang]}」 | {top} | {up} | {t['period'].format(end=b['end'])} | {b['baseRate']} / {b['combinedRate']} | {t['pulls'].format(n=b['guarantee'])} |")
                     url, date = notice_url(b['notice'], lang)
                     sources.append((f"{notice_title(b['notice'], lang)} ({date})", url))
