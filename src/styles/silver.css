@@ -96,7 +96,6 @@
 [data-theme='light'] ::backdrop {
 	--sp-gold: #8a6a2a;
 	--sp-gold-dim: #b49b66;
-	--sp-ink: #1c1d3a;
 	/* Light: the pale lavender mist of the skill tree screen, with grey-indigo ink. */
 	--sp-panel: rgb(255 255 255 / 0.6);
 	--sp-panel-edge: rgb(58 56 96 / 0.22);
@@ -105,7 +104,6 @@
 	--sp-bar-current: linear-gradient(90deg, rgb(80 66 190 / 0.18), rgb(80 66 190 / 0) 90%);
 	--sp-lavender: #5a4fae;
 	--sp-paper: #f7f5ef;
-	--sp-paper-ink: #1d2140;
 	--sp-paper-edge: #c4bdaa;
 	--sp-tab: rgb(255 255 255 / 0.55);
 	--sp-tab-current: #23244a;
@@ -128,7 +126,6 @@
 
 	--sl-color-bg: #edecf3;
 	--sl-color-bg-nav: rgb(237 236 243 / 0.94);
-	--sl-color-bg-sidebar: transparent;
 	--sl-color-hairline: rgb(58 56 96 / 0.18);
 	--sl-color-hairline-light: rgb(58 56 96 / 0.24);
 	--sl-color-hairline-shade: rgb(58 56 96 / 0.3);
@@ -389,7 +386,6 @@ starlight-toc a[aria-current='true'] {
 	padding-top: 0;
 }
 .content-panel + .content-panel > .sl-container {
-	border-top: 1px solid var(--sl-color-hairline);
 	padding-top: 1.5rem;
 }
 
@@ -544,7 +540,6 @@ h1#_top {
 /* The rule under the title: the filigree of the difficulty screen's top edge, a gold diamond
    with a hairline running out of it and a fainter second line under the first. */
 .content-panel + .content-panel > .sl-container {
-	border-top: 0;
 	--sp-rule-diamond: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11'%3E%3Cpath d='M5.5 .7 10.3 5.5 5.5 10.3 .7 5.5Z' fill='%23090b1a' stroke='%23d8b878'/%3E%3Cpath d='M5.5 3.4 7.6 5.5 5.5 7.6 3.4 5.5Z' fill='%23d8b878'/%3E%3C/svg%3E");
 	background:
 		var(--sp-rule-diamond) left top / 11px 11px no-repeat,
@@ -569,7 +564,6 @@ h1#_top {
 	display: flex;
 	align-items: center;
 	gap: 0.7rem;
-	margin-top: 2.25rem;
 	padding: 0.3rem 0.6rem 0.3rem 0.3rem;
 	/* The band of the difficulty headers over a hairline that fades out, as under their labels. */
 	background:
@@ -767,9 +761,6 @@ h1#_top {
 		max-height: 34rem;
 		object-fit: contain;
 		object-position: top center;
-	}
-	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ h2:first-of-type {
-		margin-top: 0.5rem;
 	}
 	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type {
 		display: table;

@@ -2,7 +2,7 @@
 // Replaces starlight-llms-txt, which bundled the default language only and left
 // out each page's caveat, dates and sources.
 
-import { SITE, TITLE, LOCALES, LLMS_NOTES, localeOf, bareId, mdPath, llmsPath, inFullBundle } from './site.mjs';
+import { SITE, TITLE, LOCALES, LLMS_NOTES, localeOf, bareId, mdPath, llmsPath } from './site.mjs';
 import { pageHeader, pageMarkdown } from './page-md.mjs';
 
 /** Home page first, then by id. */
@@ -14,13 +14,6 @@ function ordered(entries) {
 /** Site path of a bundle: `/llms-full.txt`, `/zh-tw/llms-small.txt`, ... */
 export function bundlePath(locale, set) {
 	return `${locale.dir ? '/' + locale.dir : ''}/llms-${set}.txt`;
-}
-
-/** A language's notes: the community note once the section has a page in that language. */
-export function llmsNotes(entries, locale) {
-	const t = LLMS_NOTES[locale.lang];
-	const community = entries.some((e) => localeOf(e.id) === locale && /^community(\/|$)/.test(bareId(e.id)));
-	return community && t.community ? [...t.notes, t.community] : t.notes;
 }
 
 /**
@@ -46,17 +39,17 @@ export function llmsIndex(entries, locale) {
 		[
 			`# ${TITLE[locale.lang]}`,
 			`> ${t.summary}`,
-			`## ${t.heading}\n\n${llmsNotes(entries, locale).map((n) => `- ${n}`).join('\n')}`,
+			`## ${t.heading}\n\n${[...t.notes, t.community].map((n) => `- ${n}`).join('\n')}`,
 			`## ${t.more}\n\n${more.join('\n')}`,
 			`## ${t.pages}\n\n${pages.join('\n')}`,
 		].join('\n\n') + '\n'
 	);
 }
 
-/** One language in one file. `full` keeps page bodies, without the pages `inFullBundle` leaves out; `small` keeps the headers of every page. */
+/** One language in one file. `full` keeps page bodies; `small` keeps the headers only. */
 export function llmsBundle(entries, locale, set) {
 	const allIds = new Set(entries.map((e) => e.id));
-	const pages = ordered(entries.filter((e) => localeOf(e.id) === locale && (set !== 'full' || inFullBundle(e.id))));
+	const pages = ordered(entries.filter((e) => localeOf(e.id) === locale));
 	const render = set === 'full' ? (e) => pageMarkdown(e, allIds).trim() : (e) => pageHeader(e, allIds);
 	return pages.map(render).join('\n\n\n') + '\n';
 }

@@ -49,14 +49,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/**
- * Whether a page goes into llms-full.txt. Every page does; a large set of the game's own text
- * would be left out here and still listed in llms.txt and llms-small.txt.
- */
-export function inFullBundle(_id) {
-	return true;
-}
-
 /** Entry id of the same page in another locale. */
 export function idInLocale(id, locale) {
 	const bare = bareId(id);
@@ -94,7 +86,7 @@ export function llmsPath(locale) {
  * - the names in five spellings (English, Traditional and Simplified Chinese, Japanese, Korean)
  *   and the form of page addresses, with one real example;
  * - where the game's own text comes from, once pages show any.
- * `community`: shown once the Community guides section (/community/) has a page (src/lib/llms.mjs);
+ * `community`: the note on the Community guides section (/community/), after the others;
  * the summary's "read from the official notices" is about the fact pages, which never cite the section.
  */
 export const LLMS_NOTES = {
@@ -194,7 +186,6 @@ const LABEL_BASE = {
 	sources: ['Sources', '出處', '出处', '出典', '출처'],
 	art: ['Art', '美術', '美术', 'アート', '아트'],
 	artBy: ['Elementa', 'Elementa', 'Elementa', 'Elementa', 'Elementa'],
-	markdown: ['Markdown', 'Markdown', 'Markdown', 'Markdown', 'Markdown'],
 	page: ['Page', '頁面', '页面', 'ページ', '페이지'],
 	otherLanguage: ['Other language', '其他語言', '其他语言', '他の言語', '다른 언어'],
 	allPages: ['All pages', '所有頁面', '所有页面', 'すべてのページ', '모든 페이지'],

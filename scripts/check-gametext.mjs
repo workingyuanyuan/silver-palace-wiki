@@ -19,8 +19,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('../', import.meta.url);
-const LANGS = [
+export const ROOT = new URL('../', import.meta.url);
+export const LANGS = [
 	['', 'en'],
 	['zh-tw/', 'zh-TW'],
 	['zh-cn/', 'zh-CN'],
@@ -28,20 +28,20 @@ const LANGS = [
 	['ko/', 'ko'],
 ];
 // The h2 of the skills and 本性 sections and the Class row, as pipeline/build_pages.py writes them.
-const SKILLS = { en: 'Skills', 'zh-TW': '技能組', 'zh-CN': '技能组', ja: 'スキル一覧', ko: '스킬 목록' };
+export const SKILLS = { en: 'Skills', 'zh-TW': '技能組', 'zh-CN': '技能组', ja: 'スキル一覧', ko: '스킬 목록' };
 const CLS = { en: 'Class', 'zh-TW': '身分', 'zh-CN': '身份', ja: 'クラス', ko: '클래스' };
 const STARS = { en: '{r}★', 'zh-TW': '{r}★', 'zh-CN': '{r}★', ja: '★{r}', ko: '{r}성' }; // pipeline/build_items.py T stars
 export const GAME_TEXT_SOURCE = /^https:\/\/(sp\.csxylic\.com\/|silverpalacearchive\.com\/|github\.com\/mc-ctrl\/SilverPalaceWiki\/)/;
 
-const json = (rel) => JSON.parse(readFileSync(new URL(rel, ROOT), 'utf8'));
+export const json = (rel) => JSON.parse(readFileSync(new URL(rel, ROOT), 'utf8'));
 /** Markdown escapes removed: a backslash before ASCII punctuation. */
-const unesc = (s) => s.replace(/\\([!-/:-@[-`{-~])/g, '$1');
+export const unesc = (s) => s.replace(/\\([!-/:-@[-`{-~])/g, '$1');
 /** A record text as a table cell shows it: its lines joined by spaces. */
 const cell = (t) => t.split('\n').filter((x) => x.trim()).join(' ');
 /** A record text as a block quote gives it back: blank lines between paragraphs. */
 const para = (t) => t.replace(/\n\s*\n/g, '\n\n');
 
-function parse(text) {
+export function parse(text) {
 	const m = /^---\n([\s\S]*?)\n---\n/.exec(text);
 	const front = m ? m[1] : '';
 	const body = m ? text.slice(m[0].length) : text;
@@ -52,7 +52,7 @@ function parse(text) {
 }
 
 /** The sections of a body under each heading of `level` (2: `## `), by heading text. */
-function sections(lines, level) {
+export function sections(lines, level) {
 	const mark = '#'.repeat(level) + ' ';
 	const out = [];
 	let cur = null;
@@ -91,7 +91,6 @@ function blockquotes(lines) {
 }
 
 export function checkGametext(fail) {
-	if (!existsSync(new URL('records/gametext.json', ROOT))) return;
 	const g = json('records/gametext.json');
 	const names = json('records/community-names.json');
 	const formOf = Object.fromEntries(Object.entries(names.detective_forms).filter(([k]) => !k.startsWith('_')));

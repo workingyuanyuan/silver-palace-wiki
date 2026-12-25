@@ -40,12 +40,12 @@ follow the second they rest on. A comparison of tier lists needs two independent
 """
 
 import json
-import os
 import re
-import shutil
-import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_gametext import cc  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src' / 'content' / 'docs'
@@ -88,7 +88,6 @@ FIELDS = {
     'build': {'motive', 'suit', 'catalyst', 'stats', 'revelation', 'skills', 'dupes', 'note'},
 }
 VOC = [('影片', '视频'), ('伺服器', '服务器'), ('機率', '概率')]  # Taiwan wording -> mainland, before tw2s
-GAME = {'en': 'Silver Palace', 'zh-tw': '《白銀之城》', 'zh-cn': '《白银之城》', 'ja': '『白銀の城』', 'ko': '〈실버 팰리스〉'}
 
 T = {
     'en': dict(
@@ -258,28 +257,6 @@ def bare(name):
 
 
 # ---------------------------------------------------------------- OpenCC
-
-_CC = {}
-
-
-def cc(config):
-    """OpenCC s2tw / tw2s; without the module, run this script again under uv with it."""
-    if config not in _CC:
-        try:
-            from opencc import OpenCC
-        except ImportError:
-            if os.environ.get('BUILD_COMMUNITY_UV'):
-                die('no opencc module even under uv')
-            uv = shutil.which('uv')
-            if not uv:
-                die('needs the opencc module: uv run --with opencc-python-reimplemented python3 pipeline/build_community.py')
-            env = {**os.environ, 'BUILD_COMMUNITY_UV': '1'}
-            r = subprocess.run([uv, 'run', '--quiet', '--no-project', '--with', 'opencc-python-reimplemented',
-                                'python3', '-I', str(Path(__file__).resolve()), *sys.argv[1:]], env=env)
-            sys.exit(r.returncode)
-        _CC[config] = OpenCC(config)
-    return _CC[config]
-
 
 def to_zh_cn(s):
     """zh-tw sentence -> zh-cn: mainland wording, then tw2s, placeholders kept."""

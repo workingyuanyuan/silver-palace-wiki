@@ -19,7 +19,6 @@ const hasFacts = Boolean(data.lastVerified && data.sources);
 // Chinese and Japanese take full-width punctuation; English and Korean take Latin punctuation.
 const cjk = ['zh-TW', 'zh-CN', 'ja'].includes(localeOf(id).lang);
 const p = cjk ? { sep: '：', stop: '。', list: '、' } : { sep: ': ', stop: '. ', list: ', ' };
-const sep = p.sep;
 // The same page in the other languages: a reader that starts on the English home page
 // and gets a question in Korean finds the Korean page from here.
 const existing = new Set((await getCollection('docs')).map((e) => pageId(e.id)));
@@ -42,7 +41,6 @@ const agentNote = hasFacts
 <p class="not-content answer">{data.description}</p>
 </>}
 {!hasFacts && <div class="not-content not-found">
-{/* TODO: give a real page address as the example once the character pages exist. */}
 <p>Page addresses use lower-case English names: <code>/characters/</code>. 頁面網址使用小寫英文名稱。<span lang="ja">ページのアドレスは小文字の英語名です。</span> <span lang="ko">페이지 주소는 소문자 영어 이름입니다.</span></p>
 <ul>
 	{LOCALES.map((locale) => (
@@ -90,12 +88,12 @@ const agentNote = hasFacts
 			<>
 				<dt>{t.art}</dt>
 				<dd>
-					{t.artBy}{sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
+					{t.artBy}{p.sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
 				</dd>
 			</>
 		)
 	}
-	<dt>{t.markdown}</dt>
+	<dt>Markdown</dt>
 	<dd><a href={withBase(mdPath(id))}>{mdPath(id)}</a></dd>
 	<dt>{t.allPages}</dt>
 	<dd class="outputs"><a href={withBase(llmsPath(localeOf(id)))}>{llmsPath(localeOf(id))}</a>{p.list}<a href={withBase('/index.json')}>/index.json</a></dd>

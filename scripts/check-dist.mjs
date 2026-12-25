@@ -14,9 +14,8 @@
 //  6. Language parity: every language has the same pages, dates, sources, names, code
 //     blocks and link targets. No language is partial: a Starlight English fallback at
 //     another language's address is an HTML page without a content entry and fails.
-//  7. Bundles: each language's llms-small.txt carries every page's answer and caveat, and
-//     llms-full.txt those of every page that inFullBundle keeps; a hidden pointer to the
-//     Markdown twin survives extraction.
+//  7. Bundles: each language's llms-full.txt and llms-small.txt carry every page's
+//     answer and caveat; a hidden pointer to the Markdown twin survives extraction.
 //  8. llms.txt: notes, bundles and other languages within the first 5,000 characters.
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
@@ -46,10 +45,10 @@
 // index.json, bundles, other languages) run on every page every time.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase, inFullBundle } from '../src/lib/site.mjs';
+import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages } from '../src/lib/content-index.mjs';
 import { checkFound, headFacts } from './check-found.mjs';
@@ -65,12 +64,7 @@ const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
-const SECTIONS = ['characters', 'versions', 'systems', 'community'].filter(hasPage);
-// Section index pages that the home page links within its first 5,000 extracted characters, in
-// every language where they exist; each lists the pages of its section. Add each index page as
-// its section is written.
-const INDEX_PAGES = ['characters', 'versions', 'systems', 'community'];
+const SECTIONS = ['characters', 'versions', 'systems', 'community'];
 
 // Each language's page cites its own language's edition of an official notice or page
 // (`/<lang>/newsDetail?id=<n>`, `/<lang>/roles`): the notice has another id in each language,
@@ -231,7 +225,7 @@ function checkPageHtml({ id, data, mine }) {
 		}
 		const head = turndown.turndown(article?.content ?? '').slice(0, LIMIT);
 		const prefix = id === 'index' ? '' : id + '/';
-		for (const ix of INDEX_PAGES) {
+		for (const ix of SECTIONS) {
 			const ixId = prefix + ix;
 			if (!mine.includes(ixId)) continue;
 			const link = [`(${withBase(htmlPath(ixId))})`, `(${SITE}${htmlPath(ixId)})`];
@@ -383,21 +377,13 @@ async function main() {
 	};
 
 	// Every HTML file in dist must belong to a known page (or be the 404 page).
-	function htmlFiles(dir) {
-		return readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-			e.isDirectory()
-				? e.name.startsWith('_') || e.name === 'pagefind'
-					? []
-					: htmlFiles(join(dir, e.name))
-				: e.name.endsWith('.html')
-					? [relative(DIST, join(dir, e.name)).replace(/\\/g, '/')]
-					: []
-		);
-	}
+	const htmlFiles = readdirSync(DIST, { recursive: true })
+		.map((f) => f.replace(/\\/g, '/'))
+		.filter((f) => f.endsWith('.html') && !/(^|\/)(_[^/]*|pagefind)\//.test(f));
 	const expectedHtml = new Set(pages.map((p) => fileOf(p.id)));
 	/** Work for the threads: each item with the key of its cached result. */
 	const work = [];
-	for (const file of htmlFiles(DIST)) {
+	for (const file of htmlFiles) {
 		if (file === '404.html' || expectedHtml.has(file)) continue;
 		fail(file, 'HTML page without a content entry (a Starlight fallback for a page its language lacks?)');
 	}
@@ -427,7 +413,7 @@ async function main() {
 		// 1. Pairing, 7. Bundles
 		if (!llmsTxt.get(localeOf(id)).includes(SITE + mdPath(id))) failHere(id, `Markdown twin not listed in ${llmsPath(localeOf(id))}`);
 		if (!listedTwins.has(SITE + mdPath(id))) failHere(id, 'page not listed in index.json');
-		for (const set of inFullBundle(id) ? ['full', 'small'] : ['small']) {
+		for (const set of ['full', 'small']) {
 			for (const t of [data.description, data.caveat]) {
 				if (!inBundle(localeOf(id), set, normalize(String(t)))) failHere(id, `answer or caveat missing from ${bundlePath(localeOf(id), set)}`);
 			}
@@ -448,9 +434,8 @@ async function main() {
 		// contract). The community index, tier list and beginner page are about a set and keep it.
 		{
 			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
 			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && (/^(characters|versions)\/./.test(bare) || /^community\/(?!tier-list$|beginner$)./.test(bare))) {
+			if (home && (/^(characters|versions)\/./.test(bareId(id)) || /^community\/(?!tier-list$|beginner$)./.test(bareId(id)))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
@@ -534,9 +519,7 @@ async function main() {
 	for (const locale of LOCALES) {
 		const name = llmsPath(locale);
 		const head = llmsTxt.get(locale).slice(0, LIMIT);
-		// The community note (src/lib/llms.mjs) once the section has a page.
-		const notes = [...LLMS_NOTES[locale.lang].notes, ...(SECTIONS.includes('community') ? [LLMS_NOTES[locale.lang].community] : [])];
-		for (const note of notes) {
+		for (const note of [...LLMS_NOTES[locale.lang].notes, LLMS_NOTES[locale.lang].community]) {
 			if (!head.includes(note)) fail(name, `a note is not within the first ${LIMIT} characters`);
 		}
 		const links = [
