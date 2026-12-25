@@ -91,7 +91,6 @@ function blockquotes(lines) {
 }
 
 export function checkGametext(fail) {
-	if (!existsSync(new URL('records/gametext.json', ROOT))) return;
 	const g = json('records/gametext.json');
 	const names = json('records/community-names.json');
 	const formOf = Object.fromEntries(Object.entries(names.detective_forms).filter(([k]) => !k.startsWith('_')));
