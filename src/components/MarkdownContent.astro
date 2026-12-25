@@ -19,7 +19,6 @@ const hasFacts = Boolean(data.lastVerified && data.sources);
 // Chinese and Japanese take full-width punctuation; English and Korean take Latin punctuation.
 const cjk = ['zh-TW', 'zh-CN', 'ja'].includes(localeOf(id).lang);
 const p = cjk ? { sep: '：', stop: '。', list: '、' } : { sep: ': ', stop: '. ', list: ', ' };
-const sep = p.sep;
 // The same page in the other languages: a reader that starts on the English home page
 // and gets a question in Korean finds the Korean page from here.
 const existing = new Set((await getCollection('docs')).map((e) => pageId(e.id)));
@@ -90,7 +89,7 @@ const agentNote = hasFacts
 			<>
 				<dt>{t.art}</dt>
 				<dd>
-					{t.artBy}{sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
+					{t.artBy}{p.sep}{data.art.map((item, i) => <>{i > 0 && p.list}<a href={item.url}>{item.title}</a></>)}
 				</dd>
 			</>
 		)
