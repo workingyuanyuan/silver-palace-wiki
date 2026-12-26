@@ -1,12 +1,12 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 13 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 14 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-19; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -35,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1qhUVzuE8a/
 ---
 
 ## Role and rating
@@ -89,6 +91,11 @@ sources:
 | --- | --- |
 | Reason | The creator calls her an Ignis direct-damage dealer who can either break toughness for [Cinderella](/characters/cinderella/) (削韧辅) or carry as main damage dealer herself, with a different gear set for each. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator considers her worth building for everyone: a solid main DPS for a second team, and an excellent secondary DPS in a [Cinderella](/characters/cinderella/) team. |
+| Tip | In replies the creator admits that her numbers are on the low side and that, for all the effort, she falls short of a casually played Detective. |
+
 ## Pulls
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
@@ -126,6 +133,10 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | As with [Rex](/characters/rex/), Resonance Effect DMG dominates, but skill levels speed up its build-up, so max her skills when resources allow. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
 
 ## Motives and gear
 
@@ -181,6 +192,15 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | Tip | Motive: The Ordinance Mystery first, then The Doppelganger Mystery; other Motives reach only about 70%, so use what you have early but get a The Ordinance Mystery to build her properly. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Motive | The Ordinance Mystery, The Curiosity Mystery, The Hunted Hunter Mystery, The Lucidity Mystery, The Coin Mystery |
+| Gear set | Illusion of Life |
+| Catalyst | Concentrated Nitric Acid, Blaze Salts, Galmei |
+| Epiphanies | 直到死亡分离我们 |
+| Substats | 技能等级、技能伤害、谐振暴击倍率、谐振暴击、攻击力 |
+| Note | The creator ranks Standard Attack and Ultimate equal. Standard Attack is worth levels even if you never use it, because she performs many Executions. In a reply the creator lowered the priority of the Skill damage substat a little. |
 
 ## Teams and rotations
 
@@ -253,6 +273,19 @@ sources:
 | Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) |
 | Note | The team picture shows Cordelia and Firtho; the summary card gives the build of Feys instead and says to take Tinsley as suppressor if you have her, otherwise Cordelia. Entry order on the card: Morgane, then the support, then the suppressor, then the Resonance main damage dealer. On the card: Alf: The Ordinance Mystery or The Curiosity Mystery, Epiphanies 直到死亡分离我们, Illusion of Life, sub-stats Resonance crit rate, Resonance crit damage, All Skill Level, basic attack level; Tinsley: The Unrecognised Gear Mystery, Epiphanies 圣骑士之歌, Centuries of Wisdom; Cordelia: The Adolescence Mystery, Epiphanies 红舞鞋 or 奉承与真心, Cogs of the City; Feys: The Clever Tricks Mystery, Epiphanies 钻石项链, Retainer's Code, no sub-stat requirement. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Tip | The creator replied that [Tinsley](/characters/tinsley/) works very well with her in the team's second slot. |
+| Tip | Asked whether [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) should be the fourth member beside [Cordelia](/characters/cordelia/) and [Cynthia II](/characters/cynthia-ii/), the creator chose [Gratia](/characters/gratia/) for her damage buff. |
+
+### Alf team
+
+|  | 卡比恶灵 (2026-12-19) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | The creator presents it as a team of three free characters to spare resources. A fourth such as Firtho or Feys helps when the Ultimate charge falls short. Catalyst on the chart: Cordelia Wolframite and Lotus Agate, Cynthia II Asphaltnium and Fluorescent Uranium. |
+| Rotation | hold Skill → Dodge → Charged Skill → Ultimate → Charged Skill (Slide six times (hold Skill, dodge at once) before the first charged skill. Do not open with Ultimate; use it to cut the recovery); Cynthia II: Skill → Ultimate → hold basic attack (Switch out as the hold begins, without waiting for the hit); Cordelia: Ultimate → hold basic attack (Switch out once the charge starts); basic attack string → hold Skill → Dodge → Charged Skill (Attack until the gauge is refilled, then slide six times); Cynthia II: Skill (It need not hit; it times the return so that Alf enters with Tactical Assault); Tactical Assault → hold Skill → Dodge → Charged Skill (Six slides again); Cordelia: Skill → Standard Attack → Parry → Standard Attack (No need to finish the string: return to Alf as soon as the Reactor is full and start over). The creator's principle is to give Alf as much Reactor energy as possible, and every Execution as well. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -280,3 +313,9 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says her skill loop runs a little long, so she suits swap-rotation teams: once her loop ends, [Cinderella](/characters/cinderella/) has her Ultimate again and switches back in to burst. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Tip | The creator calls the endless slide her best play: hold Skill, tap dodge at once to cut the shot, and repeat. Since she is dodging almost throughout, she is nearly always invulnerable. |
+| Tip | The creator warns of two details: constant dodging drains stamina fast, and the long recovery after her charged Skill cannot be dodged out of, so cut it with Ultimate or by switching characters. |
+| Tip | Asked about playing her in simplified mode, the creator called the gap to the slide enormous: with it, she plays like a 6★. |

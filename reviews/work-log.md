@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-26: four Bilibili guides from the guide watch
+
+- 107 candidates. Taken: BV1n7SKzfE9U (I啊对对对I, Red Rose), BV1J4mXzHEhn (黑礼服え, Cynthia II), BV1qhUVzuE8a (卡比恶灵, Alf and Cordelia), BV1GVUkz5ETf (卡比恶灵, Firtho, Feys and the Detective); 66 claims on 7 pages in five languages. 31 declined (`records/community/seen.json`); 72 left unrecorded for a later run. 卡比恶灵 and I啊对对对I added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, speech, frames, the pinned comments and the creators' replies.
+- Checked by Gemini through `agy`: the 53 claims from the videos against the video itself, 42 ok, 11 partly, none wrong. Five of the 11 reworded and read again, all ok; one more narrowed to the creator's condition (Red Rose's third gear set) and not read again; the other five kept, since the part in doubt lies elsewhere in the same video. The 13 claims from comments, and two notes that gained a sentence from one, checked against the comment text: 13 ok, 2 partly, both reworded and read again, ok.
+- Prose reader (Claude Sonnet via `claude -p`): 270 units, one flagged and accepted (a substat cell whose table header names the creator). `pnpm verify` passes.
+
 ## 2026-12-25: Challenges, gifts, Reactor rules, Implement slots and access paths from WikiOutput
 
 - Surveyed the pinned `mc-ctrl/SilverPalaceWiki` WikiOutput (fafb3bf4dd, client 1.0.0.41) against the site. Decided for the owner by three advisors (Claude Fable, Gemini via agy, GPT via Codex), all agreeing: a Systems page `challenges` (reward preview only, not the legacy drop table that disagrees in 80 of 156 stages), a Systems page `gifts` and a Gifting Guide on each character page, the Reactor rules on `catalysts` as facts (help text not quoted), the Implement slots on `gear-sets`; no page yet for enemies (no stats, equal resistances, lore text), achievements, tutorials or Thought Experiment (two of three modes dated). The advisors' per-Crisis-Level table on `character-progression` was not added: its character level caps repeat the ascension table, and the team level it also gives has no client word; the Reactor Power cap per Crisis Level is on `catalysts`.

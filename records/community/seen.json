@@ -474,6 +474,14 @@
    "reason": "a review of the game, no play advice"
   },
   {
+   "id": "BV1BPUczuEeG",
+   "published": "2026-12-14",
+   "decided": "2026-12-26 08:04",
+   "creator": "一条壶",
+   "title": "【白银之城】全高危人员点位跟跑攻略（大世界反应釜催化剂获取 全12个）",
+   "reason": "a collection route, not a guide of the kind the section carries"
+  },
+  {
    "id": "BV1BeCDzPECi",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -570,6 +578,14 @@
    "reason": "a walkthrough of one story case and its endings, not tier, team, build or pull advice"
   },
   {
+   "id": "BV1XfCmzJEJF",
+   "published": "2026-12-14",
+   "decided": "2026-12-26 08:04",
+   "creator": "Throne_ICE",
+   "title": "【白银之城】从入门讲解到伤害乘区论！公测最全最深度的白银之城战斗系统教学，角色配队、反应釜、养成解析、伤害乘区论一站式全学会！战斗系统，我已解明！",
+   "reason": "a general combat-mechanics video, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
    "id": "BV1ekCDzZEaK",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -618,6 +634,14 @@
    "reason": "a crash problem on one brand of phone, not play advice"
   },
   {
+   "id": "BV1nuCQzgEvK",
+   "published": "2026-12-14",
+   "decided": "2026-12-26 08:04",
+   "creator": "小宇热游解说",
+   "title": "小宇4K【白银之城】DLSS 5 最高画质 公测全流程游玩解说",
+   "reason": "a playthrough recording, not a guide"
+  },
+  {
    "id": "BV1pTCQzrEb8",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -642,12 +666,28 @@
    "reason": "explains the damage formula: a lead for the fact pages, which a community run does not change; the creator corrected it in BV1J9UTzFEyg"
   },
   {
+   "id": "BV1yPC9zHE4b",
+   "published": "2026-12-14",
+   "decided": "2026-12-26 08:04",
+   "creator": "一曲zz",
+   "title": "【白银之城】集群噩梦历史重现！5分钟全收集快速跟跑！！",
+   "reason": "a collection route, not a guide of the kind the section carries"
+  },
+  {
    "id": "BV1zhCDzTEQu",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
    "creator": "卡特亚",
    "title": "【白银之城】公测体验如何？灰姑娘冲锋！全流程公测开荒实机演示！来看看白银之城到底效果如何",
    "reason": "a recorded first playthrough of launch day (5 h), not a guide"
+  },
+  {
+   "id": "BV129Uwz9EAu",
+   "published": "2026-12-15",
+   "decided": "2026-12-26 08:04",
+   "creator": "gosongs",
+   "title": "【三国杀一将成名】很多人不敢说如果入坑新杀第一步是学会精策，那么第二步就是学会怎么养将灵。",
+   "reason": "a guide to another game (三国杀)"
   },
   {
    "id": "BV1SSUPzNEdW",
@@ -682,6 +722,22 @@
    "reason": "explains the combat system: a lead for the fact pages, which a community run does not change"
   },
   {
+   "id": "BV1kUUTzYE6S",
+   "published": "2026-12-15",
+   "decided": "2026-12-26 08:04",
+   "creator": "钻石蘑菇Yume",
+   "title": "【白银之城】拒绝刮痧！谐振伤害是啥？出伤机制&角色培养详解！",
+   "reason": "a general combat-mechanics video, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
+   "id": "BV1wFUAzDEM4",
+   "published": "2026-12-15",
+   "decided": "2026-12-26 08:04",
+   "creator": "又肝又氪ya",
+   "title": "【白银之城】公测版本 支线任务合集 奇案推演/业务拓展/轶闻任务等",
+   "reason": "a quest walkthrough, not a character guide"
+  },
+  {
    "id": "BV1xWUMzzEXr",
    "published": "2026-12-15",
    "decided": "2026-12-18 07:33",
@@ -714,12 +770,52 @@
    "reason": "a combat clip (1:34) with no play advice"
   },
   {
+   "id": "BV18Xm1znEDR",
+   "published": "2026-12-16",
+   "decided": "2026-12-26 08:04",
+   "creator": "德鲁伊的故乡",
+   "title": "白银之城爆肝3天38级依然0限定，这游戏不氪金能玩吗？分享下一路走过来遇到的大坑！",
+   "reason": "a review of the game, not a guide"
+  },
+  {
+   "id": "BV18jUMz5Efk",
+   "published": "2026-12-16",
+   "decided": "2026-12-26 08:04",
+   "creator": "茕希希",
+   "title": "【白银之城】坊间流言全收集",
+   "reason": "a collection route, not a guide of the kind the section carries"
+  },
+  {
+   "id": "BV1PSm2zGEhH",
+   "published": "2026-12-16",
+   "decided": "2026-12-26 08:04",
+   "creator": "星尘STDU",
+   "title": "【魂游金曲】环塔中心地下水道：二游箱庭地图设计又一癫疯作品",
+   "reason": "commentary on map design, not a guide"
+  },
+  {
    "id": "BV1aZmSzYEMJ",
    "published": "2026-12-16",
    "decided": "2026-12-18 07:33",
    "creator": "",
    "title": "",
    "reason": "a review of the game's progression, no play advice"
+  },
+  {
+   "id": "BV1bLUKzTE7a",
+   "published": "2026-12-16",
+   "decided": "2026-12-26 08:04",
+   "creator": "HasaraNeKo",
+   "title": "《白银之城》启示洗词条机制详解！同样洗10次，双暴概率竟相差2.72倍？",
+   "reason": "a video on the odds of rerolling substats, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
+   "id": "BV1caUMzPECs",
+   "published": "2026-12-16",
+   "decided": "2026-12-26 08:04",
+   "creator": "VColour_",
+   "title": "【白银之城】水池魅影支线攻略",
+   "reason": "a quest walkthrough, not a character guide"
   },
   {
    "id": "BV1jnm2zwEyk",
@@ -736,6 +832,158 @@
    "creator": "",
    "title": "",
    "reason": "a combat clip (1:52) with no play advice"
+  },
+  {
+   "id": "BV1zUmQz7E5J",
+   "published": "2026-12-17",
+   "decided": "2026-12-26 08:04",
+   "creator": "波爾拉",
+   "title": "骑马比赛焚诀，每张地图技巧详解【白银之城】",
+   "reason": "a horse-racing minigame guide, not a character or progression guide"
+  },
+  {
+   "id": "BV1fPUYzbEj6",
+   "published": "2026-12-18",
+   "decided": "2026-12-26 08:04",
+   "creator": "在下油甘",
+   "title": "【白银之城】1.0任务合集攻略（慢速持续更新中）",
+   "reason": "a quest walkthrough, not a character guide"
+  },
+  {
+   "id": "BV19dUGzAEGv",
+   "published": "2026-12-19",
+   "decided": "2026-12-26 08:04",
+   "creator": "葫闹",
+   "title": "白银之城官方动态重大优化与福利承诺！聊聊自选怎么选、官方说了什么",
+   "reason": "news or commentary on official notices, not a guide"
+  },
+  {
+   "id": "BV1CjUVzUEpm",
+   "published": "2026-12-19",
+   "decided": "2026-12-26 08:04",
+   "creator": "爱甜品的肥伦",
+   "title": "小美人鱼阿芙是从猫变成人？液态白银的人鱼现象究竟是什么？阿芙会杀害她的王子吗？【白银之城】",
+   "reason": "story and lore commentary, not a guide"
+  },
+  {
+   "id": "BV1amULzKEpu",
+   "published": "2026-12-19",
+   "decided": "2026-12-26 08:04",
+   "creator": "白衣问道",
+   "title": "白银之城道歉公告梳理！30抽+双五星自选+全面优化+未来展望！",
+   "reason": "news or commentary on official notices, not a guide"
+  },
+  {
+   "id": "BV1k4U7ztE6n",
+   "published": "2026-12-19",
+   "decided": "2026-12-26 08:04",
+   "creator": "崇宫九月-单推赛伊版",
+   "title": "以防你不知道可以不攻击感化厄什栗",
+   "reason": "a clip of a boss fight curiosity, not a guide"
+  },
+  {
+   "id": "BV1wkU5zDEcT",
+   "published": "2026-12-19",
+   "decided": "2026-12-26 08:04",
+   "creator": "饿的薛订猫",
+   "title": "【白银之城】压制角色的相关属性与机制解析，为什么汀思黎不要双暴伤害也那么高",
+   "reason": "a general combat-mechanics video, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
+   "id": "BV1HTUjzpEEG",
+   "published": "2026-12-20",
+   "decided": "2026-12-26 08:04",
+   "creator": "春日野悠乀",
+   "title": "仙战私服遭全面爆破打击！灵境套偷跑引策划集体破防，解包违法问题科普【闲侃】",
+   "reason": "news about another game, not a guide"
+  },
+  {
+   "id": "BV1MbU5z8EkC",
+   "published": "2026-12-20",
+   "decided": "2026-12-26 08:04",
+   "creator": "葫闹",
+   "title": "白银之城爆肝七天，提一些提高游戏体验的建议和细节",
+   "reason": "suggestions to the developer, not a guide"
+  },
+  {
+   "id": "BV1TDUpz7Ewi",
+   "published": "2026-12-20",
+   "decided": "2026-12-26 08:04",
+   "creator": "晴奈子Senako",
+   "title": "败犬青梅就应该配最顶级的木头啊！【白银之城】",
+   "reason": "story and lore commentary, not a guide"
+  },
+  {
+   "id": "BV1YwSczeEeQ",
+   "published": "2026-12-21",
+   "decided": "2026-12-26 08:04",
+   "creator": "冰爽果冻鱼",
+   "title": "以防你不知道...其实白银之城打牌只需要一张一张的打就能赢",
+   "reason": "a card minigame tip, not a character or progression guide"
+  },
+  {
+   "id": "BV1y8U9zwEc7",
+   "published": "2026-12-21",
+   "decided": "2026-12-26 08:04",
+   "creator": "爱甜品的肥伦",
+   "title": "小红帽是女王？绊生才是白雪公主？八个开服童话一口气解析。“安徒生”的真正目的——用童话改写命运。",
+   "reason": "story and lore commentary, not a guide"
+  },
+  {
+   "id": "BV1WhSNzcEJu",
+   "published": "2026-12-22",
+   "decided": "2026-12-26 08:04",
+   "creator": "老伙子好老火",
+   "title": "【白银之城】蓝蓝的厄什栗换装剧情，厄什栗果然就是灰姑娘本娘吧！（换衣间还有隐藏宝箱和换衣对话）",
+   "reason": "a recording of a story scene, not a guide"
+  },
+  {
+   "id": "BV1mPUCzuEgK",
+   "published": "2026-12-22",
+   "decided": "2026-12-26 08:04",
+   "creator": "老懂是我了_DongGaming",
+   "title": "二游新游大横评！白银之城剧情好风评飙升？因缘精灵意外黑马！蓝色星原差强人意？异环，终末地稳健！无限大，归环紧随其后！星铁原神绝区零鸣潮老游戏！二次元游戏大逃杀？",
+   "reason": "a comparison of several games, not a guide"
+  },
+  {
+   "id": "BV1mqSwzbEQH",
+   "published": "2026-12-22",
+   "decided": "2026-12-26 08:04",
+   "creator": "苦雪的清心花凉糕Suki",
+   "title": "白银之城1.0支线任务攻略（已完结）｜市民差事/谜案拾遗/奇案推演/遗闻轶事｜爱与凋零/贵妇杀人事件/下水道的怪物/同壶异命/红毒之源/爱戮者的聚会/夫人的扇子",
+   "reason": "a quest walkthrough, not a character guide"
+  },
+  {
+   "id": "BV1wbU6zxEEM",
+   "published": "2026-12-22",
+   "decided": "2026-12-26 08:04",
+   "creator": "一曲zz",
+   "title": "【白银之城】卡级必看！大世界隐藏任务！天外飞物剧情全程跟跑讲解！快速一图流评论自取！",
+   "reason": "a quest walkthrough, not a character guide"
+  },
+  {
+   "id": "BV1CnUSzXERV",
+   "published": "2026-12-23",
+   "decided": "2026-12-26 08:04",
+   "creator": "咖啡不喝咖啡-",
+   "title": "【白银之城】近期社区争议解答，纯干货，不够干你来干我（评论区大乱斗的来）",
+   "reason": "community controversy commentary, not a guide"
+  },
+  {
+   "id": "BV1JLUXzXEN9",
+   "published": "2026-12-23",
+   "decided": "2026-12-26 08:04",
+   "creator": "咖啡不喝咖啡-",
+   "title": "开服首期深渊保送焚决，以及社区热门争议分析",
+   "reason": "community controversy commentary, not a guide"
+  },
+  {
+   "id": "BV1xcUDzsEiv",
+   "published": "2026-12-24",
+   "decided": "2026-12-26 08:04",
+   "creator": "狮子男巫Leo",
+   "title": "养成党的噩梦！《白银之城》会惩罚每一个认真探索地图的玩家",
+   "reason": "criticism of exploration and progression, not a guide"
   }
  ]
 }
