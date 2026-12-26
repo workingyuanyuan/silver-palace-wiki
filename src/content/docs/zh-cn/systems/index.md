@@ -27,6 +27,8 @@ sources:
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json
+  - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/enemies.json"
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json
 ---
 
 | 系统 | 简述 |
@@ -43,6 +45,7 @@ sources:
 | [角色养成](/zh-cn/systems/character-progression/) | 每名角色六次突破、技能等级上限 10 与 12 个天赋节点[^4] |
 | [养成材料](/zh-cn/systems/upgrade-materials/) | 依身份区分的 27 种技能与天赋材料，以及各角色的突破材料[^4] |
 | [历练](/zh-cn/systems/challenges/) | 26 组共 156 个关卡，各关的危情等级与奖励[^5] |
+| [敌人](/zh-cn/systems/enemies/) | 89 条敌人基础数值与各等级倍率[^7] |
 | [礼物](/zh-cn/systems/gifts/) | 27 种可提升默契的礼物，以及偏好各礼物的角色[^6] |
 
 [^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-motives.json)
@@ -51,3 +54,4 @@ sources:
 [^4]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-talents.json)
 [^5]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
 [^6]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json)
+[^7]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json)

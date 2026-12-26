@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-26: enemies and Challenge stats
+
+- Codex generated five editions from SilverPalaceWiki 28dd237da4 (client 1.0.0.41). The source update is a separate change.
+- Two independent GPT-6.2 Sol readers checked the records and implementation. The source comparison covered all 102 public templates, 13 with missing stats, all 120 growth rows and 300 stage entries across 156 Challenges. Recomputing from the variant, growth and scale matched all 900 four-place values and 900 panel integers. The five Markdown editions and their built twins matched all 4,500 stage stat cells and 20 non-default multiplier notes.
+- Claude Haiku reviewed 220 new or remasked prose units across the edits with no flags. Cold verification passed for 310 pages and their Markdown twins. Local Chromium checks followed the Systems links at 390 and 1440 pixels.
+
 ## 2026-12-26: both data pins moved (lab a64e64f80d, SilverPalaceWiki 28dd237da4)
 
 - `pnpm upstream` reported new game data (a64e64f80d, pinned c363fb4df5) and the game text source moved (28dd237da4, pinned fafb3bf4dd). An unattended run (Claude Opus 5.6) compared every file of both pins field by field. Lab: seven of the eight files are equal; `release-talents.json` differs in one `skillReactorAffixes` entry (1003), which the pipeline does not read. SilverPalaceWiki: `motives.json`, `equipment.json`, `reactor.json` and `items.json` are equal; `characters.json` gains three timing fields per attack, `dungeons_wiki_data.json` enemy stats and their scales, none of which the pipeline reads. The game versions stay 1.0.0.25 and 1.0.0.41.
