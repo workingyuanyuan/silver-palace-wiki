@@ -6,8 +6,8 @@ aliases:
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え (Bilibili, published 2026-12-12 to 2026-12-17; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -20,8 +20,6 @@ sources:
     url: https://www.bilibili.com/video/BV1L8CdzGEKK/
   - title: "【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！ (Bilibili, 春风满马, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSErW/
-  - title: "【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析 (Bilibili, 黑礼服え, 2026-12-14)"
-    url: https://www.bilibili.com/video/BV11ZCDzmES1/
   - title: "【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！ (Bilibili, 卡特亚, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1oSCmzxE9r/
   - title: "来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？ (Bilibili, 老懂是我了_DongGaming, 2026-12-14)"
@@ -46,6 +44,8 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流 (Bilibili, 黑礼服え, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1J4mXzHEhn/
 ---
 
 ## Role and rating
@@ -76,10 +76,6 @@ sources:
 |  | 春风满马 (2026-12-14) |
 | --- | --- |
 | Reason | The creator calls her the strongest support: given free to everyone at launch, very versatile on her own, she raises your team's damage and the damage enemies take. |
-
-|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
-| --- | --- |
-| Tip | The creator places [Cynthia II](/characters/cynthia-ii/) as a universal support who fits any team and can go in the fourth slot without a second thought. |
 
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
@@ -119,15 +115,19 @@ sources:
 | --- | --- |
 | Tip | The creator rates [Cynthia II](/characters/cynthia-ii/) as a very good support: she puts a debuff on enemies, raises her teammates' damage, and her Passive lets teammates block one hit, so she keeps them alive too. |
 
-## Pulls
-
-|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
+|  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
-| Advice | If [Cynthia II](/characters/cynthia-ii/) comes from the beginner banner, the creator says not to be disappointed: 本性 1 is a real gain, and she is the standard support that keeps its value best. |
+| Reason | The creator calls her a general damage support who fits the fourth slot of any team, whether the direct-damage teams of the Detective and [Cinderella](/characters/cinderella/) or the Resonance teams of [Alf](/characters/alf/) and [Rex](/characters/rex/), and warns against playing her as the main DPS just because she is 5★. |
+
+## Pulls
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | 本性 1, 本性 3 and 本性 5 are team buffs: a bonus if you get them, not worth forcing. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
+| --- | --- |
+| Tip | The creator finds her usable at 本性 0 and the gains from more copies modest. 本性 2, 本性 4 and 本性 6 add nothing in the test above, though the creator says 本性 2 all but stops her vulnerability debuff from running out in practice. |
 
 ## Level, skills and copies
 
@@ -147,11 +147,6 @@ sources:
 | --- | --- |
 | 本性 1 | Raises the damage enemies take further and greatly raises the whole team's damage ceiling; fits every direct-damage and Resonance team of version 1.0; a must-raise all-rounder. |
 
-| Item | Gain: [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
-| --- | --- |
-| 本性 1 | 重击命中后的易伤 15% → 30% |
-| Measured against | Her base vulnerability after a charged hit |
-
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1ScC2zgECF/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator recommends raising [Cynthia II](/characters/cynthia-ii/) on the grounds of her strength too. |
@@ -164,6 +159,18 @@ sources:
 |  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator says her buff values do not change with skill level, so she works as soon as you get her. |
+
+| Item | Gain: [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
+| --- | --- |
+| 本性 1 | +5.1% |
+| 本性 3 | +5.3% |
+| 本性 5 | +4.9% |
+| Measured against | One held Skill of the Detective, against the previous 本性; team Detective (The Raven's Claws), Cynthia II (亡者归途), Susan, Feys |
+
+|  | 黑礼服え (2026-12-17) |
+| --- | --- |
+| Tip | Since skill levels do not raise her buffs, the creator says she can go without any, even the passive. If her Ultimate charges too slowly, take the branch nodes for charge efficiency; level Skill and Ultimate only if you want damage from her. |
+| Tip | To a viewer whose other guides name 银中剑 as her Epiphanies, the creator replied that there is no Alba main DPS for it to help. |
 
 ## Motives and gear
 
@@ -232,6 +239,13 @@ sources:
 | Epiphanies | 变虫记 |
 | Note | In the Detective's team. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
+| --- | --- |
+| Motive | The Daydream Mystery, The Festival Drinks Mystery, The Sleeping Beauty Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
+| Note | The creator marks The Festival Drinks Mystery and The Sleeping Beauty Mystery as stand-ins until you have The Daydream Mystery, and says a support's Motive needs no levels. |
+
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -265,14 +279,6 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault entry → Skill → hold basic attack → Ultimate → switch (Enter with the Tactical Assault after the survival character, use the Skill, hold Standard Attack, use the Ultimate, and switch out once the Reactor energy is full) |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
-| --- | --- |
-| Tip | The creator says [Cynthia II](/characters/cynthia-ii/) has no special team needs: a direct-damage team built on Skill damage and a Resonance team can both take her for her damage buff. |
-
-|  | 黑礼服え (2026-12-14) |
-| --- | --- |
-| Rotation | Skill (Hit the wheel's judgement three times in a row; after entering with Tactical Assault, a single press is enough); Charged Attack (Throw the bomb onto the target); Ultimate; switch (Once the buffs are stacked) |
-
 |  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
 | --- | --- |
 | Rotation | Tactical Assault entry → Ultimate → hold basic attack → Skill → switch (entering with Tactical Assault gives her the resource at once, so there is no slow build-up with Skill; the held basic attack throws jars that make the enemy take more damage, the Skill leap raises the team's damage; switch once the Reactor energy is full) |
@@ -298,6 +304,28 @@ sources:
 | --- | --- |
 | Tip | In the creator's support comparison (Motive The Daydream Mystery at refinement 1, 本性 0), [Cynthia II](/characters/cynthia-ii/) raises damage by 29.4% for the Detective, 31.5% for [Rex](/characters/rex/), 30.6% for [Cinderella](/characters/cinderella/), 33.2% for [Alf](/characters/alf/), 34.7% for [Bentham](/characters/bentham/) and 33.4% for [Tinsley](/characters/tinsley/). |
 
+### Detective team
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) or [Lorin](/characters/lorin/) or [Tinsley](/characters/tinsley/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Feys](/characters/feys/) or [Susan](/characters/susan/) |
+| Note | Susan takes the last slot when you do not need a survival character. On the team card: Detective (The Raven's Claws) The Doppelganger Mystery, Queen's Divine Right, 最后一叶; Cordelia The Prosperity Mystery, The Pre-Argent Light, 少年的烦恼; Firtho The Heart Rate Mystery, Hippocratic Oath, 亡者归途. |
+| Demo team: Detective (The Raven's Claws), Cynthia II, Cordelia, Firtho | Skill ×3 → Charged Attack → Ultimate (Three presses of Skill stack the buff); Firtho: hold Skill → Ultimate (The hold gives the team ATK); Cordelia: Standard Attack ×2 → Ultimate → Standard Attack → Charged Attack (After Ultimate, tap to the fourth basic hit and hold for the follow-up; switch out as soon as she raises the chainsaw); Detective (The Raven's Claws): Skill → hold Skill → Execution → Ultimate (Empty the bullets first. If the boss is still down, keep attacking and firing). When the Reactor fills, go to Cordelia to break toughness or to a support to renew buffs, depending on what has run out. |
+
+### Cinderella team
+
+|  | 黑礼服え (2026-12-17) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Red Rose](/characters/red-rose/) |
+| Note | The creator treats the survival character as a placeholder for Red Rose, whom they call Cinderella's dedicated support. On the team card: Cinderella The Burning Stone Mystery, Embers and Flame, 灰姑娘; Cordelia The Prosperity Mystery, Flora and Fate, 红舞鞋. |
+
+### Rex team
+
+|  | 黑礼服え (2026-12-17) |
+| --- | --- |
+| Members | [Rex](/characters/rex/) + [Cynthia II](/characters/cynthia-ii/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) |
+| Note | On the team card: Rex The Ordinance Mystery, To Serve and Protect, 魔犬的诅咒; Lorin The Formalism Mystery, Cogs of the City, 人间悲剧; Grimm The Flashbulb Mystery, Séance Whispers, 小办事员之死. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -317,10 +345,6 @@ sources:
 | Tip | The creator also finds her very useful in the roguelike mode (希尔伯特旅馆), where her enemy grouping was missed in the second test. |
 | Tip | Her use: enter, then Skill and Charged Attack in a row; the creator says this raises the damage dealer's total damage by 25%, and her Ultimate keeps grouping enemies. |
 
-|  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
-| --- | --- |
-| Tip | The creator says her controls take getting used to: building her damage buff needs timed presses on a wheel, but the timing is lenient and a couple of runs make it familiar. |
-
 |  | [卡特亚](https://www.bilibili.com/video/BV1oSCmzxE9r/) (2026-12-14) |
 | --- | --- |
 | Tip | Open with a Charged Attack (Sugar is full on entering battle), then use Skill and bounce: two bounces fill the bar and the third spends it on the team buff. One charged attack plus one Skill puts up both buffs. |
@@ -335,3 +359,10 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Tip | In the Detective's team, the creator uses her enhanced Standard Attack and Ultimate and switches out while the Reactor is not full; once it is full, she comes back in for her Skill. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
+| --- | --- |
+| Tip | The creator names the slow stacking of her Skill buff, about 4 seconds, as her biggest flaw. Bringing her in with Tactical Assault fills the gauge at once, so from the second rotation the creator saves a full Reactor for her and gets the buff with a single Skill. |
+| Tip | The creator timed two ways to stack the buff: Skill alone takes about 4 seconds, a full Standard Attack string into Skill about 4.5, so tap Skill when speed matters. |
+| Tip | The creator's second support effect is the vulnerability debuff from her Charged Attack bomb: aim and tap rather than hold to full charge. What counts is that it hits, since a miss applies nothing. |
+| Tip | The creator finds the grouping of her Ultimate good in range and effect but rarely needed: only the daily material stages and the hotel roguelike have many enemies, and the material stages are fine without it. In the roguelike, bringing her for the Ultimate alone is comfortable. |

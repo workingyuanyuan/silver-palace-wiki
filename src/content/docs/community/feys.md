@@ -1,12 +1,12 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 14 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Feys from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -37,6 +37,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1GVUkz5ETf/
 ---
 
 ## Role and rating
@@ -176,6 +178,14 @@ sources:
 | Epiphanies | 钻石项链 |
 | Substats | 绝技准备效率 |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Motive | The Wild Ones Mystery |
+| Gear set | Born With a Silver Spoon |
+| Catalyst | Wolframite, Green Vitriol, Lotus Agate |
+| Epiphanies | 再见，骑士时代 |
+| Note | In the Detective's team, in place of Firtho. |
+
 ## Teams and rotations
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -227,6 +237,14 @@ sources:
 |  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
 | --- | --- |
 | Rotation | basic attack string; Ultimate → Skill (She enters her aiming state); hold basic attack (Hold basic attack until every bullet is spent); Standard Attack → switch (One more basic attack and you can switch straight out) |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Tip | When [Firtho](/characters/firtho/) is needed in a [Cinderella](/characters/cinderella/) team, the creator puts [Feys](/characters/feys/) in her place beside the Detective. The rotation stays easy, but start-up takes about 10 seconds and the cycle is much slower than with [Firtho](/characters/firtho/). |
+
+|  | 卡比恶灵 (2026-12-22) |
+| --- | --- |
+| Opening in the Detective's team | Detective (The Raven's Claws): Ultimate; Ultimate → Skill → hold basic attack → Standard Attack (Keep attacking until the Reactor is full, then switch to Susan. In later cycles, stop after the held attack and return to the Detective) |
 
 ## How to play
 

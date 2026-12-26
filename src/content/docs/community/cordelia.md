@@ -1,13 +1,13 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 19 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 20 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-19; read 2026-12-14, 2026-12-16, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -48,6 +48,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1qhUVzuE8a/
 ---
 
 ## Role and rating
@@ -124,6 +126,10 @@ sources:
 | --- | --- |
 | Reason | A 4-star Ignis Skill breaker (战技压制): the creator says the continuous damage of her chainsaw Stuns enemies fairly fast and speeds up the team's attack rhythm. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator considers her worth building for everyone: good toughness breakers are few in version 1.0, [Tinsley](/characters/tinsley/) is strong but most players lack her, and [Cordelia](/characters/cordelia/) suits [Cinderella](/characters/cinderella/) very well. |
+
 ## Level, skills and copies
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -158,6 +164,10 @@ sources:
 |  | [缥缈群星](https://www.bilibili.com/video/BV1THCRzfEGB/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator's [Cordelia](/characters/cordelia/) does not have 本性 1 unlocked, so players who have not got it need not worry. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Standard Attack > Ultimate > Tactical Assault > Skill |
 
 ## Motives and gear
 
@@ -214,6 +224,15 @@ sources:
 | --- | --- |
 | Tip | Motive: The Love and Death Mystery and The Little Mermaid Mystery have higher base stats, a team ATK buff and an energy stat, which the creator says suit her needs; next are The Adolescence Mystery or The Rite of Awakening Mystery. |
 | Tip | She depends heavily on energy: without [Gratia](/characters/gratia/) in the team, make the last Epiphanies substat Ultimate charge efficiency; if energy is not short, Crit Rate gains slightly more than Ultimate level. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Motive | The Prosperity Mystery, The Rite of Awakening Mystery, The Adolescence Mystery, The Shadowed Cult Mystery |
+| Gear set | Cogs of the City |
+| Catalyst | Wolframite, Lotus Agate |
+| Epiphanies | 苏生的怪物 |
+| Substats | 普攻等级、蓄力伤害、破势伤害、绝技效率、暴击伤害、暴击率、攻击力 |
+| Note | The first three Motive all come from banners; the creator says the 3★ The Shadowed Cult Mystery will do without them. Tactical Assault and Skill can stay unlevelled when resources are short. Catalyst as in the Alf team. The creator replied that 苏生的怪物 is a purple stopgap with no gold version. |
 
 ## Teams and rotations
 
@@ -286,6 +305,11 @@ sources:
 | Tip | The creator says [Cordelia](/characters/cordelia/) is especially good if you happen to have [Cinderella](/characters/cinderella/) (jokingly: her pumpkin carriage becomes a truck). |
 | Tip | Without [Cinderella](/characters/cinderella/) that is fine too: the creator says [Cordelia](/characters/cordelia/) is a strong breaker in her own right and easily makes a finished team (毕业) with the Detective. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator says she fits many teams, best with the two fire main DPS, [Cinderella](/characters/cinderella/) and [Alf](/characters/alf/); the chart also lists the Detective as an option. |
+| Tip | When a viewer objected that she belongs in the [Cinderella](/characters/cinderella/) team and lowers total damage beside [Alf](/characters/alf/), the creator agreed, but added that she is still usable there because the slide's direct damage is not low. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -325,3 +349,8 @@ sources:
 |  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
 | --- | --- |
 | Tip | Bring her in, break the enemy with one full combo, then switch to the main DPS for the burst. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+| --- | --- |
+| Tip | The creator's aim with her is to reach the fourth Standard Attack hit, then hold attack for the chainsaw cut and switch out at once, since she stays to finish it. After Ultimate the next attack is already the fourth hit; after Skill it is the third, which a parry can cut short. |
+| Tip | The creator says her Tactical Assault brings no extra benefit, so there is no need to save Reactor energy for her: switch her in whenever you like. |

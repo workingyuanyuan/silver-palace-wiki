@@ -28,4 +28,4 @@ sources:
 | [Playable characters](/characters/) | 20 at version 1.0, 8 of them 5-star |
 | [Versions](/versions/) | 1.0, with one limited character banner and one limited Motive banner |
 | [Systems](/systems/) | Combat, the seven elements, banners, Truthfinder's Warrant, servers, requirements, Motives, gear sets, Catalysts, character progression, upgrade materials, Challenges and gifts |
-| [Community guides](/community/) | Players' tier lists, beginner advice and 20 character guides, from 39 Bilibili videos |
+| [Community guides](/community/) | Players' tier lists, beginner advice and 20 character guides, from 43 Bilibili videos |

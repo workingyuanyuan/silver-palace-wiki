@@ -30883,6 +30883,1342 @@
      }
     }
    ]
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 45,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls her the best general support in version 1.0 for every main DPS that deals direct damage with ordinary crit, with all of her buffs lasting 50 seconds.",
+    "zh-tw": "創作者稱她是 1.0 版本所有常規直傷主C的通用第一大拐，增益全部持續 50 秒。",
+    "ja": "制作者は、通常の会心で直接ダメージを出すすべてのメインアタッカーにとって、彼女をバージョン1.0で最良の汎用サポートと呼び、バフはすべて50秒続くとする。",
+    "ko": "제작자는 그녀를 일반 치명으로 직접 피해를 내는 모든 메인 딜러에게 1.0 버전 최고의 범용 서포터라고 부르며, 버프는 모두 50초 지속된다고 한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 82,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says {chr:厄什栗}, the Detective, {chr:考狄莱} and {chr:咯噔队长} use both her damage and her crit damage buffs in full, while {chr:雷可司}, {chr:阿芙}, {chr:汀思黎} and {chr:边沁} rely on {term:谐振} crit and get only the 20% damage buff.",
+    "zh-tw": "創作者說{chr:厄什栗}、主角、{chr:考狄莱}和{chr:咯噔队长}能把她的傷害加深與暴傷增益全部吃滿；{chr:雷可司}、{chr:阿芙}、{chr:汀思黎}和{chr:边沁}靠{term:谐振}雙暴打傷害，只吃得到 20% 傷害加深。",
+    "ja": "制作者によれば、{chr:厄什栗}、主人公、{chr:考狄莱}、{chr:咯噔队长}は彼女のダメージ強化と会心ダメージのバフを両方とも活かしきれる。{chr:雷可司}、{chr:阿芙}、{chr:汀思黎}、{chr:边沁}は{term:谐振}会心が頼りなので、20%のダメージ強化しか受けられないという。",
+    "ko": "제작자에 따르면 {chr:厄什栗}, 주인공, {chr:考狄莱}, {chr:咯噔队长}은 그녀의 피해 강화와 치명타 피해 버프를 모두 온전히 받는다. {chr:雷可司}, {chr:阿芙}, {chr:汀思黎}, {chr:边沁}은 {term:谐振} 치명에 의존하므로 20% 피해 강화만 받는다고 한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 112,
+   "topic": "teams",
+   "text": {
+    "en": "To those who call her a support made for {chr:厄什栗}, the creator answers that the {el:燃烧} damage bonus, 10% in all, is not the main part of her value; the two buffs that every direct-damage team can use are.",
+    "zh-tw": "有人說她是{chr:厄什栗}的專拐，創作者認為一共 10% 的{el:燃烧}傷害加成不是大頭，前兩條全直傷通用的增益才是關鍵。",
+    "ja": "彼女を{chr:厄什栗}専用サポートとする声に対し、制作者は、合計10%の{el:燃烧}ダメージアップは価値の中心ではなく、直接ダメージ編成ならどこでも使える2つのバフこそが要だとする。",
+    "ko": "그녀가 {chr:厄什栗} 전용 서포터라는 말에 대해 제작자는 총 10%의 {el:燃烧} 피해 증가는 핵심이 아니며, 모든 직접 피해 팀이 쓸 수 있는 두 버프가 핵심이라고 본다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 219,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's simulation has a {chr:厄什栗} team ({chr:馨西亚二世}, {chr:库拉蒂} and a 4★ slot such as {chr:尔阁} or {chr:考狄莱}) deal about 39.4% more when a {dupe:0} {chr:红蔷薇} without her signature {term:动机} takes the 4★ slot. Replacing a {dupe:3} {chr:尔阁} or a {dupe:2} {chr:古科} still gives about 31% to 33% on the summary card.",
+    "zh-tw": "創作者模擬測算：{chr:厄什栗}隊（{chr:馨西亚二世}、{chr:库拉蒂}加一名{chr:尔阁}或{chr:考狄莱}這類四星）把四星換成{dupe:0}、不帶專屬{term:动机}的{chr:红蔷薇}，輸出提升約 39.4%；換下{dupe:3}的{chr:尔阁}或{dupe:2}的{chr:古科}，總覽圖上仍有約 31%～33%。",
+    "ja": "制作者のシミュレーションでは、{chr:厄什栗}編成（{chr:馨西亚二世}、{chr:库拉蒂}と、{chr:尔阁}や{chr:考狄莱}などの★4枠）の★4を、専用{term:动机}なしの{dupe:0}の{chr:红蔷薇}に替えるとダメージが約39.4%伸びる。{dupe:3}の{chr:尔阁}や{dupe:2}の{chr:古科}と替えても、まとめ画像では約31%〜33%伸びる。",
+    "ko": "제작자의 시뮬레이션에서는 {chr:厄什栗} 팀({chr:馨西亚二世}, {chr:库拉蒂}와 {chr:尔阁}나 {chr:考狄莱} 같은 4★ 자리)의 4★을 전용 {term:动机} 없는 {dupe:0} {chr:红蔷薇}로 바꾸면 피해가 약 39.4% 오른다. {dupe:3} {chr:尔阁}나 {dupe:2} {chr:古科}를 교체해도 요약 이미지 기준 약 31~33% 오른다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 275,
+   "topic": "teams",
+   "text": {
+    "en": "In the same simulation the Detective's team gains about 33.5% from her, while the {chr:雷可司} and {chr:阿芙} {term:谐振} teams gain about 20%.",
+    "zh-tw": "同一套測算裡，主角隊帶她提升約 33.5%，{chr:雷可司}和{chr:阿芙}的{term:谐振}隊約 20%。",
+    "ja": "同じシミュレーションで、主人公編成は彼女により約33.5%、{chr:雷可司}や{chr:阿芙}の{term:谐振}編成は約20%伸びるという。",
+    "ko": "같은 시뮬레이션에서 주인공 팀은 그녀로 약 33.5%, {chr:雷可司}와 {chr:阿芙}의 {term:谐振} 팀은 약 20% 오른다고 한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "reply": "324242378641",
+   "topic": "teams",
+   "text": {
+    "en": "For a Detective team with {chr:梭闪} and {chr:菲斯}, the creator replied that replacing {chr:梭闪} is the comfortable choice, about 4% to 6% more damage if she is {dupe:0} and about 5% less if she is {dupe:1}. Replacing {chr:菲斯} instead gives 21% to 23% more in one rotation, at the cost of the survival slot and her team-wide charge.",
+    "zh-tw": "主角隊有{chr:梭闪}和{chr:菲斯}時該換誰，創作者回覆：換下{chr:梭闪}比較順手，她{dupe:0}時輸出小漲 4%～6%，{dupe:1}時約低 5%；換下{chr:菲斯}則單輪輸出漲 21%～23%，但少了生存位和她給全隊的充能。",
+    "ja": "{chr:梭闪}と{chr:菲斯}がいる主人公編成で誰と替えるかについて、制作者はこう返信している。{chr:梭闪}と替えると扱いやすく、彼女が{dupe:0}なら火力は4%〜6%増、{dupe:1}なら約5%減。{chr:菲斯}と替えると1ローテーションのダメージが21%〜23%増えるが、生存枠と全体チャージを失う。",
+    "ko": "{chr:梭闪}과 {chr:菲斯}가 있는 주인공 팀에서 누구와 바꿀지에 대해 제작자는 이렇게 답했다. {chr:梭闪}과 바꾸면 다루기 편하고, 그녀가 {dupe:0}이면 4~6% 증가, {dupe:1}이면 약 5% 감소한다. {chr:菲斯}와 바꾸면 한 로테이션 피해가 21~23% 오르지만 생존 자리와 팀 전체 충전을 잃는다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "reply": "328032113056",
+   "topic": "teams",
+   "text": {
+    "en": "The creator suggests putting her in the {chr:厄什栗} team with {chr:馨西亚二世}, which frees {chr:汀思黎} to break toughness in a second team with {chr:雷可司} or the Detective.",
+    "zh-tw": "創作者建議把她放進{chr:厄什栗}隊搭配{chr:馨西亚二世}，讓{chr:汀思黎}去二隊替{chr:雷可司}或主角破盾。",
+    "ja": "制作者は彼女を{chr:馨西亚二世}と一緒に{chr:厄什栗}編成へ入れ、{chr:汀思黎}は{chr:雷可司}か主人公の第2編成に回してブレイク役にすることを勧めている。",
+    "ko": "제작자는 그녀를 {chr:馨西亚二世}와 함께 {chr:厄什栗} 팀에 넣고, {chr:汀思黎}는 {chr:雷可司}나 주인공의 2팀으로 보내 브레이크를 맡기라고 권한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "at": 291,
+   "text": {
+    "en": "The creator finds a single copy at {dupe:0} without her signature {term:动机} well worth it for any direct-damage main DPS, not only {chr:厄什栗}.",
+    "zh-tw": "創作者認為只要不是玩{term:谐振}隊，不論主C是主角、{chr:厄什栗}還是其他直傷角色，抽一個{dupe:0}、不帶專屬{term:动机}的她都非常值。",
+    "ja": "制作者は、{chr:厄什栗}に限らず直接ダメージのメインアタッカーを使うなら、専用{term:动机}なしの{dupe:0}で1体引く価値が十分あるとする。",
+    "ko": "제작자는 {chr:厄什栗}뿐 아니라 직접 피해 메인 딜러를 쓴다면 전용 {term:动机} 없는 {dupe:0} 한 장으로도 뽑을 가치가 충분하다고 본다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "reply": "328117262944",
+   "text": {
+    "en": "For the same number of 5★ pulls, the creator's simulation puts {dupe:1} {chr:厄什栗} with her signature {term:动机} plus a {dupe:0} {chr:红蔷薇} about 30% ahead in team damage of a {dupe:2} {chr:厄什栗} with hers. The creator recommends the latter to players who want an easier, safer time in the field.",
+    "zh-tw": "同樣的出金數，創作者測算{dupe:1}帶專屬{term:动机}的{chr:厄什栗}加{dupe:0}的{chr:红蔷薇}，整隊輸出比{dupe:2}帶專屬{term:动机}的{chr:厄什栗}高約 30%；想要操作安逸、生存壓力小的話，創作者則推薦後者。",
+    "ja": "★5を引く数が同じなら、制作者の計算では{dupe:1}で専用{term:动机}を持つ{chr:厄什栗}と{dupe:0}の{chr:红蔷薇}の組み合わせが、{dupe:2}で専用{term:动机}を持つ{chr:厄什栗}より編成ダメージで約30%上回る。操作が楽で生存しやすい方を望むなら後者を勧めている。",
+    "ko": "5★을 뽑는 수가 같다면, 제작자의 계산으로는 {dupe:1}에 전용 {term:动机}를 든 {chr:厄什栗}과 {dupe:0} {chr:红蔷薇} 조합이 {dupe:2}에 전용 {term:动机}를 든 {chr:厄什栗}보다 팀 피해가 약 30% 높다. 조작이 편하고 생존 부담이 적은 쪽을 원하면 후자를 권한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "build",
+   "at": 562,
+   "motive": [
+    "{motive:白雪公主之谜}",
+    "{motive:象牙塔之谜}",
+    "{motive:血洗礼之谜}"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}",
+    "{suit:天生银汤匙}",
+    "{suit:群花与命运}"
+   ],
+   "dupes": [
+    0
+   ],
+   "note": {
+    "en": "The creator's order for free-to-play and monthly-pass players: {motive:白雪公主之谜} first, {motive:象牙塔之谜} until you have it. The signature {motive:血洗礼之谜} is stronger, but only by about 8% in a {chr:厄什栗} team. If a teammate already wears {suit:比银河更早的光}, switch to {suit:天生银汤匙}; if both are taken in a fire team, {suit:群花与命运}.",
+    "zh-tw": "這是創作者給零氪與月卡玩家的順序：首選{motive:白雪公主之谜}，拿到之前先用{motive:象牙塔之谜}；專屬的{motive:血洗礼之谜}更強，但在{chr:厄什栗}隊只高約 8%。隊友已經穿{suit:比银河更早的光}就換{suit:天生银汤匙}，火隊裡兩套都有人穿時再考慮{suit:群花与命运}。",
+    "ja": "無課金・月パス向けの制作者の順番。第一候補は{motive:白雪公主之谜}、手に入るまでは{motive:象牙塔之谜}。専用の{motive:血洗礼之谜}の方が強いが、{chr:厄什栗}編成で約8%の差にとどまる。味方が{suit:比银河更早的光}を装備済みなら{suit:天生银汤匙}、燃焼編成で両方とも使われていれば{suit:群花与命运}。",
+    "ko": "무과금·월정액 유저를 위한 제작자의 순서. 1순위는 {motive:白雪公主之谜}, 얻기 전까지는 {motive:象牙塔之谜}. 전용 {motive:血洗礼之谜}가 더 강하지만 {chr:厄什栗} 팀에서 약 8% 차이에 그친다. 팀원이 이미 {suit:比银河更早的光}을 착용했다면 {suit:天生银汤匙}, 연소 팀에서 둘 다 쓰고 있다면 {suit:群花与命运}."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "reply": "328117235232",
+   "topic": "build",
+   "text": {
+    "en": "The creator replied that her {term:启示} is 红舞鞋 in a {chr:厄什栗} fire team and 少年的烦恼 in the Detective's team, and that {suit:比银河更早的光} needs 125% charge efficiency for its full effect.",
+    "zh-tw": "創作者回覆說，她的{term:启示}在{chr:厄什栗}火隊帶「紅舞鞋」，在主角隊帶「少年的煩惱」；穿{suit:比银河更早的光}時充能要湊夠 125%。",
+    "ja": "制作者の返信によれば、彼女の{term:启示}は{chr:厄什栗}の燃焼編成なら「红舞鞋」、主人公編成なら「少年的烦恼」。{suit:比银河更早的光}を使うならチャージ効率を125%まで確保する。",
+    "ko": "제작자의 답글에 따르면 그녀의 {term:启示}는 {chr:厄什栗} 연소 팀에서는 '红舞鞋', 주인공 팀에서는 '少年的烦恼'이다. {suit:比银河更早的光}을 쓸 때는 충전 효율을 125%까지 맞춰야 한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 366,
+   "topic": "build",
+   "text": {
+    "en": "With {motive:白雪公主之谜} the creator counts 136% charge efficiency before any gear, so the {term:启示} and {term:行装} can go entirely into ATK; with teammates' ATK buffs she then gives about 58% to 60% crit damage.",
+    "zh-tw": "創作者算出帶{motive:白雪公主之谜}時裸充能就有 136%，不必靠裝備補充能，{term:启示}和{term:行装}放心堆攻擊；進戰吃到隊友加攻後，她能給到約 58%～60% 暴傷。",
+    "ja": "制作者の計算では、{motive:白雪公主之谜}を持てば装備なしでチャージ効率が136%あるため、{term:启示}と{term:行装}は攻撃力に振ってよい。味方の攻撃力バフが乗れば、会心ダメージを約58%〜60%付与できる。",
+    "ko": "제작자의 계산으로는 {motive:白雪公主之谜}를 들면 장비 없이도 충전 효율이 136%라 {term:启示}와 {term:行装}은 공격력에 투자하면 된다. 아군의 공격력 버프를 받으면 치명타 피해를 약 58~60% 부여한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "at": 396,
+   "item": "{motive:血洗礼之谜}",
+   "value": "约+8%",
+   "basis": {
+    "en": "Simulated in a {chr:厄什栗} team, against {motive:白雪公主之谜}",
+    "zh-tw": "在{chr:厄什栗}隊模擬測算，相對{motive:白雪公主之谜}",
+    "ja": "{chr:厄什栗}編成でのシミュレーション、{motive:白雪公主之谜}との比較",
+    "ko": "{chr:厄什栗} 팀 시뮬레이션, {motive:白雪公主之谜} 대비"
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "at": 450,
+   "item": "{dupe:1}",
+   "value": "约+11%",
+   "basis": {
+    "en": "Simulated for a {chr:厄什栗} team; the creator says to skip it outside that team",
+    "zh-tw": "{chr:厄什栗}隊模擬測算；創作者說不放進{chr:厄什栗}隊就不用考慮",
+    "ja": "{chr:厄什栗}編成でのシミュレーション。この編成以外では不要とする",
+    "ko": "{chr:厄什栗} 팀 시뮬레이션. 이 팀이 아니면 고려하지 않아도 된다고 함"
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 443,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator considers her 95% complete at {dupe:0} and tells free-to-play and monthly-pass players to stop there. {dupe:2} is worth it mainly against high-level enemies such as level 110, {dupe:3} and {dupe:4} turn her toward a secondary DPS, and the creator leaves {dupe:5} and {dupe:6} to big spenders.",
+    "zh-tw": "創作者說她{dupe:0}就是 95% 完全體，建議零氪與月卡玩家停在這裡；{dupe:2}主要在打 110 級這類高難敵人時才划算，{dupe:3}、{dupe:4}偏向讓她當副C，{dupe:5}、{dupe:6}則留給重氪玩家。",
+    "ja": "制作者は彼女を{dupe:0}で95%完成とみなし、無課金・月パスのプレイヤーはそこで止めるよう勧める。{dupe:2}が生きるのは主にレベル110のような高難度の敵、{dupe:3}と{dupe:4}はサブアタッカー寄りの強化で、{dupe:5}と{dupe:6}は重課金向けとする。",
+    "ko": "제작자는 그녀가 {dupe:0}에서 95% 완성이라며 무과금·월정액 유저는 거기서 멈추라고 권한다. {dupe:2}는 주로 110레벨 같은 고난도 적에게 값어치가 있고, {dupe:3}와 {dupe:4}는 서브 딜러 쪽 강화이며, {dupe:5}와 {dupe:6}은 고과금 유저의 몫이라고 한다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "rotation",
+   "at": 139,
+   "steps": [
+    {
+     "who": "{chr:红蔷薇}",
+     "do": "奇袭技 > 技能 > 蓄力攻击 > 绝技",
+     "note": {
+      "en": "Switch her in once the {term:反应釜} lights up yellow; tap {term:技能}, then hold attack, then {term:绝技}.",
+      "zh-tw": "{term:反应釜}亮黃再切她進場；短按{term:技能}，接著長按攻擊鍵，再開{term:绝技}。",
+      "ja": "{term:反应釜}が黄色く光ってから登場させる。{term:技能}を短押しし、続けて攻撃を長押し、最後に{term:绝技}。",
+      "ko": "{term:反应釜}가 노랗게 빛나면 등장시킨다. {term:技能}을 짧게 누르고, 이어서 공격을 길게 누른 뒤 {term:绝技}를 쓴다."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "note": {
+      "en": "Or another direct-damage main DPS. The creator leaves {chr:红蔷薇} off the field for the next 50 seconds.",
+      "zh-tw": "或其他直傷主C。創作者說之後 50 秒內不用再讓{chr:红蔷薇}上場。",
+      "ja": "ほかの直接ダメージのメインアタッカーでもよい。以後50秒は{chr:红蔷薇}を出さなくてよいという。",
+      "ko": "다른 직접 피해 메인 딜러도 된다. 이후 50초 동안은 {chr:红蔷薇}를 꺼내지 않아도 된다고 한다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 136,
+   "topic": "play",
+   "text": {
+    "en": "The creator says she is made for players who struggle with controls: three inputs, and an {term:绝技} that costs 100 energy against 120 for {chr:厄什栗}.",
+    "zh-tw": "創作者說她是專門照顧手殘的輪椅角色：一共三下操作，{term:绝技}能量只要 100，{chr:厄什栗}要 120。",
+    "ja": "制作者は、彼女は操作が苦手な人向けのキャラだとする。入力は3つだけで、{term:绝技}の必要エネルギーは{chr:厄什栗}の120に対し100で済む。",
+    "ko": "제작자는 그녀가 조작이 서툰 사람을 위한 캐릭터라고 한다. 입력은 세 번뿐이고, {term:绝技} 에너지도 {chr:厄什栗}의 120에 비해 100이면 된다."
+   }
+  },
+  {
+   "source": "iaduiduiduii-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "reply": "323917175953",
+   "topic": "teams",
+   "text": {
+    "en": "In the pinned comment the creator explains why their teams often skip a dedicated toughness breaker: everyone's skills and counters still break enemies, only a little later, and a 50-second support such as {chr:红蔷薇} in that slot gives more damage overall. For safe clears, or hotel roguelike runs with break effects, a breaker is still fine.",
+    "zh-tw": "創作者在置頂評論說明為何配隊常不帶專門的破韌位：全隊放技能、反擊照樣能打進破韌，只是慢一拍，把位置讓給{chr:红蔷薇}這種管 50 秒的輔助，單位時間的總輸出反而更高；想打得穩，或在旅館肉鴿選了相關詞條，帶破韌位也沒問題。",
+    "ja": "制作者は固定コメントで、専任のブレイク役を入れないことが多い理由を説明している。全員のスキルや反撃でも少し遅れるだけでブレイクでき、その枠に50秒続く{chr:红蔷薇}のようなサポートを入れた方が総ダメージは高い。安定重視や、ホテルのローグライクで関連効果を選んだ場合はブレイク役を入れてもよいという。",
+    "ko": "제작자는 고정 댓글에서 전담 브레이커를 자주 빼는 이유를 설명한다. 팀 전체의 스킬과 반격으로도 조금 늦을 뿐 브레이크할 수 있고, 그 자리에 50초 지속되는 {chr:红蔷薇} 같은 서포터를 넣는 편이 총 피해가 높다. 안정성을 원하거나 호텔 로그라이크에서 관련 효과를 골랐다면 브레이커를 넣어도 괜찮다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "reason",
+   "at": 26,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls her a general damage support who fits the fourth slot of any team, whether the direct-damage teams of the Detective and {chr:厄什栗} or the {term:谐振} teams of {chr:阿芙} and {chr:雷可司}, and warns against playing her as the main DPS just because she is 5★.",
+    "zh-tw": "創作者說她是泛用增傷輔助，偵探、{chr:厄什栗}的直傷隊和{chr:阿芙}、{chr:雷可司}的{term:谐振}隊都能把她放進 4 號位；別因為她是五星就當主C打。",
+    "ja": "制作者は彼女を汎用のダメージ強化サポートとし、主人公や{chr:厄什栗}の直接ダメージ編成でも、{chr:阿芙}や{chr:雷可司}の{term:谐振}編成でも4番枠に入れられるという。★5だからとメインアタッカーにしないよう注意している。",
+    "ko": "제작자는 그녀를 범용 피해 강화 서포터로 보며, 주인공·{chr:厄什栗}의 직접 피해 팀이든 {chr:阿芙}·{chr:雷可司}의 {term:谐振} 팀이든 4번 자리에 넣을 수 있다고 한다. 5★이라고 메인 딜러로 쓰지는 말라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 115,
+   "topic": "play",
+   "text": {
+    "en": "The creator names the slow stacking of her {term:技能} buff, about 4 seconds, as her biggest flaw. Bringing her in with {term:奇袭技} fills the gauge at once, so from the second rotation the creator saves a full {term:反应釜} for her and gets the buff with a single {term:技能}.",
+    "zh-tw": "創作者認為她最大的弊端是{term:技能}增傷疊得慢，約要 4 秒；用{term:奇袭技}進場會直接補滿蓬鬆值，所以從第二輪循環起，{term:反应釜}滿了切給她，單按一次{term:技能}就能上好 buff。",
+    "ja": "制作者は、{term:技能}のバフを溜めるのに約4秒かかる遅さを最大の欠点とする。{term:奇袭技}で登場すればゲージが一気に満ちるため、2巡目からは満タンの{term:反应釜}を彼女に回し、{term:技能}1回でバフを付ける。",
+    "ko": "제작자는 {term:技能} 버프를 쌓는 데 약 4초가 걸리는 점을 가장 큰 단점으로 꼽는다. {term:奇袭技}로 등장하면 게이지가 바로 차므로, 두 번째 루프부터는 가득 찬 {term:反应釜}를 그녀에게 써서 {term:技能} 한 번으로 버프를 건다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 170,
+   "topic": "play",
+   "text": {
+    "en": "The creator timed two ways to stack the buff: {term:技能} alone takes about 4 seconds, a full {term:普攻} string into {term:技能} about 4.5, so tap {term:技能} when speed matters.",
+    "zh-tw": "創作者計時比較兩種疊法：直接按{term:技能}疊滿約 4 秒，打完一套{term:普攻}再接{term:技能}約 4.5 秒，追求快就直接點按{term:技能}。",
+    "ja": "制作者が2通りの溜め方を計ったところ、{term:技能}だけなら約4秒、{term:普攻}を一通り出してから{term:技能}なら約4.5秒。速さを求めるなら{term:技能}を直接押すとよいという。",
+    "ko": "제작자가 두 가지 방법의 시간을 잰 결과 {term:技能}만 쓰면 약 4초, {term:普攻} 한 세트 후 {term:技能}을 쓰면 약 4.5초였다. 빠르게 하려면 {term:技能}을 바로 누르라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 218,
+   "topic": "play",
+   "text": {
+    "en": "The creator's second support effect is the vulnerability debuff from her {term:蓄力攻击} bomb: aim and tap rather than hold to full charge. What counts is that it hits, since a miss applies nothing.",
+    "zh-tw": "她的第二個輔助能力是{term:蓄力攻击}丟炸彈給敵人上易傷，創作者說瞄準後點按就行，不必長按蓄滿；重點是要打中，扔空就沒有易傷。",
+    "ja": "2つ目の補助能力は、{term:蓄力攻击}の爆弾で敵に付ける被ダメージ増加のデバフ。制作者によれば、最大まで溜めずに狙って短く押せばよく、大事なのは当てることで、外すと付かない。",
+    "ko": "두 번째 보조 능력은 {term:蓄力攻击} 폭탄으로 적에게 거는 받는 피해 증가 디버프다. 제작자는 끝까지 모을 필요 없이 조준 후 짧게 누르면 되고, 맞히는 것이 중요하며 빗나가면 걸리지 않는다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 281,
+   "topic": "play",
+   "text": {
+    "en": "The creator finds the grouping of her {term:绝技} good in range and effect but rarely needed: only the daily material stages and the hotel roguelike have many enemies, and the material stages are fine without it. In the roguelike, bringing her for the {term:绝技} alone is comfortable.",
+    "zh-tw": "創作者說她{term:绝技}的聚怪範圍和效果不錯，但需要聚怪的場合很少：群怪較多的只有日常材料本和旅館肉鴿，而材料本有沒有聚怪都無所謂；肉鴿裡帶她只開{term:绝技}倒是挺舒服。",
+    "ja": "制作者は{term:绝技}の敵を集める範囲と効果を評価しつつ、必要な場面は少ないという。敵が多いのは日課の素材ステージとホテルのローグライクだけで、素材ステージではなくても困らない。ローグライクでは{term:绝技}だけを使う運用も快適とする。",
+    "ko": "제작자는 {term:绝技}의 몹몰이 범위와 효과는 좋지만 필요한 곳은 드물다고 한다. 적이 많은 곳은 일일 재료 스테이지와 호텔 로그라이크뿐이고, 재료 스테이지는 없어도 상관없다. 로그라이크에서는 {term:绝技}만 쓰려고 데려가도 편하다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 679,
+   "motive": [
+    "{motive:午间梦之谜}",
+    "{motive:庆典冷饮之谜}",
+    "{motive:睡美人之谜}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "note": {
+    "en": "The creator marks {motive:庆典冷饮之谜} and {motive:睡美人之谜} as stand-ins until you have {motive:午间梦之谜}, and says a support's {term:动机} needs no levels.",
+    "zh-tw": "創作者把{motive:庆典冷饮之谜}和{motive:睡美人之谜}標為拿到{motive:午间梦之谜}前的過渡，並說輔助的{term:动机}不用拉等級。",
+    "ja": "制作者は{motive:庆典冷饮之谜}と{motive:睡美人之谜}を、{motive:午间梦之谜}が手に入るまでのつなぎとし、サポートの{term:动机}はレベルを上げなくてよいという。",
+    "ko": "제작자는 {motive:庆典冷饮之谜}와 {motive:睡美人之谜}를 {motive:午间梦之谜}를 얻기 전 임시용으로 표시하고, 서포터의 {term:动机}는 레벨을 올릴 필요가 없다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 409,
+   "topic": "build",
+   "text": {
+    "en": "Since skill levels do not raise her buffs, the creator says she can go without any, even the passive. If her {term:绝技} charges too slowly, take the branch nodes for charge efficiency; level {term:技能} and {term:绝技} only if you want damage from her.",
+    "zh-tw": "創作者說技能等級不影響輔助增傷，她連被動都可以不點；缺充能再點分支裡提升{term:绝技}準備效率的節點，想要她出點傷害才看著點{term:技能}和{term:绝技}。",
+    "ja": "スキルレベルはサポートのバフに影響しないため、制作者は彼女ならパッシブすら上げなくてよいとする。チャージが足りなければ{term:绝技}のチャージ効率を上げる分岐ノードを取り、ダメージも欲しい場合だけ{term:技能}と{term:绝技}を上げる。",
+    "ko": "스킬 레벨은 서포터의 버프에 영향을 주지 않으므로 제작자는 그녀는 패시브조차 찍지 않아도 된다고 한다. 충전이 부족하면 {term:绝技} 충전 효율을 올리는 분기 노드를 찍고, 피해도 원할 때만 {term:技能}과 {term:绝技}를 올린다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 455,
+   "key": "侦探队",
+   "label": {
+    "en": "Detective team",
+    "zh-tw": "偵探隊",
+    "ja": "主人公編成",
+    "ko": "주인공 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:考狄莱}",
+     "{chr:劳伦}",
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}",
+     "{chr:菲斯}",
+     "{chr:梭闪}"
+    ]
+   ],
+   "note": {
+    "en": "{chr:梭闪} takes the last slot when you do not need a survival character. On the team card: {chr:雾宁} {motive:镜中你我之谜}, {suit:天授君权}, 最后一叶; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:比银河更早的光}, 少年的烦恼; {chr:法索} {motive:心跳率之谜}, {suit:医者的宣誓}, 亡者归途.",
+    "zh-tw": "不缺生存時，最後一位換{chr:梭闪}。隊伍卡上的配置：{chr:雾宁}用{motive:镜中你我之谜}、{suit:天授君权}、「最後一葉」；{chr:考狄莱}用{motive:繁盛辉光之谜}、{suit:比银河更早的光}、「少年的煩惱」；{chr:法索}用{motive:心跳率之谜}、{suit:医者的宣誓}、「亡者歸途」。",
+    "ja": "生存役が不要なら最後の枠は{chr:梭闪}。編成カードの装備は、{chr:雾宁}が{motive:镜中你我之谜}、{suit:天授君权}、「最后一叶」。{chr:考狄莱}が{motive:繁盛辉光之谜}、{suit:比银河更早的光}、「少年的烦恼」。{chr:法索}が{motive:心跳率之谜}、{suit:医者的宣誓}、「亡者归途」。",
+    "ko": "생존이 부족하지 않으면 마지막 자리는 {chr:梭闪}. 팀 카드의 장비: {chr:雾宁} {motive:镜中你我之谜}, {suit:天授君权}, '最后一叶'; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:比银河更早的光}, '少年的烦恼'; {chr:法索} {motive:心跳率之谜}, {suit:医者的宣誓}, '亡者归途'."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 471,
+   "key": "灰姑娘队",
+   "label": {
+    "en": "{chr:厄什栗} team",
+    "zh-tw": "{chr:厄什栗}隊",
+    "ja": "{chr:厄什栗}編成",
+    "ko": "{chr:厄什栗} 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}",
+     "{chr:红蔷薇}"
+    ]
+   ],
+   "note": {
+    "en": "The creator treats the survival character as a placeholder for {chr:红蔷薇}, whom they call {chr:厄什栗}'s dedicated support. On the team card: {chr:厄什栗} {motive:石中流火之谜}, {suit:火与烬}, 灰姑娘; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:群花与命运}, 红舞鞋.",
+    "zh-tw": "創作者說先帶生存位，抽到{chr:厄什栗}的專屬輔助{chr:红蔷薇}後再替換掉。隊伍卡上的配置：{chr:厄什栗}用{motive:石中流火之谜}、{suit:火与烬}、「灰姑娘」；{chr:考狄莱}用{motive:繁盛辉光之谜}、{suit:群花与命运}、「紅舞鞋」。",
+    "ja": "制作者は生存役をつなぎとし、{chr:厄什栗}の専用サポートと呼ぶ{chr:红蔷薇}を引いたら入れ替えるという。編成カードの装備は、{chr:厄什栗}が{motive:石中流火之谜}、{suit:火与烬}、「灰姑娘」。{chr:考狄莱}が{motive:繁盛辉光之谜}、{suit:群花与命运}、「红舞鞋」。",
+    "ko": "제작자는 생존 캐릭터를 임시로 쓰다가 {chr:厄什栗}의 전용 서포터라고 부르는 {chr:红蔷薇}를 뽑으면 교체하라고 한다. 팀 카드의 장비: {chr:厄什栗} {motive:石中流火之谜}, {suit:火与烬}, '灰姑娘'; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:群花与命运}, '红舞鞋'."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 493,
+   "key": "雷可司队",
+   "label": {
+    "en": "{chr:雷可司} team",
+    "zh-tw": "{chr:雷可司}隊",
+    "ja": "{chr:雷可司}編成",
+    "ko": "{chr:雷可司} 팀"
+   },
+   "members": [
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:格林}"
+    ]
+   ],
+   "note": {
+    "en": "On the team card: {chr:雷可司} {motive:秩序与罚之谜}, {suit:服务与保护}, 魔犬的诅咒; {chr:劳伦} {motive:形式主义之谜}, {suit:城市的螺丝}, 人间悲剧; {chr:格林} {motive:闪光灯之谜}, {suit:降灵的私语}, 小办事员之死.",
+    "zh-tw": "隊伍卡上的配置：{chr:雷可司}用{motive:秩序与罚之谜}、{suit:服务与保护}、「魔犬的詛咒」；{chr:劳伦}用{motive:形式主义之谜}、{suit:城市的螺丝}、「人間悲劇」；{chr:格林}用{motive:闪光灯之谜}、{suit:降灵的私语}、「小辦事員之死」。",
+    "ja": "編成カードの装備は、{chr:雷可司}が{motive:秩序与罚之谜}、{suit:服务与保护}、「魔犬的诅咒」。{chr:劳伦}が{motive:形式主义之谜}、{suit:城市的螺丝}、「人间悲剧」。{chr:格林}が{motive:闪光灯之谜}、{suit:降灵的私语}、「小办事员之死」。",
+    "ko": "팀 카드의 장비: {chr:雷可司} {motive:秩序与罚之谜}, {suit:服务与保护}, '魔犬的诅咒'; {chr:劳伦} {motive:形式主义之谜}, {suit:城市的螺丝}, '人间悲剧'; {chr:格林} {motive:闪光灯之谜}, {suit:降灵的私语}, '小办事员之死'."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "rotation",
+   "at": 540,
+   "team": "侦探队",
+   "variant": {
+    "en": "Demo team: {chr:雾宁}, {chr:馨西亚二世}, {chr:考狄莱}, {chr:法索}",
+    "zh-tw": "演示隊伍：{chr:雾宁}、{chr:馨西亚二世}、{chr:考狄莱}、{chr:法索}",
+    "ja": "実演編成：{chr:雾宁}、{chr:馨西亚二世}、{chr:考狄莱}、{chr:法索}",
+    "ko": "시연 팀: {chr:雾宁}, {chr:馨西亚二世}, {chr:考狄莱}, {chr:法索}"
+   },
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能*3 > 重击 > 绝技",
+     "note": {
+      "en": "Three presses of {term:技能} stack the buff.",
+      "zh-tw": "按三次{term:技能}疊好 buff。",
+      "ja": "{term:技能}を3回押してバフを溜める。",
+      "ko": "{term:技能}을 세 번 눌러 버프를 쌓는다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技",
+     "note": {
+      "en": "The hold gives the team ATK.",
+      "zh-tw": "長按讓全隊獲得加攻。",
+      "ja": "長押しで全体の攻撃力を上げる。",
+      "ko": "길게 눌러 팀 전체 공격력을 올린다."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "普攻*2 > 绝技 > 普攻 > 重击",
+     "note": {
+      "en": "After {term:绝技}, tap to the fourth basic hit and hold for the follow-up; switch out as soon as she raises the chainsaw.",
+      "zh-tw": "{term:绝技}後點按打出普攻第 4 段，再長按打出派生重擊；電鋸一抬手就能切走合軸。",
+      "ja": "{term:绝技}の後、通常攻撃4段目を出して長押しで派生攻撃。チェーンソーを構えたらすぐ交代してよい。",
+      "ko": "{term:绝技} 후 일반 공격 4타를 내고 길게 눌러 파생 공격. 전기톱을 들어 올리면 바로 교체해도 된다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能 > 长按技能 > 处决 > 绝技",
+     "note": {
+      "en": "Empty the bullets first. If the boss is still down, keep attacking and firing.",
+      "zh-tw": "先清空子彈再長按。首領還倒地就繼續{term:普攻}、打子彈。",
+      "ja": "先に弾を撃ち切る。ボスがダウン中なら攻撃と射撃を続ける。",
+      "ko": "먼저 탄을 다 쓴다. 보스가 계속 쓰러져 있으면 공격과 사격을 계속한다."
+     }
+    }
+   ],
+   "note": {
+    "en": "When the {term:反应釜} fills, go to {chr:考狄莱} to break toughness or to a support to renew buffs, depending on what has run out.",
+    "zh-tw": "{term:反应釜}滿了就看 buff 條，切{chr:考狄莱}繼續破盾，或切輔助補 buff。",
+    "ja": "{term:反应釜}が満ちたらバフの残りを見て、{chr:考狄莱}でブレイクを続けるか、サポートでバフをかけ直す。",
+    "ko": "{term:反应釜}가 차면 버프 상태를 보고 {chr:考狄莱}로 브레이크를 이어 가거나 서포터로 버프를 갱신한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "gain",
+   "at": 603,
+   "item": "{dupe:1}",
+   "value": "+5.1%",
+   "basis": {
+    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "gain",
+   "at": 603,
+   "item": "{dupe:3}",
+   "value": "+5.3%",
+   "basis": {
+    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "gain",
+   "at": 603,
+   "item": "{dupe:5}",
+   "value": "+4.9%",
+   "basis": {
+    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 604,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator finds her usable at {dupe:0} and the gains from more copies modest. {dupe:2}, {dupe:4} and {dupe:6} add nothing in the test above, though the creator says {dupe:2} all but stops her vulnerability debuff from running out in practice.",
+    "zh-tw": "創作者說她{dupe:0}就能玩，本性提升相對保守。{dupe:2}、{dupe:4}、{dupe:6}在上述試算中提升為 0，不過創作者說點開{dupe:2}後，實戰中幾乎不會斷易傷。",
+    "ja": "制作者は彼女を{dupe:0}から使えるとし、本性による伸びは控えめだという。{dupe:2}、{dupe:4}、{dupe:6}は上記の試算では0%だが、{dupe:2}があれば実戦で被ダメージ増加のデバフがほぼ切れなくなるとする。",
+    "ko": "제작자는 그녀가 {dupe:0}부터 쓸 만하고 本性 향상 폭은 크지 않다고 한다. {dupe:2}, {dupe:4}, {dupe:6}은 위 계산에서 0%지만, {dupe:2}를 열면 실전에서 받는 피해 증가 디버프가 거의 끊기지 않는다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "reply": "328005894624",
+   "topic": "build",
+   "text": {
+    "en": "To a viewer whose other guides name 银中剑 as her {term:启示}, the creator replied that there is no {el:纯化} main DPS for it to help.",
+    "zh-tw": "有觀眾說別的攻略推薦她帶{term:启示}「銀中劍」，創作者回覆說並沒有{el:纯化}主C能吃到這個增益。",
+    "ja": "ほかの攻略は{term:启示}に「银中剑」を勧めているという視聴者に、制作者はその恩恵を受ける{el:纯化}のメインアタッカーがいないと返信している。",
+    "ko": "다른 공략은 {term:启示}로 '银中剑'을 추천한다는 시청자에게 제작자는 그 효과를 받을 {el:纯化} 메인 딜러가 없다고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 130,
+   "topic": "role",
+   "text": {
+    "en": "The creator considers her worth building for everyone: a solid main DPS for a second team, and an excellent secondary DPS in a {chr:厄什栗} team.",
+    "zh-tw": "創作者認為她人人必練：當二隊主C沒有問題，進{chr:厄什栗}隊當副C也極好。",
+    "ja": "制作者は彼女を誰もが育てるべきキャラとする。第2編成のメインアタッカーとして問題なく、{chr:厄什栗}編成のサブアタッカーとしても優秀だという。",
+    "ko": "제작자는 그녀를 누구나 키워야 할 캐릭터로 본다. 2팀 메인 딜러로 문제없고, {chr:厄什栗} 팀의 서브 딜러로도 훌륭하다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 88,
+   "topic": "play",
+   "text": {
+    "en": "The creator calls the endless slide her best play: hold {term:技能}, tap dodge at once to cut the shot, and repeat. Since she is dodging almost throughout, she is nearly always invulnerable.",
+    "zh-tw": "創作者說無限滑鏟是她的最優解：長按{term:技能}後立刻短按閃避，取消射擊、只滑鏟，如此重複；因為幾乎全程在閃避，所以也幾乎全程無敵。",
+    "ja": "制作者は無限スライディングを最適解とする。{term:技能}を長押しした直後に回避を短押しして射撃の硬直を消し、これを繰り返す。ほぼずっと回避しているため、ほぼ常に無敵だという。",
+    "ko": "제작자는 무한 슬라이딩을 최적의 운용으로 꼽는다. {term:技能}을 길게 누른 직후 회피를 짧게 눌러 사격 후딜을 끊고 이를 반복한다. 거의 내내 회피 중이라 거의 항상 무적이라고 한다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 143,
+   "topic": "play",
+   "text": {
+    "en": "The creator warns of two details: constant dodging drains stamina fast, and the long recovery after her charged {term:技能} cannot be dodged out of, so cut it with {term:绝技} or by switching characters.",
+    "zh-tw": "創作者提醒兩個細節：一直閃避會很快耗光體力；蓄力{term:技能}的後搖很長，閃避取消不了，要用{term:绝技}或切人來取消。",
+    "ja": "制作者は2点に注意を促す。回避を続けるとスタミナがすぐ減ること、チャージ{term:技能}後の長い硬直は回避では消せないので{term:绝技}か交代で消すこと。",
+    "ko": "제작자는 두 가지를 주의하라고 한다. 계속 회피하면 스태미나가 빨리 닳고, 차지 {term:技能} 뒤의 긴 후딜은 회피로 끊을 수 없으니 {term:绝技}나 교체로 끊어야 한다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "build",
+   "at": 169,
+   "motive": [
+    "{motive:秩序与罚之谜}",
+    "{motive:求知欲之谜}",
+    "{motive:围猎者之谜}",
+    "{motive:洞若观火之谜}",
+    "{motive:硬币之谜}"
+   ],
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "revelation": [
+    "直到死亡分离我们"
+   ],
+   "catalyst": [
+    "{catalyst:浓硝酸}",
+    "{catalyst:异火盐}",
+    "{catalyst:异火矿}"
+   ],
+   "stats": {
+    "sub": "技能等级、技能伤害、谐振暴击倍率、谐振暴击、攻击力"
+   },
+   "skills": [
+    {
+     "what": "技能"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "The creator ranks {term:普攻} and {term:绝技} equal. {term:普攻} is worth levels even if you never use it, because she performs many {term:处决}s. In a reply the creator lowered the priority of the {term:技能} damage substat a little.",
+    "zh-tw": "創作者把{term:普攻}和{term:绝技}排在同一級；她要打不少{term:处决}，所以就算不打{term:普攻}也可以點它的等級。創作者回覆說，詞條裡的{term:技能}傷害優先級可以下調一點。",
+    "ja": "制作者は{term:普攻}と{term:绝技}を同順位とする。{term:处决}を多用するため、{term:普攻}を使わなくてもレベルを上げる価値があるという。返信では、サブステータスの{term:技能}ダメージの優先度を少し下げてよいとしている。",
+    "ko": "제작자는 {term:普攻}과 {term:绝技}를 같은 순위로 둔다. {term:处决}을 많이 쓰므로 {term:普攻}을 쓰지 않더라도 레벨을 올릴 만하다고 한다. 답글에서는 부 능력치 중 {term:技能} 피해의 우선순위를 조금 낮춰도 된다고 했다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "team",
+   "at": 364,
+   "key": "阿芙队",
+   "label": {
+    "en": "{chr:阿芙} team",
+    "zh-tw": "{chr:阿芙}隊",
+    "ja": "{chr:阿芙}編成",
+    "ko": "{chr:阿芙} 팀"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The creator presents it as a team of three free characters to spare resources. A fourth such as {chr:法索} or {chr:菲斯} helps when the {term:绝技} charge falls short. {term:催化剂} on the chart: {chr:考狄莱} {catalyst:压缩钨} and {catalyst:红莲玉}, {chr:馨西亚二世} {catalyst:沥青铀} and {catalyst:荧光铀}.",
+    "zh-tw": "為了減輕養成壓力，創作者以三名免費角色組隊；{term:绝技}能量不夠時再帶{chr:法索}或{chr:菲斯}當第四人。圖上的{term:催化剂}：{chr:考狄莱}用{catalyst:压缩钨}、{catalyst:红莲玉}，{chr:馨西亚二世}用{catalyst:沥青铀}、{catalyst:荧光铀}。",
+    "ja": "育成の負担を抑えるため、制作者は無料の3人で編成する。{term:绝技}のチャージが足りなければ4人目に{chr:法索}か{chr:菲斯}を入れる。図の{term:催化剂}は、{chr:考狄莱}が{catalyst:压缩钨}と{catalyst:红莲玉}、{chr:馨西亚二世}が{catalyst:沥青铀}と{catalyst:荧光铀}。",
+    "ko": "육성 부담을 줄이려고 제작자는 무료 캐릭터 3명으로 팀을 짠다. {term:绝技} 충전이 부족하면 네 번째로 {chr:法索}나 {chr:菲斯}를 넣는다. 표의 {term:催化剂}: {chr:考狄莱} {catalyst:压缩钨}·{catalyst:红莲玉}, {chr:馨西亚二世} {catalyst:沥青铀}·{catalyst:荧光铀}."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 395,
+   "team": "阿芙队",
+   "steps": [
+    {
+     "who": "{chr:阿芙}",
+     "do": "长按技能 > 闪避 > 蓄力技能 > 绝技 > 蓄力技能",
+     "note": {
+      "en": "Slide six times (hold {term:技能}, dodge at once) before the first charged skill. Do not open with {term:绝技}; use it to cut the recovery.",
+      "zh-tw": "第一次蓄力技能前先滑鏟 6 次（長按{term:技能}立刻閃避）。開場別先放{term:绝技}，留著打斷後搖。",
+      "ja": "最初のチャージスキルの前にスライディング6回（{term:技能}長押し直後に回避）。{term:绝技}は初手で使わず、硬直を消すのに使う。",
+      "ko": "첫 차지 스킬 전에 슬라이딩 6회({term:技能}을 길게 누르고 바로 회피). {term:绝技}는 처음에 쓰지 말고 후딜을 끊는 데 쓴다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能 > 绝技 > 长按普攻",
+     "note": {
+      "en": "Switch out as the hold begins, without waiting for the hit.",
+      "zh-tw": "長按的同時就切人，不用等命中。",
+      "ja": "長押しと同時に交代し、命中を待たない。",
+      "ko": "길게 누르는 동시에 교체하며 적중을 기다리지 않는다."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "绝技 > 长按普攻",
+     "note": {
+      "en": "Switch out once the charge starts.",
+      "zh-tw": "開始蓄力就切人。",
+      "ja": "チャージが始まったら交代。",
+      "ko": "차지가 시작되면 교체한다."
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "一套普攻 > 长按技能 > 闪避 > 蓄力技能",
+     "note": {
+      "en": "Attack until the gauge is refilled, then slide six times.",
+      "zh-tw": "先用{term:普攻}補滿，再滑鏟 6 次。",
+      "ja": "通常攻撃で補充してからスライディング6回。",
+      "ko": "일반 공격으로 채운 뒤 슬라이딩 6회."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能",
+     "note": {
+      "en": "It need not hit; it times the return so that {chr:阿芙} enters with {term:奇袭技}.",
+      "zh-tw": "不用命中，用來對軸，確保{chr:阿芙}以{term:奇袭技}入場。",
+      "ja": "当てなくてよい。{chr:阿芙}が{term:奇袭技}で登場できるようタイミングを合わせるため。",
+      "ko": "맞지 않아도 된다. {chr:阿芙}가 {term:奇袭技}로 등장하도록 타이밍을 맞추는 용도다."
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技 > 长按技能 > 闪避 > 蓄力技能",
+     "note": {
+      "en": "Six slides again.",
+      "zh-tw": "同樣滑鏟 6 次。",
+      "ja": "ここもスライディング6回。",
+      "ko": "여기서도 슬라이딩 6회."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "技能 > 普攻 > 化解 > 普攻",
+     "note": {
+      "en": "No need to finish the string: return to {chr:阿芙} as soon as the {term:反应釜} is full and start over.",
+      "zh-tw": "不用打完整套，{term:反应釜}一滿就切回{chr:阿芙}，從頭循環。",
+      "ja": "最後まで出し切らなくてよい。{term:反应釜}が満ちたらすぐ{chr:阿芙}に戻り、最初から繰り返す。",
+      "ko": "끝까지 다 쓸 필요 없다. {term:反应釜}가 차면 바로 {chr:阿芙}로 돌아가 처음부터 반복한다."
+     }
+    }
+   ],
+   "note": {
+    "en": "The creator's principle is to give {chr:阿芙} as much {term:反应釜} energy as possible, and every {term:处决} as well.",
+    "zh-tw": "創作者的核心思路是讓{chr:阿芙}盡可能多吃{term:反应釜}能量，{term:处决}也全部交給她。",
+    "ja": "制作者の基本方針は、{term:反应釜}エネルギーをできるだけ{chr:阿芙}に回し、{term:处决}もすべて彼女に任せること。",
+    "ko": "제작자의 핵심은 {term:反应釜} 에너지를 최대한 {chr:阿芙}에게 주고 {term:处决}도 모두 그녀에게 맡기는 것이다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "reason",
+   "at": 241,
+   "topic": "role",
+   "text": {
+    "en": "The creator considers her worth building for everyone: good toughness breakers are few in version 1.0, {chr:汀思黎} is strong but most players lack her, and {chr:考狄莱} suits {chr:厄什栗} very well.",
+    "zh-tw": "創作者認為她人人必練：1.0 版本好用的破盾角色不多，{chr:汀思黎}很強但大部分玩家沒有，再往下就是非常適配{chr:厄什栗}的她。",
+    "ja": "制作者は彼女を誰もが育てるべきキャラとする。バージョン1.0では優秀なブレイク役が少なく、{chr:汀思黎}は強いが持っていない人が多い。その次が{chr:厄什栗}と相性のよい彼女だという。",
+    "ko": "제작자는 그녀를 누구나 키워야 할 캐릭터로 본다. 1.0 버전에는 좋은 브레이커가 적고, {chr:汀思黎}는 강하지만 대부분의 플레이어에게 없으며, 그다음이 {chr:厄什栗}과 아주 잘 맞는 그녀라고 한다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 256,
+   "topic": "play",
+   "text": {
+    "en": "The creator's aim with her is to reach the fourth {term:普攻} hit, then hold attack for the chainsaw cut and switch out at once, since she stays to finish it. After {term:绝技} the next attack is already the fourth hit; after {term:技能} it is the third, which a parry can cut short.",
+    "zh-tw": "創作者的操作要點是盡快打到第四段{term:普攻}，再長按攻擊切割；切割一開始就能切人，她會留場打完。{term:绝技}後直接銜接第四段，{term:技能}命中後銜接第三段，而第三段可以用化解取消。",
+    "ja": "制作者の要点は、{term:普攻}4段目に早く到達し、長押しでチェーンソーの切断に入ること。始まれば彼女が残って最後まで攻撃するので、すぐ交代できる。{term:绝技}の後は4段目、{term:技能}が当たった後は3段目につながり、3段目はパリィで短縮できる。",
+    "ko": "제작자의 요령은 {term:普攻} 4타에 빨리 도달한 뒤 길게 눌러 전기톱 절단에 들어가는 것이다. 시작되면 그녀가 남아 끝까지 공격하므로 바로 교체할 수 있다. {term:绝技} 뒤에는 4타, {term:技能} 적중 뒤에는 3타로 이어지며, 3타는 패링으로 끊을 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 321,
+   "topic": "play",
+   "text": {
+    "en": "The creator says her {term:奇袭技} brings no extra benefit, so there is no need to save {term:反应釜} energy for her: switch her in whenever you like.",
+    "zh-tw": "創作者說她的{term:奇袭技}沒有額外收益，不必特意把{term:反应釜}能量留給她，想切就切。",
+    "ja": "制作者によれば彼女の{term:奇袭技}に追加の利点はなく、{term:反应釜}エネルギーを残す必要はない。好きなときに出せばよいという。",
+    "ko": "제작자는 그녀의 {term:奇袭技}에는 추가 이득이 없으니 {term:反应釜} 에너지를 아껴 줄 필요 없이 원할 때 꺼내면 된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "build",
+   "at": 336,
+   "motive": [
+    "{motive:繁盛辉光之谜}",
+    "{motive:新生庆典之谜}",
+    "{motive:青春期之谜}",
+    "{motive:秘教之谜}"
+   ],
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "苏生的怪物"
+   ],
+   "catalyst": [
+    "{catalyst:压缩钨}",
+    "{catalyst:红莲玉}"
+   ],
+   "stats": {
+    "sub": "普攻等级、蓄力伤害、破势伤害、绝技效率、暴击伤害、暴击率、攻击力"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "note": {
+    "en": "The first three {term:动机} all come from banners; the creator says the 3★ {motive:秘教之谜} will do without them. {term:奇袭技} and {term:技能} can stay unlevelled when resources are short. {term:催化剂} as in the {chr:阿芙} team. The creator replied that 苏生的怪物 is a purple stopgap with no gold version.",
+    "zh-tw": "前三把{term:动机}都要從卡池抽取，創作者說沒有就先用三星的{motive:秘教之谜}湊合。沒資源時{term:奇袭技}和{term:技能}完全不用點。{term:催化剂}為{chr:阿芙}隊中的配置。創作者回覆說「蘇生的怪物」是紫色的過渡{term:启示}，沒有金色。",
+    "ja": "上位3つの{term:动机}はすべてガチャ産で、なければ★3の{motive:秘教之谜}で代用できるという。素材が足りなければ{term:奇袭技}と{term:技能}は上げなくてよい。{term:催化剂}は{chr:阿芙}編成でのもの。返信によれば「苏生的怪物」は紫のつなぎ用で、金はない。",
+    "ko": "상위 세 {term:动机}는 모두 뽑기로 얻으며, 없으면 3★ {motive:秘教之谜}로 버틸 수 있다고 한다. 자원이 부족하면 {term:奇袭技}와 {term:技能}은 올리지 않아도 된다. {term:催化剂}는 {chr:阿芙} 팀 기준. 답글에 따르면 '苏生的怪物'은 보라색 임시용이며 금색은 없다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "reason",
+   "at": 353,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says she fits many teams, best with the two fire main DPS, {chr:厄什栗} and {chr:阿芙}; the chart also lists the Detective as an option.",
+    "zh-tw": "創作者說她不挑隊友，最適配的是兩名火屬性大C{chr:厄什栗}和{chr:阿芙}；圖上主角列為可選。",
+    "ja": "制作者によれば彼女は編成を選ばず、最も合うのは燃焼のメインアタッカー{chr:厄什栗}と{chr:阿芙}。図では主人公も選択肢とされている。",
+    "ko": "제작자는 그녀가 팀을 가리지 않으며, 가장 잘 맞는 것은 연소 메인 딜러 {chr:厄什栗}과 {chr:阿芙}라고 한다. 표에는 주인공도 선택지로 올라 있다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "323635515409",
+   "topic": "role",
+   "text": {
+    "en": "In replies the creator admits that her numbers are on the low side and that, for all the effort, she falls short of a casually played Detective.",
+    "zh-tw": "創作者在回覆中承認她的數值還是低了，拼盡全力也不如主角隨便按按。",
+    "ja": "制作者は返信で、彼女の数値はやはり低めで、全力で操作しても適当に操作した主人公に及ばないと認めている。",
+    "ko": "제작자는 답글에서 그녀의 수치가 역시 낮은 편이며, 온 힘을 다해도 대충 누르는 주인공만 못하다고 인정했다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "323885935953",
+   "topic": "teams",
+   "text": {
+    "en": "Asked whether {chr:库拉蒂} or {chr:法索} should be the fourth member beside {chr:考狄莱} and {chr:馨西亚二世}, the creator chose {chr:库拉蒂} for her damage buff.",
+    "zh-tw": "被問到{chr:阿芙}、{chr:考狄莱}、{chr:馨西亚二世}的 4 號位該用{chr:库拉蒂}還是{chr:法索}，創作者選{chr:库拉蒂}，因為她有增傷。",
+    "ja": "{chr:考狄莱}、{chr:馨西亚二世}と組むときの4人目は{chr:库拉蒂}か{chr:法索}かと問われ、制作者はダメージ強化のある{chr:库拉蒂}を選んでいる。",
+    "ko": "{chr:考狄莱}, {chr:馨西亚二世}와 함께할 네 번째로 {chr:库拉蒂}와 {chr:法索} 중 누가 좋으냐는 질문에 제작자는 피해 강화가 있는 {chr:库拉蒂}를 골랐다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "323885847137",
+   "topic": "teams",
+   "text": {
+    "en": "The creator replied that {chr:汀思黎} works very well with her in the team's second slot.",
+    "zh-tw": "創作者回覆說，2 號位換成{chr:汀思黎}其實也可以，{chr:阿芙}配她很不錯。",
+    "ja": "制作者は返信で、編成の2枠目は{chr:汀思黎}でもよく、{chr:阿芙}との相性はかなりよいとしている。",
+    "ko": "제작자는 팀의 두 번째 자리에 {chr:汀思黎}를 써도 되며 {chr:阿芙}와 꽤 잘 맞는다고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "323714277777",
+   "topic": "play",
+   "text": {
+    "en": "Asked about playing her in simplified mode, the creator called the gap to the slide enormous: with it, she plays like a 6★.",
+    "zh-tw": "被問到用簡化模式玩她差多少，創作者說天差地別，滑鏟的{chr:阿芙}像六星。",
+    "ja": "簡易モードで使った場合の差を問われ、制作者は雲泥の差で、スライディングする{chr:阿芙}は★6のようだと答えている。",
+    "ko": "간소화 모드로 쓰면 차이가 얼마나 나느냐는 질문에 제작자는 천지 차이라며 슬라이딩하는 {chr:阿芙}는 6★ 같다고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-alf-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "reply": "323627123057",
+   "topic": "teams",
+   "text": {
+    "en": "When a viewer objected that she belongs in the {chr:厄什栗} team and lowers total damage beside {chr:阿芙}, the creator agreed, but added that she is still usable there because the slide's direct damage is not low.",
+    "zh-tw": "有觀眾指出她一般去{chr:厄什栗}隊，放進{chr:阿芙}隊會拉低總傷，創作者表示確實如此，不過滑鏟的直傷倍率也不低，所以也能用。",
+    "ja": "彼女は普通{chr:厄什栗}編成に入れるもので、{chr:阿芙}編成では総ダメージが下がるという指摘に、制作者は同意しつつ、スライディングの直接ダメージ倍率も低くないので使えると返信している。",
+    "ko": "그녀는 보통 {chr:厄什栗} 팀에 가며 {chr:阿芙} 팀에서는 총 피해를 낮춘다는 지적에 제작자는 동의하면서도, 슬라이딩의 직접 피해 배율도 낮지 않아 쓸 만하다고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 467,
+   "topic": "role",
+   "text": {
+    "en": "The creator rates her a true T0 although many videos had put her at the bottom: she hardly needs building and improves any team she joins.",
+    "zh-tw": "創作者說她曾被很多影片評為拉完了，但其實是當之無愧的 T0：不怎麼需要培養，進隊就有提升。",
+    "ja": "制作者は、多くの動画で最下位とされた彼女を文句なしのT0と評価する。育成がほとんど不要で、編成に入れるだけで強化になるという。",
+    "ko": "제작자는 많은 영상에서 최하위로 꼽혔던 그녀를 명실상부한 T0로 평가한다. 육성이 거의 필요 없고 팀에 넣기만 해도 향상된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 172,
+   "topic": "play",
+   "text": {
+    "en": "The creator says you need not hold her {term:技能} to the end: after a {term:奇袭技} entry, hold it, release at once, use {term:绝技} if ready and leave. A quick {term:反应釜} fill is worth more to the creator than the full ATK buff.",
+    "zh-tw": "創作者說實戰中她完全不需要蓄滿：{term:奇袭技}入場後長按{term:技能}立刻鬆開，有{term:绝技}就放，然後離場；快速充滿{term:反应釜}的收益比慢慢蓄加攻高得多。",
+    "ja": "制作者によれば{term:技能}を最後まで溜める必要はない。{term:奇袭技}で登場し、長押ししてすぐ離し、{term:绝技}があれば使って交代する。攻撃力バフを溜め切るより、{term:反应釜}を素早く満たす方がずっと得だという。",
+    "ko": "제작자는 {term:技能}을 끝까지 모을 필요가 없다고 한다. {term:奇袭技}로 등장해 길게 눌렀다가 바로 떼고, {term:绝技}가 있으면 쓰고 나간다. 공격력 버프를 다 모으는 것보다 {term:反应釜}를 빨리 채우는 편이 훨씬 이득이라고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 214,
+   "topic": "play",
+   "text": {
+    "en": "An advanced trick that the creator credits to 南边道友TEIO: release her held {term:技能} while two teammates are still on the field finishing their moves, then use {term:绝技}, and the {term:反应釜} goes from empty to full in about 2 seconds.",
+    "zh-tw": "創作者介紹的進階技巧，註明是南边道友TEIO發現的：趁兩名隊友還留在場上打完動作時，讓她長按{term:技能}立刻鬆開，再接{term:绝技}，約 2 秒就能把{term:反应釜}從 0 充滿。",
+    "ja": "制作者が南边道友TEIOの発見として紹介する上級テクニック。味方2人が場に残って攻撃を続けている間に、{term:技能}を長押ししてすぐ離し、{term:绝技}につなぐと、{term:反应釜}が約2秒で0から満タンになる。",
+    "ko": "제작자가 南边道友TEIO의 발견이라고 밝힌 고급 테크닉. 아군 두 명이 필드에 남아 동작을 마치는 동안 {term:技能}을 길게 눌렀다 바로 떼고 {term:绝技}를 이으면 {term:反应釜}가 약 2초 만에 0에서 가득 찬다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 281,
+   "motive": [
+    "{motive:心跳率之谜}",
+    "{motive:死体苏生之谜}"
+   ],
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "catalyst": [
+    "{catalyst:沥青铀}",
+    "{catalyst:荧光铀}"
+   ],
+   "stats": {
+    "sub": "绝技准备效率、生命值、全技能等级、防御力"
+   },
+   "skills": [
+    {
+     "what": "被动"
+    }
+   ],
+   "note": {
+    "en": "The creator offers the two {term:动机} as either-or, with no levels needed. Unlock only the passive while progressing, and leave the substats for later. {term:催化剂} as in the Detective's team.",
+    "zh-tw": "兩把{term:动机}二選一，創作者說無需升級。開荒階段只點被動，其餘都不用點，詞條前期先不刷。{term:催化剂}為主角隊中的配置。",
+    "ja": "{term:动机}は2つのどちらかでよく、レベル上げは不要という。序盤はパッシブだけ解放し、サブステータスの厳選は後回しにする。{term:催化剂}は主人公編成でのもの。",
+    "ko": "두 {term:动机} 중 하나면 되고 레벨을 올릴 필요가 없다고 한다. 초반에는 패시브만 열고 부 능력치 파밍은 나중으로 미룬다. {term:催化剂}는 주인공 팀 기준."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 297,
+   "topic": "teams",
+   "text": {
+    "en": "The creator says she suits every teammate, above all main DPS such as the Detective and {chr:阿芙} who keep needing {term:反应釜} energy to enter with {term:奇袭技}.",
+    "zh-tw": "創作者說她適配一切隊友，尤其是偵探、{chr:阿芙}這種需要反覆吃{term:反应釜}能量、以{term:奇袭技}進場的主C。",
+    "ja": "制作者によれば彼女は誰とでも合い、特に主人公や{chr:阿芙}のように、{term:反应釜}エネルギーを使って何度も{term:奇袭技}で登場するメインアタッカーに向くという。",
+    "ko": "제작자는 그녀가 모든 팀원과 맞으며, 특히 주인공이나 {chr:阿芙}처럼 {term:反应釜} 에너지로 거듭 {term:奇袭技} 등장이 필요한 메인 딜러에게 좋다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 437,
+   "topic": "teams",
+   "text": {
+    "en": "When {chr:法索} is needed in a {chr:厄什栗} team, the creator puts {chr:菲斯} in her place beside the Detective. The rotation stays easy, but start-up takes about 10 seconds and the cycle is much slower than with {chr:法索}.",
+    "zh-tw": "{chr:法索}要去{chr:厄什栗}隊時，創作者讓{chr:菲斯}頂替她在主角隊的位置；操作依然簡單，但啟動約要 10 秒，輪轉也比{chr:法索}慢上很多。",
+    "ja": "{chr:法索}を{chr:厄什栗}編成に回すとき、制作者は主人公編成の枠に{chr:菲斯}を入れる。操作は変わらず簡単だが、立ち上がりに約10秒かかり、回転も{chr:法索}よりかなり遅いという。",
+    "ko": "{chr:法索}가 {chr:厄什栗} 팀에 필요할 때 제작자는 주인공 팀의 그 자리에 {chr:菲斯}를 넣는다. 조작은 여전히 쉽지만 시동에 약 10초가 걸리고 순환도 {chr:法索}보다 훨씬 느리다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "feys",
+   "kind": "build",
+   "at": 440,
+   "motive": [
+    "{motive:野家族之谜}"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "catalyst": [
+    "{catalyst:压缩钨}",
+    "{catalyst:绿硫矾}",
+    "{catalyst:红莲玉}"
+   ],
+   "note": {
+    "en": "In the Detective's team, in place of {chr:法索}.",
+    "zh-tw": "在主角隊中頂替{chr:法索}時的配置。",
+    "ja": "主人公編成で{chr:法索}の代わりに入れる場合の装備。",
+    "ko": "주인공 팀에서 {chr:法索}를 대신할 때의 장비."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "feys",
+   "kind": "rotation",
+   "at": 443,
+   "variant": {
+    "en": "Opening in the Detective's team",
+    "zh-tw": "主角隊開局啟動",
+    "ja": "主人公編成の立ち上げ",
+    "ko": "주인공 팀 시동"
+   },
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "绝技 > 技能 > 长按普攻 > 普攻",
+     "note": {
+      "en": "Keep attacking until the {term:反应釜} is full, then switch to {chr:梭闪}. In later cycles, stop after the held attack and return to the Detective.",
+      "zh-tw": "一直打{term:普攻}到{term:反应釜}滿，再切{chr:梭闪}。之後的循環，打完長按{term:普攻}就切回主角。",
+      "ja": "{term:反应釜}が満ちるまで攻撃を続け、{chr:梭闪}に交代。以降のループでは長押し攻撃まで出したら主人公に戻る。",
+      "ko": "{term:反应釜}가 찰 때까지 공격한 뒤 {chr:梭闪}으로 교체. 이후 루프에서는 길게 누르는 공격까지만 쓰고 주인공으로 돌아간다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 473,
+   "topic": "teams",
+   "text": {
+    "en": "The creator calls this Detective team probably the simplest in the game, yet with high damage and well worth building.",
+    "zh-tw": "創作者說主角這一隊應該是遊戲裡最簡單的一隊，傷害卻相當高，非常值得培養。",
+    "ja": "制作者はこの主人公編成を、おそらくゲーム内で最も簡単でありながら火力も高く、育てる価値が十分ある編成とする。",
+    "ko": "제작자는 이 주인공 팀을 아마 게임에서 가장 쉬우면서도 피해가 높아 키울 가치가 충분한 팀이라고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "team",
+   "at": 305,
+   "key": "主角轮椅队",
+   "label": {
+    "en": "Easy Detective team",
+    "zh-tw": "主角輪椅隊",
+    "ja": "主人公の簡単操作編成",
+    "ko": "주인공 간편 조작 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:菲斯}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:梭闪}"
+    ]
+   ],
+   "note": {
+    "en": "The creator advises against {chr:汀思黎} here because she makes the rotation far more fiddly, and leaves her to the {chr:厄什栗} team. On the chart: {chr:法索} {motive:死体苏生之谜}, {suit:医者的宣誓}, 亡者归途; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:城市的螺丝}, 苏生的怪物; {chr:梭闪} {motive:死体苏生之谜} and, as stopgaps, 神父与面包贼 and any set.",
+    "zh-tw": "創作者不建議在這隊放{chr:汀思黎}，因為操作會繁瑣許多，讓她跟著{chr:厄什栗}走。圖上的配置：{chr:法索}用{motive:死体苏生之谜}、{suit:医者的宣誓}、「亡者歸途」；{chr:考狄莱}用{motive:繁盛辉光之谜}、{suit:城市的螺丝}、「蘇生的怪物」；{chr:梭闪}用{motive:死体苏生之谜}，過渡用「神父與麵包賊」和任意套裝。",
+    "ja": "制作者は、操作がかなり煩雑になるとしてここに{chr:汀思黎}を入れず、{chr:厄什栗}編成に回す。図の装備は、{chr:法索}が{motive:死体苏生之谜}、{suit:医者的宣誓}、「亡者归途」。{chr:考狄莱}が{motive:繁盛辉光之谜}、{suit:城市的螺丝}、「苏生的怪物」。{chr:梭闪}が{motive:死体苏生之谜}、つなぎとして「神父与面包贼」と任意のセット。",
+    "ko": "제작자는 조작이 훨씬 번거로워진다며 여기에 {chr:汀思黎}를 넣지 않고 {chr:厄什栗} 팀에 맡긴다. 표의 장비: {chr:法索} {motive:死体苏生之谜}, {suit:医者的宣誓}, '亡者归途'; {chr:考狄莱} {motive:繁盛辉光之谜}, {suit:城市的螺丝}, '苏生的怪物'; {chr:梭闪} {motive:死体苏生之谜}, 임시로 '神父与面包贼'와 아무 세트."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "build",
+   "at": 305,
+   "motive": [
+    "{motive:镜中你我之谜}"
+   ],
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "revelation": [
+    "莫戈街惨案"
+   ],
+   "catalyst": [
+    "{catalyst:石灰岩}",
+    "{catalyst:黑索金}"
+   ]
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 316,
+   "team": "主角轮椅队",
+   "variant": {
+    "en": "Opening, once",
+    "zh-tw": "開局啟動，只做一次",
+    "ja": "立ち上げ（最初の1回のみ）",
+    "ko": "시동, 처음 한 번만"
+   },
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "do": "绝技 > 重击",
+     "note": {
+      "en": "Switch during the {term:蓄力攻击}.",
+      "zh-tw": "{term:蓄力攻击}的同時切人。",
+      "ja": "{term:蓄力攻击}と同時に交代。",
+      "ko": "{term:蓄力攻击}과 동시에 교체."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "技能",
+     "note": {
+      "en": "Switch as you press it.",
+      "zh-tw": "按下的同時切人。",
+      "ja": "押すと同時に交代。",
+      "ko": "누르는 동시에 교체."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技",
+     "note": {
+      "en": "Release the hold at once. For the lazy opening on the chart, go straight from the Detective's {term:绝技} to {chr:法索} and tap {term:技能} three times.",
+      "zh-tw": "長按後立刻鬆開。圖上另有擺爛啟動：主角放完{term:绝技}直接切{chr:法索}，短按{term:技能} 3 次。",
+      "ja": "長押しはすぐ離す。図には簡易版もあり、主人公の{term:绝技}からすぐ{chr:法索}に交代し、{term:技能}を3回短押しする。",
+      "ko": "길게 누른 뒤 바로 뗀다. 표에는 간편 시동도 있다. 주인공의 {term:绝技} 후 바로 {chr:法索}로 교체해 {term:技能}을 짧게 3번 누른다."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技 > 技能 > 长按技能 > 绝技",
+     "note": {
+      "en": "Enter on a full {term:反应釜}, then go back to the Detective.",
+      "zh-tw": "{term:反应釜}滿了再切入，放完切回主角。",
+      "ja": "{term:反应釜}が満ちてから登場し、終わったら主人公に戻る。",
+      "ko": "{term:反应釜}가 찬 뒤 등장하고, 끝나면 주인공으로 돌아간다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 329,
+   "team": "主角轮椅队",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "常駐循環",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 普攻 > 技能 > 长按技能 > 绝技",
+     "note": {
+      "en": "Play {term:技能}, {term:技能}, {term:普攻}, {term:技能} twice, then hold {term:技能}; do all that twice, then the four-input string once more, one {term:普攻} and {term:绝技}. Use {term:绝技} the moment it is ready, without finishing the string.",
+      "zh-tw": "「{term:技能}、{term:技能}、{term:普攻}、{term:技能}」打兩遍後長按{term:技能}，整組做兩次；再打一遍四連段，接一次{term:普攻}和{term:绝技}。{term:绝技}一滿就放，不用打完後續。",
+      "ja": "「{term:技能}、{term:技能}、{term:普攻}、{term:技能}」を2回、続けて{term:技能}長押し。これを2セット行い、もう一度4連の後に{term:普攻}1回と{term:绝技}。{term:绝技}は溜まり次第使い、最後まで打ち切らなくてよい。",
+      "ko": "'{term:技能}, {term:技能}, {term:普攻}, {term:技能}'을 두 번 한 뒤 {term:技能}을 길게 누른다. 이를 두 세트 하고, 네 번 입력을 한 번 더 한 다음 {term:普攻} 한 번과 {term:绝技}. {term:绝技}는 차는 즉시 쓰며 끝까지 다 할 필요는 없다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "奇袭技 > 长按技能 > 绝技",
+     "note": {
+      "en": "Release the hold at once; use {term:绝技} if it is ready.",
+      "zh-tw": "長按後立刻鬆開，有{term:绝技}就放。",
+      "ja": "長押しはすぐ離し、{term:绝技}があれば使う。",
+      "ko": "길게 누른 뒤 바로 떼고, {term:绝技}가 있으면 쓴다."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "note": {
+      "en": "Return on a full {term:反应釜} and repeat the same string.",
+      "zh-tw": "{term:反应釜}滿了切回，打同一套連段。",
+      "ja": "{term:反应釜}が満ちたら戻り、同じ連携を行う。",
+      "ko": "{term:反应釜}가 차면 돌아와 같은 연계를 반복한다."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技 > 技能 > 长按技能 > 绝技",
+     "note": {
+      "en": "Then back to the Detective on a full {term:反应釜}.",
+      "zh-tw": "{term:反应釜}滿了再切回主角。",
+      "ja": "{term:反应釜}が満ちたら主人公に戻る。",
+      "ko": "{term:反应釜}가 차면 주인공으로 돌아간다."
+     }
+    }
+   ],
+   "note": {
+    "en": "Slip {chr:考狄莱} in while the Detective reloads after a {term:奇袭技} entry: {term:绝技} if ready, else one {term:技能}, then straight out. Do not bring her in with {term:奇袭技}, and skip her when the enemy is already broken.",
+    "zh-tw": "主角以{term:奇袭技}進場補子彈時插入{chr:考狄莱}：有{term:绝技}就放，沒有就點一下{term:技能}，然後切走。別讓她以{term:奇袭技}進場；敵人已破防就跳過。",
+    "ja": "主人公が{term:奇袭技}で登場して弾を補充している間に{chr:考狄莱}を挟む。{term:绝技}があれば使い、なければ{term:技能}を1回押してすぐ交代。彼女を{term:奇袭技}で登場させず、敵がブレイク済みなら省く。",
+    "ko": "주인공이 {term:奇袭技}로 등장해 탄을 채우는 동안 {chr:考狄莱}를 끼워 넣는다. {term:绝技}가 있으면 쓰고, 없으면 {term:技能}을 한 번 누른 뒤 바로 교체한다. 그녀를 {term:奇袭技}로 등장시키지 말고, 적이 이미 브레이크 상태면 건너뛴다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 412,
+   "topic": "play",
+   "text": {
+    "en": "With this rotation and the creator's own build, the timed abyss took 1:10 on stage 5 and usually no more than a minute on stage 6; stage 7 was out of reach.",
+    "zh-tw": "創作者以自己的練度用這套軸打有時間限制的深淵：第五層 1 分 10 秒，第六層正常不超過 1 分鐘，第七層則打不動。",
+    "ja": "制作者の育成度でこのローテーションを使った時間制限付き深淵の結果は、第5層が1分10秒、第6層は通常1分以内、第7層は火力不足だったという。",
+    "ko": "제작자의 육성 수준으로 이 로테이션을 써서 시간제한 심연을 돈 결과 5층은 1분 10초, 6층은 보통 1분 이내였고, 7층은 깨지 못했다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "323973661937",
+   "topic": "build",
+   "text": {
+    "en": "Asked why not {term:启示} 莫戈街惨案, the creator replied that 最后一叶 is stronger on a finished build, while 莫戈街惨案 is better early on.",
+    "zh-tw": "被問到{term:启示}為何不帶「莫戈街慘案」，創作者回覆說「最後一葉」畢業強，前期還是「莫戈街慘案」好。",
+    "ja": "{term:启示}に「莫戈街惨案」を使わない理由を問われ、制作者は、完成形では「最后一叶」が強く、序盤は「莫戈街惨案」の方がよいと返信している。",
+    "ko": "{term:启示}로 '莫戈街惨案'을 쓰지 않는 이유를 묻자 제작자는 완성 단계에서는 '最后一叶'이 강하고 초반에는 '莫戈街惨案'이 낫다고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-firtho-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "324020459633",
+   "topic": "teams",
+   "text": {
+    "en": "The creator replied that any toughness breaker can take the place of {chr:考狄莱} in this team.",
+    "zh-tw": "創作者回覆說，這一隊的{chr:考狄莱}可以換成隨便一個擊破角色。",
+    "ja": "制作者は返信で、この編成の{chr:考狄莱}はどのブレイク役に替えてもよいとしている。",
+    "ko": "제작자는 이 팀의 {chr:考狄莱}를 아무 브레이커로나 바꿔도 된다고 답했다."
+   }
   }
  ]
 }

@@ -1,13 +1,13 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 21 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 21 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到 (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1GVUkz5ETf/
 ---
 
 ## Role and rating
@@ -176,6 +178,10 @@ sources:
 | Tip | The creator notes that her 本性 are all damage boosts for the held Skill. |
 | Tip | The creator's advice on her 本性: unlock every one you can, since she cannot be pulled anyway; the creator calls 本性 1 a very good boost and 本性 2 pure numbers. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Tip | Asked why not Epiphanies 莫戈街惨案, the creator replied that 最后一叶 is stronger on a finished build, while 莫戈街惨案 is better early on. |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -245,6 +251,13 @@ sources:
 | Gear set | Queen's Divine Right |
 | Epiphanies | 莫戈街惨案 |
 | Note | The creator calls this the finished build. Of the alternatives, the creator finds The Hatching Fledgling Mystery stronger than The Lucidity Mystery because it adds Skill damage directly. The build stacks Skill damage and gravity damage bonus; her crit is too low (the creator reached only 20% crit rate after long tuning), so just stack damage. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Motive | The Doppelganger Mystery |
+| Gear set | Queen's Divine Right |
+| Catalyst | Limestone, Hexogen |
+| Epiphanies | 莫戈街惨案 |
 
 ## Teams and rotations
 
@@ -401,6 +414,20 @@ sources:
 | Note | For the highest ceiling the creator takes Detective (The Raven's Claws) + Susan + Cynthia II + Gratia; for better value, swap Cynthia II for Firtho. |
 | Demo team: Detective (The Raven's Claws), Susan, Cynthia II, Firtho | Cynthia II: Standard Attack → Ultimate → Skill (The loop starts with her: enhanced basic attack into Ultimate puts up the first round of buffs, then her Skill builds Reactor energy. Her Skill buff does not apply until her energy bar is full; she comes back later, so no hurry); Firtho: Tactical Assault → Skill → Ultimate (Switch to her with her Tactical Assault; after the chainsaw, Skill into Ultimate. The Reactor is now full, just right to switch to Susan); Susan: Ultimate → Skill → Charged Attack (She needs Reactor energy to enter; without it, switch to her less. Ultimate, then Skill, then the enhanced charged arrow); Cynthia II: Skill (At the second full Reactor, switch to her: one Skill at full energy fills the buffs); Skill ×6 (Fire all six bullets with E to build gravity energy; the sixth often jams); hold Skill → Ultimate (You can squeeze in one more basic attack before the Ultimate); Standard Attack → Execution (Basic attacks to build bullets, then the Execution with F; fill the bullets and empty them again); Once Reactor energy is full, switch out to reapply buffs |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Reason | The creator calls this Detective team probably the simplest in the game, yet with high damage and well worth building. |
+| Tip | The creator replied that any toughness breaker can take the place of [Cordelia](/characters/cordelia/) in this team. |
+
+### Easy Detective team
+
+|  | 卡比恶灵 (2026-12-22) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Firtho](/characters/firtho/) or [Feys](/characters/feys/) + [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) |
+| Note | The creator advises against Tinsley here because she makes the rotation far more fiddly, and leaves her to the Cinderella team. On the chart: Firtho The Resurrection Mystery, Hippocratic Oath, 亡者归途; Cordelia The Prosperity Mystery, Cogs of the City, 苏生的怪物; Susan The Resurrection Mystery and, as stopgaps, 神父与面包贼 and any set. |
+| Opening, once | Ultimate → Charged Attack (Switch during the Charged Attack); Cordelia: Skill (Switch as you press it); Firtho: hold Skill → Ultimate (Release the hold at once. For the lazy opening on the chart, go straight from the Detective's Ultimate to Firtho and tap Skill three times); Susan: Tactical Assault → Skill → hold Skill → Ultimate (Enter on a full Reactor, then go back to the Detective) |
+| Loop | Skill ×2 → Standard Attack → Skill → hold Skill → Ultimate (Play Skill, Skill, Standard Attack, Skill twice, then hold Skill; do all that twice, then the four-input string once more, one Standard Attack and Ultimate. Use Ultimate the moment it is ready, without finishing the string); Firtho: Tactical Assault → hold Skill → Ultimate (Release the hold at once; use Ultimate if it is ready); Return on a full Reactor and repeat the same string; Susan: Tactical Assault → Skill → hold Skill → Ultimate (Then back to the Detective on a full Reactor). Slip Cordelia in while the Detective reloads after a Tactical Assault entry: Ultimate if ready, else one Skill, then straight out. Do not bring her in with Tactical Assault, and skip her when the enemy is already broken. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -440,3 +467,7 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Tip | The creator sums up her loop: gain bullets from Standard Attack and her Tactical Assault, turn the bullets into gravity energy (重力势能), and finally cash it in with a held Skill for one big hit, the creator's main source of her damage. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+| --- | --- |
+| Tip | With this rotation and the creator's own build, the timed abyss took 1:10 on stage 5 and usually no more than a minute on stage 6; stage 7 was out of reach. |

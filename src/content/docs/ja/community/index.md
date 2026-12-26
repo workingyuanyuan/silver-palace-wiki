@@ -1,6 +1,6 @@
 ---
 title: "コミュニティ攻略"
-description: "『白銀の城』のプレイヤー攻略（Bilibiliの動画 39 本）：Tierリスト、初心者向け助言、キャラクター 20 人の攻略。"
+description: "『白銀の城』のプレイヤー攻略（Bilibiliの動画 43 本）：Tierリスト、初心者向け助言、キャラクター 20 人の攻略。"
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -10,8 +10,8 @@ aliases:
   - "白银之城攻略"
   - "白銀の城 攻略"
   - "실버 팰리스 공략"
-appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yumeの攻略 39 件（Bilibili、2026-12-12〜2026-12-16 投稿、2026-12-14、2026-12-16、2026-12-18 確認）"
-lastVerified: 2026-12-18
+appliesTo: "バージョン1.0、クリエイター体験サーバー；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、卡比恶灵、I啊对对对Iの攻略 43 件（Bilibili、2026-12-12〜2026-12-22 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-26 確認）"
+lastVerified: 2026-12-26
 caveat: "どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、冰糖小堃 2026-12-12、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、卡特亚 2026-12-12（クリエイター体験サーバー）、打游戏的老二 2026-12-12（クリエイター体験サーバー）、凉夏喵 2026-12-12、梦轩dada 2026-12-12（クリエイター体験サーバー）、叫我棉被 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）、午觉已到 2026-12-12、小琨爱小蛊 2026-12-12（クリエイター体験サーバー）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -92,6 +92,14 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略（Bilibili、丸子、2026-12-16）"
     url: https://www.bilibili.com/video/BV1HnmDzmEnX/
+  - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流（Bilibili、黑礼服え、2026-12-17）"
+    url: https://www.bilibili.com/video/BV1J4mXzHEhn/
+  - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili、卡比恶灵、2026-12-19）"
+    url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？（Bilibili、I啊对对对I、2026-12-22）"
+    url: https://www.bilibili.com/video/BV1n7SKzfE9U/
+  - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili、卡比恶灵、2026-12-22）"
+    url: https://www.bilibili.com/video/BV1GVUkz5ETf/
 ---
 
 ## 攻略
@@ -142,7 +150,7 @@ sources:
 | 春风满马 | [【白银之城】包教会打出最大伤害！带你梳理全战斗流程！名词解析 养成系统介绍](https://www.bilibili.com/video/BV1wKCQzVEXh/) | 2026-12-14 | — | バージョン1.0 | [初心者攻略](/ja/community/beginner/)、[レックス攻略](/ja/community/rex/)、[ティンズリー攻略](/ja/community/tinsley/) |
 | 春风满马 | [【白银之城】公测入坑必看指南！全角色强度榜＆养成作业 深度横评！手法简述！](https://www.bilibili.com/video/BV1xzCQzSErW/) | 2026-12-14 | — | バージョン1.0 | [Tierリスト](/ja/community/tier-list/)、[初心者攻略](/ja/community/beginner/)、[探偵攻略](/ja/community/detective/)、[フウ攻略](/ja/community/alf/)、[アーガス攻略](/ja/community/argos/)、[シンデレラ攻略](/ja/community/cinderella/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[ファソ攻略](/ja/community/firtho/)、[ローレン攻略](/ja/community/lorin/)、[クラティ攻略](/ja/community/gratia/)、[レックス攻略](/ja/community/rex/)、[ベリンダ攻略](/ja/community/bentham/)、[グリム攻略](/ja/community/grimm/)、[クランク隊長攻略](/ja/community/captain-kaboom/)、[グシア攻略](/ja/community/gucia/)、[モルガーヌ攻略](/ja/community/morgane/)、[コーディリア攻略](/ja/community/cordelia/)、[スーザン攻略](/ja/community/susan/)、[フェイス攻略](/ja/community/feys/)、[ブルータング攻略](/ja/community/skink/)、[ティンズリー攻略](/ja/community/tinsley/) |
 | 黑礼服え | [【白银之城】开荒配队攻略 赠送角色简评 凑好队伍无痛通关白银之城！](https://www.bilibili.com/video/BV16gCQzzE3E/) | 2026-12-14 | クリエイター体験サーバー | バージョン1.0 | [初心者攻略](/ja/community/beginner/)、[探偵攻略](/ja/community/detective/)、[フウ攻略](/ja/community/alf/)、[ファソ攻略](/ja/community/firtho/)、[ローレン攻略](/ja/community/lorin/)、[グリム攻略](/ja/community/grimm/)、[コーディリア攻略](/ja/community/cordelia/) |
-| 黑礼服え | [【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析](https://www.bilibili.com/video/BV11ZCDzmES1/) | 2026-12-14 | クリエイター体験サーバー | バージョン1.0 | [初心者攻略](/ja/community/beginner/)、[探偵攻略](/ja/community/detective/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[クラティ攻略](/ja/community/gratia/)、[レックス攻略](/ja/community/rex/)、[モルガーヌ攻略](/ja/community/morgane/)、[ティンズリー攻略](/ja/community/tinsley/) |
+| 黑礼服え | [【白银之城】5位新手池5星 推荐不同的开荒&配队路径 新手池角色解析](https://www.bilibili.com/video/BV11ZCDzmES1/) | 2026-12-14 | クリエイター体験サーバー | バージョン1.0 | [初心者攻略](/ja/community/beginner/)、[探偵攻略](/ja/community/detective/)、[クラティ攻略](/ja/community/gratia/)、[レックス攻略](/ja/community/rex/)、[モルガーヌ攻略](/ja/community/morgane/)、[ティンズリー攻略](/ja/community/tinsley/) |
 | 卡特亚 | [【白银之城入坑指南】第二期：灰姑娘综合测评：搭配三位免费角色如何组队：武器对比+技能解读+实战演示+同卡突破提升，烧起来了！](https://www.bilibili.com/video/BV1oSCmzxE9r/) | 2026-12-14 | クリエイター体験サーバー | バージョン1.0 | [探偵攻略](/ja/community/detective/)、[シンデレラ攻略](/ja/community/cinderella/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[ファソ攻略](/ja/community/firtho/)、[クラティ攻略](/ja/community/gratia/)、[コーディリア攻略](/ja/community/cordelia/)、[フェイス攻略](/ja/community/feys/) |
 | 老懂是我了_DongGaming | [来学硬核合轴手法！白银之城公测！灰姑娘教学！首个限定up打深渊表现如何？由浅到深！最强养成攻略？游戏机制，组队与系统全方位解析！专属动机卡要抽吗？](https://www.bilibili.com/video/BV1ScC2zgECF/) | 2026-12-14 | — | バージョン1.0 | [初心者攻略](/ja/community/beginner/)、[シンデレラ攻略](/ja/community/cinderella/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[コーディリア攻略](/ja/community/cordelia/)、[フェイス攻略](/ja/community/feys/) |
 | 凉夏喵 | [【白银之城】开服必看！公测1.0版本 开服限定燃烧大C灰姑娘角色攻略+全角色简评！一个视频带你了解公测版本全角色定位！](https://www.bilibili.com/video/BV1V4yAztE2o/) | 2026-12-14 | — | バージョン1.0 | [探偵攻略](/ja/community/detective/)、[フウ攻略](/ja/community/alf/)、[アーガス攻略](/ja/community/argos/)、[シンデレラ攻略](/ja/community/cinderella/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[ファソ攻略](/ja/community/firtho/)、[ローレン攻略](/ja/community/lorin/)、[クラティ攻略](/ja/community/gratia/)、[レックス攻略](/ja/community/rex/)、[ベリンダ攻略](/ja/community/bentham/)、[グリム攻略](/ja/community/grimm/)、[クランク隊長攻略](/ja/community/captain-kaboom/)、[グシア攻略](/ja/community/gucia/)、[モルガーヌ攻略](/ja/community/morgane/)、[コーディリア攻略](/ja/community/cordelia/)、[スーザン攻略](/ja/community/susan/)、[フェイス攻略](/ja/community/feys/)、[ブルータング攻略](/ja/community/skink/)、[ティンズリー攻略](/ja/community/tinsley/) |
@@ -162,3 +170,7 @@ sources:
 | 丸子 | [白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评](https://www.bilibili.com/video/BV191UKz1ERq/) | 2026-12-15 | — | バージョン1.0 | [フウ攻略](/ja/community/alf/)、[アーガス攻略](/ja/community/argos/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[グリム攻略](/ja/community/grimm/)、[グシア攻略](/ja/community/gucia/)、[モルガーヌ攻略](/ja/community/morgane/)、[スーザン攻略](/ja/community/susan/) |
 | 树池来了 | [【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前](https://www.bilibili.com/video/BV1zWU3zKEuR/) | 2026-12-16 | クリエイター体験サーバー | バージョン1.0 | [探偵攻略](/ja/community/detective/)、[シンシア2世攻略](/ja/community/cynthia-ii/)、[ファソ攻略](/ja/community/firtho/)、[クラティ攻略](/ja/community/gratia/)、[スーザン攻略](/ja/community/susan/) |
 | 丸子 | [白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略](https://www.bilibili.com/video/BV1HnmDzmEnX/) | 2026-12-16 | — | バージョン1.0 | [ベリンダ攻略](/ja/community/bentham/) |
+| 黑礼服え | [【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流](https://www.bilibili.com/video/BV1J4mXzHEhn/) | 2026-12-17 | — | バージョン1.0 | [シンシア2世攻略](/ja/community/cynthia-ii/) |
+| 卡比恶灵 | [全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切](https://www.bilibili.com/video/BV1qhUVzuE8a/) | 2026-12-19 | — | バージョン1.0 | [フウ攻略](/ja/community/alf/)、[コーディリア攻略](/ja/community/cordelia/) |
+| I啊对对对I | [【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？](https://www.bilibili.com/video/BV1n7SKzfE9U/) | 2026-12-22 | — | バージョン1.0 | [レッドローズ攻略](/ja/community/red-rose/) |
+| 卡比恶灵 | [全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略／一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切](https://www.bilibili.com/video/BV1GVUkz5ETf/) | 2026-12-22 | — | バージョン1.0 | [探偵攻略](/ja/community/detective/)、[ファソ攻略](/ja/community/firtho/)、[フェイス攻略](/ja/community/feys/) |
