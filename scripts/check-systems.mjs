@@ -47,11 +47,13 @@ const linkNames = (cell) => [...cell.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((
 
 function checkEnemies(fail, dir, lang, ch, challenge, data) {
 	const path = dir + 'systems/enemies.md';
+	const challengePath = dir + 'systems/challenges.md';
 	const enemies = page(dir + 'systems/', 'enemies');
-	if (!enemies || !challenge) return fail(path + ': missing enemies or challenges');
+	if (!enemies) return fail(path + ': missing');
+	if (!challenge) return; // The caller reports a missing Challenges page.
 	for (const file of [data.file, ch.file]) {
-		for (const p of [enemies, challenge]) {
-			if (!p.sources.includes(blob(data, file))) fail(path + ': missing source ' + file);
+		for (const [p, sourcePath] of [[enemies, path], [challenge, challengePath]]) {
+			if (!p.sources.includes(blob(data, file))) fail(sourcePath + ': missing source ' + file);
 		}
 	}
 	const labels = json('records/progression.json').labels;
@@ -59,27 +61,27 @@ function checkEnemies(fail, dir, lang, ch, challenge, data) {
 	const suffix = ' | ' + statsHeader.join(' | ') + ' |';
 	const groups = ch.tabs.flatMap((t) => t.groups);
 	const sections = challenge.text.split(/^### /m).slice(1);
-	if (sections.length !== groups.length) fail(path + ': wrong Challenge group count');
+	if (sections.length !== groups.length) fail(challengePath + ': wrong Challenge group count');
 	for (const [i, g] of groups.entries()) {
 		const lines = (sections[i] ?? '').split('\n');
 		if (unesc(lines[0]) !== g.name[lang] || !lines.some((s) => s.includes(' | ID | ') && s.endsWith(suffix)))
-			fail(path + ': missing or mislabeled stats for ' + g.name[lang]);
+			fail(challengePath + ': missing or mislabeled stats for ' + g.name[lang]);
 		const changes = data.scales[g.id].flatMap((bp, j) =>
 			bp && bp !== 10000 ? [statsHeader[j] + ' ×' + bp / 10000] : []);
 		const notes = lines.filter((s) => !s.startsWith('|') && s.includes(' ×')).map(plain);
 		const expected = changes.join(['en', 'ko'].includes(lang) ? ', ' : '、');
 		if (notes.length !== Number(Boolean(expected)) || (expected && !notes[0].endsWith(' · ' + expected)))
-			fail(path + ': incorrect multiplier for ' + g.name[lang]);
+			fail(challengePath + ': incorrect multiplier for ' + g.name[lang]);
 	}
 	if (enemies.text.split('\n').filter((s) => s.endsWith(suffix)).length !== 2)
 		fail(path + ': mislabeled base stats or growth');
 	const unknown = '—';
 	const stats = (values) => values.map((n) => n === null ? unknown : fmt(n));
 	const names = new Map(data.roster.map((r) => [r.id, r.name[lang]]));
-	const compare = (label, actual, expected) => {
-		if (actual.length !== expected.length) fail(path + ': wrong row count for ' + label);
+	const compare = (pagePath, label, actual, expected) => {
+		if (actual.length !== expected.length) fail(pagePath + ': wrong row count for ' + label);
 		expected.forEach((row, i) => {
-			if (JSON.stringify(row) !== JSON.stringify(actual[i])) fail(path + ': expected ' + label + ' row ' + row.join(' | '));
+			if (JSON.stringify(row) !== JSON.stringify(actual[i])) fail(pagePath + ': expected ' + label + ' row ' + row.join(' | '));
 		});
 	};
 	const rows = [...enemies.rows.values()].flat();
@@ -87,14 +89,14 @@ function checkEnemies(fail, dir, lang, ch, challenge, data) {
 	const bases = rows.filter((r) => r.length === 5 && /^\d+$/.test(r[1]));
 	const byId = new Map(bases.map((r) => [r[1], r]));
 	if (bases.length !== data.roster.length) fail(path + ': wrong base stat count');
-	compare('base', data.roster.map((r) => byId.get(String(r.id))),
+	compare(path, 'base', data.roster.map((r) => byId.get(String(r.id))),
 		data.roster.map((r) => [r.name[lang], String(r.id), ...stats(r.base)]));
-	compare('growth', rows.filter((r) => /^\d+$/.test(r[0]) && r.length === 4),
+	compare(path, 'growth', rows.filter((r) => /^\d+$/.test(r[0]) && r.length === 4),
 		Object.entries(data.growth).map(([lv, bp]) => [lv, ...bp.map((n) => '×' + (n / 10000).toFixed(4))]));
 	const stages = ch.tabs.flatMap((t) => t.groups.flatMap((g) => g.stages));
 	for (const stage of stages) {
 		const key = `「${stage.name[lang]}」`;
-		compare(key, (challenge.rows.get(key) ?? []).slice(1), data.stages[stage.id].map((r) =>
+		compare(challengePath, key, (challenge.rows.get(key) ?? []).slice(1), data.stages[stage.id].map((r) =>
 			[key, names.get(r.id), String(r.id), r.level === null ? unknown : String(r.level), ...stats(r.stats)]));
 	}
 }
