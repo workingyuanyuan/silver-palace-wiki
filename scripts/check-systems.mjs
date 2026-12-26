@@ -45,13 +45,72 @@ function page(dir, slug) {
 
 const linkNames = (cell) => [...cell.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => m[2]);
 
+function checkEnemies(fail, dir, lang, ch, challenge, data) {
+	const path = dir + 'systems/enemies.md';
+	const enemies = page(dir + 'systems/', 'enemies');
+	if (!enemies || !challenge) return fail(path + ': missing enemies or challenges');
+	for (const file of [data.file, ch.file]) {
+		for (const p of [enemies, challenge]) {
+			if (!p.sources.includes(blob(data, file))) fail(path + ': missing source ' + file);
+		}
+	}
+	const labels = json('records/progression.json').labels;
+	const statsHeader = ['hp', 'atk', 'def'].map((k) => labels[k][lang]);
+	const suffix = ' | ' + statsHeader.join(' | ') + ' |';
+	const groups = ch.tabs.flatMap((t) => t.groups);
+	const sections = challenge.text.split(/^### /m).slice(1);
+	if (sections.length !== groups.length) fail(path + ': wrong Challenge group count');
+	for (const [i, g] of groups.entries()) {
+		const lines = (sections[i] ?? '').split('\n');
+		if (unesc(lines[0]) !== g.name[lang] || !lines.some((s) => s.includes(' | ID | ') && s.endsWith(suffix)))
+			fail(path + ': missing or mislabeled stats for ' + g.name[lang]);
+		const changes = data.scales[g.id].flatMap((bp, j) =>
+			bp && bp !== 10000 ? [statsHeader[j] + ' ×' + bp / 10000] : []);
+		const notes = lines.filter((s) => !s.startsWith('|') && s.includes(' ×')).map(plain);
+		const expected = changes.join(['en', 'ko'].includes(lang) ? ', ' : '、');
+		if (notes.length !== Number(Boolean(expected)) || (expected && !notes[0].endsWith(' · ' + expected)))
+			fail(path + ': incorrect multiplier for ' + g.name[lang]);
+	}
+	if (enemies.text.split('\n').filter((s) => s.endsWith(suffix)).length !== 2)
+		fail(path + ': mislabeled base stats or growth');
+	const unknown = '—';
+	const stats = (values) => values.map((n) => n === null ? unknown : fmt(n));
+	const names = new Map(data.roster.map((r) => [r.id, r.name[lang]]));
+	const compare = (label, actual, expected) => {
+		if (actual.length !== expected.length) fail(path + ': wrong row count for ' + label);
+		expected.forEach((row, i) => {
+			if (JSON.stringify(row) !== JSON.stringify(actual[i])) fail(path + ': expected ' + label + ' row ' + row.join(' | '));
+		});
+	};
+	const rows = [...enemies.rows.values()].flat();
+	// Names can repeat. Match by ID, including the 13 templates with no stats.
+	const bases = rows.filter((r) => r.length === 5 && /^\d+$/.test(r[1]));
+	const byId = new Map(bases.map((r) => [r[1], r]));
+	if (bases.length !== data.roster.length) fail(path + ': wrong base stat count');
+	compare('base', data.roster.map((r) => byId.get(String(r.id))),
+		data.roster.map((r) => [r.name[lang], String(r.id), ...stats(r.base)]));
+	compare('growth', rows.filter((r) => /^\d+$/.test(r[0]) && r.length === 4),
+		Object.entries(data.growth).map(([lv, bp]) => [lv, ...bp.map((n) => '×' + (n / 10000).toFixed(4))]));
+	const stages = ch.tabs.flatMap((t) => t.groups.flatMap((g) => g.stages));
+	for (const stage of stages) {
+		const key = `「${stage.name[lang]}」`;
+		compare(key, (challenge.rows.get(key) ?? []).slice(1), data.stages[stage.id].map((r) =>
+			[key, names.get(r.id), String(r.id), r.level === null ? unknown : String(r.level), ...stats(r.stats)]));
+	}
+}
+
 export function checkSystems(fail) {
+	const data = json('records/enemies.json');
+	const pin = json('records/pins.json').sp;
+	if (data.commit !== pin.commit || data.gameVersion !== pin.gameVersion || !pin.files.includes(data.file))
+		fail('records/enemies.json: stale sp pin');
 	const ch = json('records/challenges.json');
 	const ac = json('records/acquaintances.json');
 	const chars = new Set(json('records/characters.json').map((c) => c.slug));
 	for (const [dir, lang] of LANGS) {
 		// Challenges: every stage row (name, Crisis Level, recommended level, enemy level, rewards).
 		const c = page(`${dir}systems/`, 'challenges');
+		checkEnemies(fail, dir, lang, ch, c, data);
 		if (!c) {
 			fail(`${dir}systems/challenges.md: missing`);
 		} else {
