@@ -6,9 +6,9 @@ caveat: "The catalyst names and effects are quoted from game client version 1.0.
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-catalysts.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/reactor.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/reactor.json
 ---
 
 ## Reactor
@@ -75,5 +75,5 @@ sources:
 | 「Asphaltnium」 | 「Grants Trauma when a Tactical Assault hits the target. Trauma: Increases DMG taken by 3% for 20s.」[^2] |
 | 「Fluorescent Uranium」 | 「When equipped alongside Trauma, increases Trauma's duration to 50s.」[^2] |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-catalysts.json)
-[^2]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/reactor.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-catalysts.json)
+[^2]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/reactor.json)

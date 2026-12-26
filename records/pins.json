@@ -1,14 +1,14 @@
 {
  "lab": {
   "repo": "AmicBeam/silver_palace_lab",
-  "commit": "c363fb4df588f95ec4259b55fb92a135dc12196b",
+  "commit": "a64e64f80d2109766b675eb409372718640b80d8",
   "path": "packages/engine/src/data",
   "gameVersion": "1.0.0.25",
   "files": ["meta.json", "release-roster.json", "characters.json", "characterBanners.json", "release-motives.json", "release-suits.json", "release-catalysts.json", "release-talents.json"]
  },
  "sp": {
   "repo": "mc-ctrl/SilverPalaceWiki",
-  "commit": "fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88",
+  "commit": "28dd237da42ff14b8b30883fa5a2d789831b3ec8",
   "path": "WikiOutput",
   "gameVersion": "1.0.0.41",
   "files": ["characters.json", "motives.json", "equipment.json", "reactor.json", "items.json", "dungeons_wiki_data.json"]

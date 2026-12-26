@@ -6,9 +6,9 @@ caveat: "Case Review stages cost 60 Vitality and allow 3 runs a week shared by b
 lastVerified: 2026-12-25
 sources:
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
 ---
 
 ## Tabs
@@ -319,5 +319,5 @@ Opens after 「Major Case - Burned to Cinders」.
 | 「The Eternal and the Ephemeral V」 | 6 | 60 | 70 | 「Reputation」 ×300, 「Embryo in a Bottle」, 「The Science of All Things: Volume III」, 「Gold Bookmark of Simulation」, 「Ounce」 ×18,750 |
 | 「The Eternal and the Ephemeral VI」 | 7 | 70 | 80 | 「Reputation」 ×300, 「Embryo in a Bottle」, 「The Science of All Things: Volume III」, 「Gold Bookmark of Simulation」, 「Ounce」 ×20,000 |
 
-[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
-[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
+[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)

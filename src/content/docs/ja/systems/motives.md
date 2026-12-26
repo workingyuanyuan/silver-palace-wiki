@@ -6,11 +6,11 @@ caveat: "パッシブの数値は段階ごとに異なり、名前はどの段�
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-motives.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/motives.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/motives.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/motives.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json
 ---
 
 ## ★5
@@ -1095,6 +1095,6 @@ sources:
 | 4 | 「装着者の攻撃力が14%上昇し、腐食ダメージが17.5%上昇する。」 |
 | 5 | 「装着者の攻撃力が16%上昇し、腐食ダメージが20%上昇する。」 |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-motives.json)
-[^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/motives.json)
-[^3]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-motives.json)
+[^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/motives.json)
+[^3]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json)

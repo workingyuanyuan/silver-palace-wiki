@@ -6,9 +6,9 @@ caveat: "ケースファイルは1回60スタミナで、2グループ合わせ�
 lastVerified: 2026-12-25
 sources:
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
 ---
 
 ## タブ
@@ -319,5 +319,5 @@ sources:
 | 「永遠と瞬間 Ⅴ」 | 6 | 60 | 70 | 「名声値」×300、「ホムンクルスの胚」、「『万物の研究』発展」、「推理の金張りしおり」、「オンス」×18,750 |
 | 「永遠と瞬間 Ⅵ」 | 7 | 70 | 80 | 「名声値」×300、「ホムンクルスの胚」、「『万物の研究』発展」、「推理の金張りしおり」、「オンス」×20,000 |
 
-[^1]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/dungeons_wiki_data.json)
-[^2]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
+[^1]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
+[^2]: バージョン1.0.0.41のゲームクライアントのデータとテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)

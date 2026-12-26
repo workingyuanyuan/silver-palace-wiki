@@ -8,7 +8,7 @@ sources:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json
 ---
 
 | 角色 | 職業 | 稀有度 | 屬性[^1] |
@@ -34,4 +34,4 @@ sources:
 | [藍舌](/zh-tw/characters/skink/) | 軍師 | 4★ | 輻射 |
 | [汀思黎](/zh-tw/characters/tinsley/) | 優等生 | 5★ | 純化 |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json)

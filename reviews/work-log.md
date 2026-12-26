@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-26: both data pins moved (lab a64e64f80d, SilverPalaceWiki 28dd237da4)
+
+- `pnpm upstream` reported new game data (a64e64f80d, pinned c363fb4df5) and the game text source moved (28dd237da4, pinned fafb3bf4dd). An unattended run (Claude Opus 5.6) compared every file of both pins field by field. Lab: seven of the eight files are equal; `release-talents.json` differs in one `skillReactorAffixes` entry (1003), which the pipeline does not read. SilverPalaceWiki: `motives.json`, `equipment.json`, `reactor.json` and `items.json` are equal; `characters.json` gains three timing fields per attack, `dungeons_wiki_data.json` enemy stats and their scales, none of which the pipeline reads. The game versions stay 1.0.0.25 and 1.0.0.41.
+- The whole pipeline, rerun from an empty cache with its cross-checks, changed only the commit in records and source links; the Systems index and elements pages got the same link change by hand. A script compared each changed line under `src/` and `records/` with its old line after swapping the two commits: no other change. `lastVerified` stays.
+- The stages' data now gives enemy HP, ATK, DEF and other stats; no page takes them (AGENTS.md, Decisions: enemies have no page).
+
 ## 2026-12-25: Challenges, gifts, Reactor rules, Implement slots and access paths from WikiOutput
 
 - Surveyed the pinned `mc-ctrl/SilverPalaceWiki` WikiOutput (fafb3bf4dd, client 1.0.0.41) against the site. Decided for the owner by three advisors (Claude Fable, Gemini via agy, GPT via Codex), all agreeing: a Systems page `challenges` (reward preview only, not the legacy drop table that disagrees in 80 of 156 stages), a Systems page `gifts` and a Gifting Guide on each character page, the Reactor rules on `catalysts` as facts (help text not quoted), the Implement slots on `gear-sets`; no page yet for enemies (no stats, equal resistances, lore text), achievements, tutorials or Thought Experiment (two of three modes dated). The advisors' per-Crisis-Level table on `character-progression` was not added: its character level caps repeat the ascension table, and the team level it also gives has no client word; the Reactor Power cap per Crisis Level is on `catalysts`.
