@@ -1,13 +1,13 @@
 ---
 title: "紅薔薇攻略"
-description: "4 份 Bilibili 玩家攻略對紅薔薇的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "5 份 Bilibili 玩家攻略對紅薔薇的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Red Rose guide"
   - "红蔷薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "1.0 版本，創作者體驗服；春风满马、绝不是dd、树池来了、I啊对对对I的 4 份攻略（Bilibili，2026-12-12 至 2026-12-22 發布，2026-12-14、2026-12-26 讀取）"
-lastVerified: 2026-12-26
+appliesTo: "1.0 版本，創作者體驗服；春风满马、绝不是dd、树池来了、I啊对对对I、葫闹的 5 份攻略（Bilibili，2026-12-12 至 2026-12-24 發布，2026-12-14、2026-12-26、2026-12-27 讀取）"
+lastVerified: 2026-12-27
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：春风满马 2026-12-12、绝不是dd 2026-12-12。"
 sources:
   - title: "【白银之城】入坑教科书全面指南！零基础全系统入坑解析！系统介绍  卡池解析 角色介绍 玩法解析（Bilibili，春风满马，2026-12-12）"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？（Bilibili，I啊对对对I，2026-12-22）"
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
+  - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili，葫闹，2026-12-24）"
+    url: https://www.bilibili.com/video/BV14ZSWzsEjA/
 ---
 
 ## 定位與評價
@@ -30,6 +32,10 @@ sources:
 | --- | --- |
 | 理由 | 創作者稱她是 1.0 版本所有常規直傷主C的通用第一大拐，增益全部持續 50 秒。 |
 
+|  | [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 技巧 | 被問到高投入的[紅薔薇](/zh-tw/characters/red-rose/)能否當主C，創作者回覆不太能：即使本性 6加滿突破專屬動機，自身輸出仍遠低於本性 0加專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)。 |
+
 ## 抽取
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
@@ -37,6 +43,12 @@ sources:
 | 建議 | 創作者認為只要不是玩諧振隊，不論主C是主角、[灰姑娘](/zh-tw/characters/cinderella/)還是其他直傷角色，抽一個本性 0、不帶專屬動機的她都非常值。 |
 | 技巧 | 創作者說她本性 0就是 95% 完全體，建議零氪與月卡玩家停在這裡；本性 2主要在打 110 級這類高難敵人時才划算，本性 3、本性 4偏向讓她當副C，本性 5、本性 6則留給重氪玩家。 |
 | 建議 | 同樣的出金數，創作者測算本性 1帶專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)加本性 0的[紅薔薇](/zh-tw/characters/red-rose/)，整隊輸出比本性 2帶專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)高約 30%；想要操作安逸、生存壓力小的話，創作者則推薦後者。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 建議 | 創作者認為零課和微課玩家抽[紅薔薇](/zh-tw/characters/red-rose/)本體即可，因為她只有本性 6的提升較大。 |
+| 建議 | 創作者建議的抽取順序：[灰姑娘](/zh-tw/characters/cinderella/)本體＞[紅薔薇](/zh-tw/characters/red-rose/)本體＞[灰姑娘](/zh-tw/characters/cinderella/)的本性 1和專屬動機＞[灰姑娘](/zh-tw/characters/cinderella/)的本性 2＞[紅薔薇](/zh-tw/characters/red-rose/)的專屬動機≥[紅薔薇](/zh-tw/characters/red-rose/)的本性 1。 |
+| 建議 | 已有本性 0加專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)、只能再抽一個五星時，創作者認為抽[紅薔薇](/zh-tw/characters/red-rose/)優於補本性 1；如果[灰姑娘](/zh-tw/characters/cinderella/)已是本性 1，補到本性 2的提升比[紅薔薇](/zh-tw/characters/red-rose/)大。 |
 
 ## 等級、技能與本性
 
@@ -54,6 +66,16 @@ sources:
 | 技巧 | 創作者算出帶白雪公主之謎時裸充能就有 136%，不必靠裝備補充能，啟示和行裝放心堆攻擊；進戰吃到隊友加攻後，她能給到約 58%～60% 暴傷。 |
 | 技巧 | 創作者回覆說，她的啟示在[灰姑娘](/zh-tw/characters/cinderella/)火隊帶「紅舞鞋」，在主角隊帶「少年的煩惱」；穿比銀河更早的光時充能要湊夠 125%。 |
 
+| 項目 | 收益：[葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 本性 1 | +9.00% |
+| 本性 2 | +5.99% · +15.53% |
+| 本性 3 | +2.56% · +18.48% |
+| 本性 4 | +3.58% · +22.72% |
+| 本性 5 | +4.36% · +28.07% |
+| 本性 6 | +21.24% · +55.27% |
+| 比較基準 | 整隊期望傷害，前者對比上一階，後者對比本性 0。本性 0灰姑娘、紅薔薇、本性 2法索與考狄萊，兩名五星都帶專屬動機；80 級練度全滿，敵方 110 級，紅薔薇上線前測算 |
+
 ## 動機與裝備
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
@@ -70,6 +92,13 @@ sources:
 | --- | --- |
 | 血洗禮之謎 | 約+8% |
 | 比較基準 | 在灰姑娘隊模擬測算，相對白雪公主之謎 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 動機 | 血洗禮之謎、白雪公主之謎 |
+| 套裝 | 群花與命運 |
+| 啟示 | 紅舞鞋 |
+| 備註 | 這是創作者拉表時採用的配置；創作者認為她不綁定專屬動機。 |
 
 ## 配隊與出招順序
 
@@ -98,6 +127,13 @@ sources:
 |  | I啊对对对I (2026-12-22) |
 | --- | --- |
 | 出招順序 | 奇襲技 → 技能 → 蓄力攻擊 → 絕技（反應釜亮黃再切她進場；短按技能，接著長按攻擊鍵，再開絕技）；灰姑娘：或其他直傷主C。創作者說之後 50 秒內不用再讓紅薔薇上場 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 理由 | 有觀眾提醒，不帶擊破角色時 boss 會一直移動，[灰姑娘](/zh-tw/characters/cinderella/)的爆發常打不滿；創作者同意，遇到騎馬或騎摩托這類移速快的敵人確實沒辦法，而且這種多動的 boss 也很剋制[紅薔薇](/zh-tw/characters/red-rose/)的玫瑰花朵。 |
+| 理由 | 以本性 0加專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)帶[馨西亞二世](/zh-tw/characters/cynthia-ii/)為基準，創作者的表中，用本性 0、無專屬動機的[紅薔薇](/zh-tw/characters/red-rose/)換下[馨西亞二世](/zh-tw/characters/cynthia-ii/)，整隊傷害 +33.78%；補[灰姑娘](/zh-tw/characters/cinderella/)的本性 1則是 +28.99%。 |
+| 理由 | 同樣的基準再投入兩個五星：本性 2[灰姑娘](/zh-tw/characters/cinderella/)帶[馨西亞二世](/zh-tw/characters/cynthia-ii/)是 +77.84%，本性 1[灰姑娘](/zh-tw/characters/cinderella/)以[紅薔薇](/zh-tw/characters/red-rose/)換下[馨西亞二世](/zh-tw/characters/cynthia-ii/)是 +70.20%（創作者的表）。 |
+| 理由 | 讓[紅薔薇](/zh-tw/characters/red-rose/)與[馨西亞二世](/zh-tw/characters/cynthia-ii/)同隊、換下[考狄萊](/zh-tw/characters/cordelia/)，一輪總傷更高，但創作者把循環估為 35 秒而非 30 秒，同樣的五星數量下，每秒傷害因此低於保留[考狄萊](/zh-tw/characters/cordelia/)、換下[馨西亞二世](/zh-tw/characters/cynthia-ii/)的隊伍；若手法能加速，則有機會反超。 |
 
 ## 操作
 

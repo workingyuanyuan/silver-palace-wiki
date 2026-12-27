@@ -1,13 +1,13 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え (Bilibili, published 2026-12-12 to 2026-12-17; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え, 长风ei, 南边道友TEIO (Bilibili, published 2026-12-12 to 2026-12-19; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -46,6 +46,10 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流 (Bilibili, 黑礼服え, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
+  - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！ (Bilibili, 长风ei, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1GfUGzwEpo/
 ---
 
 ## Role and rating
@@ -172,6 +176,11 @@ sources:
 | Tip | Since skill levels do not raise her buffs, the creator says she can go without any, even the passive. If her Ultimate charges too slowly, take the branch nodes for charge efficiency; level Skill and Ultimate only if you want damage from her. |
 | Tip | To a viewer whose other guides name 银中剑 as her Epiphanies, the creator replied that there is no Alba main DPS for it to help. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Passive Skill |
+| 本性 | 本性 1, 本性 3, 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -245,6 +254,12 @@ sources:
 | Gear set | Born With a Silver Spoon |
 | Epiphanies | 变虫记 |
 | Note | The creator marks The Festival Drinks Mystery and The Sleeping Beauty Mystery as stand-ins until you have The Daydream Mystery, and says a support's Motive needs no levels. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
+| --- | --- |
+| Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Duplicity Mystery, The Festival Drinks Mystery, The Fatuity Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
 
 ## Teams and rotations
 
@@ -366,3 +381,8 @@ sources:
 | Tip | The creator timed two ways to stack the buff: Skill alone takes about 4 seconds, a full Standard Attack string into Skill about 4.5, so tap Skill when speed matters. |
 | Tip | The creator's second support effect is the vulnerability debuff from her Charged Attack bomb: aim and tap rather than hold to full charge. What counts is that it hits, since a miss applies nothing. |
 | Tip | The creator finds the grouping of her Ultimate good in range and effect but rarely needed: only the daily material stages and the hotel roguelike have many enemies, and the material stages are fine without it. In the roguelike, bringing her for the Ultimate alone is comfortable. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Tip | The creator holds her enhanced Charged Attack while teammates finish long moves, because her timer runs more slowly while the button is held, then switches back to go on. |
+| Tip | For rotations under 30 seconds the creator adds one basic attack string with her: its fourth hit restores candy energy, which gets around the 40-second cooldown of her enhanced Charged Attack. |

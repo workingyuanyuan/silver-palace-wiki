@@ -1,11 +1,11 @@
 ---
 title: "Tinsley guide"
-description: "Player advice on Tinsley from 19 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Tinsley from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "汀思黎攻略"
   - "ティンズリー攻略"
   - "틴슬리 공략"
-appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-21; read 2026-12-14, 2026-12-16, 2026-12-27)"
+appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 艾莱-Aileseryas, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-21; read 2026-12-14, 2026-12-16, 2026-12-27)"
 lastVerified: 2026-12-27
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -43,6 +43,8 @@ sources:
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解 (Bilibili, 艾莱-Aileseryas, 2026-12-21)"
     url: https://www.bilibili.com/video/BV17BSAzmEkw/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
@@ -119,6 +121,10 @@ sources:
 | Tip | The creator presents [Tinsley](/characters/tinsley/) as a Resonance suppression character: her huge weapon feels like a greatsword and is less fluid, but her toughness damage (削韧) is very high. |
 | Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her Standard Attack is interrupted. |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Reason | Asked about [Tinsley](/characters/tinsley/) as the main DPS, the creator replied that toughness breakers are made as secondary DPS: their high damage bonus holds only before the enemy is stunned, and a true main DPS should take over after. |
+
 |  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
 | --- | --- |
 | Reason | The creator sees her as a burst toughness breaker who can also deal damage on the field, filling the gap while the main attacker's skills recharge. |
@@ -184,6 +190,10 @@ sources:
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | Overall the creator finds [Tinsley](/characters/tinsley/) very good both at breaking toughness and at dealing damage, and well worth raising. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| 本性 | 本性 6 |
 
 |  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
 | --- | --- |
@@ -256,6 +266,14 @@ sources:
 |  | 丸子 (2026-12-14) |
 | --- | --- |
 | Tip | The creator says she gets every bonus of the Epiphanies 圣骑士之歌 and the set Centuries of Wisdom, which makes them almost hers alone, and calls them a must-farm if you build her. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Motive | The Unrecognised Gear Mystery |
+| Gear set | Centuries of Wisdom |
+| Epiphanies | 圣骑士之歌 |
+| Substats | 破势伤害、全技能等级、攻击力百分比、技能等级 |
+| Note | The creator finds 本性 1 to 本性 5 small and even, with only 本性 6 a little larger at about 17%, and does not advise spending a 5★ selector on her 本性. |
 
 |  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
 | --- | --- |
@@ -409,6 +427,11 @@ sources:
 | --- | --- |
 | Tip | Since her own share of the team's damage is large, the creator notes you can press Skill as soon as the third charged stage hits, cutting off the follow-up, to enter her gun form (枪炮形态) with the least Stun built up; the creator's reason is that her 破势伤害 raises damage only against enemies not yet stunned. |
 | Tip | In a team the creator brings her in with her Tactical Assault, which gives one bullet; after the animation a tap of Standard Attack goes straight to the third hit and holding it goes to the third charged stage, and holding on into its follow-up collects all three bullets. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Tip | The creator calls all of her Charged Attacks excellent moments to switch away and let a teammate act, with a long window; the last enhanced charged bullet works too. |
+| Tip | The creator moves her damage ahead of the enemy's stun: if her Ultimate lands on a stunned enemy it loses her 破势 bonus and its damage drops sharply. |
 
 |  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
 | --- | --- |

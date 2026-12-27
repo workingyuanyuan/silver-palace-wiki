@@ -1,12 +1,12 @@
 ---
 title: "Firtho guide"
-description: "Player advice on Firtho from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Firtho from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -41,6 +41,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析 (Bilibili, 漫语-倾心, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1ZpmZzbEWT/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
 ---
@@ -119,6 +121,10 @@ sources:
 | Tip | A 4-star Radiatio survival character the main story gives free; the creator calls her the most general-purpose survival pick if you did not pull [Gratia](/characters/gratia/) early on and lack a survival character. |
 | Tip | The creator says [Firtho](/characters/firtho/) and [Feys](/characters/feys/) both have very good buffing kits; in early progression new players can pick by their own taste and raise whichever is better invested. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
+| --- | --- |
+| Advice | The creator finds her worth using at 本性 0 in any team short of healing; 本性 1 adds 10% healing, which the creator says is nice to get but not worth chasing if you only lack a healer. |
+
 ## Level, skills and copies
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
@@ -137,6 +143,14 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says she does not depend on dupes: at 本性 0 she already earns her team slot, and in 1.0 the Radiatio damage dealers are all weak. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
+| --- | --- |
+| Skill priority | Skill |
+
+|  | 漫语-倾心 (2026-12-18) |
+| --- | --- |
+| Reason | By the creator's estimate for 10,000 max HP at 本性 0 with no healing bonuses, one full held Skill heals a teammate about 776 at level 1, 1,140 at level 6 and 1,552 at level 10, about half of it as the skill ends and the rest over 12 seconds. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
@@ -188,6 +202,13 @@ sources:
 | Gear set | Hippocratic Oath |
 | Epiphanies | 亡者归途 |
 | Note | In the Detective's team. The creator calls her complete at 本性 0; only for a Resonance radiation team are her 本性 somewhat worth it. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
+| --- | --- |
+| Motive | The Heart Rate Mystery, The Resurrection Mystery, The Richness Mystery |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
+| Note | The Resurrection Mystery, from a quest and named in a reply, and the 3★ The Richness Mystery are stopgaps. With 亡者归途, let her enter with Tactical Assault when you can. After Skill, look at her max HP and healing bonus. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
@@ -250,6 +271,11 @@ sources:
 | --- | --- |
 | Rotation | hold Skill (On entry, hold E to spend her injections (针剂)); Ultimate → Standard Attack ×5 (She also reduces damage taken meanwhile); switch |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
+| --- | --- |
+| Tip | In a team with [Cinderella](/characters/cinderella/), [Cordelia](/characters/cordelia/) and [Cynthia II](/characters/cynthia-ii/), the creator's order is [Firtho](/characters/firtho/)'s held Skill, [Cordelia](/characters/cordelia/) to build the stun, [Cynthia II](/characters/cynthia-ii/)'s buffs when the gauge is nearly full, then [Cinderella](/characters/cinderella/)'s burst; the Detective can take [Cinderella](/characters/cinderella/)'s place. |
+| Tip | For the Detective's fourth slot with both at 本性 0, the creator prefers [Firtho](/characters/firtho/) to [Feys](/characters/feys/): her held Skill at full stacks gives the team 12% ATK, against 8% from [Feys](/characters/feys/)'s shield, and [Firtho](/characters/firtho/) also heals and reduces damage taken. [Firtho](/characters/firtho/) suits long fights, [Feys](/characters/feys/) teams that tend to be killed in one hit. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Reason | The creator says she suits every teammate, above all main DPS such as the Detective and [Alf](/characters/alf/) who keep needing Reactor energy to enter with Tactical Assault. |
@@ -279,6 +305,13 @@ sources:
 |  | [午觉已到](https://www.bilibili.com/video/BV1xwC9zXEKx/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says her play is very friendly to players who are weak at action games (手残党). |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
+| --- | --- |
+| Tip | To refill injections with a counter, the creator taps basic attack four times and holds the fifth and then the sixth: a hit taken during either charge sets off an automatic counter. If an attack is on her just as she switches in, dodge first and use the dodge counter. |
+| Tip | If the opening is safe, the creator sends her in first for a full held Skill, since the ATK buff lasts 50 seconds; if your team loses half its HP in the first ten seconds, keep the injections and heal after the first wave of damage instead. |
+| Tip | The creator reminds players that her Ultimate only deals damage: to save a teammate, hold Skill. |
+| Tip | The creator replied that you can switch to the main DPS as soon as the first heal of her held Skill lands: the 12 seconds of healing after it also reach characters off the field. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |

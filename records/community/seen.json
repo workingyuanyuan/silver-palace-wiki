@@ -234,6 +234,14 @@
    "reason": "a summary of the launch preview stream, news, not a guide"
   },
   {
+   "id": "BV11DCczuEav",
+   "published": "2026-12-06",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】门面是灰姑娘红蔷薇！白银之城公测角色设计观感",
+   "reason": "impressions of character design, no play advice"
+  },
+  {
    "id": "BV15VCwzsEMS",
    "published": "2026-12-06",
    "decided": "2026-12-16 05:13",
@@ -256,6 +264,14 @@
    "creator": "凉夏喵",
    "title": "【白银之城】公测前瞻省流！开服福利146抽，新时代二次元大世界侦探推理ARPG？",
    "reason": "a summary of the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1n9CMznE7x",
+   "published": "2026-12-06",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】14 号公测必看！兑换码 + 抽卡资源一次性讲清",
+   "reason": "redeem codes and a count of launch rewards, not a guide"
   },
   {
    "id": "BV1sqCPz1Eai",
@@ -304,6 +320,14 @@
    "creator": "棉花大哥哥",
    "title": "画面角色建模细节拉满了！来看看白银之城公测前瞻",
    "reason": "a look at the launch preview stream, news, not a guide"
+  },
+  {
+   "id": "BV1rJCGzFExg",
+   "published": "2026-12-07",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】侦探迷做的侦探游戏，靠谱吗？",
+   "reason": "a pre-launch look at the game, no guide"
   },
   {
    "id": "BV183C8zbELN",
@@ -384,6 +408,14 @@
    "creator": "大小姐驾到Ciallo",
    "title": "用笔杆子战斗？格林是在为真相说话，还是“喉舌",
    "reason": "a discussion of a character's story, not a guide"
+  },
+  {
+   "id": "BV1acCxzSE7S",
+   "published": "2026-12-11",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】白银之城预下载实测！PC / 手机大小、设置、手柄支持一览",
+   "reason": "download size, settings and controller support, not play advice"
   },
   {
    "id": "BV1mJCnzwE6G",
@@ -504,6 +536,14 @@
    "creator": "永办",
    "title": "看的出白银之城真的想赚钱，专武无替代，皮肤要抽奖，限定强度断档。",
    "reason": "a review of the game's monetisation, no play advice"
+  },
+  {
+   "id": "BV1FcUczGE87",
+   "published": "2026-12-14",
+   "decided": "2026-12-27 10:51",
+   "creator": "艾莱-Aileseryas",
+   "title": "【開服禮包要怎麼樣購買最有性價比】白銀之城60秒",
+   "reason": "which launch packs to buy, not tier, team, build or pull advice"
   },
   {
    "id": "BV1HVC9zLEJS",
@@ -698,6 +738,22 @@
    "reason": "a guide to another game (三国杀)"
   },
   {
+   "id": "BV1BLUNz7ET6",
+   "published": "2026-12-15",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】集群噩梦·历史重现的通关全流程",
+   "reason": "a walkthrough of one area, not tier, team, build or pull advice"
+  },
+  {
+   "id": "BV1BVUNzUESa",
+   "published": "2026-12-15",
+   "decided": "2026-12-27 10:51",
+   "creator": "松鼠游戏小屋",
+   "title": "【白银之城】密码箱-花瓶数量密码",
+   "reason": "the code of one lock box, not tier, team, build or pull advice"
+  },
+  {
    "id": "BV1SSUPzNEdW",
    "published": "2026-12-15",
    "decided": "2026-12-17 07:01",
@@ -736,6 +792,14 @@
    "creator": "钻石蘑菇Yume",
    "title": "【白银之城】拒绝刮痧！谐振伤害是啥？出伤机制&角色培养详解！",
    "reason": "a general combat-mechanics video, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
+   "id": "BV1mfUMzyEju",
+   "published": "2026-12-15",
+   "decided": "2026-12-27 10:51",
+   "creator": "艾莱-Aileseryas",
+   "title": "【造型池只要十抽就能出？】白銀之城60秒",
+   "reason": "about the outfit banner, not a guide of the kind the section carries"
   },
   {
    "id": "BV1wFUAzDEM4",
@@ -962,6 +1026,14 @@
    "reason": "a card minigame tip, not a character or progression guide"
   },
   {
+   "id": "BV1fQSFz3Er3",
+   "published": "2026-12-21",
+   "decided": "2026-12-27 10:51",
+   "creator": "葫闹",
+   "title": "白银之城红蔷薇数值机制解析&抽卡规划建议",
+   "reason": "superseded: the creator reworked it as BV14ZSWzsEjA, taken in this run, and corrected its conclusions"
+  },
+  {
    "id": "BV1y8U9zwEc7",
    "published": "2026-12-21",
    "decided": "2026-12-26 08:04",
@@ -1016,6 +1088,14 @@
    "creator": "咖啡不喝咖啡-",
    "title": "开服首期深渊保送焚决，以及社区热门争议分析",
    "reason": "community controversy commentary, not a guide"
+  },
+  {
+   "id": "BV1z7UCz8EQf",
+   "published": "2026-12-23",
+   "decided": "2026-12-27 10:51",
+   "creator": "艾莱-Aileseryas",
+   "title": "【游戏中的伤害 到底要怎么计算呢？】白银之城60秒",
+   "reason": "explains the damage formula: a lead for the fact pages, which a community run does not change"
   },
   {
    "id": "BV1xcUDzsEiv",

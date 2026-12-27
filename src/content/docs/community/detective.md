@@ -1,12 +1,12 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 23 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 24 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 23 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 松鼠游戏小屋, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
+appliesTo: "Version 1.0, creator preview server; 24 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
 lastVerified: 2026-12-27
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银之城】主角雾宁/海基保姆级攻略——技能核心|启示|套装|合轴|实战|全面解析 (Bilibili, 松鼠游戏小屋, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1BRSFzuEGq/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
@@ -180,6 +182,10 @@ sources:
 | Tip | The creator notes that her 本性 are all damage boosts for the held Skill. |
 | Tip | The creator's advice on her 本性: unlock every one you can, since she cannot be pulled anyway; the creator calls 本性 1 a very good boost and 本性 2 pure numbers. |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| 本性 | 本性 2, 本性 5 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Tip | Asked why not Epiphanies 莫戈街惨案, the creator replied that 最后一叶 is stronger on a finished build, while 莫戈街惨案 is better early on. |
@@ -253,6 +259,18 @@ sources:
 | Gear set | Queen's Divine Right |
 | Epiphanies | 莫戈街惨案 |
 | Note | The creator calls this the finished build. Of the alternatives, the creator finds The Hatching Fledgling Mystery stronger than The Lucidity Mystery because it adds Skill damage directly. The build stacks Skill damage and gravity damage bonus; her crit is too low (the creator reached only 20% crit rate after long tuning), so just stack damage. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Motive | The Doppelganger Mystery |
+| Epiphanies | 最后一叶, 莫戈街惨案 |
+| Substats | 暴击率、暴击伤害、全技能等级、攻击力百分比 |
+| Note | The video shows four Queen's Divine Right pieces, which the creator later corrected: drop the set and wear loose Implements with a CRIT Rate accessory. The pinned comment calls 莫戈街惨案 the good-value choice, since crit substats are guaranteed on it, and 最后一叶 the pick for a finished build. |
+
+|  | 南边道友TEIO (2026-12-19) |
+| --- | --- |
+| Tip | The creator recommends 最后一叶 only for a late, finished build; early on there is not enough CRIT Rate for it to pay off. |
+| Tip | In this rotation the creator puts the change from the CRIT DMG accessory of Queen's Divine Right to a loose CRIT Rate one at +7.4% expected damage, and says the loose piece is also ahead in a plain rotation without overlapped moves. |
 
 |  | [松鼠游戏小屋](https://www.bilibili.com/video/BV1BRSFzuEGq/) (2026-12-21) |
 | --- | --- |
@@ -430,6 +448,15 @@ sources:
 | Note | For the highest ceiling the creator takes Detective (The Raven's Claws) + Susan + Cynthia II + Gratia; for better value, swap Cynthia II for Firtho. |
 | Demo team: Detective (The Raven's Claws), Susan, Cynthia II, Firtho | Cynthia II: Standard Attack → Ultimate → Skill (The loop starts with her: enhanced basic attack into Ultimate puts up the first round of buffs, then her Skill builds Reactor energy. Her Skill buff does not apply until her energy bar is full; she comes back later, so no hurry); Firtho: Tactical Assault → Skill → Ultimate (Switch to her with her Tactical Assault; after the chainsaw, Skill into Ultimate. The Reactor is now full, just right to switch to Susan); Susan: Ultimate → Skill → Charged Attack (She needs Reactor energy to enter; without it, switch to her less. Ultimate, then Skill, then the enhanced charged arrow); Cynthia II: Skill (At the second full Reactor, switch to her: one Skill at full energy fills the buffs); Skill ×6 (Fire all six bullets with E to build gravity energy; the sixth often jams); hold Skill → Ultimate (You can squeeze in one more basic attack before the Ultimate); Standard Attack → Execution (Basic attacks to build bullets, then the Execution with F; fill the bullets and empty them again); Once Reactor energy is full, switch out to reapply buffs |
 
+### Detective and Tinsley with two supports
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Cynthia II](/characters/cynthia-ii/) |
+| Note | On the cards, Susan: The Silent Rain Mystery, 少年的烦恼 or 神父与面包贼, The Pre-Argent Light; Cynthia II: The Daydream Mystery, 变虫记, Born With a Silver Spoon. The creator recommends 本性 1, 本性 3 and 本性 5 for both. |
+| Opening, 25.7 s | Tinsley: Charged Attack; Susan: Skill; Cynthia II: Ultimate → Charged Attack (Keep holding while teammates act); Tinsley: Charged Attack; Cynthia II: Skill ×3; Tinsley: Tactical Assault entry; Skill ×3; Tinsley: Skill → Charged Attack (Switch away while her last special bullet fires); Skill ×3; Tinsley: Ultimate; Susan: Tactical Assault entry; hold Skill; Cynthia II: Standard Attack ×4; Susan: hold Skill → Ultimate → Charged Attack; Tactical Assault entry → Execution → Ultimate → Skill ×2 → Standard Attack; Tinsley: Charged Attack; Skill ×3 → Standard Attack → Skill → hold Skill |
+| Loop, 25.4 s | Cynthia II: Tactical Assault entry; Tinsley: Tactical Assault entry; Susan: Skill; Cynthia II: Ultimate → Charged Attack → Skill ×2; Tinsley: Tactical Assault entry; Skill ×2 → Standard Attack → Skill; Tinsley: Skill → Charged Attack (Switch away while her last special bullet fires); Skill ×3; Tinsley: Ultimate; Susan: Tactical Assault entry; hold Skill; Cynthia II: Standard Attack ×4; Susan: hold Skill → Ultimate → Charged Attack; Tactical Assault entry → Execution → Skill ×2 → Standard Attack; Tinsley: Charged Attack; Skill → Ultimate → Skill ×2 → Standard Attack → Skill → hold Skill. This is the second round; from the third, the creator swaps Tinsley's first Tactical Assault entry for a Charged Attack, since no Reactor energy is left over. |
+
 ### Detective and Tinsley team
 
 |  | [松鼠游戏小屋](https://www.bilibili.com/video/BV1BRSFzuEGq/) (2026-12-21) |
@@ -490,6 +517,12 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Tip | The creator sums up her loop: gain bullets from Standard Attack and her Tactical Assault, turn the bullets into gravity energy (重力势能), and finally cash it in with a held Skill for one big hit, the creator's main source of her damage. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
+| --- | --- |
+| Tip | To overlap the Detective's moves with a teammate's, the creator taps Skill three times and leaves when there are enough bullets, and uses two Skill, a basic attack and another Skill when there are not. |
+| Tip | Do not fill the Reactor and switch to a teammate whose model is still on the field: the creator warns that this gives a plain switch instead of a Tactical Assault entry. It can also be used on purpose to save the energy. |
+| Tip | The creator plays [Detective (The Raven's Claws)](/characters/detective/): in an earlier try, [Detective (The Raven's Beak)](/characters/detective/) felt quite bad to control, which the creator suspects has to do with the height of the model. |
 
 |  | [松鼠游戏小屋](https://www.bilibili.com/video/BV1BRSFzuEGq/) (2026-12-21) |
 | --- | --- |

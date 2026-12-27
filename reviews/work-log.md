@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-27: four more Bilibili guides from the guide watch
+
+- 111 candidates. Taken: BV14ZSWzsEjA (葫闹, Red Rose and Cinderella), BV1GfUGzwEpo (南边道友TEIO, the Detective and Tinsley), BV1taUqzdETK (长风ei, Cinderella and Gratia), BV1ZpmZzbEWT (漫语-倾心, Firtho); 63 claims on 9 pages in five languages. 10 declined, nine of them from the title and listing alone (`records/community/seen.json`); 97 left unrecorded for a later run. The four creators added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, frames, the pinned comments and the creators' replies. 葫闹's figures come from the corrected charts of the pinned comment, not from the video; 南边道友TEIO's gear advice follows the creator's correction.
+- Codex could not start in the sandbox and Gemini's quota was used up, so Claude Sonnet readers, the same model family as the writer, checked all 63 claims against captions, frames, charts and comments: 49 ok, 14 partly, none wrong. Those 14 and four others reworded and 18 read again: 15 ok, 3 partly (ambiguous wording); these three were reworded and not read again.
+- Prose reader (Claude Sonnet via `claude -p`): 219 units over two runs, none flagged. `pnpm verify` passes.
+
 ## 2026-12-27: four Bilibili guides from the guide watch
 
 - 98 candidates. Taken: BV1awUfzdEn7 (卡比恶灵, Cinderella and Tinsley), BV1L5SuzbELX (黑礼服え, Cinderella), BV1BRSFzuEGq (松鼠游戏小屋, the Detective), BV17BSAzmEkw (艾莱-Aileseryas, Tinsley); 64 claims on 3 pages in five languages. 7 declined (`records/community/seen.json`); 87 left unrecorded for a later run. 松鼠游戏小屋 and 艾莱-Aileseryas added to the watch.

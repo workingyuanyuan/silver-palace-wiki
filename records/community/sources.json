@@ -637,6 +637,56 @@
    "version": "1.0",
    "conditions": "伤害试算：0+1、完整一轮、敌人全程未晕、不计队友增益。",
    "note": "动机对比与本性提升的百分比，画面注明资料来源 Prydwen：数字未取。"
+  },
+  {
+   "id": "hunao-red-rose",
+   "creator": "葫闹",
+   "platform": "Bilibili",
+   "title": "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级",
+   "url": "https://www.bilibili.com/video/BV14ZSWzsEjA/",
+   "published": "2026-12-24",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "拉表环境：轮椅轴、我方80级练度全满、敌方110级、没有环境增减益；红蔷薇上线前的测算。",
+   "note": "数值以置顶留言的更正版图表为准，视频内的图表已被创作者更正。"
+  },
+  {
+   "id": "teio-detective-tinsley",
+   "creator": "南边道友TEIO",
+   "platform": "Bilibili",
+   "title": "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧",
+   "url": "https://www.bilibili.com/video/BV1GfUGzwEpo/",
+   "published": "2026-12-19",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "",
+   "note": "侦探行装以创作者留言的勘误为准。"
+  },
+  {
+   "id": "changfeng-cinderella-gratia",
+   "creator": "长风ei",
+   "platform": "Bilibili",
+   "title": "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！",
+   "url": "https://www.bilibili.com/video/BV1taUqzdETK/",
+   "published": "2026-12-19",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": ""
+  },
+  {
+   "id": "manyu-firtho",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析",
+   "url": "https://www.bilibili.com/video/BV1ZpmZzbEWT/",
+   "published": "2026-12-18",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "零本性。"
   }
  ]
 }

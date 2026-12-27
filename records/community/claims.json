@@ -33619,6 +33619,1325 @@
     "ja": "ブレイクも瞬間火力も{chr:汀思黎}が1人で担うため、本人の{term:动机}と装備の育成に大きく左右されると制作者はいう。",
     "ko": "브레이크와 폭딜을 모두 {chr:汀思黎}가 맡으므로 본인의 {term:动机}와 장비 육성에 크게 좌우된다고 제작자는 말한다."
    }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "reply": "328009878864",
+   "text": {
+    "en": "The creator's pull order: {chr:厄什栗} herself, then {chr:红蔷薇} herself, then {chr:厄什栗}'s {dupe:1} and signature {term:动机}, then her {dupe:2}, then {chr:红蔷薇}'s signature {term:动机}, which is worth at least as much as her {dupe:1}.",
+    "zh-tw": "創作者建議的抽取順序：{chr:厄什栗}本體＞{chr:红蔷薇}本體＞{chr:厄什栗}的{dupe:1}和專屬{term:动机}＞{chr:厄什栗}的{dupe:2}＞{chr:红蔷薇}的專屬{term:动机}≥{chr:红蔷薇}的{dupe:1}。",
+    "ja": "制作者が勧める引く順番は、{chr:厄什栗}本体、{chr:红蔷薇}本体、{chr:厄什栗}の{dupe:1}と専用{term:动机}、{chr:厄什栗}の{dupe:2}、{chr:红蔷薇}の専用{term:动机}の順で、最後の{chr:红蔷薇}の{dupe:1}は専用{term:动机}と同等以下とする。",
+    "ko": "제작자가 권하는 뽑기 순서는 {chr:厄什栗} 본체, {chr:红蔷薇} 본체, {chr:厄什栗}의 {dupe:1}과 전용 {term:动机}, {chr:厄什栗}의 {dupe:2}, {chr:红蔷薇}의 전용 {term:动机} 순이며, 마지막인 {chr:红蔷薇}의 {dupe:1}은 전용 {term:动机}와 같거나 그 이하로 본다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "reply": "328035516720",
+   "text": {
+    "en": "If you own {chr:厄什栗} at {dupe:0} with her signature {term:动机} and can afford one more 5★, the creator prefers {chr:红蔷薇} to {dupe:1}; if {chr:厄什栗} is already at {dupe:1}, going to {dupe:2} adds more than {chr:红蔷薇} does.",
+    "zh-tw": "已有{dupe:0}加專屬{term:动机}的{chr:厄什栗}、只能再抽一個五星時，創作者認為抽{chr:红蔷薇}優於補{dupe:1}；如果{chr:厄什栗}已是{dupe:1}，補到{dupe:2}的提升比{chr:红蔷薇}大。",
+    "ja": "{dupe:0}で専用{term:动机}持ちの{chr:厄什栗}がいて、あと1体だけ★5を引けるなら、制作者は{dupe:1}より{chr:红蔷薇}を勧める。すでに{dupe:1}なら、{dupe:2}にするほうが{chr:红蔷薇}より伸びる。",
+    "ko": "{dupe:0}에 전용 {term:动机}를 갖춘 {chr:厄什栗}가 있고 5성을 하나만 더 뽑을 수 있다면 제작자는 {dupe:1}보다 {chr:红蔷薇}를 권한다. 이미 {dupe:1}이라면 {dupe:2}로 올리는 쪽이 {chr:红蔷薇}보다 상승폭이 크다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "at": 372,
+   "text": {
+    "en": "The creator tells free-to-play and light spenders to take a single {chr:红蔷薇} and stop, since only {dupe:6} changes much.",
+    "zh-tw": "創作者認為零課和微課玩家抽{chr:红蔷薇}本體即可，因為她只有{dupe:6}的提升較大。",
+    "ja": "制作者は、無課金・微課金なら{chr:红蔷薇}は本体だけで十分とする。大きく伸びるのは{dupe:6}だけだから。",
+    "ko": "제작자는 무과금·소과금이라면 {chr:红蔷薇}는 본체만 뽑으면 된다고 한다. 크게 오르는 것은 {dupe:6}뿐이기 때문이다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "build",
+   "reply": "328009878864",
+   "motive": [
+    "{motive:血洗礼之谜}",
+    "{motive:白雪公主之谜}"
+   ],
+   "suit": [
+    "{suit:群花与命运}"
+   ],
+   "revelation": [
+    "红舞鞋"
+   ],
+   "note": {
+    "en": "The equipment used in the creator's calculation; the creator finds that she does not depend on her signature {term:动机}.",
+    "zh-tw": "這是創作者拉表時採用的配置；創作者認為她不綁定專屬{term:动机}。",
+    "ja": "制作者が計算に使った装備。専用{term:动机}は必須ではないという。",
+    "ko": "제작자가 계산에 쓴 장비다. 제작자는 전용 {term:动机}가 필수는 아니라고 본다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:1}",
+   "value": "+9.00%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:2}",
+   "value": "+5.99% · +15.53%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:3}",
+   "value": "+2.56% · +18.48%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:4}",
+   "value": "+3.58% · +22.72%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:5}",
+   "value": "+4.36% · +28.07%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:6}",
+   "value": "+21.24% · +55.27%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}. {chr:厄什栗} at {dupe:0}, {chr:红蔷薇}, {chr:法索} and {chr:考狄莱} at {dupe:2}, {chr:厄什栗} and {chr:红蔷薇} with their signature {term:动机}; level 80 fully built against a level 110 enemy, calculated before {chr:红蔷薇}'s release",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}。{dupe:0}{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}{chr:法索}與{chr:考狄莱}，兩名五星都帶專屬{term:动机}；80 級練度全滿，敵方 110 級，{chr:红蔷薇}上線前測算",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比。{dupe:0}の{chr:厄什栗}、{chr:红蔷薇}、{dupe:2}の{chr:法索}と{chr:考狄莱}、★5の2人は専用{term:动机}。レベル80・育成完了、敵レベル110、{chr:红蔷薇}実装前の計算",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비. {dupe:0} {chr:厄什栗}, {chr:红蔷薇}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 5성 둘은 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨, {chr:红蔷薇} 출시 전 계산"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "reply": "328009878864",
+   "topic": "teams",
+   "text": {
+    "en": "Starting from {chr:厄什栗} at {dupe:0} with her signature {term:动机} and {chr:馨西亚二世}, the creator's table puts team damage at +33.78% when a {dupe:0} {chr:红蔷薇} without her signature {term:动机} replaces {chr:馨西亚二世}, against +28.99% for {chr:厄什栗}'s {dupe:1}.",
+    "zh-tw": "以{dupe:0}加專屬{term:动机}的{chr:厄什栗}帶{chr:馨西亚二世}為基準，創作者的表中，用{dupe:0}、無專屬{term:动机}的{chr:红蔷薇}換下{chr:馨西亚二世}，整隊傷害 +33.78%；補{chr:厄什栗}的{dupe:1}則是 +28.99%。",
+    "ja": "{dupe:0}・専用{term:动机}の{chr:厄什栗}と{chr:馨西亚二世}の編成を基準にすると、制作者の表では、{chr:馨西亚二世}を{dupe:0}・専用{term:动机}なしの{chr:红蔷薇}に替えると編成ダメージは+33.78%、{chr:厄什栗}を{dupe:1}にすると+28.99%。",
+    "ko": "{dupe:0}에 전용 {term:动机}를 갖춘 {chr:厄什栗}와 {chr:馨西亚二世} 팀을 기준으로, 제작자의 표에서는 {chr:馨西亚二世}를 {dupe:0}, 전용 {term:动机} 없는 {chr:红蔷薇}로 바꾸면 팀 피해가 +33.78%, {chr:厄什栗}를 {dupe:1}로 올리면 +28.99%다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "reply": "328009878864",
+   "topic": "teams",
+   "text": {
+    "en": "For two more 5★ from the same start, the table gives +77.84% for {chr:厄什栗} at {dupe:2} with {chr:馨西亚二世}, and +70.20% for {chr:厄什栗} at {dupe:1} with {chr:红蔷薇} instead of {chr:馨西亚二世}.",
+    "zh-tw": "同樣的基準再投入兩個五星：{dupe:2}{chr:厄什栗}帶{chr:馨西亚二世}是 +77.84%，{dupe:1}{chr:厄什栗}以{chr:红蔷薇}換下{chr:馨西亚二世}是 +70.20%（創作者的表）。",
+    "ja": "同じ基準から★5をあと2体分投じる場合、制作者の表では、{dupe:2}の{chr:厄什栗}と{chr:馨西亚二世}で+77.84%、{dupe:1}の{chr:厄什栗}と、{chr:馨西亚二世}に代えて{chr:红蔷薇}で+70.20%。",
+    "ko": "같은 기준에서 5성 두 개를 더 투자하면, 제작자의 표에서 {dupe:2} {chr:厄什栗}와 {chr:馨西亚二世}는 +77.84%, {dupe:1} {chr:厄什栗}에 {chr:馨西亚二世} 대신 {chr:红蔷薇}를 쓰면 +70.20%다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "reply": "328009878864",
+   "topic": "teams",
+   "text": {
+    "en": "Fielding {chr:红蔷薇} and {chr:馨西亚二世} together in place of {chr:考狄莱} raises damage per rotation, but the creator allows 35 seconds for it instead of 30, so with the same number of 5★ copies its damage per second ends up below the team that keeps {chr:考狄莱} and drops {chr:馨西亚二世}; a faster rotation could reverse that.",
+    "zh-tw": "讓{chr:红蔷薇}與{chr:馨西亚二世}同隊、換下{chr:考狄莱}，一輪總傷更高，但創作者把循環估為 35 秒而非 30 秒，同樣的五星數量下，每秒傷害因此低於保留{chr:考狄莱}、換下{chr:馨西亚二世}的隊伍；若手法能加速，則有機會反超。",
+    "ja": "{chr:考狄莱}を外して{chr:红蔷薇}と{chr:馨西亚二世}を同時に入れると1周のダメージは増える。ただし制作者は1周を30秒でなく35秒と見積もるため、★5の数が同じなら秒間ダメージは{chr:考狄莱}を残して{chr:馨西亚二世}を外す編成を下回る。手順を速められれば逆転もありうるという。",
+    "ko": "{chr:考狄莱}를 빼고 {chr:红蔷薇}와 {chr:馨西亚二世}를 함께 쓰면 한 사이클 피해는 늘지만, 제작자는 한 사이클을 30초가 아닌 35초로 잡아, 5성 수가 같다면 초당 피해가 {chr:考狄莱}를 남기고 {chr:馨西亚二世}를 뺀 팀보다 낮다. 로테이션이 빨라지면 역전될 수 있다고 한다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "reply": "327975708832",
+   "topic": "teams",
+   "text": {
+    "en": "When a viewer warned that without a toughness breaker the boss keeps moving and {chr:厄什栗}'s burst often misses, the creator agreed that this cannot be helped against fast bosses on horses or motorcycles, and added that they also counter {chr:红蔷薇}'s rose blossoms.",
+    "zh-tw": "有觀眾提醒，不帶擊破角色時 boss 會一直移動，{chr:厄什栗}的爆發常打不滿；創作者同意，遇到騎馬或騎摩托這類移速快的敵人確實沒辦法，而且這種多動的 boss 也很剋制{chr:红蔷薇}的玫瑰花朵。",
+    "ja": "ブレイク役がいないとボスが動き続け、{chr:厄什栗}のバーストが当たりきらないという視聴者の指摘に、制作者は、馬やバイクに乗った速いボスが相手ではどうしようもないと認め、こうしたボスは{chr:红蔷薇}のバラの花とも相性が悪いと付け加えた。",
+    "ko": "격파 역할이 없으면 보스가 계속 움직여 {chr:厄什栗}의 폭딜이 다 들어가지 않는다는 시청자의 지적에, 제작자는 말이나 오토바이를 탄 빠른 보스라면 어쩔 수 없다고 인정하고, 그런 보스는 {chr:红蔷薇}의 장미꽃에도 상극이라고 덧붙였다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "reply": "328049958336",
+   "topic": "role",
+   "text": {
+    "en": "Asked whether a heavily invested {chr:红蔷薇} could be the main DPS, the creator replied that she cannot really: even at {dupe:6} with a maxed signature {term:动机} her own damage stays far behind {chr:厄什栗} at {dupe:0} with hers.",
+    "zh-tw": "被問到高投入的{chr:红蔷薇}能否當主C，創作者回覆不太能：即使{dupe:6}加滿突破專屬{term:动机}，自身輸出仍遠低於{dupe:0}加專屬{term:动机}的{chr:厄什栗}。",
+    "ja": "育て切った{chr:红蔷薇}をメインアタッカーにできるかとの質問に、制作者は難しいと答えた。{dupe:6}で専用{term:动机}が最大でも、本人の火力は{dupe:0}・専用{term:动机}の{chr:厄什栗}に遠く及ばない。",
+    "ko": "많이 투자한 {chr:红蔷薇}를 메인 딜러로 쓸 수 있느냐는 질문에 제작자는 어렵다고 답했다. {dupe:6}에 전용 {term:动机}가 최대여도 본인 피해는 {dupe:0}에 전용 {term:动机}를 갖춘 {chr:厄什栗}에 크게 못 미친다."
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:1}",
+   "value": "+28.99%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:2}",
+   "value": "+37.87% · +77.84%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:3}",
+   "value": "+5.53% · +87.67%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:4}",
+   "value": "+8.39% · +103.41%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:5}",
+   "value": "+6.81% · +117.26%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{dupe:6}",
+   "value": "+30.52% · +183.55%",
+   "basis": {
+    "en": "Expected team damage against the level below / against {dupe:0}, the creator's corrected table. {chr:馨西亚二世} at {dupe:0}, {chr:法索} and {chr:考狄莱} at {dupe:2}, signature {term:动机}; level 80 fully built against a level 110 enemy",
+    "zh-tw": "整隊期望傷害，前者對比上一階，後者對比{dupe:0}，取創作者更正後的表。隊友為{dupe:0}{chr:馨西亚二世}、{dupe:2}{chr:法索}與{chr:考狄莱}，帶專屬{term:动机}；80 級練度全滿，敵方 110 級",
+    "ja": "編成全体の期待ダメージ。前者は一つ下の段階比、後者は{dupe:0}比、制作者の訂正後の表。{dupe:0}の{chr:馨西亚二世}、{dupe:2}の{chr:法索}と{chr:考狄莱}、専用{term:动机}。レベル80・育成完了、敵レベル110",
+    "ko": "팀 전체 기대 피해. 앞은 한 단계 아래 대비, 뒤는 {dupe:0} 대비, 제작자가 정정한 표. {dupe:0} {chr:馨西亚二世}, {dupe:2} {chr:法索}와 {chr:考狄莱}, 전용 {term:动机}. 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{motive:小红帽之谜}",
+   "value": "76.86% · 80.77%",
+   "basis": {
+    "en": "Share of the team damage with the signature {motive:石中流火之谜} at 0 breakthroughs, {chr:厄什栗} at {dupe:0}; first figure at 0 breakthroughs, second at 5, same team and level as the creator's 本性 table",
+    "zh-tw": "相對於 0 突破專屬{motive:石中流火之谜}的整隊傷害比例，{chr:厄什栗}為{dupe:0}；前者 0 突破，後者 5 突破，隊伍與等級同創作者的本性表",
+    "ja": "0突破の専用{motive:石中流火之谜}での編成ダメージに対する割合、{chr:厄什栗}は{dupe:0}。前者は0突破、後者は5突破、編成とレベルは制作者の本性の表と同じ",
+    "ko": "0돌파 전용 {motive:石中流火之谜}를 쓸 때의 팀 피해 대비 비율, {chr:厄什栗}는 {dupe:0}. 앞은 0돌파, 뒤는 5돌파, 팀과 레벨은 제작자의 본성 표와 같다"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{motive:不朽皮囊之谜}",
+   "value": "74.50% · 81.69%",
+   "basis": {
+    "en": "Share of the team damage with the signature {motive:石中流火之谜} at 0 breakthroughs, {chr:厄什栗} at {dupe:0}; first figure at 0 breakthroughs, second at 5, same team and level as the creator's 本性 table",
+    "zh-tw": "相對於 0 突破專屬{motive:石中流火之谜}的整隊傷害比例，{chr:厄什栗}為{dupe:0}；前者 0 突破，後者 5 突破，隊伍與等級同創作者的本性表",
+    "ja": "0突破の専用{motive:石中流火之谜}での編成ダメージに対する割合、{chr:厄什栗}は{dupe:0}。前者は0突破、後者は5突破、編成とレベルは制作者の本性の表と同じ",
+    "ko": "0돌파 전용 {motive:石中流火之谜}를 쓸 때의 팀 피해 대비 비율, {chr:厄什栗}는 {dupe:0}. 앞은 0돌파, 뒤는 5돌파, 팀과 레벨은 제작자의 본성 표와 같다"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{motive:地下棺椁之谜}",
+   "value": "70.15% · 73.63%",
+   "basis": {
+    "en": "Share of the team damage with the signature {motive:石中流火之谜} at 0 breakthroughs, {chr:厄什栗} at {dupe:0}; first figure at 0 breakthroughs, second at 5, same team and level as the creator's 本性 table",
+    "zh-tw": "相對於 0 突破專屬{motive:石中流火之谜}的整隊傷害比例，{chr:厄什栗}為{dupe:0}；前者 0 突破，後者 5 突破，隊伍與等級同創作者的本性表",
+    "ja": "0突破の専用{motive:石中流火之谜}での編成ダメージに対する割合、{chr:厄什栗}は{dupe:0}。前者は0突破、後者は5突破、編成とレベルは制作者の本性の表と同じ",
+    "ko": "0돌파 전용 {motive:石中流火之谜}를 쓸 때의 팀 피해 대비 비율, {chr:厄什栗}는 {dupe:0}. 앞은 0돌파, 뒤는 5돌파, 팀과 레벨은 제작자의 본성 표와 같다"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{motive:劳作群蜂之谜}",
+   "value": "68.80% · 70.94%",
+   "basis": {
+    "en": "Share of the team damage with the signature {motive:石中流火之谜} at 0 breakthroughs, {chr:厄什栗} at {dupe:0}; first figure at 0 breakthroughs, second at 5, same team and level as the creator's 本性 table",
+    "zh-tw": "相對於 0 突破專屬{motive:石中流火之谜}的整隊傷害比例，{chr:厄什栗}為{dupe:0}；前者 0 突破，後者 5 突破，隊伍與等級同創作者的本性表",
+    "ja": "0突破の専用{motive:石中流火之谜}での編成ダメージに対する割合、{chr:厄什栗}は{dupe:0}。前者は0突破、後者は5突破、編成とレベルは制作者の本性の表と同じ",
+    "ko": "0돌파 전용 {motive:石中流火之谜}를 쓸 때의 팀 피해 대비 비율, {chr:厄什栗}는 {dupe:0}. 앞은 0돌파, 뒤는 5돌파, 팀과 레벨은 제작자의 본성 표와 같다"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "gain",
+   "reply": "328009878864",
+   "item": "{motive:异类之谜}",
+   "value": "68.04%",
+   "basis": {
+    "en": "Share of the team damage with the signature {motive:石中流火之谜} at 0 breakthroughs, {chr:厄什栗} at {dupe:0}; this 3★ {term:动机} at 5 breakthroughs",
+    "zh-tw": "相對於 0 突破專屬{motive:石中流火之谜}的整隊傷害比例，{chr:厄什栗}為{dupe:0}；這把三星{term:动机}為 5 突破",
+    "ja": "0突破の専用{motive:石中流火之谜}での編成ダメージに対する割合、{chr:厄什栗}は{dupe:0}。この★3{term:动机}は5突破",
+    "ko": "0돌파 전용 {motive:石中流火之谜}를 쓸 때의 팀 피해 대비 비율, {chr:厄什栗}는 {dupe:0}. 이 3성 {term:动机}는 5돌파"
+   }
+  },
+  {
+   "source": "hunao-red-rose",
+   "subject": "cinderella",
+   "kind": "tip",
+   "reply": "328010182000",
+   "topic": "gear",
+   "text": {
+    "en": "After recalculating, the creator still finds {term:普攻} level a better substat for her than ATK%.",
+    "zh-tw": "創作者重新計算後，仍認為她的附記詞條選{term:普攻}等級優於攻擊力百分比。",
+    "ja": "再計算の後も、制作者は彼女のサブステータスとして{term:普攻}レベルが攻撃力%より優れるとする。",
+    "ko": "제작자는 다시 계산한 뒤에도 그녀의 부 능력치로 {term:普攻} 레벨이 공격력%보다 낫다고 본다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "build",
+   "at": 26,
+   "motive": [
+    "{motive:镜中你我之谜}"
+   ],
+   "revelation": [
+    "最后一叶",
+    "莫戈街惨案"
+   ],
+   "stats": {
+    "sub": "暴击率、暴击伤害、全技能等级、攻击力百分比"
+   },
+   "dupes": [
+    2,
+    5
+   ],
+   "note": {
+    "en": "The video shows four {suit:天授君权} pieces, which the creator later corrected: drop the set and wear loose {term:行装} with a CRIT Rate accessory. The pinned comment calls 莫戈街惨案 the good-value choice, since crit substats are guaranteed on it, and 最后一叶 the pick for a finished build.",
+    "zh-tw": "影片裡是{suit:天授君权}四件套，創作者事後勘誤：不湊套裝，改帶散件，飾品選暴擊率。置頂留言說，「莫戈街慘案」的詞條有雙暴保底，性價比高；「最後一葉」適合追求畢業的人。",
+    "ja": "動画では{suit:天授君权}4点だが、制作者は後で訂正し、セットを崩して会心率のアクセサリーを含むバラの{term:行装}を勧める。固定コメントでは、会心系が確定で付く「莫戈街惨案」がコスパ重視、「最后一叶」は完成形向け。",
+    "ko": "영상에서는 {suit:天授君权} 4세트지만 제작자가 나중에 정정했다. 세트를 맞추지 말고 치명타 확률 장신구를 넣은 낱개 {term:行装}을 쓰라는 것이다. 고정 댓글에 따르면 치명타 옵션이 보장되는 '莫戈街惨案'이 가성비, '最后一叶'은 완성 단계용이다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "327496865600",
+   "topic": "gear",
+   "text": {
+    "en": "In this rotation the creator puts the change from the CRIT DMG accessory of {suit:天授君权} to a loose CRIT Rate one at +7.4% expected damage, and says the loose piece is also ahead in a plain rotation without overlapped moves.",
+    "zh-tw": "創作者計算，在這套循環裡把{suit:天授君权}的暴傷飾品換成暴擊率散件，期望傷害提升 7.4%；就算打不合軸的普通循環，暴擊散件也更高一點。",
+    "ja": "制作者の計算では、このローテーションで{suit:天授君权}の会心ダメージのアクセサリーを会心率のバラに替えると期待ダメージが7.4%上がる。動きを重ねない普通の回し方でも、会心率のほうがやや上という。",
+    "ko": "제작자의 계산으로는 이 로테이션에서 {suit:天授君权}의 치명타 피해 장신구를 치명타 확률 낱개로 바꾸면 기대 피해가 7.4% 오른다. 동작을 겹치지 않는 평범한 로테이션에서도 치명타 확률 쪽이 조금 더 높다고 한다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "327493462176",
+   "topic": "gear",
+   "text": {
+    "en": "The creator recommends 最后一叶 only for a late, finished build; early on there is not enough CRIT Rate for it to pay off.",
+    "zh-tw": "創作者說「最後一葉」是後期畢業面板的推薦；前期暴擊率拉不起來，帶了沒用。",
+    "ja": "制作者が「最后一叶」を勧めるのは後半の完成形だけ。序盤は会心率が足りず、着けても意味がないという。",
+    "ko": "제작자는 '最后一叶'을 후반 완성 단계에서만 권한다. 초반에는 치명타 확률이 모자라 껴도 소용없다고 한다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "team",
+   "at": 277,
+   "key": "侦探汀思黎双辅",
+   "label": {
+    "en": "Detective and Tinsley with two supports",
+    "zh-tw": "偵探與汀思黎雙輔隊",
+    "ja": "探偵とティンズリーのダブルサポート編成",
+    "ko": "탐정·틴슬리 더블 서포터 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ]
+   ],
+   "note": {
+    "en": "On the cards, {chr:梭闪}: {motive:无声雨之谜}, 少年的烦恼 or 神父与面包贼, {suit:比银河更早的光}; {chr:馨西亚二世}: {motive:午间梦之谜}, 变虫记, {suit:天生银汤匙}. The creator recommends {dupe:1}, {dupe:3} and {dupe:5} for both.",
+    "zh-tw": "卡片上的配置：{chr:梭闪}用{motive:无声雨之谜}、「少年的煩惱」或「神父與麵包賊」、{suit:比银河更早的光}；{chr:馨西亚二世}用{motive:午间梦之谜}、「變蟲記」、{suit:天生银汤匙}。創作者對兩人都推薦{dupe:1}、{dupe:3}、{dupe:5}。",
+    "ja": "カードの装備は、{chr:梭闪}が{motive:无声雨之谜}、「少年的烦恼」か「神父与面包贼」、{suit:比银河更早的光}。{chr:馨西亚二世}が{motive:午间梦之谜}、「变虫记」、{suit:天生银汤匙}。制作者は2人とも{dupe:1}・{dupe:3}・{dupe:5}を勧める。",
+    "ko": "카드의 장비: {chr:梭闪} {motive:无声雨之谜}, '少年的烦恼' 또는 '神父与面包贼', {suit:比银河更早的光}; {chr:馨西亚二世} {motive:午间梦之谜}, '变虫记', {suit:天生银汤匙}. 제작자는 둘 다 {dupe:1}, {dupe:3}, {dupe:5}를 권한다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 271,
+   "team": "侦探汀思黎双辅",
+   "variant": {
+    "en": "Opening, 25.7 s",
+    "zh-tw": "啟動軸，25.7 秒",
+    "ja": "開幕、25.7秒",
+    "ko": "시작, 25.7초"
+   },
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "绝技 > 蓄力攻击",
+     "note": {
+      "en": "Keep holding while teammates act",
+      "zh-tw": "按住不放，等隊友動作打完",
+      "ja": "味方が動く間も押し続ける",
+      "ko": "동료가 움직이는 동안 계속 누른다"
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能*3"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能 > 蓄力攻击",
+     "note": {
+      "en": "Switch away while her last special bullet fires",
+      "zh-tw": "最後一發特殊子彈期間切走",
+      "ja": "最後の特殊弾を撃つ間に交代",
+      "ko": "마지막 특수 탄을 쏘는 동안 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "长按技能"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "普攻*4"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "长按技能 > 绝技 > 蓄力攻击"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "奇袭技入场 > 处决 > 绝技 > 技能*2 > 普攻"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻 > 技能 > 长按技能"
+    }
+   ]
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 273,
+   "team": "侦探汀思黎双辅",
+   "variant": {
+    "en": "Loop, 25.4 s",
+    "zh-tw": "循環軸，25.4 秒",
+    "ja": "ループ、25.4秒",
+    "ko": "루프, 25.4초"
+   },
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "绝技 > 蓄力攻击 > 技能*2"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 普攻 > 技能"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能 > 蓄力攻击",
+     "note": {
+      "en": "Switch away while her last special bullet fires",
+      "zh-tw": "最後一發特殊子彈期間切走",
+      "ja": "最後の特殊弾を撃つ間に交代",
+      "ko": "마지막 특수 탄을 쏘는 동안 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "长按技能"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "普攻*4"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "长按技能 > 绝技 > 蓄力攻击"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "奇袭技入场 > 处决 > 技能*2 > 普攻"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能 > 绝技 > 技能*2 > 普攻 > 技能 > 长按技能"
+    }
+   ],
+   "note": {
+    "en": "This is the second round; from the third, the creator swaps {chr:汀思黎}'s first {term:奇袭技} entry for a {term:蓄力攻击}, since no Reactor energy is left over.",
+    "zh-tw": "這是第二輪；第三輪起沒有剩餘的{term:反应釜}能量，創作者把{chr:汀思黎}的第一次{term:奇袭技}入場換成一次{term:蓄力攻击}。",
+    "ja": "これは2周目。3周目からはリアクターエネルギーの余りがないため、制作者は{chr:汀思黎}の最初の{term:奇袭技}登場を{term:蓄力攻击}に替える。",
+    "ko": "두 번째 사이클이다. 세 번째부터는 남는 리액터 에너지가 없어 제작자는 {chr:汀思黎}의 첫 {term:奇袭技} 등장을 {term:蓄力攻击}로 바꾼다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 206,
+   "topic": "play",
+   "text": {
+    "en": "Do not fill the Reactor and switch to a teammate whose model is still on the field: the creator warns that this gives a plain switch instead of a {term:奇袭技} entry. It can also be used on purpose to save the energy.",
+    "zh-tw": "創作者提醒，打滿{term:反应釜}後如果切到模型還留在場上的隊友，只會是普通切人，不會{term:奇袭技}入場；想保留能量時也可以刻意這樣切。",
+    "ja": "制作者によると、リアクターを満たしても、姿が場に残っている味方に交代すると{term:奇袭技}にはならず普通の交代になる。エネルギーを温存したいときは、わざとこうする手もある。",
+    "ko": "제작자는 리액터를 채운 뒤 모델이 필드에 남아 있는 동료로 교체하면 {term:奇袭技} 등장이 아니라 일반 교체가 된다고 주의한다. 에너지를 아끼고 싶을 때 일부러 쓸 수도 있다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 191,
+   "topic": "play",
+   "text": {
+    "en": "To overlap the Detective's moves with a teammate's, the creator taps {term:技能} three times and leaves when there are enough bullets, and uses two {term:技能}, a basic attack and another {term:技能} when there are not.",
+    "zh-tw": "偵探的合軸方式：子彈夠時連點三次{term:技能}就切走；子彈不夠時打兩次{term:技能}、一次普攻、再一次{term:技能}。",
+    "ja": "探偵の動きを味方と重ねるとき、制作者は弾が足りれば{term:技能}を3連打して交代し、足りなければ{term:技能}2回、通常攻撃、{term:技能}とつなぐ。",
+    "ko": "탐정의 동작을 동료와 겹칠 때 제작자는 탄이 충분하면 {term:技能}을 세 번 연타하고 교체하며, 부족하면 {term:技能} 두 번, 일반 공격, {term:技能}으로 잇는다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "327503581616",
+   "topic": "play",
+   "text": {
+    "en": "The creator plays {chr:雾宁}: in an earlier try, {chr:海基} felt quite bad to control, which the creator suspects has to do with the height of the model.",
+    "zh-tw": "創作者用的是{chr:雾宁}：先前試過{chr:海基}，手感挺差，推測和模型高度有關。",
+    "ja": "制作者は{chr:雾宁}を使う。以前{chr:海基}を試したときは操作感がかなり悪く、モデルの身長が関係しているのではとみる。",
+    "ko": "제작자는 {chr:雾宁}를 쓴다. 이전에 {chr:海基}를 써 봤을 때 조작감이 꽤 나빴고, 모델 키와 관련이 있는 듯하다고 한다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 51,
+   "motive": [
+    "{motive:隐秘齿轮之谜}"
+   ],
+   "suit": [
+    "{suit:百年学术积累}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "stats": {
+    "sub": "破势伤害、全技能等级、攻击力百分比、技能等级"
+   },
+   "dupes": [
+    6
+   ],
+   "note": {
+    "en": "The creator finds {dupe:1} to {dupe:5} small and even, with only {dupe:6} a little larger at about 17%, and does not advise spending a 5★ selector on her 本性.",
+    "zh-tw": "創作者認為{dupe:1}到{dupe:5}的提升都很小且平均，只有{dupe:6}稍大，約 17%；不建議用自選五星補她的本性。",
+    "ja": "制作者によると{dupe:1}〜{dupe:5}の伸びはどれも小さく、{dupe:6}だけがやや大きく約17%。★5選択を彼女の本性に使うのは勧めない。",
+    "ko": "제작자는 {dupe:1}~{dupe:5}의 상승이 모두 작고 고르며 {dupe:6}만 약 17%로 조금 크다고 본다. 5성 선택권을 그녀의 본성에 쓰는 것은 권하지 않는다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 168,
+   "topic": "play",
+   "text": {
+    "en": "The creator calls all of her {term:蓄力攻击}s excellent moments to switch away and let a teammate act, with a long window; the last enhanced charged bullet works too.",
+    "zh-tw": "創作者認為她所有的{term:蓄力攻击}都是極佳的合軸點，可切走的時間也長；最後那發強化蓄力子彈同樣可以合軸。",
+    "ja": "制作者は、彼女の{term:蓄力攻击}はどれも交代して味方を動かす絶好の機会で、猶予も長いとする。最後の強化チャージ弾でも同じことができる。",
+    "ko": "제작자는 그녀의 {term:蓄力攻击}가 모두 교체해 동료를 움직이기에 아주 좋은 시점이고 여유 시간도 길다고 한다. 마지막 강화 차지 탄도 마찬가지다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 299,
+   "topic": "play",
+   "text": {
+    "en": "The creator moves her damage ahead of the enemy's stun: if her {term:绝技} lands on a stunned enemy it loses her 破势 bonus and its damage drops sharply.",
+    "zh-tw": "創作者把她的輸出排在敵人眩暈之前：{term:绝技}如果打在已眩暈的敵人身上，會失去破勢係數加成，傷害大幅降低。",
+    "ja": "制作者は彼女の攻撃を敵のスタン前に置く。{term:绝技}がスタン中の敵に当たると破势の補正を失い、ダメージが大きく落ちるため。",
+    "ko": "제작자는 그녀의 딜을 적이 기절하기 전에 배치한다. {term:绝技}이 기절한 적에게 들어가면 破势 보정을 잃어 피해가 크게 떨어지기 때문이다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "reply": "327501213888",
+   "topic": "role",
+   "text": {
+    "en": "Asked about {chr:汀思黎} as the main DPS, the creator replied that toughness breakers are made as secondary DPS: their high damage bonus holds only before the enemy is stunned, and a true main DPS should take over after.",
+    "zh-tw": "被問到{chr:汀思黎}能否當主C，創作者回覆擊破角色的定位就是副C：高額的係數加成只在敵人眩暈前有效，眩暈後應換正式的主C輸出。",
+    "ja": "{chr:汀思黎}をメインアタッカーにできるかとの質問に、制作者はブレイク役はサブアタッカーだと答えた。高い補正が効くのは敵のスタン前だけで、その後は本来のメインに任せるべきという。",
+    "ko": "{chr:汀思黎}를 메인 딜러로 쓸 수 있느냐는 질문에 제작자는 격파 역할은 서브 딜러라고 답했다. 높은 보정은 적이 기절하기 전에만 있고, 그 뒤에는 진짜 메인 딜러가 맡아야 한다는 것이다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 90,
+   "topic": "gear",
+   "text": {
+    "en": "For {chr:梭闪}, the creator puts 神父与面包贼 only about 20,000 below 少年的烦恼 in team damage; it has no condition to meet, so it is the easy choice for a low-level {chr:梭闪} who is there only for buffs.",
+    "zh-tw": "{chr:梭闪}的{term:启示}，創作者算出「神父與麵包賊」的全隊期望傷害只比「少年的煩惱」低約 2 萬，而且沒有觸發條件；只把低等級{chr:梭闪}當增益工具人時帶它最省事。",
+    "ja": "{chr:梭闪}の啓示について、制作者の計算では「神父与面包贼」の編成ダメージは「少年的烦恼」より約2万低いだけで、発動条件もない。低レベルの{chr:梭闪}をバフ要員として置くだけならこちらが手軽。",
+    "ko": "{chr:梭闪}의 깨달음으로 제작자는 '神父与面包贼'의 팀 피해가 '少年的烦恼'보다 약 2만 낮을 뿐이고 발동 조건도 없다고 한다. 낮은 레벨의 {chr:梭闪}를 버프용으로만 쓴다면 이쪽이 편하다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 234,
+   "topic": "play",
+   "text": {
+    "en": "The creator holds her enhanced {term:蓄力攻击} while teammates finish long moves, because her timer runs more slowly while the button is held, then switches back to go on.",
+    "zh-tw": "創作者利用她強化{term:蓄力攻击}按住時計時變慢的特性：隊友打長動作時切她按住普攻蓄力，等隊友打完再切回繼續。",
+    "ja": "制作者は、強化{term:蓄力攻击}を押し続ける間は彼女のタイマーが遅くなることを利用し、味方の長い動作中に溜めておき、終わったら戻って続ける。",
+    "ko": "제작자는 강화 {term:蓄力攻击}를 누르고 있는 동안 그녀의 타이머가 느려지는 점을 이용해, 동료가 긴 동작을 하는 동안 차지하고 끝나면 돌아와 이어 간다."
+   }
+  },
+  {
+   "source": "teio-detective-tinsley",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 251,
+   "topic": "play",
+   "text": {
+    "en": "For rotations under 30 seconds the creator adds one basic attack string with her: its fourth hit restores candy energy, which gets around the 40-second cooldown of her enhanced {term:蓄力攻击}.",
+    "zh-tw": "想把循環壓到 30 秒內，創作者會插入一套她的普攻：第四段會補糖果能量，繞過強化{term:蓄力攻击}的 40 秒冷卻。",
+    "ja": "1周を30秒以内にするため、制作者は彼女の通常攻撃を一式挟む。4段目でキャンディのエネルギーが戻り、強化{term:蓄力攻击}の40秒クールダウンを補える。",
+    "ko": "사이클을 30초 안으로 줄이려고 제작자는 그녀의 일반 공격 한 세트를 끼워 넣는다. 4타가 사탕 에너지를 채워 강화 {term:蓄力攻击}의 40초 쿨타임을 메운다."
+   }
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "build",
+   "at": 26,
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}",
+    "{motive:不朽皮囊之谜}",
+    "{motive:地下棺椁之谜}",
+    "{motive:劳作群蜂之谜}"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "stats": {
+    "sub": "暴击 / 暴伤 / 全技能等级 / 普攻等级"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "tip",
+   "reply": "327693238832",
+   "topic": "gear",
+   "text": {
+    "en": "The creator's Reactor chart, for {chr:厄什栗} and Detective teams alike, starts from the auto-equip button: leave {catalyst:金虎眼} on the main DPS, move the other two down to the support, then add {catalyst:黑索金} to the main DPS. That puts {catalyst:压缩钨}, {catalyst:绿硫矾} and {catalyst:红莲玉} on the second character and {catalyst:沥青铀} and {catalyst:荧光铀} on the third.",
+    "zh-tw": "創作者的{term:反应釜}圖同時適用於{chr:厄什栗}隊和偵探隊：先一鍵裝備，主C留{catalyst:金虎眼}，另外兩個下移給輔助，再給主C補{catalyst:黑索金}。結果是第二位帶{catalyst:压缩钨}、{catalyst:绿硫矾}、{catalyst:红莲玉}，第三位帶{catalyst:沥青铀}、{catalyst:荧光铀}。",
+    "ja": "制作者のリアクター図は{chr:厄什栗}と探偵の両編成向け。まず自動装備し、メインには{catalyst:金虎眼}を残して他の2つをサポートへ移し、メインに{catalyst:黑索金}を足す。2人目は{catalyst:压缩钨}・{catalyst:绿硫矾}・{catalyst:红莲玉}、3人目は{catalyst:沥青铀}・{catalyst:荧光铀}になる。",
+    "ko": "제작자의 리액터 표는 {chr:厄什栗} 팀과 탐정 팀 모두에 쓴다. 먼저 자동 장착한 뒤 메인 딜러에게는 {catalyst:金虎眼}만 남기고 나머지 둘을 서포터로 옮긴 다음, 메인 딜러에게 {catalyst:黑索金}을 더한다. 두 번째는 {catalyst:压缩钨}, {catalyst:绿硫矾}, {catalyst:红莲玉}, 세 번째는 {catalyst:沥青铀}, {catalyst:荧光铀}이 된다."
+   }
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 21,
+   "key": "灰姑娘库拉蒂30秒",
+   "label": {
+    "en": "Cinderella and Gratia, 30-second loop",
+    "zh-tw": "灰姑娘與庫拉蒂 30 秒循環隊",
+    "ja": "シンデレラとクラティの30秒ループ編成",
+    "ko": "신데렐라·그라티아 30초 루프 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "The creator rates the difficulty as slightly advanced, with no strict timing between skills, and overlaps moves twice because {chr:库拉蒂} is slow to start.",
+    "zh-tw": "創作者定位為小進階難度，技能之間沒有嚴格的銜接時間限制；因為{chr:库拉蒂}啟動慢，加入兩次合軸壓縮時間。",
+    "ja": "制作者は難度をやや上級とし、スキル間の受付時間は厳しくないという。{chr:库拉蒂}の始動が遅いため、動作の重ねを2回入れて時間を縮める。",
+    "ko": "제작자는 난도를 약간 상급으로 보며 스킬 사이의 타이밍 제한은 엄격하지 않다고 한다. {chr:库拉蒂}의 시동이 느려 동작 겹치기를 두 번 넣어 시간을 줄인다."
+   }
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 46,
+   "team": "灰姑娘库拉蒂30秒",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "啟動軸",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Tap",
+      "zh-tw": "點按",
+      "ja": "短押し",
+      "ko": "짧게 누르기"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "化解 > 绝技 > 普攻",
+     "note": {
+      "en": "The parry (the creator says 格挡) spends stamina to trigger the damage bonus of her Epiphanies",
+      "zh-tw": "化解（創作者稱格擋）用來消耗體力，觸發{term:启示}的增傷",
+      "ja": "パリィ（制作者は格挡と呼ぶ）でスタミナを消費し、啓示のダメージ増加を発動",
+      "ko": "패링(제작자는 格挡이라 부름)으로 스태미나를 써서 깨달음의 피해 증가를 발동"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Keep the button held and switch: she finishes charging in the background",
+      "zh-tw": "按住普攻切走，她會在後台完成蓄力",
+      "ja": "押したまま交代すると、控えで溜めを完了する",
+      "ko": "누른 채 교체하면 뒤에서 차지를 마친다"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "普攻*2"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场 > 绝技 > 长按普攻 > 技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "技能",
+     "note": {
+      "en": "Tap",
+      "zh-tw": "點按",
+      "ja": "短押し",
+      "ko": "짧게 누르기"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "奇袭技入场 > 蓄力攻击 > 绝技 > 普攻*4 > 蓄力攻击 > 处决 > 技能 > 普攻*4 > 蓄力攻击 > 技能"
+    }
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 126,
+   "team": "灰姑娘库拉蒂30秒",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "普攻*4",
+     "note": {
+      "en": "Switch once Gratia has closed in on the enemy",
+      "zh-tw": "等庫拉蒂接近敵人後再切",
+      "ja": "クラティが敵に近づいてから交代",
+      "ko": "그라티아가 적에게 다가간 뒤 교체"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "化解 > 绝技 > 普攻",
+     "note": {
+      "en": "The parry (the creator says 格挡) spends stamina to trigger the damage bonus of her Epiphanies",
+      "zh-tw": "化解（創作者稱格擋）用來消耗體力，觸發{term:启示}的增傷",
+      "ja": "パリィ（制作者は格挡と呼ぶ）でスタミナを消費し、啓示のダメージ増加を発動",
+      "ko": "패링(제작자는 格挡이라 부름)으로 스태미나를 써서 깨달음의 피해 증가를 발동"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Keep the button held and switch: she finishes charging in the background",
+      "zh-tw": "按住普攻切走，她會在後台完成蓄力",
+      "ja": "押したまま交代すると、控えで溜めを完了する",
+      "ko": "누른 채 교체하면 뒤에서 차지를 마친다"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "蓄力攻击"
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "普攻*2"
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场 > 绝技 > 长按普攻 > 技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "技能",
+     "note": {
+      "en": "Wait until Cinderella's gun lines are gone, then switch to her",
+      "zh-tw": "等灰姑娘的槍線消失後再切她",
+      "ja": "シンデレラの銃の射線が消えてから彼女に交代",
+      "ko": "신데렐라의 사격선이 사라진 뒤 그녀로 교체"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "奇袭技入场 > 蓄力攻击 > 绝技 > 普攻*4 > 蓄力攻击 > 处决 > 技能 > 普攻*4 > 蓄力攻击 > 技能"
+    }
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "tip",
+   "reply": "327466340768",
+   "topic": "teams",
+   "text": {
+    "en": "The creator replied that the team needs the energy charge of its survival character, here {chr:库拉蒂}, to loop; if one rotation is enough to kill, you can do without.",
+    "zh-tw": "創作者回覆，生存位（這隊是{chr:库拉蒂}）提供充能，要打到循環就需要；單輪能擊殺的話則不需要。",
+    "ja": "制作者の返信では、ループさせるには生存キャラ（この編成では{chr:库拉蒂}）によるエネルギー充填が必要で、1周で倒せるなら不要という。",
+    "ko": "제작자는 루프를 돌리려면 생존 캐릭터(이 팀에서는 {chr:库拉蒂})의 에너지 충전이 필요하지만 한 사이클에 잡을 수 있으면 없어도 된다고 답했다."
+   }
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cinderella",
+   "kind": "reason",
+   "reply": "327988553328",
+   "topic": "teams",
+   "text": {
+    "en": "Asked for each member's share of damage in this rotation, the creator put {chr:厄什栗} at about 90%, {chr:考狄莱} at 8% and the other two at about 1%.",
+    "zh-tw": "被問到這套循環裡各角色的傷害占比，創作者說{chr:厄什栗}約 90%、{chr:考狄莱} 8%，剩下兩位 1% 左右。",
+    "ja": "このローテーションでの各キャラのダメージ割合を聞かれ、制作者は{chr:厄什栗}が約90%、{chr:考狄莱}が8%、残る2人が1%ほどと答えた。",
+    "ko": "이 로테이션에서 캐릭터별 피해 비중을 묻자 제작자는 {chr:厄什栗} 약 90%, {chr:考狄莱} 8%, 나머지 둘은 1% 정도라고 답했다."
+   }
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cordelia",
+   "kind": "build",
+   "at": 31,
+   "motive": [
+    "{motive:爱与死之谜}",
+    "{motive:小美人鱼之谜}",
+    "{motive:青春期之谜}",
+    "{motive:新生庆典之谜}",
+    "{motive:秘教之谜}"
+   ],
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "奉承与真心"
+   ],
+   "stats": {
+    "sub": "全技能等级 / 破势伤害 / 攻击% / 绝技效率"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "击破增势"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "dupes": [
+    5
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 35,
+   "motive": [
+    "{motive:午间梦之谜}",
+    "{motive:睡美人之谜}",
+    "{motive:假真心之谜}",
+    "{motive:庆典冷饮之谜}",
+    "{motive:糊涂之谜}"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    }
+   ],
+   "dupes": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 39,
+   "motive": [
+    "{motive:骑士精神之谜}",
+    "{motive:野家族之谜}",
+    "{motive:小聪明之谜}",
+    "{motive:死体苏生之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "dupes": [
+    2,
+    5
+   ]
+  },
+  {
+   "source": "changfeng-cinderella-gratia",
+   "subject": "gratia",
+   "kind": "tip",
+   "at": 59,
+   "topic": "play",
+   "text": {
+    "en": "In a {chr:厄什栗} team, the creator holds {chr:库拉蒂}'s basic attack and switches to {chr:考狄莱} with the button still down, so that {chr:库拉蒂} finishes the whole charge in the background; in the opening, two basic attacks after she lands then fill the Reactor, while in the loop it is already full and the two attacks build her {term:绝技}.",
+    "zh-tw": "在{chr:厄什栗}隊裡，創作者長按{chr:库拉蒂}的普攻，按住不放切到{chr:考狄莱}，讓{chr:库拉蒂}在後台完成全部蓄力；啟動軸裡，切回等她落地打兩下普攻，{term:反应釜}就滿；循環軸裡她一落地就滿，兩下普攻是用來補{term:绝技}能量。",
+    "ja": "{chr:厄什栗}編成で、制作者は{chr:库拉蒂}の通常攻撃を長押しし、押したまま{chr:考狄莱}に交代して控えで溜めを完了させる。開幕では、戻って着地後に通常攻撃を2回打つとリアクターが満ちる。ループでは着地したときに満ちており、2回の通常攻撃は{term:绝技}のエネルギーのため。",
+    "ko": "{chr:厄什栗} 팀에서 제작자는 {chr:库拉蒂}의 일반 공격을 길게 누른 채 {chr:考狄莱}로 교체해 {chr:库拉蒂}가 뒤에서 차지를 모두 마치게 한다. 시작 때는 돌아와 착지한 뒤 일반 공격을 두 번 하면 리액터가 찬다. 루프에서는 착지할 때 이미 차 있어, 두 번의 일반 공격은 {term:绝技} 에너지를 채우기 위한 것이다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 284,
+   "motive": [
+    "{motive:心跳率之谜}",
+    "{motive:死体苏生之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "skills": [
+    {
+     "what": "技能"
+    }
+   ],
+   "note": {
+    "en": "{motive:死体苏生之谜}, from a quest and named in a reply, and the 3★ {motive:醇厚之谜} are stopgaps. With 亡者归途, let her enter with {term:奇袭技} when you can. After {term:技能}, look at her max HP and healing bonus.",
+    "zh-tw": "任務送的{motive:死体苏生之谜}（見創作者回覆）和三星{motive:醇厚之谜}都是過渡。帶「亡者歸途」時，有機會就讓她以{term:奇袭技}入場。升完{term:技能}再看生命上限和治療加成。",
+    "ja": "クエストでもらえる{motive:死体苏生之谜}（返信で言及）と★3の{motive:醇厚之谜}はつなぎ。「亡者归途」なら、できるだけ{term:奇袭技}で登場させる。{term:技能}の次は最大HPと治療ボーナス。",
+    "ko": "퀘스트로 받는 {motive:死体苏生之谜}(답글에서 언급)와 3성 {motive:醇厚之谜}는 임시용이다. '亡者归途'을 쓰면 가능할 때 {term:奇袭技}로 등장시킨다. {term:技能} 다음은 최대 HP와 치유 보너스를 본다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 257,
+   "topic": "build",
+   "text": {
+    "en": "By the creator's estimate for 10,000 max HP at {dupe:0} with no healing bonuses, one full held {term:技能} heals a teammate about 776 at level 1, 1,140 at level 6 and 1,552 at level 10, about half of it as the skill ends and the rest over 12 seconds.",
+    "zh-tw": "創作者按生命上限 1 萬、{dupe:0}、無治療加成估算：一次完整的長按{term:技能}，1 級約回復每名隊友 776，6 級約 1140，10 級約 1552；約一半在收招時立即回復，其餘分 12 秒回復。",
+    "ja": "制作者の概算（最大HP1万、{dupe:0}、治療ボーナスなし）では、長押し{term:技能}1回の味方1人への回復量はレベル1で約776、レベル6で約1140、レベル10で約1552。約半分はスキルの終了時、残りは12秒かけて回復する。",
+    "ko": "최대 HP 1만, {dupe:0}, 치유 보너스 없음으로 제작자가 추산하면 길게 누른 {term:技能} 한 번의 동료 1인 회복량은 1레벨 약 776, 6레벨 약 1140, 10레벨 약 1552다. 절반쯤은 스킬이 끝날 때, 나머지는 12초에 걸쳐 회복된다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 193,
+   "topic": "play",
+   "text": {
+    "en": "If the opening is safe, the creator sends her in first for a full held {term:技能}, since the ATK buff lasts 50 seconds; if your team loses half its HP in the first ten seconds, keep the injections and heal after the first wave of damage instead.",
+    "zh-tw": "開局沒有生存壓力時，創作者讓她先上場，滿針長按{term:技能}，因為攻擊力增益有 50 秒；如果開場十秒就會掉半管血，則先留著針劑，等主力吃完第一波傷害再切她回血。",
+    "ja": "開幕が安全なら、制作者はまず彼女を出して注射を満たした長押し{term:技能}を使う。攻撃力バフは50秒続くため。開始10秒でHPが半分減るような相手なら、注射を残し、最初の被弾の後に回復する。",
+    "ko": "시작이 안전하면 제작자는 그녀를 먼저 내보내 주사를 가득 채운 긴 {term:技能}을 쓴다. 공격력 버프가 50초 가기 때문이다. 시작 10초 만에 HP가 절반 깎인다면 주사를 아껴 두었다가 첫 피해를 받은 뒤 회복한다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 201,
+   "topic": "teams",
+   "text": {
+    "en": "In a team with {chr:厄什栗}, {chr:考狄莱} and {chr:馨西亚二世}, the creator's order is {chr:法索}'s held {term:技能}, {chr:考狄莱} to build the stun, {chr:馨西亚二世}'s buffs when the gauge is nearly full, then {chr:厄什栗}'s burst; the Detective can take {chr:厄什栗}'s place.",
+    "zh-tw": "與{chr:厄什栗}、{chr:考狄莱}、{chr:馨西亚二世}同隊時，創作者的順序是：{chr:法索}長按{term:技能}→{chr:考狄莱}打眩暈→眩暈條快滿時{chr:馨西亚二世}補增益→{chr:厄什栗}爆發；沒有{chr:厄什栗}可以換成偵探。",
+    "ja": "{chr:厄什栗}・{chr:考狄莱}・{chr:馨西亚二世}との編成で、制作者の順番は、{chr:法索}の長押し{term:技能}、{chr:考狄莱}でスタンを溜める、ゲージが満ちる直前に{chr:馨西亚二世}のバフ、{chr:厄什栗}のバースト。{chr:厄什栗}の代わりに探偵でもよい。",
+    "ko": "{chr:厄什栗}, {chr:考狄莱}, {chr:馨西亚二世}와의 팀에서 제작자의 순서는 {chr:法索}의 긴 {term:技能}, {chr:考狄莱}로 기절 누적, 게이지가 거의 찼을 때 {chr:馨西亚二世}의 버프, {chr:厄什栗}의 폭딜이다. {chr:厄什栗} 대신 탐정을 써도 된다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 116,
+   "topic": "play",
+   "text": {
+    "en": "To refill injections with a counter, the creator taps basic attack four times and holds the fifth and then the sixth: a hit taken during either charge sets off an automatic counter. If an attack is on her just as she switches in, dodge first and use the dodge counter.",
+    "zh-tw": "想靠反擊補針，創作者的按法是普攻點四下，第五下按住蓄力，第六下再按住：這兩段蓄力期間挨打會自動反擊。如果剛切上來攻擊就到臉上，先閃避再打閃避反擊。",
+    "ja": "反撃で注射を補充するには、制作者は通常攻撃を4回押し、5回目と6回目を長押しする。どちらの溜めの間も、被弾すると自動で反撃する。登場直後に攻撃が迫っているなら、まず回避して回避反撃を使う。",
+    "ko": "반격으로 주사를 채우려면 제작자는 일반 공격을 네 번 누르고 다섯 번째와 여섯 번째를 길게 누른다. 두 차지 중에 맞으면 자동으로 반격한다. 등장하자마자 공격이 닥치면 먼저 회피하고 회피 반격을 쓴다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 307,
+   "topic": "play",
+   "text": {
+    "en": "The creator reminds players that her {term:绝技} only deals damage: to save a teammate, hold {term:技能}.",
+    "zh-tw": "創作者提醒，她的{term:绝技}只是輸出；要救人請長按{term:技能}。",
+    "ja": "制作者は、彼女の{term:绝技}は攻撃だけなので、味方を救うなら{term:技能}を長押しするよう注意する。",
+    "ko": "제작자는 그녀의 {term:绝技}는 공격일 뿐이니 동료를 살리려면 {term:技能}을 길게 누르라고 일러 둔다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "pull",
+   "at": 244,
+   "text": {
+    "en": "The creator finds her worth using at {dupe:0} in any team short of healing; {dupe:1} adds 10% healing, which the creator says is nice to get but not worth chasing if you only lack a healer.",
+    "zh-tw": "創作者認為缺治療的隊伍，{dupe:0}就可以帶她；{dupe:1}多 10% 治療加成，抽到很好，但只是缺奶媽的話不用專門追。",
+    "ja": "制作者は、回復が足りない編成なら{dupe:0}で使えるとする。{dupe:1}は治療量が10%増えるが、ヒーラーが欲しいだけなら狙って引くほどではないという。",
+    "ko": "제작자는 회복이 부족한 팀이라면 {dupe:0}으로도 쓸 만하다고 본다. {dupe:1}은 치유가 10% 늘지만 힐러가 필요할 뿐이라면 일부러 노릴 필요는 없다고 한다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "reply": "323684480049",
+   "topic": "teams",
+   "text": {
+    "en": "For the Detective's fourth slot with both at {dupe:0}, the creator prefers {chr:法索} to {chr:菲斯}: her held {term:技能} at full stacks gives the team 12% ATK, against 8% from {chr:菲斯}'s shield, and {chr:法索} also heals and reduces damage taken. {chr:法索} suits long fights, {chr:菲斯} teams that tend to be killed in one hit.",
+    "zh-tw": "偵探隊的四號位，兩人都是{dupe:0}時，創作者更推薦{chr:法索}而非{chr:菲斯}：長按{term:技能}疊滿給全隊 12% 攻擊力，{chr:菲斯}開盾是 8%，而且{chr:法索}還有回血和減傷。打持久戰帶{chr:法索}，容易被秒帶{chr:菲斯}。",
+    "ja": "探偵編成の4枠目で両者とも{dupe:0}なら、制作者は{chr:菲斯}より{chr:法索}を勧める。長押し{term:技能}を最大まで重ねると味方全体の攻撃力+12%、{chr:菲斯}のシールドは+8%。{chr:法索}には回復と被ダメージ軽減もある。長期戦なら{chr:法索}、一撃で倒されやすいなら{chr:菲斯}。",
+    "ko": "탐정 팀의 네 번째 칸에서 둘 다 {dupe:0}이면 제작자는 {chr:菲斯}보다 {chr:法索}를 권한다. 길게 누른 {term:技能}을 최대 중첩하면 팀 공격력 12%, {chr:菲斯}의 보호막은 8%이며, {chr:法索}에게는 회복과 피해 감소도 있다. 장기전이면 {chr:法索}, 한 방에 잘 죽는다면 {chr:菲斯}를 쓴다."
+   }
+  },
+  {
+   "source": "manyu-firtho",
+   "subject": "firtho",
+   "kind": "tip",
+   "reply": "323518232193",
+   "topic": "play",
+   "text": {
+    "en": "The creator replied that you can switch to the main DPS as soon as the first heal of her held {term:技能} lands: the 12 seconds of healing after it also reach characters off the field.",
+    "zh-tw": "創作者回覆，長按{term:技能}後看到第一口回血就可以切主C：之後 12 秒的持續治療，後台角色也吃得到。",
+    "ja": "制作者の返信では、長押し{term:技能}の最初の回復が出たらすぐメインに交代してよい。その後12秒の継続回復は控えのキャラにも届く。",
+    "ko": "제작자는 길게 누른 {term:技能}의 첫 회복이 들어오면 바로 메인 딜러로 교체해도 된다고 답했다. 이어지는 12초 지속 회복은 대기 중인 캐릭터에게도 적용된다."
+   }
   }
  ]
 }
