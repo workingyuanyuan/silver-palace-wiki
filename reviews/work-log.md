@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-27: four Bilibili guides from the guide watch
+
+- 98 candidates. Taken: BV1awUfzdEn7 (卡比恶灵, Cinderella and Tinsley), BV1L5SuzbELX (黑礼服え, Cinderella), BV1BRSFzuEGq (松鼠游戏小屋, the Detective), BV17BSAzmEkw (艾莱-Aileseryas, Tinsley); 64 claims on 3 pages in five languages. 7 declined (`records/community/seen.json`); 87 left unrecorded for a later run. 松鼠游戏小屋 and 艾莱-Aileseryas added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, frames, the pinned comments and the creators' replies.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 64 claims against the videos and comments: 59 ok, 5 partly, none wrong; the five reworded. Its quota then ran out, so a Claude Sonnet reader checked 18 claims, among them those five, against captions, frames and charts: 16 ok, one wrong (黑礼服え's two basic attacks before the Ultimate serve the enhanced Standard Attack, not the enhanced Charged Attack; Gemini had passed it), one partly. Both fixed, and two small differences between languages; these last edits were compared with the captions by the writer only.
+- Prose reader (Claude Sonnet via `claude -p`): 304 units over three runs, 14 flagged for not naming the creator, all reworded, none accepted. `pnpm verify` passes.
+
 ## 2026-12-26: four Bilibili guides from the guide watch
 
 - 107 candidates. Taken: BV1n7SKzfE9U (I啊对对对I, Red Rose), BV1J4mXzHEhn (黑礼服え, Cynthia II), BV1qhUVzuE8a (卡比恶灵, Alf and Cordelia), BV1GVUkz5ETf (卡比恶灵, Firtho, Feys and the Detective); 66 claims on 7 pages in five languages. 31 declined (`records/community/seen.json`); 72 left unrecorded for a later run. 卡比恶灵 and I啊对对对I added to the watch.

@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《白銀之城》玩家攻略，出自 43 部 Bilibili 影片：強度榜、新手建議、20 名角色的攻略。"
+description: "《白銀之城》玩家攻略，出自 47 部 Bilibili 影片：強度榜、新手建議、20 名角色的攻略。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "白银之城攻略"
   - "白銀の城 攻略"
   - "실버 팰리스 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、卡比恶灵、I啊对对对I的 43 份攻略（Bilibili，2026-12-12 至 2026-12-22 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26 讀取）"
-lastVerified: 2026-12-26
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、卡比恶灵、艾莱-Aileseryas、松鼠游戏小屋、I啊对对对I的 47 份攻略（Bilibili，2026-12-12 至 2026-12-25 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27 讀取）"
+lastVerified: 2026-12-27
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、卡特亚 2026-12-12（創作者體驗服）、打游戏的老二 2026-12-12（創作者體驗服）、凉夏喵 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、叫我棉被 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、午觉已到 2026-12-12、小琨爱小蛊 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -96,10 +96,18 @@ sources:
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-19）"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解（Bilibili，艾莱-Aileseryas，2026-12-21）"
+    url: https://www.bilibili.com/video/BV17BSAzmEkw/
+  - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的（Bilibili，卡比恶灵，2026-12-21）"
+    url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【白银之城】主角雾宁/海基保姆级攻略——技能核心|启示|套装|合轴|实战|全面解析（Bilibili，松鼠游戏小屋，2026-12-21）"
+    url: https://www.bilibili.com/video/BV1BRSFzuEGq/
   - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？（Bilibili，I啊对对对I，2026-12-22）"
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-22）"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？（Bilibili，黑礼服え，2026-12-25）"
+    url: https://www.bilibili.com/video/BV1L5SuzbELX/
 ---
 
 ## 攻略
@@ -172,5 +180,9 @@ sources:
 | 丸子 | [白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略](https://www.bilibili.com/video/BV1HnmDzmEnX/) | 2026-12-16 | — | 1.0 版本 | [邊沁攻略](/zh-tw/community/bentham/) |
 | 黑礼服え | [【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流](https://www.bilibili.com/video/BV1J4mXzHEhn/) | 2026-12-17 | — | 1.0 版本 | [馨西亞二世攻略](/zh-tw/community/cynthia-ii/) |
 | 卡比恶灵 | [全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切](https://www.bilibili.com/video/BV1qhUVzuE8a/) | 2026-12-19 | — | 1.0 版本 | [阿芙攻略](/zh-tw/community/alf/)、[考狄萊攻略](/zh-tw/community/cordelia/) |
+| 艾莱-Aileseryas | [【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解](https://www.bilibili.com/video/BV17BSAzmEkw/) | 2026-12-21 | — | 1.0 版本 | [汀思黎攻略](/zh-tw/community/tinsley/) |
+| 卡比恶灵 | [全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的](https://www.bilibili.com/video/BV1awUfzdEn7/) | 2026-12-21 | — | 1.0 版本 | [灰姑娘攻略](/zh-tw/community/cinderella/)、[汀思黎攻略](/zh-tw/community/tinsley/) |
+| 松鼠游戏小屋 | [【白银之城】主角雾宁/海基保姆级攻略——技能核心／启示／套装／合轴／实战／全面解析](https://www.bilibili.com/video/BV1BRSFzuEGq/) | 2026-12-21 | — | 1.0 版本 | [偵探攻略](/zh-tw/community/detective/) |
 | I啊对对对I | [【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？](https://www.bilibili.com/video/BV1n7SKzfE9U/) | 2026-12-22 | — | 1.0 版本 | [紅薔薇攻略](/zh-tw/community/red-rose/) |
 | 卡比恶灵 | [全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略／一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切](https://www.bilibili.com/video/BV1GVUkz5ETf/) | 2026-12-22 | — | 1.0 版本 | [偵探攻略](/zh-tw/community/detective/)、[法索攻略](/zh-tw/community/firtho/)、[菲斯攻略](/zh-tw/community/feys/) |
+| 黑礼服え | [【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？](https://www.bilibili.com/video/BV1L5SuzbELX/) | 2026-12-25 | — | 1.0 版本 | [灰姑娘攻略](/zh-tw/community/cinderella/) |

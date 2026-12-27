@@ -585,6 +585,58 @@
    "version": "1.0",
    "conditions": "",
    "note": "一图流：法索 05:03，主角轮椅轴（法索版）05:12，菲斯版 07:20，两队配队 07:10。图上「天权君授」为行装天授君权，「黑素金」为催化剂黑索金。"
+  },
+  {
+   "id": "kabieling-cinderella-tinsley",
+   "creator": "卡比恶灵",
+   "platform": "Bilibili",
+   "title": "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的",
+   "url": "https://www.bilibili.com/video/BV1awUfzdEn7/",
+   "published": "2026-12-21",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "轮换轴按0命灰姑娘。",
+   "note": "一图流六张在置顶评论 323855855057；置顶文字更正了灰姑娘的词条优先级。第六张主角轮椅轴已由同一创作者 12-22 的攻略取代，未取。"
+  },
+  {
+   "id": "heilifu-cinderella",
+   "creator": "黑礼服え",
+   "platform": "Bilibili",
+   "title": "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？",
+   "url": "https://www.bilibili.com/video/BV1L5SuzbELX/",
+   "published": "2026-12-25",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "动机对比：80级、0本性、个人直伤期望；配队试算：厄什栗0+1与考狄莱固定，单大双E双重击处决；红蔷薇的数值机制取自民间wiki，并非正式服数值（简介与置顶评论）。",
+   "note": "一图流两张在置顶评论 328090281056。"
+  },
+  {
+   "id": "songshuyouxi-detective",
+   "creator": "松鼠游戏小屋",
+   "platform": "Bilibili",
+   "title": "【白银之城】主角雾宁/海基保姆级攻略——技能核心|启示|套装|合轴|实战|全面解析",
+   "url": "https://www.bilibili.com/video/BV1BRSFzuEGq/",
+   "published": "2026-12-21",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "",
+   "note": "动机以画面所示（镜中你我之谜）为准。"
+  },
+  {
+   "id": "ailai-tinsley",
+   "creator": "艾莱-Aileseryas",
+   "platform": "Bilibili",
+   "title": "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解",
+   "url": "https://www.bilibili.com/video/BV17BSAzmEkw/",
+   "published": "2026-12-21",
+   "read": "2026-12-27",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "伤害试算：0+1、完整一轮、敌人全程未晕、不计队友增益。",
+   "note": "动机对比与本性提升的百分比，画面注明资料来源 Prydwen：数字未取。"
   }
  ]
 }

@@ -32219,6 +32219,1406 @@
     "ja": "制作者は返信で、この編成の{chr:考狄莱}はどのブレイク役に替えてもよいとしている。",
     "ko": "제작자는 이 팀의 {chr:考狄莱}를 아무 브레이커로나 바꿔도 된다고 답했다."
    }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 13,
+   "topic": "teams",
+   "text": {
+    "en": "The creator calls {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世} and {chr:库拉蒂} the strongest team in the game, and says {chr:法索} can stand in for {chr:库拉蒂}.",
+    "zh-tw": "創作者認為{chr:厄什栗}、{chr:汀思黎}、{chr:馨西亚二世}、{chr:库拉蒂}是遊戲裡最強的隊伍，{chr:库拉蒂}換成{chr:法索}也可以。",
+    "ja": "制作者は{chr:厄什栗}、{chr:汀思黎}、{chr:馨西亚二世}、{chr:库拉蒂}をゲーム内最強の編成とし、{chr:库拉蒂}は{chr:法索}に替えてもよいとする。",
+    "ko": "제작자는 {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世}, {chr:库拉蒂}를 게임 최강의 팀으로 꼽으며, {chr:库拉蒂} 대신 {chr:法索}를 써도 된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 61,
+   "topic": "play",
+   "text": {
+    "en": "The creator's advice outside {term:绝技}: press {term:技能} as soon as there is any ammo and switch out at once: the volley finishes without her on the field.",
+    "zh-tw": "創作者建議，非{term:绝技}期間只要有子彈就能按{term:技能}，按下後立刻切人，她會留在場上把彈匣打空。",
+    "ja": "制作者は、{term:绝技}中以外は弾が少しでもあれば{term:技能}を押してすぐ交代するよう勧める。交代後も彼女は場に残り、弾倉を撃ち切る。",
+    "ko": "제작자는 {term:绝技} 중이 아닐 때는 탄이 조금이라도 있으면 {term:技能}을 누르고 바로 교체하라고 권한다. 교체해도 그녀는 남아 탄창을 모두 쏜다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 111,
+   "topic": "play",
+   "text": {
+    "en": "During {term:绝技}, holding basic attack chains the normal hits into the enhanced {term:蓄力攻击} by itself; that attack hits twice, so wait for the second hit before the next move.",
+    "zh-tw": "{term:绝技}期間按住普攻，就會自動從普攻接到強化{term:蓄力攻击}；強化{term:蓄力攻击}有兩段傷害，等第二段打完再接下一步。",
+    "ja": "{term:绝技}中は通常攻撃を長押しするだけで強化{term:蓄力攻击}まで自動でつながる。強化{term:蓄力攻击}は2段攻撃なので、2段目を待ってから次の操作に移る。",
+    "ko": "{term:绝技} 중에는 일반 공격을 누르고만 있어도 강화 {term:蓄力攻击}까지 자동으로 이어진다. 강화 {term:蓄力攻击}은 두 번 타격하므로 두 번째 타격을 기다린 뒤 다음 동작으로 넘어간다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 123,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:0}, one {term:绝技} fits either one {term:技能} and two enhanced {term:蓄力攻击} or two {term:技能} and one; the creator says two of each needs a special rotation.",
+    "zh-tw": "{dupe:0}時，一次{term:绝技}通常只能打一次{term:技能}加兩次強化{term:蓄力攻击}，或兩次{term:技能}加一次；創作者說要兩者各兩次，得靠特殊排軸。",
+    "ja": "{dupe:0}では、1回の{term:绝技}中に入るのは{term:技能}1回と強化{term:蓄力攻击}2回、または{term:技能}2回と1回。両方を2回ずつ入れるには専用の回し方が要るという。",
+    "ko": "{dupe:0}에서는 {term:绝技} 한 번에 {term:技能} 1회와 강화 {term:蓄力攻击} 2회, 또는 {term:技能} 2회와 1회가 들어간다. 제작자는 둘 다 2회씩 넣으려면 별도의 순서가 필요하다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 152,
+   "topic": "play",
+   "text": {
+    "en": "The {term:技能} used during {term:绝技} can miss, so the creator advises getting close first; an {term:处决} closes the distance when one is available.",
+    "zh-tw": "{term:绝技}期間的{term:技能}不是必中，創作者建議貼近敵人再放；有{term:处决}的話，可以先用{term:处决}突進。",
+    "ja": "{term:绝技}中の{term:技能}は必中ではないため、制作者は近づいてから使うよう勧める。{term:处决}が可能なら、先に使って距離を詰められる。",
+    "ko": "{term:绝技} 중의 {term:技能}은 빗나갈 수 있으니 제작자는 가까이 붙어서 쓰라고 권한다. {term:处决}이 가능하면 먼저 써서 거리를 좁힐 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 164,
+   "topic": "play",
+   "text": {
+    "en": "The creator advises breaking the enemy before using {term:绝技}: she is not invincible during it and can still be knocked out of her attacks.",
+    "zh-tw": "創作者建議先把敵人打到破防再開{term:绝技}：{term:绝技}期間並不是無敵的，仍可能被敵人打斷。",
+    "ja": "制作者は、{term:绝技}は敵をブレイクしてから使うよう勧める。発動中も無敵ではなく、攻撃を中断されることがある。",
+    "ko": "제작자는 적을 브레이크한 뒤에 {term:绝技}를 쓰라고 권한다. 사용 중에도 무적이 아니어서 공격이 끊길 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 188,
+   "topic": "play",
+   "text": {
+    "en": "The creator puts the loss from playing her on auto at 8% damage.",
+    "zh-tw": "創作者說，她開自動戰鬥會少 8% 的傷害。",
+    "ja": "制作者によると、オート操作にするとダメージが8%下がる。",
+    "ko": "제작자에 따르면 자동 전투로 하면 피해가 8% 줄어든다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 230,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator says high copies are not the huge jump others claim: from {dupe:0} with refinement 1 of her signature {term:动机} to {dupe:6} with refinement 5, total damage rises by about 100%, or less.",
+    "zh-tw": "創作者認為高本性沒有網傳的那麼誇張：從{dupe:0}配共感 1 的專屬{term:动机}，到{dupe:6}配共感 5，總傷提升約一倍，甚至不到一倍。",
+    "ja": "制作者は、重ねたときの伸びは噂ほどではないとみる。{dupe:0}と専用{term:动机}の共感1から、{dupe:6}と共感5まで上げても、総ダメージの伸びは約100%かそれ以下という。",
+    "ko": "제작자는 중첩의 상승폭이 소문만큼 크지 않다고 본다. {dupe:0}에 전용 {term:动机} 공감 1에서 {dupe:6}에 공감 5까지 올려도 총 피해는 약 100% 또는 그 이하로 오른다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "build",
+   "reply": "323855855057",
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}",
+    "{motive:不朽皮囊之谜}"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "catalyst": [
+    "{catalyst:黑索金}",
+    "{catalyst:金虎眼}"
+   ],
+   "stats": {
+    "sub": "全技能等级→普攻等级→暴击伤害→暴击率/攻击力百分比"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "大招"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "The substat order is the creator's correction in the pinned comment; the charts give other orders.",
+    "zh-tw": "附記詞條的順序是創作者在置頂留言裡更正後的版本，圖上寫的順序不同。",
+    "ja": "サブステータスの順は、制作者が固定コメントで訂正したもの。図の順はこれと異なる。",
+    "ko": "부 능력치 순서는 제작자가 고정 댓글에서 정정한 것이며, 표에 적힌 순서는 이와 다르다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "team",
+   "reply": "323855855057",
+   "key": "灰姑娘与汀思黎",
+   "label": {
+    "en": "Cinderella and Tinsley team",
+    "zh-tw": "灰姑娘與汀思黎隊",
+    "ja": "シンデレラとティンズリーの編成",
+    "ko": "신데렐라와 틴즐리 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}",
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "On the chart: {chr:汀思黎} {motive:隐秘齿轮之谜}, 圣骑士之歌, {suit:百年学术积累}; {chr:馨西亚二世} {motive:午间梦之谜} or {motive:庆典冷饮之谜}, 变虫记, {suit:天生银汤匙}; {chr:法索} {motive:心跳率之谜}, 通行的代价, {suit:医者的宣誓}; {chr:库拉蒂} {motive:野家族之谜}, 再见骑士时代, {suit:街头泥土联盟}. The creator says {chr:馨西亚二世}, {chr:法索} and {chr:库拉蒂} need no investment here.",
+    "zh-tw": "圖上的配置：{chr:汀思黎}用{motive:隐秘齿轮之谜}、「聖騎士之歌」、{suit:百年学术积累}；{chr:馨西亚二世}用{motive:午间梦之谜}或{motive:庆典冷饮之谜}、「變蟲記」、{suit:天生银汤匙}；{chr:法索}用{motive:心跳率之谜}、「通行的代價」、{suit:医者的宣誓}；{chr:库拉蒂}用{motive:野家族之谜}、「再見騎士時代」、{suit:街头泥土联盟}。創作者註明{chr:馨西亚二世}、{chr:法索}、{chr:库拉蒂}在這隊無需養成。",
+    "ja": "図の装備は、{chr:汀思黎}が{motive:隐秘齿轮之谜}、「圣骑士之歌」、{suit:百年学术积累}。{chr:馨西亚二世}が{motive:午间梦之谜}か{motive:庆典冷饮之谜}、「变虫记」、{suit:天生银汤匙}。{chr:法索}が{motive:心跳率之谜}、「通行的代价」、{suit:医者的宣誓}。{chr:库拉蒂}が{motive:野家族之谜}、「再见骑士时代」、{suit:街头泥土联盟}。{chr:馨西亚二世}、{chr:法索}、{chr:库拉蒂}はこの編成では育成不要とされる。",
+    "ko": "표의 장비: {chr:汀思黎} {motive:隐秘齿轮之谜}, '圣骑士之歌', {suit:百年学术积累}; {chr:馨西亚二世} {motive:午间梦之谜} 또는 {motive:庆典冷饮之谜}, '变虫记', {suit:天生银汤匙}; {chr:法索} {motive:心跳率之谜}, '通行的代价', {suit:医者的宣誓}; {chr:库拉蒂} {motive:野家族之谜}, '再见骑士时代', {suit:街头泥土联盟}. 제작자는 {chr:馨西亚二世}, {chr:法索}, {chr:库拉蒂}는 이 팀에서 육성이 필요 없다고 적었다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "reply": "323855855057",
+   "team": "灰姑娘与汀思黎",
+   "variant": {
+    "en": "With {chr:库拉蒂}",
+    "zh-tw": "{chr:库拉蒂}版",
+    "ja": "{chr:库拉蒂}入り",
+    "ko": "{chr:库拉蒂} 버전"
+   },
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Switch out as soon as it starts.",
+      "zh-tw": "起手後立刻切人。",
+      "ja": "出始めたらすぐ交代。",
+      "ko": "시작하자마자 교체."
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 长按普攻 > 普攻*2 > 技能",
+     "note": {
+      "en": "Leave on a full {term:反应釜}. Second loop: {term:技能}, {term:绝技}, {term:普攻}.",
+      "zh-tw": "{term:反应釜}滿了再切。第 2 輪改為{term:技能}、{term:绝技}、{term:普攻}。",
+      "ja": "{term:反应釜}が満ちたら交代。2周目は{term:技能}、{term:绝技}、{term:普攻}。",
+      "ko": "{term:反应釜}가 차면 교체. 두 번째 바퀴는 {term:技能}, {term:绝技}, {term:普攻}."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技 > 长按普攻",
+     "note": {
+      "en": "Leave when the weapon flashes; the rest of the string still comes out.",
+      "zh-tw": "武器一閃光就切走，剩下的攻擊會自動打出。",
+      "ja": "武器が光ったら交代。残りの攻撃は自動で出る。",
+      "ko": "무기가 번쩍이면 교체. 나머지 공격은 자동으로 나간다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "绝技 > 长按普攻",
+     "note": {
+      "en": "Leave as the charge begins. In the second loop use {term:技能} before {term:绝技}.",
+      "zh-tw": "剛開始蓄力就切走。第 2 輪先放{term:技能}再開{term:绝技}。",
+      "ja": "溜め始めたら交代。2周目は{term:绝技}の前に{term:技能}を使う。",
+      "ko": "차지를 시작하면 교체. 두 번째 바퀴에서는 {term:绝技} 전에 {term:技能}을 쓴다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻 > 技能 > 长按普攻",
+     "note": {
+      "en": "Fill the ammo, enter firing mode and fire three shots; leave while the fourth charges.",
+      "zh-tw": "先把子彈打滿，進射擊模式打 3 炮，第 4 炮開始蓄力時切走。",
+      "ja": "弾を満タンにして射撃モードに入り3発撃つ。4発目の溜め中に交代。",
+      "ko": "탄을 가득 채우고 사격 모드로 세 발을 쏜 뒤, 네 번째 발을 차지할 때 교체."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Back to {chr:汀思黎} once it starts.",
+      "zh-tw": "起手後切回{chr:汀思黎}。",
+      "ja": "出始めたら{chr:汀思黎}に戻る。",
+      "ko": "시작하면 {chr:汀思黎}로 돌아간다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技",
+     "note": {
+      "en": "Switch at once.",
+      "zh-tw": "開完馬上切。",
+      "ja": "すぐ交代。",
+      "ko": "바로 교체."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "绝技 > 处决 > 技能 > 长按普攻 > 普攻*4 > 长按普攻 > 技能 > 普攻*2",
+     "note": {
+      "en": "{term:处决} only if available. Then start over.",
+      "zh-tw": "有{term:处决}才接。結束後回到第一步。",
+      "ja": "{term:处决}は可能なときのみ。終わったら最初に戻る。",
+      "ko": "{term:处决}은 가능할 때만. 끝나면 처음으로 돌아간다."
+     }
+    }
+   ],
+   "note": {
+    "en": "For {dupe:0}.",
+    "zh-tw": "適用{dupe:0}。",
+    "ja": "{dupe:0}向け。",
+    "ko": "{dupe:0} 기준."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "reply": "323855855057",
+   "team": "灰姑娘与汀思黎",
+   "variant": {
+    "en": "With {chr:法索}",
+    "zh-tw": "{chr:法索}版",
+    "ja": "{chr:法索}入り",
+    "ko": "{chr:法索} 버전"
+   },
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Switch out as soon as it starts.",
+      "zh-tw": "起手後立刻切人。",
+      "ja": "出始めたらすぐ交代。",
+      "ko": "시작하자마자 교체."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "闪避 > 长按技能 > 绝技 > 普攻",
+     "note": {
+      "en": "Dodge in close first, and keep attacking, parrying or dodging until the {term:反应釜} is full. In the second loop it is full right after {term:绝技}.",
+      "zh-tw": "先閃避近身；之後靠普攻、格擋或閃避把{term:反应釜}打滿再切。第 2 輪開完{term:绝技}就已經滿了，直接切。",
+      "ja": "まず回避で近づく。その後は通常攻撃・パリィ・回避で{term:反应釜}を満たしてから交代。2周目は{term:绝技}後にすでに満ちているのでそのまま交代。",
+      "ko": "먼저 회피로 붙는다. 이후 일반 공격, 패링, 회피로 {term:反应釜}를 채운 뒤 교체. 두 번째 바퀴에서는 {term:绝技} 직후 이미 차 있으므로 바로 교체."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技 > 长按普攻",
+     "note": {
+      "en": "Leave when the weapon flashes; the rest of the string still comes out.",
+      "zh-tw": "武器一閃光就切走，剩下的攻擊會自動打出。",
+      "ja": "武器が光ったら交代。残りの攻撃は自動で出る。",
+      "ko": "무기가 번쩍이면 교체. 나머지 공격은 자동으로 나간다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "绝技 > 长按普攻",
+     "note": {
+      "en": "Leave as the charge begins. In the second loop use {term:技能} before {term:绝技}.",
+      "zh-tw": "剛開始蓄力就切走。第 2 輪先放{term:技能}再開{term:绝技}。",
+      "ja": "溜め始めたら交代。2周目は{term:绝技}の前に{term:技能}を使う。",
+      "ko": "차지를 시작하면 교체. 두 번째 바퀴에서는 {term:绝技} 전에 {term:技能}을 쓴다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻 > 技能 > 长按普攻",
+     "note": {
+      "en": "Fill the ammo, enter firing mode and fire three shots; leave while the fourth charges.",
+      "zh-tw": "先把子彈打滿，進射擊模式打 3 炮，第 4 炮開始蓄力時切走。",
+      "ja": "弾を満タンにして射撃モードに入り3発撃つ。4発目の溜め中に交代。",
+      "ko": "탄을 가득 채우고 사격 모드로 세 발을 쏜 뒤, 네 번째 발을 차지할 때 교체."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Back to {chr:汀思黎} once it starts.",
+      "zh-tw": "起手後切回{chr:汀思黎}。",
+      "ja": "出始めたら{chr:汀思黎}に戻る。",
+      "ko": "시작하면 {chr:汀思黎}로 돌아간다."
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技",
+     "note": {
+      "en": "Switch at once.",
+      "zh-tw": "開完馬上切。",
+      "ja": "すぐ交代。",
+      "ko": "바로 교체."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "绝技 > 处决 > 技能 > 长按普攻 > 普攻*4 > 长按普攻 > 技能 > 普攻*2",
+     "note": {
+      "en": "{term:处决} only if available. Then start over.",
+      "zh-tw": "有{term:处决}才接。結束後回到第一步。",
+      "ja": "{term:处决}は可能なときのみ。終わったら最初に戻る。",
+      "ko": "{term:处决}은 가능할 때만. 끝나면 처음으로 돌아간다."
+     }
+    }
+   ],
+   "note": {
+    "en": "For {dupe:0}.",
+    "zh-tw": "適用{dupe:0}。",
+    "ja": "{dupe:0}向け。",
+    "ko": "{dupe:0} 기준."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 508,
+   "topic": "teams",
+   "text": {
+    "en": "For two teams the creator pairs this one with the Detective, {chr:梭闪}, {chr:法索} and {chr:考狄莱}. Without {chr:库拉蒂}, move {chr:法索} here and give the Detective {chr:菲斯}.",
+    "zh-tw": "要組兩隊時，創作者的另一隊是主角、{chr:梭闪}、{chr:法索}、{chr:考狄莱}；沒有{chr:库拉蒂}的話，就把{chr:法索}調到這隊，主角隊補上{chr:菲斯}。",
+    "ja": "2編成を組む場合、制作者のもう一方は主人公、{chr:梭闪}、{chr:法索}、{chr:考狄莱}。{chr:库拉蒂}がいなければ{chr:法索}をこちらに移し、主人公側には{chr:菲斯}を入れる。",
+    "ko": "두 팀을 짤 때 제작자의 다른 팀은 주인공, {chr:梭闪}, {chr:法索}, {chr:考狄莱}이다. {chr:库拉蒂}가 없으면 {chr:法索}를 이 팀으로 옮기고 주인공 팀에는 {chr:菲斯}를 넣는다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 496,
+   "topic": "teams",
+   "text": {
+    "en": "The creator would keep {chr:汀思黎} with {chr:厄什栗} and leave {chr:考狄莱} to the Detective: {chr:汀思黎} and the Detective both need long field time, which makes that team harder to play.",
+    "zh-tw": "創作者建議{chr:汀思黎}跟{chr:厄什栗}一隊，主角隊用{chr:考狄莱}：{chr:汀思黎}和主角都需要長時間站場，放在同一隊操作會比較複雜。",
+    "ja": "制作者は{chr:汀思黎}を{chr:厄什栗}と組ませ、主人公には{chr:考狄莱}を勧める。{chr:汀思黎}と主人公はどちらも場に長く立つため、同じ編成だと操作が複雑になるという。",
+    "ko": "제작자는 {chr:汀思黎}를 {chr:厄什栗}와 묶고 주인공에게는 {chr:考狄莱}를 권한다. {chr:汀思黎}와 주인공은 둘 다 필드에 오래 서야 해서 한 팀에 두면 조작이 복잡해진다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 315,
+   "topic": "role",
+   "text": {
+    "en": "In the creator's view a toughness breaker cannot be a team's main damage dealer: the damage drops once the enemy is broken, so another attacker has to take over.",
+    "zh-tw": "創作者認為壓制角色當不了隊伍的絕對主C：敵人破防後，壓制角色的傷害反而降低，得由另一名輸出角色補上。",
+    "ja": "制作者の見方では、ブレイク役は編成の主力火力にはなれない。敵がブレイクすると与ダメージがかえって下がるため、別のアタッカーが引き継ぐ必要がある。",
+    "ko": "제작자는 브레이커가 팀의 메인 딜러가 될 수 없다고 본다. 적이 브레이크되면 피해가 오히려 줄어 다른 딜러가 이어받아야 하기 때문이다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 389,
+   "topic": "play",
+   "text": {
+    "en": "The creator's entry: come in with {term:奇袭技} for one shell, hold basic attack to go straight into a {term:蓄力攻击}, and switch out when the weapon flashes. The rest of the string finishes without her, so the ammo is full when she returns.",
+    "zh-tw": "創作者的進場打法：以{term:奇袭技}進場會得到一顆子彈，接著直接長按打{term:蓄力攻击}，武器閃光時切人；剩下的攻擊會自動打完，下次切回來子彈就是滿的。",
+    "ja": "制作者が示す登場時の手順：{term:奇袭技}で登場すると弾を1発得るので、そのまま長押しで{term:蓄力攻击}につなぎ、武器が光ったら交代する。残りの攻撃は自動で出るので、次に戻ると弾は満タンになっている。",
+    "ko": "제작자가 제시한 등장 연계: {term:奇袭技}로 등장하면 탄 한 발을 얻고, 이어서 길게 눌러 {term:蓄力攻击}으로 연결하고, 무기가 번쩍이면 교체한다. 나머지 공격은 자동으로 나가므로 다시 돌아오면 탄이 가득 차 있다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 426,
+   "topic": "play",
+   "text": {
+    "en": "In firing mode the creator stays for the first three shots, which stop if she leaves, and switches out while the bonus fourth shot is charging.",
+    "zh-tw": "創作者說明，射擊模式的前三發不能合軸，要留在場上打完；贈送的第四發在蓄力時就可以切人。",
+    "ja": "射撃モードの最初の3発は交代すると続かないため、場に残って撃ち切るよう制作者は勧める。おまけの4発目は溜め中に交代できる。",
+    "ko": "사격 모드의 처음 세 발은 교체하면 이어지지 않으므로 제작자는 남아서 다 쏘라고 권한다. 추가로 주어지는 네 번째 발은 차지 중에 교체해도 된다."
+   }
+  },
+  {
+   "source": "kabieling-cinderella-tinsley",
+   "subject": "tinsley",
+   "kind": "build",
+   "reply": "323855855057",
+   "motive": [
+    "{motive:隐秘齿轮之谜}",
+    "{motive:生死相依之谜}",
+    "{motive:灰姑娘之谜}"
+   ],
+   "suit": [
+    "{suit:百年学术积累}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "catalyst": [
+    "{catalyst:压缩钨}",
+    "{catalyst:绿硫矾}",
+    "{catalyst:红莲玉}"
+   ],
+   "stats": {
+    "sub": "全技能等级、破势伤害、技能等级、攻击力、技能伤害"
+   },
+   "skills": [
+    {
+     "what": "技能"
+    },
+    {
+     "what": "大招"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "The creator also calls the 击破增势 talents in the second row a must.",
+    "zh-tw": "創作者另外註明，第二排的「擊破增勢」必點。",
+    "ja": "2列目の「击破增势」は必ず取るとしている。",
+    "ko": "두 번째 줄의 '击破增势'는 반드시 찍으라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 25,
+   "topic": "role",
+   "text": {
+    "en": "The creator rates her firmly T0, with simple play, even without {chr:红蔷薇} as a dedicated support; the drawback is that part of her strength sits in her signature {term:动机}.",
+    "zh-tw": "創作者認為她綜合強度穩居 T0、操作簡單，就算沒有專屬輔助{chr:红蔷薇}也很強；缺點是有一部分強度在專屬{term:动机}上。",
+    "ja": "制作者は、専用サポートの{chr:红蔷薇}がいなくても総合力は安定してT0で、操作も簡単と評価する。難点は、強さの一部が専用{term:动机}に依存すること。",
+    "ko": "제작자는 전용 서포터 {chr:红蔷薇} 없이도 종합 성능이 확실한 T0이고 조작도 쉽다고 평가한다. 단점은 성능의 일부가 전용 {term:动机}에 달려 있다는 점이다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 111,
+   "topic": "play",
+   "text": {
+    "en": "By the creator's count only about 10% of her damage comes before {term:绝技} and 90% within its 12 seconds, so use the time before it to build her sword gauge and {term:绝技} charge, then stay on the field for all 12.",
+    "zh-tw": "創作者計算，她開{term:绝技}前的傷害只占約 10%，其餘 90% 都在{term:绝技}的 12 秒內；所以開之前以補劍形能量槽和{term:绝技}充能為主，開了之後站滿 12 秒。",
+    "ja": "制作者の計算では、{term:绝技}前のダメージは約10%で、残り90%は発動中の12秒間に出る。発動前は剣形ゲージと{term:绝技}のチャージに充て、発動後は12秒間ずっと場に残る。",
+    "ko": "제작자의 계산으로는 {term:绝技} 전 피해가 약 10%뿐이고 나머지 90%는 {term:绝技} 12초 안에 나온다. 그래서 그 전에는 검 모양 게이지와 {term:绝技} 충전을 채우고, 쓴 뒤에는 12초를 모두 필드에서 보낸다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 803,
+   "topic": "play",
+   "text": {
+    "en": "After the opening {term:技能}, the creator slips in a second one during {chr:考狄莱}'s slam or held {term:蓄力攻击}, and adds two basic attacks just before {term:绝技}, so that the enhanced {term:普攻} does not get stuck afterwards.",
+    "zh-tw": "創作者的打法是，開場放完一次{term:技能}後，趁{chr:考狄莱}{term:蓄力攻击}下砸或長按時再穿插一次，開{term:绝技}前再補兩下普攻，這樣進{term:绝技}後才不會卡住強化{term:普攻}。",
+    "ja": "制作者によると、開幕の{term:技能}の後、{chr:考狄莱}の{term:蓄力攻击}の振り下ろしや長押し中にもう1回{term:技能}を挟み、{term:绝技}の直前に通常攻撃を2回入れると、発動後の強化{term:普攻}がスムーズに出る。",
+    "ko": "제작자에 따르면 첫 {term:技能} 뒤에 {chr:考狄莱}의 {term:蓄力攻击} 내려찍기나 길게 누르는 동안 한 번 더 끼워 넣고, {term:绝技} 직전에 일반 공격을 두 번 넣으면 이후 강화 {term:普攻}이 매끄럽게 나간다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "build",
+   "reply": "328090281056",
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "stats": {
+    "main": "攻击力百分比、燃烧伤害加成",
+    "sub": "全技能等级／暴击率／暴击伤害／常规攻击等级"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "note": {
+    "en": "The creator says one copy of {motive:石中流火之谜} is enough; {motive:小红帽之谜} is the free pick. Main stats are those of the 灰姑娘 {term:启示}. Max every skill in the end.",
+    "zh-tw": "創作者表示{motive:石中流火之谜}一把就夠，{motive:小红帽之谜}是免費替代。主屬性為「灰姑娘」{term:启示}的屬性。技能後期全部點滿。",
+    "ja": "制作者によると、{motive:石中流火之谜}は1つで十分で、{motive:小红帽之谜}は無料の代替。メインステータスは{term:启示}「灰姑娘」のもの。スキルは最終的にすべて最大にする。",
+    "ko": "제작자에 따르면 {motive:石中流火之谜}는 하나면 충분하고 {motive:小红帽之谜}는 무료 대안이다. 주 능력치는 {term:启示} '灰姑娘'의 것이다. 스킬은 결국 모두 최대로 올린다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 320,
+   "item": "{motive:不朽皮囊之谜}",
+   "value": "78.13%",
+   "cond": {
+    "en": "Refinement 5",
+    "zh-tw": "共感 5",
+    "ja": "共感5",
+    "ko": "공감 5"
+   },
+   "basis": {
+    "en": "Expected personal direct damage at level 80 and {dupe:0}, with {motive:石中流火之谜} at refinement 1 as 100%",
+    "zh-tw": "80 級、{dupe:0}的個人直傷期望，以共感 1 的{motive:石中流火之谜}為 100%",
+    "ja": "レベル80・{dupe:0}での本人の直接ダメージ期待値。共感1の{motive:石中流火之谜}を100%とする",
+    "ko": "80레벨, {dupe:0}의 본인 직접 피해 기댓값, 공감 1의 {motive:石中流火之谜}를 100%로 봄"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 320,
+   "item": "{motive:小红帽之谜}",
+   "value": "73.38%",
+   "cond": {
+    "en": "Refinement 1",
+    "zh-tw": "共感 1",
+    "ja": "共感1",
+    "ko": "공감 1"
+   },
+   "basis": {
+    "en": "Expected personal direct damage at level 80 and {dupe:0}, with {motive:石中流火之谜} at refinement 1 as 100%",
+    "zh-tw": "80 級、{dupe:0}的個人直傷期望，以共感 1 的{motive:石中流火之谜}為 100%",
+    "ja": "レベル80・{dupe:0}での本人の直接ダメージ期待値。共感1の{motive:石中流火之谜}を100%とする",
+    "ko": "80레벨, {dupe:0}의 본인 직접 피해 기댓값, 공감 1의 {motive:石中流火之谜}를 100%로 봄"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 320,
+   "item": "{motive:地下棺椁之谜}",
+   "value": "71.27%",
+   "cond": {
+    "en": "Refinement 5",
+    "zh-tw": "共感 5",
+    "ja": "共感5",
+    "ko": "공감 5"
+   },
+   "basis": {
+    "en": "Expected personal direct damage at level 80 and {dupe:0}, with {motive:石中流火之谜} at refinement 1 as 100%",
+    "zh-tw": "80 級、{dupe:0}的個人直傷期望，以共感 1 的{motive:石中流火之谜}為 100%",
+    "ja": "レベル80・{dupe:0}での本人の直接ダメージ期待値。共感1の{motive:石中流火之谜}を100%とする",
+    "ko": "80레벨, {dupe:0}의 본인 직접 피해 기댓값, 공감 1의 {motive:石中流火之谜}를 100%로 봄"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 320,
+   "item": "{motive:异类之谜}",
+   "value": "62.23%",
+   "cond": {
+    "en": "Refinement 5",
+    "zh-tw": "共感 5",
+    "ja": "共感5",
+    "ko": "공감 5"
+   },
+   "basis": {
+    "en": "Expected personal direct damage at level 80 and {dupe:0}, with {motive:石中流火之谜} at refinement 1 as 100%",
+    "zh-tw": "80 級、{dupe:0}的個人直傷期望，以共感 1 的{motive:石中流火之谜}為 100%",
+    "ja": "レベル80・{dupe:0}での本人の直接ダメージ期待値。共感1の{motive:石中流火之谜}を100%とする",
+    "ko": "80레벨, {dupe:0}의 본인 직접 피해 기댓값, 공감 1의 {motive:石中流火之谜}를 100%로 봄"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 320,
+   "item": "{motive:焚尽灰姑娘之谜}",
+   "value": "61.42%",
+   "cond": {
+    "en": "Refinement 1",
+    "zh-tw": "共感 1",
+    "ja": "共感1",
+    "ko": "공감 1"
+   },
+   "basis": {
+    "en": "Expected personal direct damage at level 80 and {dupe:0}, with {motive:石中流火之谜} at refinement 1 as 100%",
+    "zh-tw": "80 級、{dupe:0}的個人直傷期望，以共感 1 的{motive:石中流火之谜}為 100%",
+    "ja": "レベル80・{dupe:0}での本人の直接ダメージ期待値。共感1の{motive:石中流火之谜}を100%とする",
+    "ko": "80레벨, {dupe:0}의 본인 직접 피해 기댓값, 공감 1의 {motive:石中流火之谜}를 100%로 봄"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 396,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator advises against refining {motive:石中流火之谜}: a finished build already sits near 101% CRIT Rate, so the added CRIT Rate is wasted, and refinement 1 to 5 adds 19.16% in all.",
+    "zh-tw": "創作者不建議精煉{motive:石中流火之谜}：畢業配裝的暴擊率已經約 101%，升階多出的暴擊率會全部溢出，從共感 1 到 5 合計只提升 19.16%。",
+    "ja": "制作者は{motive:石中流火之谜}の共感上げを勧めない。完成した装備では会心率がすでに約101%で、追加分は無駄になり、共感1から5までの伸びは合計19.16%にとどまるという。",
+    "ko": "제작자는 {motive:石中流火之谜}의 공감 강화를 권하지 않는다. 완성된 세팅의 치명타 확률이 이미 약 101%라 추가분이 모두 낭비되고, 공감 1에서 5까지의 상승은 합계 19.16%라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 463,
+   "topic": "gear",
+   "text": {
+    "en": "The creator takes {term:普攻} level as the fourth substat because {term:普攻} makes up 66.2% of her damage, {term:处决} and enhanced {term:蓄力攻击} included; without an {term:处决} in the loop, ATK% may edge ahead.",
+    "zh-tw": "第四條附記，創作者優先選{term:普攻}等級：{term:普攻}連同{term:处决}和強化{term:蓄力攻击}，占她總傷的 66.2%；如果一輪不打{term:处决}，攻擊力百分比有可能反超。",
+    "ja": "4つ目のサブステータスには{term:普攻}レベルを優先する。{term:处决}と強化{term:蓄力攻击}を含む{term:普攻}が総ダメージの66.2%を占めるためで、{term:处决}を入れない回し方なら攻撃力%が上回る可能性もあるという。",
+    "ko": "네 번째 부 능력치로는 {term:普攻} 레벨을 우선한다. {term:处决}과 강화 {term:蓄力攻击}을 포함한 {term:普攻}이 총 피해의 66.2%를 차지하기 때문이며, {term:处决} 없이 돌리면 공격력%가 앞설 수도 있다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:1}",
+   "value": "+13.99%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:2}",
+   "value": "+20.70%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:3}",
+   "value": "+29.21%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:4}",
+   "value": "+40.97%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:5}",
+   "value": "+49.61%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 846,
+   "item": "{dupe:6}",
+   "value": "+94.47%",
+   "basis": {
+    "en": "Two {term:技能}, two enhanced {term:蓄力攻击} and one {term:处决} in one {term:绝技}, against {dupe:0}; {chr:厄什栗} with {motive:石中流火之谜}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}",
+    "zh-tw": "一次{term:绝技}打兩次{term:技能}、兩次強化{term:蓄力攻击}、一次{term:处决}，與{dupe:0}相比；{chr:厄什栗}帶{motive:石中流火之谜}，隊友{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ja": "1回の{term:绝技}中に{term:技能}2回、強化{term:蓄力攻击}2回、{term:处决}1回、{dupe:0}との比較。{chr:厄什栗}は{motive:石中流火之谜}、味方は{chr:考狄莱}、{chr:馨西亚二世}、{chr:法索}",
+    "ko": "{term:绝技} 한 번에 {term:技能} 2회, 강화 {term:蓄力攻击} 2회, {term:处决} 1회, {dupe:0} 대비. {chr:厄什栗}은 {motive:石中流火之谜}, 아군은 {chr:考狄莱}, {chr:馨西亚二世}, {chr:法索}"
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 868,
+   "topic": "pulls",
+   "text": {
+    "en": "If {dupe:2} allows a third enhanced {term:蓄力攻击} in one {term:绝技}, the creator's figure for it rises to +27.78%; the creator had not tested whether it does.",
+    "zh-tw": "如果{dupe:2}能在一次{term:绝技}裡打出第三次強化{term:蓄力攻击}，創作者算出的提升會到 27.78%；能不能打出來，創作者沒有實測過。",
+    "ja": "{dupe:2}で1回の{term:绝技}中に3回目の強化{term:蓄力攻击}が入るなら、制作者の計算値は+27.78%に上がる。実際に入るかは未検証としている。",
+    "ko": "{dupe:2}에서 {term:绝技} 한 번에 강화 {term:蓄力攻击}을 세 번 넣을 수 있다면 제작자의 계산값은 +27.78%로 오른다. 실제로 가능한지는 제작자가 시험하지 않았다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "team",
+   "reply": "328090281056",
+   "key": "灰姑娘常用配队",
+   "label": {
+    "en": "Everyday team",
+    "zh-tw": "常用配隊",
+    "ja": "定番編成",
+    "ko": "기본 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "On the chart: {chr:考狄莱} {motive:小美人鱼之谜}, 神父与面包贼 or 红舞鞋, {suit:城市的螺丝}; {chr:馨西亚二世} {motive:午间梦之谜}, 变虫记, {suit:天生银汤匙}; {chr:法索} {motive:心跳率之谜}, 通行的代价, {suit:医者的宣誓}; {chr:库拉蒂} {motive:骑士精神之谜} or {motive:野家族之谜}, 再见，骑士时代, {suit:比银河更早的光}.",
+    "zh-tw": "圖上的配置：{chr:考狄莱}用{motive:小美人鱼之谜}、「神父與麵包賊」或「紅舞鞋」、{suit:城市的螺丝}；{chr:馨西亚二世}用{motive:午间梦之谜}、「變蟲記」、{suit:天生银汤匙}；{chr:法索}用{motive:心跳率之谜}、「通行的代價」、{suit:医者的宣誓}；{chr:库拉蒂}用{motive:骑士精神之谜}或{motive:野家族之谜}、「再見，騎士時代」、{suit:比银河更早的光}。",
+    "ja": "図の装備は、{chr:考狄莱}が{motive:小美人鱼之谜}、「神父与面包贼」か「红舞鞋」、{suit:城市的螺丝}。{chr:馨西亚二世}が{motive:午间梦之谜}、「变虫记」、{suit:天生银汤匙}。{chr:法索}が{motive:心跳率之谜}、「通行的代价」、{suit:医者的宣誓}。{chr:库拉蒂}が{motive:骑士精神之谜}か{motive:野家族之谜}、「再见，骑士时代」、{suit:比银河更早的光}。",
+    "ko": "표의 장비: {chr:考狄莱} {motive:小美人鱼之谜}, '神父与面包贼' 또는 '红舞鞋', {suit:城市的螺丝}; {chr:馨西亚二世} {motive:午间梦之谜}, '变虫记', {suit:天生银汤匙}; {chr:法索} {motive:心跳率之谜}, '通行的代价', {suit:医者的宣誓}; {chr:库拉蒂} {motive:骑士精神之谜} 또는 {motive:野家族之谜}, '再见，骑士时代', {suit:比银河更早的光}."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 563,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's damage table for {chr:厄什栗} with her signature {term:动机} and {chr:考狄莱}, {chr:馨西亚二世} with {chr:库拉蒂} reaches 68.83% of the best team and {chr:馨西亚二世} with {chr:法索} 65.57%; that best team uses {chr:红蔷薇}, whose figures come from pre-release data.",
+    "zh-tw": "創作者以帶專屬{term:动机}的{chr:厄什栗}配{chr:考狄莱}試算：再加{chr:馨西亚二世}和{chr:库拉蒂}，直傷是最高隊伍的 68.83%，換成{chr:馨西亚二世}和{chr:法索}是 65.57%；最高的隊伍有{chr:红蔷薇}，數值取自上線前的資料。",
+    "ja": "専用{term:动机}の{chr:厄什栗}と{chr:考狄莱}を固定した制作者の試算では、{chr:馨西亚二世}と{chr:库拉蒂}の組で最高編成の68.83%、{chr:馨西亚二世}と{chr:法索}で65.57%。最高編成には{chr:红蔷薇}が入り、その数値は実装前のデータによる。",
+    "ko": "전용 {term:动机}를 든 {chr:厄什栗}과 {chr:考狄莱}를 고정한 제작자의 계산에서, {chr:馨西亚二世}와 {chr:库拉蒂} 조합은 최고 팀의 68.83%, {chr:馨西亚二世}와 {chr:法索} 조합은 65.57%이다. 최고 팀에는 {chr:红蔷薇}가 들어가며 그 수치는 출시 전 데이터에서 가져온 것이다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 629,
+   "topic": "teams",
+   "text": {
+    "en": "With {chr:红蔷薇}, the creator would drop the healer or shielder only if {chr:厄什栗} still gets {term:绝技} every loop; if charge is tight, keep that slot and replace {chr:馨西亚二世} instead.",
+    "zh-tw": "加入{chr:红蔷薇}時，創作者的判斷是：{chr:厄什栗}每輪都能穩定開{term:绝技}，才拿掉生存位；充能吃緊就保留生存位，改換下{chr:馨西亚二世}。",
+    "ja": "{chr:红蔷薇}を入れる場合、制作者は{chr:厄什栗}が毎周{term:绝技}を使えるときに限り生存枠を外す。チャージが厳しければ生存枠を残し、代わりに{chr:馨西亚二世}を外す。",
+    "ko": "{chr:红蔷薇}를 넣을 때 제작자는 {chr:厄什栗}이 매 바퀴 {term:绝技}를 쓸 수 있을 때만 생존 자리를 뺀다. 충전이 빠듯하면 생존 자리를 남기고 대신 {chr:馨西亚二世}를 뺀다."
+   }
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 706,
+   "team": "灰姑娘常用配队",
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Switch out at once.",
+      "zh-tw": "立刻切人。",
+      "ja": "すぐ交代。",
+      "ko": "바로 교체."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "长按技能"
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技 > 一套普攻",
+     "note": {
+      "en": "Release the hold at once. The full string is needed to fill the {term:反应釜} since the hotfix of the 24th.",
+      "zh-tw": "長按後立刻取消。24 號熱更新後，要補這一套普攻才能充滿{term:反应釜}。",
+      "ja": "長押しはすぐ離す。24日のホットフィックス以降、{term:反应釜}を満たすにはこの一式が必要。",
+      "ko": "길게 누른 뒤 바로 뗀다. 24일 핫픽스 이후에는 이 한 세트를 넣어야 {term:反应釜}가 찬다."
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "技能 > 重击 > 绝技",
+     "note": {
+      "en": "Leave on a full {term:反应釜}.",
+      "zh-tw": "{term:反应釜}滿了切{chr:考狄莱}。",
+      "ja": "{term:反应釜}が満ちたら交代。",
+      "ko": "{term:反应釜}가 차면 교체."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "奇袭技",
+     "note": {
+      "en": "During her slam, slip in {chr:厄什栗}'s {term:技能}.",
+      "zh-tw": "下砸時合軸穿插{chr:厄什栗}的{term:技能}。",
+      "ja": "振り下ろしの間に{chr:厄什栗}の{term:技能}を挟む。",
+      "ko": "내려찍는 동안 {chr:厄什栗}의 {term:技能}을 끼워 넣는다."
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "绝技 > 普攻 > 重击",
+     "note": {
+      "en": "Leave as the saw swings up.",
+      "zh-tw": "出現鋸子上抬的動作時切走。",
+      "ja": "ノコギリを振り上げる動作で交代。",
+      "ko": "톱을 치켜드는 동작에서 교체."
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "绝技 > 重击 > 技能 > 普攻 > 重击 > 处决 > 技能 > 普攻",
+     "note": {
+      "en": "{term:绝技} ends here; the creator's run took 29.2 seconds.",
+      "zh-tw": "剛好{term:绝技}結束；創作者這一輪用了 29.2 秒。",
+      "ja": "ここで{term:绝技}が終わる。制作者の1周は29.2秒。",
+      "ko": "여기서 {term:绝技}가 끝난다. 제작자의 한 바퀴는 29.2초였다."
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 777,
+   "topic": "teams",
+   "text": {
+    "en": "The creator cuts {chr:法索}'s held {term:技能} short and gives up the team ATK buff: her direct damage falls about 3.6%, but the loop shortens from 34–35 seconds to 29.",
+    "zh-tw": "創作者選擇不按滿{chr:法索}的長按{term:技能}，放棄全隊加攻：{chr:厄什栗}的直傷約低 3.6%，但一輪從 34、35 秒縮短到 29 秒。",
+    "ja": "制作者は{chr:法索}の長押し{term:技能}を途中で切り、編成全体の攻撃力バフを諦める。{chr:厄什栗}の直接ダメージは約3.6%下がるが、1周は34〜35秒から29秒に縮むという。",
+    "ko": "제작자는 {chr:法索}의 길게 누르는 {term:技能}을 짧게 끊고 팀 공격력 버프를 포기한다. {chr:厄什栗}의 직접 피해는 약 3.6% 낮아지지만 한 바퀴가 34~35초에서 29초로 줄어든다고 한다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 38,
+   "topic": "play",
+   "text": {
+    "en": "With a toughness breaker such as {chr:汀思黎}, use three {term:技能} and one {term:普攻} first: the creator finds it gives more shells and more damage.",
+    "zh-tw": "搭配{chr:汀思黎}這類壓制角色時，創作者優先打三次{term:技能}接一次{term:普攻}，因為能打出更多子彈，主角傷害也更高。",
+    "ja": "{chr:汀思黎}のようなブレイク役と組むときは、{term:技能}3回から{term:普攻}1回を優先する。撃てる弾が増え、主人公のダメージも高くなるという。",
+    "ko": "{chr:汀思黎} 같은 브레이커와 함께라면 {term:技能} 3회 뒤 {term:普攻} 1회를 우선한다. 탄을 더 많이 쏘고 주인공의 피해도 더 높다고 한다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 50,
+   "topic": "play",
+   "text": {
+    "en": "The creator's advice when knocked back with only two shells left: use two {term:技能} and one {term:普攻}, then switch to {chr:汀思黎}. When the Detective stays on the field, add a third {term:技能} after the {term:普攻}; that is also the default string of the simplified control mode.",
+    "zh-tw": "創作者建議，被怪打飛、只剩兩顆子彈時，改打兩次{term:技能}、一次{term:普攻}，再切{chr:汀思黎}；主角站場時，則在{term:普攻}後再接一次{term:技能}，簡化模式預設的也是這一套。",
+    "ja": "敵に吹き飛ばされて弾が2発しかないときは、{term:技能}2回と{term:普攻}1回の後に{chr:汀思黎}へ交代するよう制作者は勧める。主人公が場に残るときは{term:普攻}の後に{term:技能}をもう1回つなぐ。簡易操作モードの既定もこの連携。",
+    "ko": "제작자는 적에게 맞아 날아가 탄이 두 발만 남았을 때는 {term:技能} 2회와 {term:普攻} 1회를 쓴 뒤 {chr:汀思黎}로 교체하라고 권한다. 주인공이 필드에 머물 때는 {term:普攻} 뒤에 {term:技能}을 한 번 더 잇는다. 간편 조작 모드의 기본 연계도 이것이다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "build",
+   "at": 124,
+   "motive": [
+    "{motive:镜中你我之谜}"
+   ],
+   "revelation": [
+    "莫戈街惨案",
+    "最后一叶"
+   ],
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "stats": {
+    "sub": "暴击率、爆伤、全技能等级、技能等级、攻击力百分比"
+   },
+   "note": {
+    "en": "The creator advises three pieces of {suit:天授君权} rather than four, with a CRIT Rate accessory from {suit:火与烬} or {suit:城市的螺丝}.",
+    "zh-tw": "創作者建議{suit:天授君权}只帶三件，飾品換成{suit:火与烬}或{suit:城市的螺丝}的暴擊率飾品。",
+    "ja": "制作者は{suit:天授君权}を4つではなく3つにし、アクセサリーは{suit:火与烬}か{suit:城市的螺丝}の会心率のものにするよう勧める。",
+    "ko": "제작자는 {suit:天授君权}을 네 개가 아니라 세 개만 끼고, 장신구는 {suit:火与烬}이나 {suit:城市的螺丝}의 치명타 확률 장신구로 바꾸라고 권한다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 238,
+   "topic": "gear",
+   "text": {
+    "en": "The reason given for the three pieces: part of the four-piece bonus of {suit:天授君权} needs more than 50% CRIT Rate, which is hard to reach; by the creator's calculation the swap comes out ahead.",
+    "zh-tw": "只帶三件的理由：{suit:天授君权}四件套有一部分加成要暴擊率高於 50% 才生效，很難達到；創作者計算下來，換飾品更優。",
+    "ja": "3つにする理由は、{suit:天授君权}の4セット効果の一部が会心率50%超を条件とし、達成しにくいため。制作者の計算では付け替えた方が上回るという。",
+    "ko": "세 개만 끼는 이유는 {suit:天授君权} 4세트 효과의 일부가 치명타 확률 50% 초과를 요구해 맞추기 어렵기 때문이다. 제작자의 계산으로는 바꾸는 쪽이 더 낫다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 149,
+   "topic": "gear",
+   "text": {
+    "en": "The creator finds 莫戈街惨案 stronger at around level 40, when CRIT Rate is still low, but prefers 最后一叶 for a finished build: its bonus is CRIT DMG, and 莫戈街惨案 needs its stacks kept up in play.",
+    "zh-tw": "創作者認為 40 多級、暴擊率還低時，「莫戈街慘案」更強；畢業則更偏向「最後一葉」：後者加的是暴傷，而「莫戈街慘案」實戰中得一直留意疊層。",
+    "ja": "制作者は、会心率が低いレベル40台では「莫戈街惨案」が強いとする。完成形では「最后一叶」を好む。こちらは会心ダメージが上がり、「莫戈街惨案」は実戦でスタックを維持し続ける必要があるため。",
+    "ko": "제작자는 치명타 확률이 낮은 40레벨대에는 '莫戈街惨案'이 더 강하다고 본다. 완성 단계에서는 '最后一叶'를 선호한다. 이쪽은 치명타 피해를 올리고, '莫戈街惨案'은 실전에서 중첩을 계속 유지해야 하기 때문이다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "323867680017",
+   "topic": "gear",
+   "text": {
+    "en": "To keep 莫戈街惨案 up, the creator replied, make sure the Detective keeps entering with {term:奇袭技}, for example by filling the {term:反应釜} with {chr:梭闪} and switching over.",
+    "zh-tw": "關於「莫戈街慘案」怎麼不斷，創作者回覆：讓主角持續用{term:奇袭技}進場就行，例如用{chr:梭闪}打滿{term:反应釜}再切主角。",
+    "ja": "「莫戈街惨案」を切らさないコツとして、制作者は主人公を{term:奇袭技}で登場させ続ければよいと返信している。例えば{chr:梭闪}で{term:反应釜}を満たしてから交代する。",
+    "ko": "'莫戈街惨案'을 끊기지 않게 하려면 주인공이 계속 {term:奇袭技}로 등장하면 된다고 제작자는 답했다. 예를 들어 {chr:梭闪}로 {term:反应釜}를 채운 뒤 교체한다."
+   }
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "team",
+   "at": 262,
+   "key": "侦探汀思黎合轴",
+   "label": {
+    "en": "Detective and Tinsley team",
+    "zh-tw": "主角與汀思黎隊",
+    "ja": "主人公とティンズリーの編成",
+    "ko": "주인공과 틴즐리 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ]
+  },
+  {
+   "source": "songshuyouxi-detective",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 262,
+   "team": "侦探汀思黎合轴",
+   "steps": [
+    {
+     "who": "{chr:雾宁}",
+     "note": {
+      "en": "Spend every shell first, since {term:奇袭技} refills them.",
+      "zh-tw": "先把子彈打完，因為{term:奇袭技}會補滿。",
+      "ja": "{term:奇袭技}で補充されるため、先に弾を使い切る。",
+      "ko": "{term:奇袭技}로 채워지므로 먼저 탄을 다 쓴다."
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "note": {
+      "en": "Fill the {term:反应釜}.",
+      "zh-tw": "把{term:反应釜}打滿。",
+      "ja": "{term:反应釜}を満たす。",
+      "ko": "{term:反应釜}를 채운다."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技",
+     "note": {
+      "en": "Slip in one {term:蓄力攻击} from {chr:汀思黎}, then come back.",
+      "zh-tw": "中間切{chr:汀思黎}偷一發{term:蓄力攻击}，再切回來。",
+      "ja": "途中で{chr:汀思黎}の{term:蓄力攻击}を1回挟んで戻る。",
+      "ko": "중간에 {chr:汀思黎}의 {term:蓄力攻击}을 한 번 끼워 넣고 돌아온다."
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "绝技 > 技能 > 重击 > 技能 > 重击 > 普攻",
+     "note": {
+      "en": "Switch as the last motion comes out.",
+      "zh-tw": "最後的動作出來就切主角。",
+      "ja": "最後の動作が出たら交代。",
+      "ko": "마지막 동작이 나오면 교체."
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻",
+     "note": {
+      "en": "Then one {term:蓄力攻击} from {chr:汀思黎}, and back to the same string; repeat.",
+      "zh-tw": "接著切{chr:汀思黎}打一發{term:蓄力攻击}，再切回來打同一套，如此循環。",
+      "ja": "続いて{chr:汀思黎}の{term:蓄力攻击}を1回、戻って同じ連携を繰り返す。",
+      "ko": "이어서 {chr:汀思黎}의 {term:蓄力攻击} 한 번, 돌아와 같은 연계를 반복한다."
+     }
+    }
+   ],
+   "note": {
+    "en": "One of several ways to play it, the creator says.",
+    "zh-tw": "創作者說這只是實戰打法之一。",
+    "ja": "制作者によれば、これは実戦での回し方の一例。",
+    "ko": "제작자는 여러 실전 방식 중 하나일 뿐이라고 한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 38,
+   "topic": "role",
+   "text": {
+    "en": "The creator sees her as a burst toughness breaker who can also deal damage on the field, filling the gap while the main attacker's skills recharge.",
+    "zh-tw": "創作者把她定位為能站場輸出的爆發型壓制角色，主C技能空窗期可以由她繼續輸出。",
+    "ja": "制作者は彼女を、場に立って火力も出せる瞬発型のブレイク役と位置づけ、主力アタッカーのスキル待ちの間を埋められるとする。",
+    "ko": "제작자는 그녀를 필드에서 딜도 할 수 있는 폭발형 브레이커로 보며, 메인 딜러의 스킬 공백을 메울 수 있다고 한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 165,
+   "motive": [
+    "{motive:隐秘齿轮之谜}",
+    "{motive:灰姑娘之谜}",
+    "{motive:骑士精神之谜}",
+    "{motive:无声雨之谜}",
+    "{motive:形式主义之谜}"
+   ],
+   "suit": [
+    "{suit:百年学术积累}",
+    "{suit:精英主义}",
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "圣骑士之歌",
+    "苏生的怪物",
+    "血海深仇"
+   ],
+   "skills": [
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "The creator takes the order of the {term:动机} from Prydwen's comparison and moves {motive:无声雨之谜} up to second in a team with the Detective.",
+    "zh-tw": "{term:动机}的順序，創作者引自 Prydwen 的比較；與主角同隊時，創作者把{motive:无声雨之谜}提到第二。",
+    "ja": "{term:动机}の順は制作者がPrydwenの比較から引いたもの。主人公と組むときは{motive:无声雨之谜}を2番手に上げている。",
+    "ko": "{term:动机} 순서는 제작자가 Prydwen의 비교에서 가져온 것이다. 주인공과 한 팀이면 {motive:无声雨之谜}를 두 번째로 올린다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "reply": "327738800528",
+   "topic": "gear",
+   "text": {
+    "en": "For the {term:启示} substats the creator replied with this order: 破势伤害, ATK%, all skill levels, {term:技能} DMG.",
+    "zh-tw": "{term:启示}的附記，創作者回覆的建議順序是：破勢傷害、攻擊力百分比、全技能等級、{term:技能}傷害加成。",
+    "ja": "{term:启示}のサブステータスについて、制作者が返信で挙げた順は、「破势伤害」、攻撃力%、全スキルレベル、{term:技能}ダメージ。",
+    "ko": "{term:启示}의 부 능력치로 제작자가 답글에서 제시한 순서는 '破势伤害', 공격력%, 모든 스킬 레벨, {term:技能} 피해이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 214,
+   "topic": "gear",
+   "text": {
+    "en": "The creator picks {suit:百年学术积累} because her three volleys land exactly the nine {term:技能} hits it needs, so the heavy shell and {term:绝技} that follow get its full bonus.",
+    "zh-tw": "創作者首推{suit:百年学术积累}，因為她三輪鋼彈剛好打出疊滿所需的九段{term:技能}傷害，後面的重彈和{term:绝技}就能吃到完整加成。",
+    "ja": "制作者が{suit:百年学术积累}を第一に推すのは、3回の射撃がちょうど必要な9ヒット分の{term:技能}ダメージになり、続く重弾と{term:绝技}に効果が最大で乗るため。",
+    "ko": "제작자가 {suit:百年学术积累}을 우선 추천하는 이유는 세 번의 사격이 필요한 {term:技能} 피해 9회를 정확히 채워, 이어지는 중탄과 {term:绝技}가 효과를 온전히 받기 때문이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 278,
+   "topic": "gear",
+   "text": {
+    "en": "The creator suggests {suit:城市的螺丝} early on or for steady gains: her passive already gives 250 of the 500 击破增势 it asks for, and there are no stacks to build.",
+    "zh-tw": "前期過渡或想要穩定收益時，創作者推薦{suit:城市的螺丝}：她的被動已提供 250 點擊破增勢，容易達到套裝要求的 500 點，也不必疊層。",
+    "ja": "序盤のつなぎや安定した効果を求める場合、制作者は{suit:城市的螺丝}を勧める。必要な「击破增势」500のうち250はパッシブで得られ、スタックを溜める必要もないという。",
+    "ko": "초반이나 안정적인 효과를 원할 때는 {suit:城市的螺丝}을 권한다. 필요한 '击破增势' 500 중 250을 패시브로 얻고 중첩을 쌓을 필요도 없기 때문이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 340,
+   "topic": "gear",
+   "text": {
+    "en": "Of the stand-in {term:启示}, the creator gives her 苏生的怪物 in {term:技能}-damage teams and 血海深仇 in {term:谐振} teams.",
+    "zh-tw": "替代{term:启示}方面，創作者建議搭配戰技輸出隊用「蘇生的怪物」，搭配{term:谐振}輸出隊用「血海深仇」。",
+    "ja": "代替の{term:启示}は、{term:技能}火力の編成なら「苏生的怪物」、{term:谐振}火力の編成なら「血海深仇」を勧めている。",
+    "ko": "대체 {term:启示}로는 {term:技能} 딜 팀이면 '苏生的怪物', {term:谐振} 딜 팀이면 '血海深仇'를 권한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 441,
+   "topic": "play",
+   "text": {
+    "en": "Counters speed up her slow start: the creator goes from a parry counter into the second {term:蓄力攻击}, and from a dodge counter into the third with one shell already gained.",
+    "zh-tw": "空彈起手較慢，創作者建議善用反擊：化解反擊後可直接接第二段{term:蓄力攻击}，閃避反擊命中後可得一發鋼彈並接第三段。",
+    "ja": "弾がない状態の立ち上がりの遅さは反撃で補える。パリィ反撃からは2段目の{term:蓄力攻击}へ、回避反撃が当たれば弾を1発得て3段目へつなぐ。",
+    "ko": "빈 탄 상태의 느린 시작은 반격으로 보완한다. 패링 반격 뒤에는 두 번째 {term:蓄力攻击}으로, 회피 반격이 적중하면 탄 한 발을 얻고 세 번째로 이어진다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 596,
+   "topic": "play",
+   "text": {
+    "en": "The creator's loop for her alone: three held basic attacks, {term:技能}, three basic attacks, {term:绝技}, {term:技能}, one basic attack.",
+    "zh-tw": "創作者的單人輸出循環：長按普攻三次、{term:技能}、普攻三次、{term:绝技}、{term:技能}、普攻。",
+    "ja": "制作者が示す単独でのループは、通常攻撃長押し3回、{term:技能}、通常攻撃3回、{term:绝技}、{term:技能}、通常攻撃1回。",
+    "ko": "제작자가 제시한 단독 루프는 일반 공격 길게 누르기 3회, {term:技能}, 일반 공격 3회, {term:绝技}, {term:技能}, 일반 공격 1회이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "tip",
+   "at": 969,
+   "topic": "play",
+   "text": {
+    "en": "When the enemy is about to be stunned and the main attacker is ready, the creator uses {term:绝技} at 9 stacks: if the heavy shell stuns the enemy first, waiting for 12 takes 2.1 seconds more for only 4,682 more damage. With a long stun bar left, go to 12.",
+    "zh-tw": "敵人快暈眩、主C也準備好時，創作者建議 9 層就放{term:绝技}：如果重彈先把敵人打暈，等到 12 層要多花 2.1 秒，卻只多 4,682 點傷害。暈眩條還長時，再打滿 12 層。",
+    "ja": "敵のスタンが近く主力も準備できているなら、制作者は9スタックで{term:绝技}を使う。重弾で先にスタンすると、12まで待っても2.1秒余計にかかって4,682ダメージしか増えないため。スタンゲージが長く残っていれば12まで溜める。",
+    "ko": "적의 기절이 가깝고 메인 딜러도 준비되었다면 제작자는 9중첩에서 {term:绝技}를 쓴다. 중탄이 먼저 적을 기절시키면 12중첩까지 기다려도 2.1초가 더 들고 피해는 4,682만 늘기 때문이다. 기절 게이지가 많이 남았으면 12중첩까지 쌓는다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 791,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator says {dupe:0} is enough for breaking, since no 本性 raises 破势伤害; {dupe:2} is the best of the early ones for damage and {dupe:6} the largest gain for her own.",
+    "zh-tw": "創作者認為單純追求壓制，{dupe:0}就夠了，因為沒有任何本性直接提升破勢傷害；輸出方面，低本性裡最值得考慮{dupe:2}，個人輸出提升最大的是{dupe:6}。",
+    "ja": "制作者は、「破势伤害」を直接上げる本性がないため、ブレイク目的なら{dupe:0}で十分とする。火力面では序盤の段階なら{dupe:2}、本人の火力の伸びが最大なのは{dupe:6}という。",
+    "ko": "제작자는 '破势伤害'를 직접 올리는 本性이 없으므로 브레이크만 보면 {dupe:0}으로 충분하다고 한다. 피해 면에서는 낮은 단계 중 {dupe:2}가 가장 좋고, 본인 피해 상승이 가장 큰 것은 {dupe:6}이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "pull",
+   "at": 1267,
+   "text": {
+    "en": "The creator suggests {dupe:0}, with or without her signature {term:动机}, for most players, and {dupe:2} with it for heavily invested ones.",
+    "zh-tw": "創作者推薦一般玩家抽到{dupe:0}，專屬{term:动机}可有可無；高練度玩家可以酌情抽到{dupe:2}加專屬{term:动机}。",
+    "ja": "制作者は、一般のプレイヤーには{dupe:0}（専用{term:动机}はあってもなくてもよい）、育成の進んだプレイヤーには{dupe:2}と専用{term:动机}を勧める。",
+    "ko": "제작자는 일반 플레이어에게 {dupe:0}(전용 {term:动机}는 있어도 없어도 됨)을, 육성이 많이 된 플레이어에게는 {dupe:2}와 전용 {term:动机}를 권한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 995,
+   "topic": "teams",
+   "text": {
+    "en": "Fully built, each with a signature {term:动机} and no team buffs, the creator has {chr:汀思黎}'s loop about 61% above {chr:考狄莱}'s in total damage and 31% in DPS. {chr:考狄莱} suits fast rotations better, since part of her damage lands after she leaves.",
+    "zh-tw": "同樣滿練、都帶專屬{term:动机}、不計隊友增益時，創作者算出{chr:汀思黎}一輪總傷比{chr:考狄莱}高約 61%，DPS 高約 31%；講求快速輪轉則{chr:考狄莱}更合適，因為切人後她仍能在後台造成傷害。",
+    "ja": "どちらも育成済みで専用{term:动机}を持ち、味方のバフを除いた計算では、{chr:汀思黎}の1周は{chr:考狄莱}より総ダメージで約61%、DPSで約31%高い。素早く回す編成には、交代後もダメージを出せる{chr:考狄莱}が向くという。",
+    "ko": "둘 다 육성을 마치고 전용 {term:动机}를 들었으며 아군 버프를 제외한 계산에서, {chr:汀思黎}의 한 바퀴는 {chr:考狄莱}보다 총 피해가 약 61%, DPS가 약 31% 높다. 빠르게 도는 팀에는 교체 후에도 피해를 주는 {chr:考狄莱}가 더 맞는다고 한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "team",
+   "at": 803,
+   "key": "灰姑娘直伤队",
+   "label": {
+    "en": "Cinderella team",
+    "zh-tw": "灰姑娘直傷隊",
+    "ja": "シンデレラ直接ダメージ編成",
+    "ko": "신데렐라 직접 피해 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's first choice for general use; the cost is that it takes many of the best characters, so a second team is harder to build.",
+    "zh-tw": "創作者最推薦的泛用配隊；缺點是占用大量優質角色，組第二隊時可能要重新分配。",
+    "ja": "制作者が汎用として最も勧める編成。難点は優秀なキャラクターを多く使うため、2編成目を組みにくいこと。",
+    "ko": "제작자가 범용으로 가장 추천하는 팀. 단점은 좋은 캐릭터를 많이 써서 두 번째 팀을 짜기 어렵다는 것이다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "team",
+   "at": 830,
+   "key": "侦探重力队",
+   "label": {
+    "en": "Detective Gravity team",
+    "zh-tw": "偵探重力隊",
+    "ja": "主人公の重力編成",
+    "ko": "주인공 중력 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's roles: {chr:汀思黎} breaks and deals side damage; {chr:梭闪} gathers enemies, which partly makes up for her weak area damage.",
+    "zh-tw": "創作者認為，{chr:汀思黎}負責破勢和副C；{chr:梭闪}能聚怪，可在一定程度上彌補她對群能力的不足。",
+    "ja": "制作者によると、{chr:汀思黎}はブレイクと副火力を担う。{chr:梭闪}の集敵が、彼女の範囲攻撃の弱さをある程度補う。",
+    "ko": "제작자에 따르면 {chr:汀思黎}는 브레이크와 보조 딜을 맡고, {chr:梭闪}의 몰이가 그녀의 약한 광역 능력을 어느 정도 보완한다."
+   }
+  },
+  {
+   "source": "ailai-tinsley",
+   "subject": "tinsley",
+   "kind": "team",
+   "at": 856,
+   "key": "纯化主C队",
+   "label": {
+    "en": "Tinsley as main damage dealer",
+    "zh-tw": "汀思黎主C隊",
+    "ja": "ティンズリー主力編成",
+    "ko": "틴즐리 메인 딜 팀"
+   },
+   "members": [
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:古科}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "{chr:汀思黎} does both the breaking and the burst, so the creator says the team depends heavily on her own {term:动机} and gear.",
+    "zh-tw": "破勢和爆發都由{chr:汀思黎}一人完成，所以創作者認為很吃她本身的{term:动机}與裝備練度。",
+    "ja": "ブレイクも瞬間火力も{chr:汀思黎}が1人で担うため、本人の{term:动机}と装備の育成に大きく左右されると制作者はいう。",
+    "ko": "브레이크와 폭딜을 모두 {chr:汀思黎}가 맡으므로 본인의 {term:动机}와 장비 육성에 크게 좌우된다고 제작자는 말한다."
+   }
   }
  ]
 }

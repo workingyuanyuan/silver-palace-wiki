@@ -1,12 +1,12 @@
 ---
 title: "Tinsley guide"
-description: "Player advice on Tinsley from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Tinsley from 19 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "汀思黎攻略"
   - "ティンズリー攻略"
   - "틴슬리 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-21; read 2026-12-14, 2026-12-16, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -43,6 +43,10 @@ sources:
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解 (Bilibili, 艾莱-Aileseryas, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV17BSAzmEkw/
+  - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV1awUfzdEn7/
 ---
 
 ## Role and rating
@@ -115,11 +119,24 @@ sources:
 | Tip | The creator presents [Tinsley](/characters/tinsley/) as a Resonance suppression character: her huge weapon feels like a greatsword and is less fluid, but her toughness damage (削韧) is very high. |
 | Reason | The creator's reason she still does well: a passive counterattack lets her deal good damage and toughness damage even when her Standard Attack is interrupted. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Reason | The creator sees her as a burst toughness breaker who can also deal damage on the field, filling the gap while the main attacker's skills recharge. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Reason | In the creator's view a toughness breaker cannot be a team's main damage dealer: the damage drops once the enemy is broken, so another attacker has to take over. |
+
 ## Pulls
 
 |  | [凉夏喵](https://www.bilibili.com/video/BV1V4yAztE2o/) (2026-12-14) |
 | --- | --- |
 | Advice | The creator highly recommends raising [Tinsley](/characters/tinsley/) if you pull her, since her kit suits the protagonist [Detective (The Raven's Claws)](/characters/detective/) as well as [Rex](/characters/rex/). |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Reason | The creator says 本性 0 is enough for breaking, since no 本性 raises 破势伤害; 本性 2 is the best of the early ones for damage and 本性 6 the largest gain for her own. |
+| Advice | The creator suggests 本性 0, with or without her signature Motive, for most players, and 本性 2 with it for heavily invested ones. |
 
 ## Level, skills and copies
 
@@ -167,6 +184,14 @@ sources:
 |  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
 | --- | --- |
 | Tip | Overall the creator finds [Tinsley](/characters/tinsley/) very good both at breaking toughness and at dealing damage, and well worth raising. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Skill priority | Skill > Ultimate > Standard Attack > Tactical Assault |
 
 ## Motives and gear
 
@@ -231,6 +256,29 @@ sources:
 |  | 丸子 (2026-12-14) |
 | --- | --- |
 | Tip | The creator says she gets every bonus of the Epiphanies 圣骑士之歌 and the set Centuries of Wisdom, which makes them almost hers alone, and calls them a must-farm if you build her. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Motive | The Unrecognised Gear Mystery, The Cinderella Mystery, The Chivalry Mystery, The Silent Rain Mystery, The Formalism Mystery |
+| Gear set | Centuries of Wisdom, Elitism, Cogs of the City |
+| Epiphanies | 圣骑士之歌, 苏生的怪物, 血海深仇 |
+| Note | The creator takes the order of the Motive from Prydwen's comparison and moves The Silent Rain Mystery up to second in a team with the Detective. |
+
+|  | 艾莱-Aileseryas (2026-12-21) |
+| --- | --- |
+| Reason | The creator picks Centuries of Wisdom because her three volleys land exactly the nine Skill hits it needs, so the heavy shell and Ultimate that follow get its full bonus. |
+| Reason | The creator suggests Cogs of the City early on or for steady gains: her passive already gives 250 of the 500 击破增势 it asks for, and there are no stacks to build. |
+| Reason | Of the stand-in Epiphanies, the creator gives her 苏生的怪物 in Skill-damage teams and 血海深仇 in Resonance teams. |
+| Tip | For the Epiphanies substats the creator replied with this order: 破势伤害, ATK%, all skill levels, Skill DMG. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Motive | The Unrecognised Gear Mystery, The Entwined Fates Mystery, The Cinderella Mystery |
+| Gear set | Centuries of Wisdom |
+| Catalyst | Wolframite, Green Vitriol, Lotus Agate |
+| Epiphanies | 圣骑士之歌 |
+| Substats | 全技能等级、破势伤害、技能等级、攻击力、技能伤害 |
+| Note | The creator also calls the 击破增势 talents in the second row a must. |
 
 ## Teams and rotations
 
@@ -310,6 +358,35 @@ sources:
 | As suppressor | Tactical Assault → Charged Attack (Hold basic attack from the Tactical Assault animation on and do not let go until the third charged stage and its follow-up are done); Skill (Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹)); Ultimate (Finish with the Ultimate). On the card: Skill can already be pressed when the third charged stage hits, to build less Stun. |
 | As main damage dealer | Standard Attack → Charged Attack (Tap basic attack, then hold through charged stages 2 and 3 and the follow-up); Skill (Short-press, then fire the three steel shots (三发钢弹) ×3 and the heavy alloy shot (多合金重弹)); Ultimate → Execution. Instead of switching in a main damage dealer, she stays on the field herself through the whole Stun phase down to the Execution, so the bullet from a Tactical Assault entry is missing; Execution can be used at any time as the situation allows. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Reason | Fully built, each with a signature Motive and no team buffs, the creator has [Tinsley](/characters/tinsley/)'s loop about 61% above [Cordelia](/characters/cordelia/)'s in total damage and 31% in DPS. [Cordelia](/characters/cordelia/) suits fast rotations better, since part of her damage lands after she leaves. |
+
+### Cinderella team
+
+|  | 艾莱-Aileseryas (2026-12-21) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
+| Note | The creator's first choice for general use; the cost is that it takes many of the best characters, so a second team is harder to build. |
+
+### Detective Gravity team
+
+|  | 艾莱-Aileseryas (2026-12-21) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
+| Note | The creator's roles: Tinsley breaks and deals side damage; Susan gathers enemies, which partly makes up for her weak area damage. |
+
+### Tinsley as main damage dealer
+
+|  | 艾莱-Aileseryas (2026-12-21) |
+| --- | --- |
+| Members | [Tinsley](/characters/tinsley/) + [Gucia](/characters/gucia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
+| Note | Tinsley does both the breaking and the burst, so the creator says the team depends heavily on her own Motive and gear. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Reason | The creator would keep [Tinsley](/characters/tinsley/) with [Cinderella](/characters/cinderella/) and leave [Cordelia](/characters/cordelia/) to the Detective: [Tinsley](/characters/tinsley/) and the Detective both need long field time, which makes that team harder to play. |
+
 ## How to play
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -332,3 +409,14 @@ sources:
 | --- | --- |
 | Tip | Since her own share of the team's damage is large, the creator notes you can press Skill as soon as the third charged stage hits, cutting off the follow-up, to enter her gun form (枪炮形态) with the least Stun built up; the creator's reason is that her 破势伤害 raises damage only against enemies not yet stunned. |
 | Tip | In a team the creator brings her in with her Tactical Assault, which gives one bullet; after the animation a tap of Standard Attack goes straight to the third hit and holding it goes to the third charged stage, and holding on into its follow-up collects all three bullets. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV17BSAzmEkw/) (2026-12-21) |
+| --- | --- |
+| Tip | Counters speed up her slow start: the creator goes from a parry counter into the second Charged Attack, and from a dodge counter into the third with one shell already gained. |
+| Tip | The creator's loop for her alone: three held basic attacks, Skill, three basic attacks, Ultimate, Skill, one basic attack. |
+| Tip | When the enemy is about to be stunned and the main attacker is ready, the creator uses Ultimate at 9 stacks: if the heavy shell stuns the enemy first, waiting for 12 takes 2.1 seconds more for only 4,682 more damage. With a long stun bar left, go to 12. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Tip | The creator's entry: come in with Tactical Assault for one shell, hold basic attack to go straight into a Charged Attack, and switch out when the weapon flashes. The rest of the string finishes without her, so the ammo is full when she returns. |
+| Tip | In firing mode the creator stays for the first three shots, which stop if she leaves, and switches out while the bonus fourth shot is charging. |
