@@ -1,4 +1,4 @@
-"""Write the Systems pages `challenges` and `gifts` in every language from records/challenges.json and
+"""Write the Systems pages `challenges`, `enemies` and `gifts` in every language from records/challenges.json, records/enemies.json and
 records/acquaintances.json.
 
 Usage: python3 -I pipeline/build_systems.py   (after pipeline/build_wikidata.py)
@@ -130,11 +130,12 @@ def page_link(lang, path):
     return f'/{d}/{path}/' if d else f'/{path}/'
 
 
-def frontmatter(title, desc, lang, caveat, sources):
+def frontmatter(title, desc, lang, caveat, sources, verified=VERIFIED, version="1.0"):
+    scope = T[lang]["applies"].replace("1.0", version)
     if len(desc) > DESC_MAX[lang]:
         sys.exit(f'{lang} {title}: the description has {len(desc)} characters, more than {DESC_MAX[lang]}')
-    out = ['---', f'title: {yq(title)}', f'description: {yq(desc)}', f"appliesTo: {yq(T[lang]['applies'])}",
-           f'caveat: {yq(caveat)}', f'lastVerified: {VERIFIED}', 'sources:']
+    out = ['---', f'title: {yq(title)}', f'description: {yq(desc)}', f"appliesTo: {yq(scope)}",
+           f'caveat: {yq(caveat)}', f'lastVerified: {verified}', 'sources:']
     for t, u in sources:
         out += [f'  - title: {yq(t)}', f'    url: {u}']
     return '\n'.join(out + ['---', '', ''])
@@ -159,11 +160,63 @@ def q(s):
     return f'「{inline(s)}」'
 
 
-def challenges(rec, lang):
+E = {
+    'en': ('Base stats', 'Level multipliers', 'Level',
+           'In Silver Palace, 89 enemy templates share one set of HP, ATK and DEF multipliers for levels 1–120.',
+           'A dash marks missing data. Base stats precede level scaling. Even at level 1, DEF is 1.05 times its base value.',
+           'Multiply each base stat by its level multiplier. In [Challenges]({url}), apply the stage multiplier before dropping the fractional part.',
+           'Stage stats include level growth and stage multipliers. [Base stats]({url}) exclude both.',),
+    'zh-TW': ('基礎數值', '等級倍率', '等級',
+              '《白銀之城》的 89 個敵人原型共用 1 至 120 級的生命值、攻擊力與防禦力成長倍率。',
+              '「—」代表缺值。基礎數值不含等級倍率，1 級的防禦力就已是基礎值的 1.05 倍。',
+              '各項基礎值乘以對應的等級倍率。[歷練]({url})中的敵人還要再乘以關卡倍率，最後才捨去小數。',
+              '關卡數值已計入等級與關卡倍率，可能與敵人的[基礎數值]({url})不同。',),
+    'zh-CN': ('基础数值', '等级倍率', '等级',
+              '《白银之城》的 89 个敌人原型共用 1 至 120 级的生命值、攻击力与防御力成长倍率。',
+              '“—”代表缺失值。基础数值不含等级倍率，1 级的防御力就已是基础值的 1.05 倍。',
+              '各项基础值乘以对应的等级倍率。[历练]({url})中的敌人还要再乘以关卡倍率，最后才舍去小数。',
+              '关卡数值已计入等级与关卡倍率，可能与敌人的[基础数值]({url})不同。',),
+    'ja': ('基礎値', 'レベル別の倍率', 'レベル',
+           '『白銀の城』では敵89種にレベル1～120のHP・攻撃力・防御力の共通の成長倍率が適用される。',
+           '「—」は欠損値を示す。基礎値にはレベル補正が含まれず、レベル1でも防御力は基礎値の1.05倍になる。',
+           '各基礎値にレベル別の倍率を掛ける。[チャレンジ]({url})ではさらにステージ倍率を掛けてから小数点以下を切り捨てる。',
+           'ステージごとの数値にはレベルとステージの倍率が反映されるため、敵の[基礎値]({url})とは異なる場合がある。',),
+    'ko': ('기본 능력치', '레벨별 배율', '레벨',
+           '《실버 팰리스》의 적 89종은 1~120레벨에서 HP, 공격력, 방어력에 같은 성장 배율표를 사용한다.',
+           '‘—’는 값이 없는 항목이다. 기본 능력치에는 레벨 배율이 적용되지 않아 1레벨에서도 방어력은 기본값의 1.05배다.',
+           '각 기본값에 레벨별 배율을 곱한다. [챌린지]({url})에서는 스테이지 배율까지 곱한 뒤 소수점 이하를 버린다.',
+           '스테이지별 수치에는 레벨과 스테이지 배율이 적용되어 적의 [기본 능력치]({url})와 다를 수 있다.',),
+}
+
+
+def stat_cells(values):
+    return ' | '.join(fmt(n) if n is not None else '—' for n in values)
+
+
+def enemies(rec, lang, headers):
+    base, growth, level, desc, caveat, rule, _ = E[lang]
+    title = rec['title'][lang]
+    notes = Notes(lang, rec)
+    mark = notes.cite(rec['file'])
+    stage = notes.cite('dungeons_wiki_data.json')
+    out = [f'## {base}', '', rule.format(url=page_link(lang, 'systems/challenges')) + mark + stage, '',
+           f'| {title}{mark} | ID | {headers} |', '| --- | --- | --- | --- | --- |']
+    for row in rec['roster']:
+        out.append(f"| {inline(row['name'][lang])} | {row['id']} | {stat_cells(row['base'])} |")
+    out += ['', f'## {growth}', '', f'| {level}{mark} | {headers} |', '| --- | --- | --- | --- |']
+    for lv, values in rec['growth'].items():
+        out.append(f"| {lv} | " + ' | '.join(f'×{bp / 10000:.4f}' for bp in values) + ' |')
+    return frontmatter(title, desc, lang, caveat, notes.sources, '2026-12-26', rec['gameVersion']) + '\n'.join(out + ['', *notes.lines, ''])
+
+
+def challenges(rec, lang, enemy, headers):
     t = T[lang]
     notes = Notes(lang, rec)
     d = notes.cite(rec['file'])
     i = notes.cite('items.json')
+    e = notes.cite(enemy['file'])
+    level, stage_rule = E[lang][2], E[lang][-1]
+    roster = {r['id']: r['name'][lang] for r in enemy['roster']}
     names = rec['items']
     groups = sum(len(tab['groups']) for tab in rec['tabs'])
     out = [f"## {t['tabs_h']}\n", f"| {t['tab']} | {t['groups']} | {t['vit']}{d} | {t['week']} |", '| --- | --- | --- | --- |']
@@ -176,6 +229,7 @@ def challenges(rec, lang):
         w = st[0]['weekly']
         week = t['nolimit'] if not w else (t['shared'].format(n=w['count']) if w['shared'] else str(w['count']))
         out.append(f"| {q(tab['name'][lang])} | {t['join'].join(q(g['name'][lang]) for g in tab['groups'])} | {vit[0]} | {week} |")
+    out += ['', stage_rule.format(url=page_link(lang, 'systems/enemies')) + d + e]
     for tab in rec['tabs']:
         out += ['', f"## {inline(tab['name'][lang])}"]
         for g in tab['groups']:
@@ -187,9 +241,22 @@ def challenges(rec, lang):
                 rw = t['join'].join(t['count'].format(name=q(names[r['item']][lang]), n=fmt(r['count'])) if 'count' in r
                                     else q(names[r['item']][lang]) for r in s['rewards'])
                 out.append(f"| {q(s['name'][lang])} | {s['crisis']} | {s['recommendedLevel']} | {s['enemyLevel']} | {rw} |")
+            factors = enemy['scales'][str(g['id'])]
+            changes = [f'{label} ×{bp / 10000:g}' for label, bp in zip(headers.split(' | '), factors)
+                       if bp not in (None, 0, 10000)]
+            if changes:
+                label = {'en': 'Stage multiplier', 'zh-TW': '關卡倍率', 'zh-CN': '关卡倍率',
+                         'ja': 'ステージ倍率', 'ko': '스테이지 배율'}[lang]
+                out += ['', f"{label} · {t['join'].join(changes)}{d}"]
+            out += ['', f"| {t['stage']} | {enemy['title'][lang]}{e} | ID | {level}{d} | {headers} |",
+                    '| --- | --- | --- | --- | --- | --- | --- |']
+            for s in g['stages']:
+                for r in enemy['stages'][str(s['id'])]:
+                    lv = r['level'] if r['level'] is not None else '—'
+                    out.append(f"| {q(s['name'][lang])} | {inline(roster[r['id']])} | {r['id']} | {lv} | {stat_cells(r['stats'])} |")
     desc = t['c_desc'].format(n=rec['stageCount'], g=groups)
     body = '\n'.join(out) + '\n\n' + '\n'.join(notes.lines) + '\n'
-    return frontmatter(t['c_title'], desc, lang, t['c_caveat'], notes.sources) + body
+    return frontmatter(t['c_title'], desc, lang, t['c_caveat'], notes.sources, '2026-12-26', rec['gameVersion']) + body
 
 
 def gifts(rec, lang, chars):
@@ -229,10 +296,14 @@ def main():
     ch = json.loads((ROOT / 'records' / 'challenges.json').read_text())
     ac = json.loads((ROOT / 'records' / 'acquaintances.json').read_text())
     chars = {r['slug']: r for r in json.loads((ROOT / 'records' / 'characters.json').read_text())}
+    enemy = json.loads((ROOT / 'records/enemies.json').read_text())
+    labels = json.loads((ROOT / 'records/progression.json').read_text())['labels']
     for lang in DIRS:
-        write(lang, 'challenges', challenges(ch, lang))
+        headers = ' | '.join(labels[k][lang] for k in ('hp', 'atk', 'def'))
+        write(lang, 'enemies', enemies(enemy, lang, headers))
+        write(lang, 'challenges', challenges(ch, lang, enemy, headers))
         write(lang, 'gifts', gifts(ac, lang, chars))
-    print('wrote systems/challenges and systems/gifts in', len(DIRS), 'languages')
+    print('wrote systems/enemies, systems/challenges and systems/gifts in', len(DIRS), 'languages')
 
 
 if __name__ == '__main__':

@@ -6,13 +6,13 @@ caveat: "突破材料依角色而定；技能与天赋材料依角色的身份�
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json
 ---
 
 ## 突破材料
@@ -100,7 +100,7 @@ sources:
 | 「瓶中小人胚胎」[^3] | 亡者、救星、证人 | Embryo in a Bottle / ホムンクルスの胚 / 병 속의 호문쿨루스 배아 | 「重案回顾【永恒与瞬息】」 | [尔阁](/zh-cn/characters/argos/)、[馨西亚二世](/zh-cn/characters/cynthia-ii/)、[红蔷薇](/zh-cn/characters/red-rose/)、[格林](/zh-cn/characters/grimm/)、[咯噔队长](/zh-cn/characters/captain-kaboom/)、[古科](/zh-cn/characters/gucia/)、[摩戈](/zh-cn/characters/morgane/)、[考狄莱](/zh-cn/characters/cordelia/) |
 | 「孪生银河」[^3] | 所有身份 | Twin Argent Strands / 孿生銀河 / 双子のシルバーストリーム / 쌍둥이 실버 스트림 | 「内幕交换」、「思绪兑换」 | [侦探](/zh-cn/characters/detective/)、[阿芙](/zh-cn/characters/alf/)、[尔阁](/zh-cn/characters/argos/)、[灰姑娘](/zh-cn/characters/cinderella/)、[馨西亚二世](/zh-cn/characters/cynthia-ii/)、[法索](/zh-cn/characters/firtho/)、[劳伦](/zh-cn/characters/lorin/)、[红蔷薇](/zh-cn/characters/red-rose/)、[库拉蒂](/zh-cn/characters/gratia/)、[雷可司](/zh-cn/characters/rex/)、[边沁](/zh-cn/characters/bentham/)、[格林](/zh-cn/characters/grimm/)、[咯噔队长](/zh-cn/characters/captain-kaboom/)、[古科](/zh-cn/characters/gucia/)、[摩戈](/zh-cn/characters/morgane/)、[考狄莱](/zh-cn/characters/cordelia/)、[梭闪](/zh-cn/characters/susan/)、[菲斯](/zh-cn/characters/feys/)、[蓝舌](/zh-cn/characters/skink/)、[汀思黎](/zh-cn/characters/tinsley/) |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-talents.json)
-[^2]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-roster.json)
-[^3]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/items.json)
-[^4]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/characters.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-talents.json)
+[^2]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json)
+[^3]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)
+[^4]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json)

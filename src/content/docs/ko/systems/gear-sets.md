@@ -6,9 +6,9 @@ caveat: "세트의 이름과 효과는 게임 클라이언트 1.0.0.41 버전의
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-suits.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/equipment.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/equipment.json
 ---
 
 | 세트[^1] | 효과 |
@@ -39,5 +39,5 @@ sources:
 | 보조 무기 | HP |
 | 장신구 | 방어력 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c363fb4df588f95ec4259b55fb92a135dc12196b/packages/engine/src/data/release-suits.json)
-[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/fafb3bf4dd03c0f461b6fcad0e8b2c1c77295f88/WikiOutput/equipment.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-suits.json)
+[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/equipment.json)

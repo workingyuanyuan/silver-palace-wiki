@@ -1,5 +1,6 @@
 """Write records/challenges.json and records/acquaintances.json, and the Reactor rules and Implement slots
-in records/systems.json, from the client data that mc-ctrl/SilverPalaceWiki publishes in WikiOutput/ at the
+in records/systems.json, and enemy base stats, growth and Challenge panels in records/enemies.json
+from the client data that mc-ctrl/SilverPalaceWiki publishes in WikiOutput/ at the
 commit pinned in records/pins.json (`sp`).
 
 Usage: python3 -I pipeline/build_wikidata.py   (after pipeline/fetch_gametext.py and build_progression.py)
@@ -7,7 +8,7 @@ Usage: python3 -I pipeline/build_wikidata.py   (after pipeline/fetch_gametext.py
 Reads, from the pinned WikiOutput files in cache/gametext/sp/<commit>/: dungeons_wiki_data.json (历练, Challenges), items.json
 (item names and their 获取途径), characters.json (同谋 gifts and limits), reactor.json (catalyst rules) and
 equipment.json (Implement slots). Reads records/characters.json (released characters) and
-records/progression.json (material names, checked). Writes the three records; never edit them by hand.
+records/progression.json (material names, checked). Writes the four records; never edit them by hand.
 
 What is taken (design review by three advisors, 2026-12-25):
 - Challenges: the 26 groups the client lists under its five tabs (the dataset's hidden groups are not in
@@ -26,6 +27,7 @@ missing one, an unreleased character, a reward item without a name, or a materia
 from records/progression.json.
 """
 import json
+from decimal import Decimal
 import pathlib
 import re
 import sys
@@ -183,11 +185,104 @@ def implements(base):
     return {'slots': slots}
 
 
+STATS = ('HP', 'ATK', 'DEF')
+UNIT = 10000
+
+
+def scaled(value, multiplier):
+    # Signed four-place fixed point. Keep the fraction through both multiplications.
+    product = value * (multiplier or UNIT)
+    return clamp((1 if product >= 0 else -1) * (abs(product) // UNIT))
+
+
+def clamp(value):
+    return min(2147483647 * UNIT, max(-2147483648 * UNIT, value))
+
+
+def stage_stats(stage, battle, row, template, growth):
+    a = row.get('Attributes') or {}
+    scale = battle.get('AttributeScale') or {}
+    level = a.get('Level')
+    npc = row['NPCID']
+    attr = row.get('FightAttributeOverride') or template['fight_attribute_id']
+    source = template
+    if attr != template['fight_attribute_id']:
+        matches = [v for v in template['variants'] if npc in v['npc_ids'] and v['fight_attribute_id'] == attr]
+        source = matches[0] if len(matches) == 1 else {}
+    rates = growth.get(level)
+    result = {'id': template['id'], 'level': None, 'stats': [None] * 3}
+    if (a.get('LevelAmbiguousReason') or level is None or
+            level != stage['MonsterLevel'] or level != battle['MonsterLevelID'] or level != a.get('EffectiveLevelID')):
+        return result
+    result['level'] = level
+    if not (a.get('stats_available') and scale.get('ScaleResolved') and a.get('ScaleResolved')
+            and rates and not scale.get('ScaleWarning') and not a.get('ScaleWarning')
+            and a.get('FightAttributeID') == attr and source.get('growth_id') == a.get('GrowthID') == 101
+            and scale.get('EffectiveScaleID') == a.get('EffectiveScaleID')):
+        return result
+    for i, key in enumerate(STATS):
+        base = (source.get('base_stats') or {}).get(key)
+        bp = (scale.get('BasisPoints') or {}).get(key)
+        rate = (a.get('GrowthRates') or {}).get(key)
+        exact = (a.get('FinalStatsExact') or {}).get(key)
+        if (base is None or base != (a.get('BaseStats') or {}).get(key) or bp is None or bp != (a.get('ScaleBasisPoints') or {}).get(key)
+                or rate is None or exact is None or Decimal(str(rate)) * UNIT != rates[i]):
+            continue
+        fixed = scaled(clamp(base * rates[i]), bp)
+        panel = (1 if fixed >= 0 else -1) * (abs(fixed) // UNIT)
+        if fixed == Decimal(str(exact)) * UNIT and panel == (a.get('FinalStats') or {}).get(key):
+            result['stats'][i] = panel
+    return result
+
+
+def enemies(base, version):
+    data = load(base, 'enemies.json')
+    dungeon = load(base, 'dungeons_wiki_data.json')
+    if dungeon['_meta']['game_version'] != version or load(base, 'version.json')['version'] != version:
+        sys.exit('Enemy data and sp pin versions disagree')
+    public = {}
+    rows = []
+    for x in data['enemies']:
+        zh = x['names'].get('zh', '').strip()
+        if not x['icon'] or not zh or zh == '临时怪物名称' or zh.startswith('Ext_'):
+            continue
+        public[x['id']] = x
+        if x['has_base_stats'] and x['growth_id'] != 101:
+            sys.exit(f"enemy {x['id']}: check new growth table")
+        stats = x.get('base_stats') if x['has_base_stats'] else None
+        rows.append({'id': x['id'], 'name': five(x['names'], x['id']),
+                     'base': [(stats or {}).get(k) for k in STATS]})
+    growth = {p['level']: [p[k.lower() + '_bp'] for k in STATS] for p in data['growth_tables']['101']}
+    if sorted(growth) != list(range(1, 121)) or len(public) != data['stats']['public_count']:
+        sys.exit('Check enemy roster and level coverage')
+    stages = {}
+    scales = {}
+    for cat in dungeon['Categories']:
+        for group in cat['Groups']:
+            for stage in group['Dungeons']:
+                entries = stages[str(stage['ID'])] = []
+                for battle in stage['Enemies']:
+                    scale = battle.get('AttributeScale') or {}
+                    points = (scale.get('BasisPoints') or {}) if scale.get('ScaleResolved') and not scale.get('ScaleWarning') else {}
+                    factors = [points.get(k) for k in STATS]
+                    if scales.setdefault(str(group['GroupID']), factors) != factors:
+                        sys.exit(f"stage {stage['ID']}: stage multipliers differ within group")
+                    for row in battle['Enemies']:
+                        template = public[row['ArcheTypeID']]
+                        if five(row['Name'], row['NPCID']) != five(template['names'], template['id']):
+                            problems.append(f"stage {stage['ID']}: enemy name mismatch")
+                        entry = stage_stats(stage, battle, row, template, growth)
+                        if None in entry['stats']:
+                            print('UNKNOWN', stage['ID'], entry)
+                        entries.append(entry)
+    return {'title': five(data['display_name'], 'enemies'), 'roster': rows, 'growth': growth, 'stages': stages, 'scales': scales}
+
+
 def main():
     pins = json.loads((ROOT / 'records' / 'pins.json').read_text())
     pin = pins['sp']
     base = ROOT / 'cache' / 'gametext' / 'sp' / pin['commit']
-    missing = [f for f in ('dungeons_wiki_data.json', 'items.json', 'characters.json', 'reactor.json', 'equipment.json')
+    missing = [f for f in ('version.json', 'enemies.json', 'dungeons_wiki_data.json', 'items.json', 'characters.json', 'reactor.json', 'equipment.json')
                if not (base / f).exists()]
     if missing:
         sys.exit(f"{', '.join(missing)} missing in {base.relative_to(ROOT)}: run python3 -I pipeline/fetch_gametext.py")
@@ -198,6 +293,7 @@ def main():
     mats = json.loads((ROOT / 'records' / 'progression.json').read_text())['materials']
     about = {'commit': pin['commit'], 'gameVersion': pin['gameVersion'], 'repo': pin['repo'], 'path': pin['path']}
     out = {
+        'enemies.json': about | {'file': 'enemies.json'} | enemies(base, pin['gameVersion']),
         'challenges.json': about | {'file': 'dungeons_wiki_data.json'} | challenges(base, items, mats),
         'acquaintances.json': about | {'file': 'characters.json'} | acquaintances(base, items, released),
         'systems.json': about | {'reactor': reactor(base) | {'file': 'reactor.json'},
