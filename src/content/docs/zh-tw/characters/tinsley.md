@@ -8,13 +8,13 @@ sources:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-talents.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json
 art:
   - title: "官方網站：角色介紹（文字表）"
     url: https://silverpalace.elementagames.com/zh-tw/roles
@@ -222,7 +222,7 @@ art:
 | 「大耳兔牛奶糖」 | 4★ | 200 |
 | 「《科學尖端（合訂本）》」 | 4★ | 200 |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-roster.json)
-[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/characters.json)
-[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開；每次突破前的生命值、攻擊力與防禦力，由其成長係數與 release-roster.json 的基礎值相乘、四捨五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/a64e64f80d2109766b675eb409372718640b80d8/packages/engine/src/data/release-talents.json)
-[^4]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json)
+[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json)
+[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開；每次突破前的生命值、攻擊力與防禦力，由其成長係數與 release-roster.json 的基礎值相乘、四捨五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-talents.json)
+[^4]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json)

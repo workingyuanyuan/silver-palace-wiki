@@ -6,9 +6,9 @@ caveat: "“—”代表缺失值。基础数值不含等级倍率，1 级的防
 lastVerified: 2026-12-26
 sources:
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/enemies.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json
 ---
 
 ## 基础数值
@@ -245,5 +245,5 @@ sources:
 | 119 | ×526.9163 | ×46.8644 | ×6.9500 |
 | 120 | ×546.8235 | ×47.6558 | ×7.0000 |
 
-[^1]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json)
-[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
+[^1]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json)
+[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json)
