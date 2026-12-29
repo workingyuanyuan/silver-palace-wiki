@@ -1,12 +1,12 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 22 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 23 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-27, 2026-12-29)"
+appliesTo: "Version 1.0, creator preview server; 23 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 长风ei, 卡比恶灵, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-27, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1taUqzdETK/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学 (Bilibili, 漫语-倾心, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV1s3URzPEhK/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
@@ -173,6 +175,10 @@ sources:
 | --- | --- |
 | Skill priority | Passive Skill > 击破增势 > Ultimate > Standard Attack > Tactical Assault > Skill |
 | 本性 | 本性 5 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1s3URzPEhK/) (2026-12-21) |
+| --- | --- |
+| Tip | If [Cordelia](/characters/cordelia/) is there only to stun and overlap, the creator replied, level 40 with the passive and 击破增势 unlocked is enough at first, and the main damage dealer comes first. Later, raise her Standard Attack, then her Ultimate. |
 
 ## Motives and gear
 
@@ -321,6 +327,11 @@ sources:
 | Reason | The creator says she fits many teams, best with the two fire main DPS, [Cinderella](/characters/cinderella/) and [Alf](/characters/alf/); the chart also lists the Detective as an option. |
 | Tip | When a viewer objected that she belongs in the [Cinderella](/characters/cinderella/) team and lowers total damage beside [Alf](/characters/alf/), the creator agreed, but added that she is still usable there because the slide's direct damage is not low. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1s3URzPEhK/) (2026-12-21) |
+| --- | --- |
+| Two turns for Cinderella in one chainsaw combo | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill (Switch back at once); hold basic attack (Switch while still holding, then let go); Cinderella: Stays and attacks while the saw blades finish |
+| With Cynthia II, two Tactical Assault in a row | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill; hold basic attack (Her Reactor fills during this); Cynthia II: Tactical Assault entry (Uses Cordelia's energy; her own Reactor is already full); Cinderella: Tactical Assault entry. This run shows the double Tactical Assault. In a real fight, if Cynthia II's team bonus is not up, the creator has her use the Boosted Leaping Strike before leaving; if the enemy is already down and Cynthia II's Reactor is far from full, switch to Cinderella without waiting for the kick. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -365,3 +376,12 @@ sources:
 | --- | --- |
 | Tip | The creator's aim with her is to reach the fourth Standard Attack hit, then hold attack for the chainsaw cut and switch out at once, since she stays to finish it. After Ultimate the next attack is already the fourth hit; after Skill it is the third, which a parry can cut short. |
 | Tip | The creator says her Tactical Assault brings no extra benefit, so there is no need to save Reactor energy for her: switch her in whenever you like. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1s3URzPEhK/) (2026-12-21) |
+| --- | --- |
+| Tip | The creator fits [Cinderella](/characters/cinderella/)'s Skill between [Cordelia](/characters/cordelia/)'s 4th basic strike and her Charged Attack: switch during the upward cut, tap Skill, switch straight back and hold basic attack. [Cinderella](/characters/cinderella/) keeps firing off the field and builds heat meanwhile; the shots need 25 Vengeful Flame. |
+| Tip | To learn it, the creator suggests leaving [Cinderella](/characters/cinderella/)'s Skill out at first: only switch out on the 4th strike, switch back and hold basic attack until the chainsaw comes out reliably. If [Cordelia](/characters/cordelia/) starts again from her 1st strike, you probably came back too late. |
+| Tip | If the chainsaw cuts once and stops, check Chainsaw Speed: 40 gives one cut, while both cuts and the flying blade need 80. At 本性 0 it drops once she stops attacking, so the creator advises going above 80 before you switch out. |
+| Tip | With [Cordelia](/characters/cordelia/)'s Reactor full, the same switch brings [Cinderella](/characters/cinderella/) in with her Tactical Assault, a flying kick. The creator does not wait for her to land: go back to [Cordelia](/characters/cordelia/) at once and hold basic attack as before. The kick uses up that Reactor energy, so it will not come every time. |
+| Tip | The trick the creator recommends to every [Cordelia](/characters/cordelia/) player: once the Charged Attack starts, keep basic attack held, switch to the next character, and only then let go. She finishes the cuts and the flying blade off the field; letting go first often cuts them short. On a phone, hold with the thumb and tap the portrait with another finger. |
+| Tip | The full sequence is not needed every time. When the enemy is about to be stunned and [Cinderella](/characters/cinderella/) has enough heat and her Ultimate, the creator skips the shots in between: start the Charged Attack, then switch to [Cinderella](/characters/cinderella/) and use the Ultimate. |

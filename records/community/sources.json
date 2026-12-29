@@ -738,6 +738,56 @@
    "server": "unknown",
    "version": "1.0",
    "conditions": "零本性。"
+  },
+  {
+   "id": "teio-alf-slide",
+   "creator": "南边道友TEIO",
+   "platform": "Bilibili",
+   "title": "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？",
+   "url": "https://www.bilibili.com/video/BV1JcmSzkE3a/",
+   "published": "2026-12-16",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "本性6阿芙，技能13级；伤害为创作者拉表的阿芙个人一套总伤。",
+   "note": "发布于12.24更新之前；艾莱-Aileseryas称该更新修正了零号霰弹的射击范围，分散的多个敌人较难同时命中（BV1ZmS8zxEBz）。"
+  },
+  {
+   "id": "manyu-bentham",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战",
+   "url": "https://www.bilibili.com/video/BV1yMS4zxE1S/",
+   "published": "2026-12-24",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "流动资产的颗数以0颗、80资金起手且各段命中计。"
+  },
+  {
+   "id": "manyu-cynthia-ii",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】小布丁只管聚怪？两份增伤去哪了！",
+   "url": "https://www.bilibili.com/video/BV1E7UTzRE7o/",
+   "published": "2026-12-15",
+   "read": "2026-12-29",
+   "server": "preview",
+   "version": "1.0",
+   "conditions": "零本性；动机按共感1阶。",
+   "note": "部分画面带有抢先体验服、测试版水印。"
+  },
+  {
+   "id": "manyu-cordelia",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学",
+   "url": "https://www.bilibili.com/video/BV1s3URzPEhK/",
+   "published": "2026-12-21",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "演示用的考狄莱为1本性。"
   }
  ]
 }

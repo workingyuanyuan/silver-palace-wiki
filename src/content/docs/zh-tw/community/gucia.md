@@ -1,11 +1,11 @@
 ---
 title: "古科攻略"
-description: "11 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "12 份 Bilibili 玩家攻略對古科的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Gucia guide"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、卡比恶灵的 11 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-29 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、卡比恶灵的 12 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-29 讀取）"
 lastVerified: 2026-12-29
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
@@ -29,6 +29,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
@@ -95,6 +97,10 @@ sources:
 | --- | --- |
 | 技能加點順序 | 被動 > 絕技準備效率 |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 本性 | 本性 5 |
+
 ## 動機與裝備
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -136,6 +142,13 @@ sources:
 | 啟示 | 變蟲記 |
 | 副屬性 | 絕技充能效率 |
 | 備註 | 套裝按隊伍：效應隊降靈的私語；直傷隊比銀河更早的光或天生銀湯匙。 |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 動機 | 白雪公主之謎 |
+| 套裝 | 天生銀湯匙 |
+| 啟示 | 變蟲記 |
+| 備註 | 用於滑鏟流阿芙隊裡當輔助的古科。 |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |

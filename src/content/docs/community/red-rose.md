@@ -1,12 +1,12 @@
 ---
 title: "Red Rose guide"
-description: "Player advice on Red Rose from 7 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Red Rose from 8 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "紅薔薇攻略"
   - "红蔷薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "Version 1.0, creator preview server; 7 guides by 春风满马, 绝不是dd, 树池来了, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29)"
+appliesTo: "Version 1.0, creator preview server; 8 guides by 春风满马, 绝不是dd, 树池来了, 南边道友TEIO, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 春风满马, 2026-12-12, 绝不是dd, 2026-12-12."
 sources:
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？ (Bilibili, I啊对对对I, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
@@ -100,6 +102,13 @@ sources:
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | Tip | She can buff with low investment, and her signature Motive can wait. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Motive | The Bloodbath Mystery |
+| Gear set | Flora and Fate |
+| Epiphanies | 红舞鞋 |
+| Note | For Red Rose beside slide-style Alf. |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
 | --- | --- |

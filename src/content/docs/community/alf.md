@@ -1,11 +1,11 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29)"
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -35,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
@@ -103,6 +105,10 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | Tip | As a 4-star her dupes add a limited amount, but they are easier to get: play long enough and she reaches 本性 6. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Advice | The creator does not recommend pulling [Red Rose](/characters/red-rose/) for [Alf](/characters/alf/) unless you play [Cinderella](/characters/cinderella/): her expected damage in the calculation is only slightly higher, and [Gucia](/characters/gucia/) at 本性 5, [Cynthia II](/characters/cynthia-ii/) or [Morgane](/characters/morgane/) can fill the place. |
 
 ## Level, skills and copies
 
@@ -191,6 +197,19 @@ sources:
 | --- | --- |
 | Tip | Motive: The Ordinance Mystery first, then The Doppelganger Mystery; other Motives reach only about 70%, so use what you have early but get a The Ordinance Mystery to build her properly. |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Motive | The Ordinance Mystery |
+| Gear set | Illusion of Life |
+| Catalyst | Concentrated Nitric Acid |
+| Epiphanies | 直到死亡分离我们 |
+| Note | The creator picks this Catalyst for consistency, since the Ignis effect hits only once. |
+
+|  | 南边道友TEIO (2026-12-16) |
+| --- | --- |
+| Tip | In the pinned comment the creator calls The Ordinance Mystery close to a must for [Alf](/characters/alf/): it is clearly ahead of the next choice on paper, and since her effect hits only once, a high Resonance CRIT multiplier easily beats the calculated average in real fights with one extra CRIT. |
+| Tip | The creator replied that To Serve and Protect does not suit [Alf](/characters/alf/) even with that Motive: the stats on its pieces give Fulmen DMG, which she cannot use. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Ordinance Mystery |
@@ -270,6 +289,19 @@ sources:
 | Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Tinsley](/characters/tinsley/) or [Cordelia](/characters/cordelia/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) |
 | Note | The team picture shows Cordelia and Firtho; the summary card gives the build of Feys instead and says to take Tinsley as suppressor if you have her, otherwise Cordelia. Entry order on the card: Morgane, then the support, then the suppressor, then the Resonance main damage dealer. On the card: Alf: The Ordinance Mystery or The Curiosity Mystery, Epiphanies 直到死亡分离我们, Illusion of Life, sub-stats Resonance crit rate, Resonance crit damage, All Skill Level, basic attack level; Tinsley: The Unrecognised Gear Mystery, Epiphanies 圣骑士之歌, Centuries of Wisdom; Cordelia: The Adolescence Mystery, Epiphanies 红舞鞋 or 奉承与真心, Cogs of the City; Feys: The Clever Tricks Mystery, Epiphanies 钻石项链, Retainer's Code, no sub-stat requirement. |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Reason | For the last slot the creator sees little between 本性 5 [Gucia](/characters/gucia/) and [Cynthia II](/characters/cynthia-ii/), 1,169,000 against 1,150,000 with 6 slides. [Cynthia II](/characters/cynthia-ii/) starts faster and suits a speed run of one burst; for short loops the creator prefers [Gucia](/characters/gucia/), because [Cynthia II](/characters/cynthia-ii/) is tied to a 40-second limit. |
+| Reason | [Cordelia](/characters/cordelia/) is not a fixed member, the creator replied: her strengths here are the shortest start-up, free overlapping with teammates and a damage bonus from her 本性, which count in short rotations and speed runs. In normal play any other character for breaking enemies will do. |
+| Reason | The creator finds [Morgane](/characters/morgane/) fine beside [Alf](/characters/alf/) early on, but worth less once gear is finished: with The Ordinance Mystery and Concentrated Nitric Acid [Alf](/characters/alf/) already has 91 Resonance CRIT, so part of what 本性 0 [Morgane](/characters/morgane/) adds is wasted. |
+
+### Slide Alf with two supports
+
+|  | 南边道友TEIO (2026-12-16) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) + [Red Rose](/characters/red-rose/) + [Gucia](/characters/gucia/) or [Cynthia II](/characters/cynthia-ii/) |
+| Note | With Gucia at 本性 5 in the place of Gratia, the creator calculates 1,169,000, 1,366,000 and 1,583,000 for Alf herself with 6, 9 and 12 slides. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
 | --- | --- |
 | Tip | The creator replied that [Tinsley](/characters/tinsley/) works very well with her in the team's second slot. |
@@ -310,6 +342,13 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says her skill loop runs a little long, so she suits swap-rotation teams: once her loop ends, [Cinderella](/characters/cinderella/) has her Ultimate again and switches back in to burst. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Tip | The core of the creator's slide style is to spend the ammo on 6 Slide Shots instead of 6 consecutive shots. At Skill level 13 the creator counts one slide as about five shots in Resonance buildup (72.9% against 14.35%), Ultimate energy and Reactor energy, so 6 slides from an empty gauge trigger the effect 4 times and 6 shots not once. |
+| Tip | The creator warns that [Cordelia](/characters/cordelia/)'s Skill easily drains the stamina the slides need: [Alf](/characters/alf/) then comes in with full ammo and cannot slide. Do [Cordelia](/characters/cordelia/)'s part earlier so that stamina can recover, or alternate the two characters' moves. |
+| Tip | The creator's usual choice is 9 slides per rotation: 6, then a few basic attacks to regain ammo and stamina, then 3 more, 13.7 seconds on the field. When time is short, leave after 6 (9.5 seconds); for 12, finish the second basic attack string after the Ultimate and slide 6 more (16.16 seconds). |
+| Reason | In the creator's calculation for 本性 6 [Alf](/characters/alf/) with [Cordelia](/characters/cordelia/), [Red Rose](/characters/red-rose/) and [Gratia](/characters/gratia/), her own damage per rotation is 747,000 with 6 consecutive shots, 1,017,000 with 6 slides, 1,216,000 with 9 and 1,408,000 with 12. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
 | --- | --- |

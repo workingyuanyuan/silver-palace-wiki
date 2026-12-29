@@ -1,12 +1,12 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 21 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 21 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え, 长风ei, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 黑礼服え, 长风ei, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】小布丁只管聚怪？两份增伤去哪了！ (Bilibili, 漫语-倾心, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV1E7UTzRE7o/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
@@ -170,6 +172,11 @@ sources:
 | --- | --- |
 | Reason | The creator says her buff values do not change with skill level, so she works as soon as you get her. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
+| --- | --- |
+| Tip | The creator levels her until she survives first and thinks of her own damage later: raising Standard Attack and Skill increases only that, and the team's 12% does not grow with Skill level. |
+| Tip | The creator finds her worth building at 本性 0. 本性 1 doubles the bomb's effect to 30%, but it still has to be thrown; from 本性 2 the Ultimate applies it too, so the bomb can be saved while the Boosted Leaping Strike is still needed. |
+
 | Item | Gain: [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
 | 本性 1 | +5.1% |
@@ -246,6 +253,13 @@ sources:
 | --- | --- |
 | Tip | Motive: The Daydream Mystery, given at launch; Epiphanies 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
 | Tip | Implements by team: Born With a Silver Spoon or The Pre-Argent Light for direct-damage teams, Séance Whispers for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
+| --- | --- |
+| Motive | The Daydream Mystery, The Festival Drinks Mystery |
+| Gear set | The Pre-Argent Light, Séance Whispers |
+| Epiphanies | 变虫记 |
+| Note | The set follows the team's damage: The Pre-Argent Light for Cinderella or a direct-damage Detective, Séance Whispers for Rex. Either needs 125% 绝技准备效率 on her and a Tactical Assault entry; switching in normally does not trigger it. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
@@ -329,6 +343,27 @@ sources:
 | --- | --- |
 | Rotation | Standard Attack (Basic attacks build 糖度, the candy at the lower right); Skill (Her Skill or Ultimate fills the 蓬松度 bar); Charged Attack (A charged basic attack spends the candy jar and, on hit, puts a vulnerability debuff on the enemy); Skill (When the bar is full, press E to give the whole team a damage bonus) |
 
+### Cinderella team
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) |
+| Note | While the stun is still far off, Firtho holds Skill for the team's ATK, then Cynthia II enters with Tactical Assault and adds both effects; Cordelia finishes the stun and Cinderella attacks. |
+
+### Detective team
+
+|  | 漫语-倾心 (2026-12-15) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) + [Firtho](/characters/firtho/) |
+| Note | After Cynthia II gathers the enemies, the creator takes a step or two aside so that the Detective's held Skill goes through all of them in one line. |
+
+### Rex team
+
+|  | 漫语-倾心 (2026-12-15) |
+| --- | --- |
+| Members | [Rex](/characters/rex/) + [Cynthia II](/characters/cynthia-ii/) + [Lorin](/characters/lorin/) + [Firtho](/characters/firtho/) |
+| Note | Lorin breaks and Firtho looks after HP. Once the bomb has hit, the creator has Rex spend a full energy bar on two uses of Skill first and refill it with the Ultimate. |
+
 |  | [丸子](https://www.bilibili.com/video/BV191UKz1ERq/) (2026-12-15) |
 | --- | --- |
 | Tip | In the creator's support comparison (Motive The Daydream Mystery at refinement 1, 本性 0), [Cynthia II](/characters/cynthia-ii/) raises damage by 29.4% for the Detective, 31.5% for [Rex](/characters/rex/), 30.6% for [Cinderella](/characters/cinderella/), 33.2% for [Alf](/characters/alf/), 34.7% for [Bentham](/characters/bentham/) and 33.4% for [Tinsley](/characters/tinsley/). |
@@ -384,6 +419,14 @@ sources:
 | --- | --- |
 | Tip | Hold Standard Attack for her Charged Attack when her sweetness (糖分) is full (the candy-jar lid on the bar opens), and tap Skill for the special skill when fluffiness (蓬松度) is full; swapping her in for Tactical Assault after a teammate fills the Reactor fills fluffiness at once. |
 | Tip | She should usually still use her Ultimate, the creator says: her signature Motive and her four-piece set trigger on it, and it also groups enemies. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
+| --- | --- |
+| Tip | The creator stresses that a full bar alone gives the team nothing. After a Tactical Assault entry fills Fluffiness, tap Skill for the Boosted Leaping Strike, which gives the team 12% more damage for 50 seconds; with Sweetness full, hold basic attack at the boss, which then takes 15% more damage for 40 seconds. |
+| Tip | Without a Tactical Assault entry, tap Skill to ride the ball and fill Fluffiness jump by jump: 25 per jump from the second, and 25 more for a tap in the lit part of the dial. The creator's advice is to watch the lit part and let the pointer come to it, not to follow the pointer. |
+| Tip | Sweetness takes 40 seconds to fill by itself and builds at 25 per second while she rolls in her 4th basic strike. A few points short with the boss still standing, the creator waits or uses the Ultimate meanwhile; if Sweetness has only just run out when the boss is stunned and [Cinderella](/characters/cinderella/) is ready, [Cinderella](/characters/cinderella/) goes first instead of losing that time to building it. |
+| Tip | Before bringing her back, the creator asks which of the two effects is missing. The 12% stays on the team through switches; the 15% stays on the enemy the bomb hit, so a new enemy needs a new one. In a pack, aim at the toughest; if they stand apart, gather them with the Ultimate first. |
+| Tip | For players in simplified mode who cannot hit the dial, the creator's way around it is to wait until the Reactor is full and enter with Tactical Assault: Fluffiness fills at once and one Boosted Leaping Strike gives the bonus, so there is no need to change to classic mode for her. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |

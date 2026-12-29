@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-29: Bilibili guides on Alf, Bentham, Cynthia II and Cordelia
+
+- 130 candidates. Taken: BV1JcmSzkE3a (南边道友TEIO, Alf), BV1yMS4zxE1S (Bentham), BV1E7UTzRE7o (Cynthia II) and BV1s3URzPEhK (Cordelia; these three 漫语-倾心); 42 claims in five languages. 4 declined, two of them from the title and listing alone (`records/community/seen.json`); 122 left unrecorded for a later run. No new creator.
+- Claude Opus 5.6 wrote the claims from captions, frames, charts, the pinned comment and the creators' replies. The captions of BV1s3URzPEhK were unreadable to OCR, so its text comes from Bilibili's speech subtitles and frames. 南边道友TEIO's Alf guide is older than the 12-24 update, which another creator says narrowed Alf's shots after a slide.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 42 claims against clips, captions, frames and comments: 37 ok, 5 partly, none wrong. Four reworded and read again, all ok; the fifth questioned 提球, the client's own name, and stays. Two claims reworded once more for `check_prose.py` and read again, ok.
+- Prose reader (Claude Sonnet via `claude -p`): 174 units, none flagged, none accepted. `pnpm verify` passes.
+
 ## 2026-12-29: four more Bilibili guides from the guide watch
 
 - 144 candidates. Taken: BV1ic2jzzEaW (卡比恶灵, builds of all 20 characters), BV1GvSbz1EaA (长风ei, Rex), BV1on27zyEuS (黑礼服え, Red Rose), BV1oBULzGEwe (漫语-倾心, Feys); 62 claims in five languages. 10 declined, one of them from the title and description alone (`records/community/seen.json`); 130 left unrecorded for a later run. No new creator.

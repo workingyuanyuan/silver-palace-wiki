@@ -36355,6 +36355,802 @@
     "ja": "制作者は、{dupe:0}ではシールドだけで回復はしないと注意する。他の人の{chr:菲斯}で味方が回復しているのは{dupe:1}の効果で、{dupe:2}ではさらにチームの攻撃力が10%上がる。",
     "ko": "제작자는 {dupe:0}에서는 보호막만 주고 회복은 없다고 짚는다. 다른 사람의 {chr:菲斯}가 아군을 회복시키는 것은 {dupe:1} 덕분이며, {dupe:2}는 여기에 팀 공격력 10%를 더한다."
    }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 17,
+   "topic": "play",
+   "text": {
+    "en": "The core of the creator's slide style is to spend the ammo on 6 Slide Shots instead of 6 consecutive shots. At {term:技能} level 13 the creator counts one slide as about five shots in {term:谐振} buildup (72.9% against 14.35%), {term:绝技} energy and {term:反应釜} energy, so 6 slides from an empty gauge trigger the effect 4 times and 6 shots not once.",
+    "zh-tw": "創作者滑鏟流的核心，是把 6 發連續射擊換成 6 次滑鏟射擊。以{term:技能} 13 級計，一次滑鏟的{term:谐振}累積（72.9% 對 14.35%）、{term:绝技}回能和{term:反应釜}能量都約等於連射 5 發；從空槽算起，6 次滑鏟能結算 4 次諧振效應，連射 6 發一次都結算不了。",
+    "ja": "制作者のスライディング型の核は、連続射撃6発の代わりにスライディング射撃を6回行うこと。{term:技能}レベル13での計算では、1回のスライディングは{term:谐振}蓄積（72.9%対14.35%）、{term:绝技}エネルギー、{term:反应釜}エネルギーのいずれも連射約5発分に当たる。ゲージが空の状態から、スライディング6回なら共振効果が4回発動し、連射6発では1回も発動しない。",
+    "ko": "제작자가 말하는 슬라이딩 운용의 핵심은 연속 사격 6발 대신 슬라이딩 사격을 6번 하는 것이다. {term:技能} 13레벨 기준으로 슬라이딩 1회는 {term:谐振} 누적(72.9% 대 14.35%), {term:绝技} 에너지, {term:反应釜} 에너지 모두 연사 약 5발에 해당한다. 빈 게이지에서 시작하면 슬라이딩 6회는 공명 효과가 4번 발동하고, 연사 6발은 한 번도 발동하지 않는다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 46,
+   "topic": "play",
+   "text": {
+    "en": "The creator warns that {chr:考狄莱}'s {term:技能} easily drains the stamina the slides need: {chr:阿芙} then comes in with full ammo and cannot slide. Do {chr:考狄莱}'s part earlier so that stamina can recover, or alternate the two characters' moves.",
+    "zh-tw": "創作者提醒，{chr:考狄莱}站場放{term:技能}很容易把體力用光，這時切{chr:阿芙}，子彈滿了也沒體力滑鏟。要麼把{chr:考狄莱}的流程往前挪，留時間回體力，要麼讓兩人穿插著打。",
+    "ja": "制作者は、{chr:考狄莱}の{term:技能}でスタミナを使い切りやすく、その直後に{chr:阿芙}へ交代すると弾が満タンでもスライディングできないと注意する。{chr:考狄莱}の手順を前倒しして回復時間を作るか、2人の動作を交互に挟むとよいという。",
+    "ko": "제작자는 {chr:考狄莱}의 {term:技能}으로 스태미나가 바닥나기 쉽고, 그때 {chr:阿芙}로 교체하면 탄약이 가득해도 슬라이딩을 할 수 없다고 주의한다. {chr:考狄莱}의 순서를 앞당겨 회복할 시간을 주거나 두 사람의 동작을 번갈아 넣으라고 한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 68,
+   "topic": "play",
+   "text": {
+    "en": "The creator's usual choice is 9 slides per rotation: 6, then a few basic attacks to regain ammo and stamina, then 3 more, 13.7 seconds on the field. When time is short, leave after 6 (9.5 seconds); for 12, finish the second basic attack string after the {term:绝技} and slide 6 more (16.16 seconds).",
+    "zh-tw": "創作者平時推薦一輪滑鏟 9 次：先鏟 6 次，接幾下普攻攢子彈、回體力，再補 3 次，站場 13.7 秒。趕時間就鏟 6 次便走（9.5 秒）；要打 12 次，則在開{term:绝技}之後把第二套普攻打完，再鏟 6 次（16.16 秒）。",
+    "ja": "制作者が普段勧めるのは1周9回のスライディング。まず6回、通常攻撃を数回挟んで弾とスタミナを回復し、さらに3回で、出場時間は13.7秒。時間がなければ6回で交代する（9.5秒）。12回なら、{term:绝技}の後に2セット目の通常攻撃を打ち切ってからさらに6回行う（16.16秒）。",
+    "ko": "제작자가 평소 추천하는 것은 한 사이클에 슬라이딩 9번이다. 먼저 6번 하고 일반 공격 몇 번으로 탄약과 스태미나를 회복한 뒤 3번 더 하며, 필드에 13.7초 머문다. 시간이 없으면 6번만 하고 나가고(9.5초), 12번을 하려면 {term:绝技} 뒤에 두 번째 일반 공격 세트를 끝까지 친 다음 6번 더 한다(16.16초)."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 133,
+   "topic": "play",
+   "text": {
+    "en": "In the creator's calculation for {dupe:6} {chr:阿芙} with {chr:考狄莱}, {chr:红蔷薇} and {chr:库拉蒂}, her own damage per rotation is 747,000 with 6 consecutive shots, 1,017,000 with 6 slides, 1,216,000 with 9 and 1,408,000 with 12.",
+    "zh-tw": "創作者以{dupe:6}的{chr:阿芙}帶{chr:考狄莱}、{chr:红蔷薇}、{chr:库拉蒂}試算，{chr:阿芙}一套的個人傷害：連射 6 發 74.7 萬，滑鏟 6 次 101.7 萬、9 次 121.6 萬、12 次 140.8 萬。",
+    "ja": "制作者の試算（{dupe:6}の{chr:阿芙}、{chr:考狄莱}・{chr:红蔷薇}・{chr:库拉蒂}編成）では、{chr:阿芙}個人の1周のダメージは連射6発で74.7万、スライディング6回で101.7万、9回で121.6万、12回で140.8万。",
+    "ko": "제작자가 {dupe:6} {chr:阿芙}를 {chr:考狄莱}, {chr:红蔷薇}, {chr:库拉蒂}와 함께 쓴다고 계산한 {chr:阿芙} 개인의 한 사이클 피해는 연사 6발 74.7만, 슬라이딩 6번 101.7만, 9번 121.6만, 12번 140.8만이다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "build",
+   "at": 111,
+   "motive": [
+    "{motive:秩序与罚之谜}"
+   ],
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "catalyst": [
+    "{catalyst:浓硝酸}"
+   ],
+   "revelation": [
+    "直到死亡分离我们"
+   ],
+   "note": {
+    "en": "The creator picks this {term:催化剂} for consistency, since the {el:燃烧} effect hits only once.",
+    "zh-tw": "創作者選這個{term:催化剂}是為了求穩，因為{el:燃烧}的諧振效應「極溫」只打一下。",
+    "ja": "制作者がこの{term:催化剂}を選ぶのは安定のため。{el:燃烧}の共振効果「超高温」は1回しかヒットしないからだという。",
+    "ko": "제작자가 이 {term:催化剂}를 고른 것은 안정성 때문이다. {el:燃烧}의 공명 효과 '극한의 열'은 한 번만 적중하기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "327304781888",
+   "topic": "gear",
+   "text": {
+    "en": "In the pinned comment the creator calls {motive:秩序与罚之谜} close to a must for {chr:阿芙}: it is clearly ahead of the next choice on paper, and since her effect hits only once, a high {term:谐振} CRIT multiplier easily beats the calculated average in real fights with one extra CRIT.",
+    "zh-tw": "創作者在置頂留言說，{chr:阿芙}基本必帶{motive:秩序与罚之谜}：紙面上和下位動機的差距已經很明顯，而且她的諧振效應只打一下，諧振暴擊倍率高，實戰中多暴擊一次就容易超出試算的期望值。",
+    "ja": "制作者は固定コメントで、{chr:阿芙}には{motive:秩序与罚之谜}がほぼ必須だとする。計算上も次点との差がはっきりしており、共振効果が1ヒットなので、共振会心倍率が高ければ、実戦で会心が1回多く出るだけで計算上の期待値を上回りやすいという。",
+    "ko": "제작자는 고정 댓글에서 {chr:阿芙}에게 {motive:秩序与罚之谜}가 거의 필수라고 한다. 계산상으로도 차선책과 차이가 뚜렷하고, 공명 효과가 한 번만 적중하므로 공명 치명타 배율이 높으면 실전에서 치명타가 한 번 더 터지는 것만으로 계산상 기댓값을 넘기 쉽다고 한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "327415837712",
+   "topic": "gear",
+   "text": {
+    "en": "The creator replied that {suit:服务与保护} does not suit {chr:阿芙} even with that {term:动机}: the stats on its pieces give {el:电激} DMG, which she cannot use.",
+    "zh-tw": "創作者回覆，{chr:阿芙}即使帶了雷可司的專屬{term:动机}，也不適合穿{suit:服务与保护}：部件詞條給的是{el:电激}傷害加成，她用不上。",
+    "ja": "制作者は返信で、レックスの専用{term:动机}を持たせても{suit:服务与保护}は{chr:阿芙}に合わないとしている。部位のステータスが{el:电激}ダメージで、活かせないためだという。",
+    "ko": "제작자는 렉스의 전용 {term:动机}를 쓰더라도 {suit:服务与保护}는 {chr:阿芙}에게 맞지 않는다고 답했다. 부위 능력치가 {el:电激} 피해라서 활용할 수 없기 때문이다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "team",
+   "at": 137,
+   "key": "阿芙古科双辅队",
+   "label": {
+    "en": "Slide {chr:阿芙} with two supports",
+    "zh-tw": "滑鏟{chr:阿芙}雙輔助隊",
+    "ja": "スライディング型{chr:阿芙}・支援2人編成",
+    "ko": "슬라이딩 {chr:阿芙} 지원 2명 팀"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:红蔷薇}"
+    ],
+    [
+     "{chr:古科}",
+     "{chr:馨西亚二世}"
+    ]
+   ],
+   "note": {
+    "en": "With {chr:古科} at {dupe:5} in the place of {chr:库拉蒂}, the creator calculates 1,169,000, 1,366,000 and 1,583,000 for {chr:阿芙} herself with 6, 9 and 12 slides.",
+    "zh-tw": "創作者用{dupe:5}的{chr:古科}換下{chr:库拉蒂}，算出{chr:阿芙}個人傷害在滑鏟 6、9、12 次時為 116.9 萬、136.6 萬、158.3 萬。",
+    "ja": "{chr:库拉蒂}の代わりに{dupe:5}の{chr:古科}を入れた場合、制作者の計算では{chr:阿芙}個人のダメージはスライディング6回・9回・12回で116.9万・136.6万・158.3万。",
+    "ko": "{chr:库拉蒂} 대신 {dupe:5} {chr:古科}를 넣으면 제작자의 계산에서 {chr:阿芙} 개인 피해는 슬라이딩 6번, 9번, 12번에 각각 116.9만, 136.6만, 158.3만이다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 151,
+   "topic": "teams",
+   "text": {
+    "en": "For the last slot the creator sees little between {dupe:5} {chr:古科} and {chr:馨西亚二世}, 1,169,000 against 1,150,000 with 6 slides. {chr:馨西亚二世} starts faster and suits a speed run of one burst; for short loops the creator prefers {chr:古科}, because {chr:馨西亚二世} is tied to a 40-second limit.",
+    "zh-tw": "最後一位帶{dupe:5}的{chr:古科}還是{chr:馨西亚二世}，創作者算出滑鏟 6 次時是 116.9 萬對 115 萬，差距不大。{chr:馨西亚二世}啟動快，適合只打一套爆發的競速；要打短軸循環，創作者傾向{chr:古科}，因為{chr:馨西亚二世}有 40 秒的限制。",
+    "ja": "最後の枠について、{dupe:5}の{chr:古科}と{chr:馨西亚二世}の差は小さいと制作者は計算する（スライディング6回で116.9万対115万）。{chr:馨西亚二世}は立ち上がりが速く、1回の爆発で終えるタイムアタック向き。短い周期で回すなら、40秒の制限がある{chr:馨西亚二世}より{chr:古科}を選ぶという。",
+    "ko": "마지막 자리에 대해 제작자는 {dupe:5} {chr:古科}와 {chr:馨西亚二世}의 차이가 작다고 본다(슬라이딩 6번 기준 116.9만 대 115만). {chr:馨西亚二世}는 시동이 빨라 한 번의 폭발로 끝내는 타임어택에 유리하고, 짧은 사이클로 돌린다면 40초 제한이 있는 {chr:馨西亚二世}보다 {chr:古科}를 선호한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "pull",
+   "reply": "327304781888",
+   "text": {
+    "en": "The creator does not recommend pulling {chr:红蔷薇} for {chr:阿芙} unless you play {chr:厄什栗}: her expected damage in the calculation is only slightly higher, and {chr:古科} at {dupe:5}, {chr:馨西亚二世} or {chr:摩戈} can fill the place.",
+    "zh-tw": "創作者不建議為了{chr:阿芙}去抽{chr:红蔷薇}，除非你是{chr:厄什栗}玩家：試算的期望值只高一點點，這個位置帶{dupe:5}的{chr:古科}、{chr:馨西亚二世}或{chr:摩戈}都可以。",
+    "ja": "制作者は、{chr:厄什栗}を使っているのでなければ、{chr:阿芙}のために{chr:红蔷薇}を引くことは勧めない。計算上の期待値はわずかに高いだけで、{dupe:5}の{chr:古科}、{chr:馨西亚二世}、{chr:摩戈}でも代わりになるという。",
+    "ko": "제작자는 {chr:厄什栗}를 쓰는 플레이어가 아니라면 {chr:阿芙}를 위해 {chr:红蔷薇}를 뽑는 것은 권하지 않는다. 계산상 기댓값이 조금 높을 뿐이고 {dupe:5} {chr:古科}, {chr:馨西亚二世}, {chr:摩戈}로도 그 자리를 채울 수 있다고 한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "reason",
+   "reply": "327304781888",
+   "topic": "teams",
+   "text": {
+    "en": "The creator finds {chr:摩戈} fine beside {chr:阿芙} early on, but worth less once gear is finished: with {motive:秩序与罚之谜} and {catalyst:浓硝酸} {chr:阿芙} already has 91 {term:谐振} CRIT, so part of what {dupe:0} {chr:摩戈} adds is wasted.",
+    "zh-tw": "創作者認為{chr:摩戈}前中期可以隨便配給{chr:阿芙}，養成後收益會下滑：{chr:阿芙}帶{motive:秩序与罚之谜}加{catalyst:浓硝酸}已有 91 諧振暴擊，{dupe:0}的{chr:摩戈}給的加成會打折扣。",
+    "ja": "制作者によれば、{chr:摩戈}は序盤から中盤なら{chr:阿芙}と気軽に組めるが、育成が進むと価値が下がる。{motive:秩序与罚之谜}と{catalyst:浓硝酸}で{chr:阿芙}の共振会心はすでに91あり、{dupe:0}の{chr:摩戈}の上昇分が一部無駄になるためだという。",
+    "ko": "제작자는 {chr:摩戈}를 초중반에는 {chr:阿芙}와 편하게 쓸 수 있지만 육성이 끝나면 가치가 떨어진다고 본다. {motive:秩序与罚之谜}와 {catalyst:浓硝酸}이면 {chr:阿芙}의 공명 치명타가 이미 91이라 {dupe:0} {chr:摩戈}가 주는 증가분이 일부 낭비되기 때문이다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "alf",
+   "kind": "reason",
+   "reply": "327242471968",
+   "topic": "teams",
+   "text": {
+    "en": "{chr:考狄莱} is not a fixed member, the creator replied: her strengths here are the shortest start-up, free overlapping with teammates and a damage bonus from her 本性, which count in short rotations and speed runs. In normal play any other character for breaking enemies will do.",
+    "zh-tw": "創作者回覆，{chr:考狄莱}不是必綁的：她的優勢是啟動時間最短、能自由合軸，本性還多給一點增傷，打短軸和競速時表現很好；正常打的話，擊破位換其他任意擊破角色都行。",
+    "ja": "制作者の返信では、{chr:考狄莱}は必須ではない。強みは立ち上がりが最も短く、味方と自由に動作を重ねられ、本性でダメージも少し上がることで、短い周期やタイムアタックで活きる。普通に戦うなら、ブレイク役はほかの誰でもよいという。",
+    "ko": "제작자는 {chr:考狄莱}가 필수는 아니라고 답했다. 시동이 가장 짧고 동료와 자유롭게 동작을 겹칠 수 있으며 本性으로 피해도 조금 올려 준다는 장점이 있어 짧은 사이클과 타임어택에 좋다. 평범하게 싸운다면 브레이크 담당은 다른 누구라도 된다고 한다."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "gucia",
+   "kind": "build",
+   "at": 137,
+   "motive": [
+    "{motive:白雪公主之谜}"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "dupes": [
+    5
+   ],
+   "note": {
+    "en": "For {chr:古科} as a support beside slide-style {chr:阿芙}.",
+    "zh-tw": "用於滑鏟流{chr:阿芙}隊裡當輔助的{chr:古科}。",
+    "ja": "スライディング型{chr:阿芙}編成で支援役を務める{chr:古科}の装備。",
+    "ko": "슬라이딩 {chr:阿芙} 팀에서 지원을 맡는 {chr:古科} 기준."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 111,
+   "motive": [
+    "{motive:骑士精神之谜}"
+   ],
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "note": {
+    "en": "For {chr:库拉蒂} beside slide-style {chr:阿芙}.",
+    "zh-tw": "用於滑鏟流{chr:阿芙}隊裡的{chr:库拉蒂}。",
+    "ja": "スライディング型{chr:阿芙}編成での{chr:库拉蒂}の装備。",
+    "ko": "슬라이딩 {chr:阿芙} 팀의 {chr:库拉蒂} 기준."
+   }
+  },
+  {
+   "source": "teio-alf-slide",
+   "subject": "red-rose",
+   "kind": "build",
+   "at": 111,
+   "motive": [
+    "{motive:血洗礼之谜}"
+   ],
+   "suit": [
+    "{suit:群花与命运}"
+   ],
+   "revelation": [
+    "红舞鞋"
+   ],
+   "note": {
+    "en": "For {chr:红蔷薇} beside slide-style {chr:阿芙}.",
+    "zh-tw": "用於滑鏟流{chr:阿芙}隊裡的{chr:红蔷薇}。",
+    "ja": "スライディング型{chr:阿芙}編成での{chr:红蔷薇}の装備。",
+    "ko": "슬라이딩 {chr:阿芙} 팀의 {chr:红蔷薇} 기준."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 16,
+   "topic": "play",
+   "text": {
+    "en": "The creator switches {chr:边沁} out only after her last kick: once the held basic attack in the circle has spent 6 Liquid Assets in a row, she draws her leg back and kicks once more. The Zero Degrees burst is no cue, since it comes whenever {el:凝结} {term:谐振} fills, even with Liquid Assets left.",
+    "zh-tw": "創作者要等最後一腳踹出去才切走{chr:边沁}：在圈裡按住普攻，連續花完 6 顆「流動資產」後，她會收腿再補一腳。看到「零度」就切會太早，因為只要{el:凝结}{term:谐振}攢滿就會跳零度，這時「流動資產」可能還有剩。",
+    "ja": "制作者は、最後の蹴りが出てから{chr:边沁}を交代させる。フィールド内で通常攻撃を長押しし、「流動資産」を続けて6pt使い切ると、脚を引いてもう一度蹴る。「極低温」は合図にならない。{el:凝结}の{term:谐振}が溜まれば「流動資産」が残っていても発動するからだという。",
+    "ko": "제작자는 마지막 발차기가 나간 뒤에야 {chr:边沁}를 교체한다. 필드 안에서 일반 공격을 길게 눌러 '유동 자산' 6pt를 연속으로 다 쓰면 다리를 거두었다가 한 번 더 찬다. '영도'는 신호가 되지 못한다. {el:凝结} {term:谐振}이 가득 차면 '유동 자산'이 남아 있어도 발동하기 때문이다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 84,
+   "topic": "play",
+   "text": {
+    "en": "Parrying inside the circle moves {chr:边沁} forward and can catch a yellow-flash attack. Each parry strike spends 1 Liquid Asset, and it still counts toward the 6 for the last kick, so the creator parries once and goes straight back to holding basic attack; all three strikes are not needed.",
+    "zh-tw": "在圈裡點化解，{chr:边沁}會往前打，正好能接黃光。每段化解花 1 顆「流動資產」，但一樣算進最後一腳所需的 6 顆，所以創作者接住第一下後就直接按住普攻繼續踢，不必打滿三下。",
+    "ja": "フィールド内でパリィを押すと{chr:边沁}は前へ踏み込み、黄色く光る攻撃を受け流せる。1段ごとに「流動資産」を1pt使うが、最後の蹴りに必要な6ptにも数えられるため、制作者は1段目で受けたらすぐ通常攻撃の長押しに戻る。3段すべて出す必要はない。",
+    "ko": "필드 안에서 패링을 누르면 {chr:边沁}가 앞으로 나아가며 노란빛 공격을 받아낼 수 있다. 한 단마다 '유동 자산' 1pt를 쓰지만 마지막 발차기에 필요한 6pt에도 포함되므로, 제작자는 첫 타로 받아낸 뒤 바로 일반 공격 길게 누르기로 돌아간다. 세 타를 다 칠 필요는 없다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 137,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:3} or higher, 80 Funds fill all 6 Liquid Assets, but the creator does not press {term:技能} twice in a row, which stops at 5: put two basic attacks, her 3rd and 4th strikes, between the two, or right after landing from the second. At {dupe:4} those two hits also stack her Charged DMG.",
+    "zh-tw": "{dupe:3}以上，80「資金」剛好攢滿 6 顆「流動資產」，但創作者不會連按兩次{term:技能}，那樣只有 5 顆：兩次之間點兩下普攻（直接出第 3、4 段），或等第二次落地後再點兩下。開了{dupe:4}，這兩下還會順手疊滿蓄力傷害。",
+    "ja": "{dupe:3}以上なら「資金」80ptで「流動資産」6ptがちょうど満タンになるが、制作者は{term:技能}を2回連続では押さない。それでは5pt止まりになる。間に通常攻撃を2回（3段目と4段目が出る）挟むか、2回目の着地後に2回打つ。{dupe:4}なら、この2回でチャージダメージの上昇も最大まで重なる。",
+    "ko": "{dupe:3} 이상이면 '자금' 80pt로 '유동 자산' 6pt가 딱 차지만, 제작자는 {term:技能}을 연달아 두 번 누르지 않는다. 그러면 5pt에서 멈춘다. 두 번 사이에 일반 공격을 두 번(3단과 4단이 나간다) 넣거나 두 번째 착지 뒤에 두 번 친다. {dupe:4}라면 이 두 타로 차지 피해 증가도 최대로 쌓인다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 195,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:1} or {dupe:2}, the creator needs both pairs of basic attacks: {term:技能} and two basic attacks (3 Liquid Assets), {term:技能} again (5), then two more after landing (6). Both 4th strikes have to hit.",
+    "zh-tw": "{dupe:1}、{dupe:2}時，創作者在兩次{term:技能}中間和落地後都要補普攻：{term:技能}接兩下普攻（3 顆），再放{term:技能}（5 顆），落地再點兩下（6 顆），而且兩次第 4 段都得打中。",
+    "ja": "{dupe:1}・{dupe:2}では、制作者は通常攻撃を2回とも挟む。{term:技能}から通常攻撃2回（3pt）、もう一度{term:技能}（5pt）、着地後にさらに2回（6pt）。2回の4段目は両方とも当てる必要がある。",
+    "ko": "{dupe:1}과 {dupe:2}에서 제작자는 일반 공격을 두 번 모두 넣는다. {term:技能} 뒤 일반 공격 두 번(3pt), 다시 {term:技能}(5pt), 착지 후 두 번 더(6pt)이며 두 번의 4단이 모두 적중해야 한다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 208,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:0}, two uses of {term:技能} give only 4 Liquid Assets. The creator keeps using basic attacks, which return Funds, until the bar is back at 40, then uses {term:技能} once more for the last 2; watch the bar, not the number of attacks.",
+    "zh-tw": "{dupe:0}打完兩段{term:技能}只有 4 顆「流動資產」。創作者會繼續普攻回「資金」，等長條回到 40 再放一次{term:技能}補齊剩下 2 顆；看資金條，不用數普攻次數。",
+    "ja": "{dupe:0}では{term:技能}2回で「流動資産」は4ptだけ。制作者は「資金」が戻る通常攻撃を続け、ゲージが40まで回復したら{term:技能}をもう一度使って残り2ptを補う。攻撃回数ではなくゲージを見る。",
+    "ko": "{dupe:0}에서는 {term:技能} 두 번으로 '유동 자산'이 4pt뿐이다. 제작자는 '자금'을 돌려주는 일반 공격을 계속하다가 게이지가 40으로 돌아오면 {term:技能}을 한 번 더 써서 남은 2pt를 채운다. 공격 횟수가 아니라 게이지를 본다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "tip",
+   "at": 220,
+   "topic": "play",
+   "text": {
+    "en": "The creator brings {chr:边沁} in once {chr:菲斯}'s {term:反应釜} is full. Her {term:奇袭技} gives no Liquid Assets, but with the passive unlocked it raises her own ATK by 6%, and using {term:技能} next adds more.",
+    "zh-tw": "創作者等{chr:菲斯}的{term:反应釜}滿了才切{chr:边沁}。她的{term:奇袭技}不給「流動資產」，但點了被動就會給自己加 6% 攻擊力，接著放{term:技能}還能往上疊。",
+    "ja": "制作者は{chr:菲斯}の{term:反应釜}が満タンになってから{chr:边沁}に交代する。{term:奇袭技}では「流動資産」は増えないが、パッシブを解放していれば自身の攻撃力が6%上がり、続けて{term:技能}を使うとさらに上がる。",
+    "ko": "제작자는 {chr:菲斯}의 {term:反应釜}가 가득 찬 뒤 {chr:边沁}로 교체한다. {term:奇袭技}는 '유동 자산'을 주지 않지만, 패시브를 열었다면 자신의 공격력이 6% 오르고 이어서 {term:技能}을 쓰면 더 쌓인다."
+   }
+  },
+  {
+   "source": "manyu-bentham",
+   "subject": "bentham",
+   "kind": "rotation",
+   "at": 247,
+   "variant": {
+    "en": "Two rounds of kicks, {dupe:3} or higher",
+    "zh-tw": "{dupe:3}以上，連踢兩輪",
+    "ja": "{dupe:3}以上、連続で2回分蹴る",
+    "ko": "{dupe:3} 이상, 연속 두 차례 발차기"
+   },
+   "steps": [
+    {
+     "who": "{chr:边沁}",
+     "do": "长按普攻",
+     "note": {
+      "en": "With 6 Liquid Assets; wait for the last kick",
+      "zh-tw": "6 顆「流動資產」齊了再踢，等最後一腳踹出去",
+      "ja": "「流動資産」6ptで開始し、最後の蹴りまで待つ",
+      "ko": "'유동 자산' 6pt로 시작해 마지막 발차기까지 기다린다"
+     }
+    },
+    {
+     "who": "{chr:边沁}",
+     "do": "绝技",
+     "note": {
+      "en": "Refills all 6 at once",
+      "zh-tw": "直接又滿 6 顆",
+      "ja": "一気に6pt満タンになる",
+      "ko": "한 번에 6pt가 다시 찬다"
+     }
+    },
+    {
+     "who": "{chr:边沁}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Second round",
+      "zh-tw": "接著踢第二輪",
+      "ja": "2回目",
+      "ko": "두 번째"
+     }
+    }
+   ],
+   "note": {
+    "en": "The creator holds the {term:绝技} back while Liquid Assets remain: used with 5 in hand, it adds only 1.",
+    "zh-tw": "創作者手上還有「流動資產」時不急著開{term:绝技}：剩 5 顆就開，等於只補了 1 顆。",
+    "ja": "制作者は「流動資産」が残っている間は{term:绝技}を温存する。5pt残った状態で使うと1ptしか増えないためだという。",
+    "ko": "제작자는 '유동 자산'이 남아 있을 때는 {term:绝技}를 아낀다. 5pt가 남은 채로 쓰면 1pt만 채우는 셈이기 때문이다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 66,
+   "topic": "play",
+   "text": {
+    "en": "The creator stresses that a full bar alone gives the team nothing. After a {term:奇袭技} entry fills Fluffiness, tap {term:技能} for the Boosted Leaping Strike, which gives the team 12% more damage for 50 seconds; with Sweetness full, hold basic attack at the boss, which then takes 15% more damage for 40 seconds.",
+    "zh-tw": "創作者強調，光是條滿了，隊友吃不到增傷。{term:奇袭技}進場攢滿「蓬鬆度」後，還要點一下{term:技能}打出強化躍擊，全隊才有 12% 傷害加深，持續 50 秒；「糖分」也滿了，就對準首領長按普攻，讓牠承受的傷害增加 15%，持續 40 秒。",
+    "ja": "制作者は、ゲージが満タンなだけではチームに効果はないと強調する。{term:奇袭技}で登場して「ふわふわ」が満タンになったら、{term:技能}を押して強化跳び上がり攻撃を出し、チームに50秒間12%のダメージブーストを付ける。「糖分」も満タンなら、ボスに向けて通常攻撃を長押しし、被ダメージを40秒間15%上げる。",
+    "ko": "제작자는 게이지가 가득한 것만으로는 팀이 아무 효과도 얻지 못한다고 강조한다. {term:奇袭技}로 등장해 '폭신함'이 가득 차면 {term:技能}을 눌러 강화 도약 공격을 써야 팀 피해가 50초 동안 12% 증폭된다. '당분'도 가득하면 보스를 향해 일반 공격을 길게 눌러 40초 동안 받는 피해를 15% 늘린다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 119,
+   "topic": "play",
+   "text": {
+    "en": "Without a {term:奇袭技} entry, tap {term:技能} to ride the ball and fill Fluffiness jump by jump: 25 per jump from the second, and 25 more for a tap in the lit part of the dial. The creator's advice is to watch the lit part and let the pointer come to it, not to follow the pointer.",
+    "zh-tw": "沒有觸發{term:奇袭技}時，點{term:技能}坐上提球，靠跳躍攢「蓬鬆度」：從第二跳起每跳 25 點，在轉盤亮區再點一下多 25 點。創作者的訣竅是別追著指針看，盯住亮的那截，等指針自己轉過來。",
+    "ja": "{term:奇袭技}で登場できないときは、{term:技能}でケーキボールに乗り、跳んで「ふわふわ」を溜める。2回目の跳躍から1回25pt、円形ゲージの光る部分で押せばさらに25pt。針を追わずに光る部分を見て、針が来るのを待つのが制作者のコツ。",
+    "ko": "{term:奇袭技}로 등장하지 못했을 때는 {term:技能}으로 케이크볼에 올라타 점프로 '폭신함'을 모은다. 두 번째 점프부터 한 번에 25pt, 회전판의 밝은 구간에서 누르면 25pt가 더해진다. 바늘을 쫓지 말고 밝은 구간을 보며 바늘이 오기를 기다리는 것이 제작자의 요령이다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "reply": "323314061777",
+   "topic": "play",
+   "text": {
+    "en": "For players in simplified mode who cannot hit the dial, the creator's way around it is to wait until the {term:反应釜} is full and enter with {term:奇袭技}: Fluffiness fills at once and one Boosted Leaping Strike gives the bonus, so there is no need to change to classic mode for her.",
+    "zh-tw": "簡化模式按不準轉盤的玩家，創作者教的辦法是等{term:反应釜}滿了再用{term:奇袭技}切她進場：「蓬鬆度」直接滿，接一次強化躍擊就有增傷，不用為了她特意換成經典模式。",
+    "ja": "簡易モードで円形ゲージに合わせられない人に、制作者は{term:反应釜}が満タンになるのを待って{term:奇袭技}で登場させる方法を勧める。「ふわふわ」がすぐ満タンになり、強化跳び上がり攻撃1回で効果が付くので、わざわざクラシックモードに変える必要はないという。",
+    "ko": "간소화 모드에서 회전판을 맞추지 못하는 플레이어에게 제작자는 {term:反应釜}가 가득 찰 때까지 기다렸다가 {term:奇袭技}로 등장시키는 방법을 알려 준다. '폭신함'이 바로 가득 차고 강화 도약 공격 한 번이면 효과가 걸리므로, 굳이 클래식 모드로 바꿀 필요가 없다고 한다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 163,
+   "topic": "play",
+   "text": {
+    "en": "Sweetness takes 40 seconds to fill by itself and builds at 25 per second while she rolls in her 4th basic strike. A few points short with the boss still standing, the creator waits or uses the {term:绝技} meanwhile; if Sweetness has only just run out when the boss is stunned and {chr:厄什栗} is ready, {chr:厄什栗} goes first instead of losing that time to building it.",
+    "zh-tw": "「糖分」自己攢滿要 40 秒，普攻第四段滾動期間每秒能攢 25 點。首領還站著、只差幾點時，創作者會等一下，或趁這時開{term:绝技}；首領已經暈了、{chr:厄什栗}也準備好了，「糖分」卻才剛見底，就先讓{chr:厄什栗}上，不為了攢糖耗掉輸出時間。",
+    "ja": "「糖分」は自然回復だけで満タンまで40秒かかり、通常攻撃4段目で転がる間は毎秒25pt溜まる。ボスが立っていてあと数ptなら、制作者は少し待つか、その間に{term:绝技}を使う。ボスがブレイクして{chr:厄什栗}の準備もできたのに「糖分」が空になったばかりなら、溜めるのに時間を使わず{chr:厄什栗}を先に出す。",
+    "ko": "'당분'은 저절로 가득 차는 데 40초가 걸리고, 일반 공격 4단으로 구르는 동안에는 초당 25pt가 쌓인다. 보스가 서 있고 몇 pt만 모자라면 제작자는 잠깐 기다리거나 그사이 {term:绝技}를 쓴다. 보스가 이미 그로기이고 {chr:厄什栗}도 준비됐는데 '당분'이 막 바닥났다면, 모으느라 시간을 쓰지 않고 {chr:厄什栗}를 먼저 내보낸다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 250,
+   "topic": "play",
+   "text": {
+    "en": "Before bringing her back, the creator asks which of the two effects is missing. The 12% stays on the team through switches; the 15% stays on the enemy the bomb hit, so a new enemy needs a new one. In a pack, aim at the toughest; if they stand apart, gather them with the {term:绝技} first.",
+    "zh-tw": "再切她之前，創作者會先想缺的是哪一份：12% 掛在全隊身上，50 秒內隨便換人都在；15% 掛在被糖果炸彈打中的敵人身上，換了怪就得重新扔。怪扎堆時扔最耐打的那隻，站得散就先開{term:绝技}聚怪。",
+    "ja": "もう一度登場させる前に、制作者はどちらの効果が切れているかを考える。12%はチームに付くので交代しても残り、15%は爆弾が当たった敵に付くので、敵が変われば投げ直す。密集していれば一番硬い敵を狙い、散らばっていれば先に{term:绝技}で集める。",
+    "ko": "다시 내보내기 전에 제작자는 두 효과 중 무엇이 빠졌는지 따져 본다. 12%는 팀에 걸려 교체해도 유지되고, 15%는 폭탄에 맞은 적에게 걸리므로 적이 바뀌면 다시 던져야 한다. 적이 몰려 있으면 가장 단단한 적을 노리고, 흩어져 있으면 먼저 {term:绝技}로 모은다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 284,
+   "key": "小布丁灰姑娘队",
+   "label": {
+    "en": "{chr:厄什栗} team",
+    "zh-tw": "{chr:厄什栗}隊",
+    "ja": "{chr:厄什栗}編成",
+    "ko": "{chr:厄什栗} 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "While the stun is still far off, {chr:法索} holds {term:技能} for the team's ATK, then {chr:馨西亚二世} enters with {term:奇袭技} and adds both effects; {chr:考狄莱} finishes the stun and {chr:厄什栗} attacks.",
+    "zh-tw": "離打暈還早時，{chr:法索}先長按{term:技能}給全隊加攻擊力，{chr:馨西亚二世}再用{term:奇袭技}進場掛上兩份增傷，最後{chr:考狄莱}補到打暈，換{chr:厄什栗}輸出。",
+    "ja": "ブレイクまで間があるうちに、{chr:法索}が{term:技能}長押しでチームの攻撃力を上げ、{chr:馨西亚二世}が{term:奇袭技}で登場して2つの効果を付ける。{chr:考狄莱}がブレイクさせたら{chr:厄什栗}が攻撃する。",
+    "ko": "그로기까지 한참 남았을 때 {chr:法索}가 {term:技能}을 길게 눌러 팀 공격력을 올리고, {chr:馨西亚二世}가 {term:奇袭技}로 등장해 두 효과를 건다. {chr:考狄莱}가 그로기를 마무리하면 {chr:厄什栗}가 공격한다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 326,
+   "key": "小布丁侦探队",
+   "label": {
+    "en": "Detective team",
+    "zh-tw": "偵探隊",
+    "ja": "探偵編成",
+    "ko": "탐정 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "After {chr:馨西亚二世} gathers the enemies, the creator takes a step or two aside so that the Detective's held {term:技能} goes through all of them in one line.",
+    "zh-tw": "{chr:馨西亚二世}聚完怪後，創作者會往旁邊挪兩步，讓所有敵人站在一條線上，偵探再長按{term:技能}一次貫穿。",
+    "ja": "{chr:馨西亚二世}が敵を集めた後、制作者は1、2歩横にずれて敵を一直線上に並べ、探偵の長押し{term:技能}でまとめて貫く。",
+    "ko": "{chr:馨西亚二世}가 적을 모은 뒤, 제작자는 옆으로 한두 걸음 옮겨 적을 한 줄에 세우고 탐정의 길게 누르는 {term:技能}으로 한꺼번에 꿰뚫는다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "team",
+   "at": 351,
+   "key": "小布丁雷可司队",
+   "label": {
+    "en": "{chr:雷可司} team",
+    "zh-tw": "{chr:雷可司}隊",
+    "ja": "{chr:雷可司}編成",
+    "ko": "{chr:雷可司} 팀"
+   },
+   "members": [
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "{chr:劳伦} breaks and {chr:法索} looks after HP. Once the bomb has hit, the creator has {chr:雷可司} spend a full energy bar on two uses of {term:技能} first and refill it with the {term:绝技}.",
+    "zh-tw": "{chr:劳伦}負責壓制，{chr:法索}管血線。掛好糖後，創作者讓{chr:雷可司}先放兩次{term:技能}花掉滿條的怒意，再用{term:绝技}補滿。",
+    "ja": "{chr:劳伦}がブレイク、{chr:法索}がHP管理を担う。爆弾を当てたら、制作者は{chr:雷可司}に満タンのゲージを{term:技能}2回で使わせ、{term:绝技}で補充する。",
+    "ko": "{chr:劳伦}가 브레이크, {chr:法索}가 HP 관리를 맡는다. 폭탄을 맞힌 뒤 제작자는 {chr:雷可司}가 가득 찬 게이지를 {term:技能} 두 번으로 먼저 쓰고 {term:绝技}로 다시 채우게 한다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 389,
+   "motive": [
+    "{motive:午间梦之谜}",
+    "{motive:庆典冷饮之谜}"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}",
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "note": {
+    "en": "The set follows the team's damage: {suit:比银河更早的光} for {chr:厄什栗} or a direct-damage Detective, {suit:降灵的私语} for {chr:雷可司}. Either needs 125% 绝技准备效率 on her and a {term:奇袭技} entry; switching in normally does not trigger it.",
+    "zh-tw": "套裝看隊伍的主要傷害：{chr:厄什栗}或打直傷的偵探用{suit:比银河更早的光}，{chr:雷可司}用{suit:降灵的私语}。兩套都要她自己的絕技準備效率達到 125%，並且放出{term:奇袭技}；普通換人進場不會觸發。",
+    "ja": "セットは編成の主なダメージで選ぶ。{chr:厄什栗}や直接ダメージ型の探偵なら{suit:比银河更早的光}、{chr:雷可司}なら{suit:降灵的私语}。どちらも本人の必殺技エネルギーのチャージ効率125%と{term:奇袭技}の発動が必要で、通常の交代では発動しない。",
+    "ko": "세트는 팀의 주된 피해에 맞춘다. {chr:厄什栗}나 직접 피해형 탐정이면 {suit:比银河更早的光}, {chr:雷可司}라면 {suit:降灵的私语}이다. 둘 다 본인의 필살기 충전 효율 125%와 {term:奇袭技} 발동이 필요하며, 일반 교체로는 발동하지 않는다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 383,
+   "topic": "build",
+   "text": {
+    "en": "The creator levels her until she survives first and thinks of her own damage later: raising {term:普攻} and {term:技能} increases only that, and the team's 12% does not grow with {term:技能} level.",
+    "zh-tw": "創作者建議先把她練到站得住，再考慮個人輸出：升{term:普攻}和{term:技能}只提高她自己的傷害，給全隊的 12% 不會跟著{term:技能}等級漲。",
+    "ja": "制作者は、まず倒されない程度に育て、本人の火力は後回しにするよう勧める。{term:普攻}と{term:技能}を上げても伸びるのは本人のダメージだけで、チームへの12%は{term:技能}レベルでは増えない。",
+    "ko": "제작자는 먼저 버틸 수 있을 만큼 키우고 본인 화력은 나중에 생각하라고 한다. {term:普攻}과 {term:技能}을 올려도 본인 피해만 늘고, 팀에 주는 12%는 {term:技能} 레벨에 따라 커지지 않는다."
+   }
+  },
+  {
+   "source": "manyu-cynthia-ii",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "at": 494,
+   "topic": "build",
+   "text": {
+    "en": "The creator finds her worth building at {dupe:0}. {dupe:1} doubles the bomb's effect to 30%, but it still has to be thrown; from {dupe:2} the {term:绝技} applies it too, so the bomb can be saved while the Boosted Leaping Strike is still needed.",
+    "zh-tw": "創作者認為她{dupe:0}就能練。{dupe:1}讓糖果炸彈的易傷從 15% 變成 30%，但還是得把糖扔出去；到{dupe:2}，{term:绝技}打中也會掛上，可以省下那顆糖，強化躍擊則仍要記得打。",
+    "ja": "制作者は{dupe:0}でも育てる価値があるとする。{dupe:1}で爆弾の被ダメージ上昇が15%から30%になるが、投げる必要は残る。{dupe:2}からは{term:绝技}でも付与されるので爆弾を省けるが、強化跳び上がり攻撃は引き続き必要だという。",
+    "ko": "제작자는 {dupe:0}에서도 키울 만하다고 본다. {dupe:1}이면 폭탄의 받는 피해 증가가 15%에서 30%가 되지만 여전히 던져야 한다. {dupe:2}부터는 {term:绝技}로도 걸리므로 폭탄을 아낄 수 있고, 강화 도약 공격은 그래도 써야 한다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 82,
+   "topic": "play",
+   "text": {
+    "en": "The creator fits {chr:厄什栗}'s {term:技能} between {chr:考狄莱}'s 4th basic strike and her {term:蓄力攻击}: switch during the upward cut, tap {term:技能}, switch straight back and hold basic attack. {chr:厄什栗} keeps firing off the field and builds heat meanwhile; the shots need 25 Vengeful Flame.",
+    "zh-tw": "創作者在{chr:考狄莱}的第四段普攻和{term:蓄力攻击}之間塞進{chr:厄什栗}的{term:技能}：趁她往上挑的那一下切人，點{term:技能}後馬上切回，長按普攻。{chr:厄什栗}下場後會繼續掃射、攢熱能；掃射要有 25 點「復仇之火」。",
+    "ja": "制作者は{chr:考狄莱}の通常攻撃4段目と{term:蓄力攻击}の間に{chr:厄什栗}の{term:技能}を挟む。斬り上げの瞬間に交代して{term:技能}を押し、すぐ戻って通常攻撃を長押しする。{chr:厄什栗}は控えに戻っても撃ち続け、熱エネルギーを溜める。掃射には「復讐の炎」が25pt要る。",
+    "ko": "제작자는 {chr:考狄莱}의 일반 공격 4단과 {term:蓄力攻击} 사이에 {chr:厄什栗}의 {term:技能}을 끼워 넣는다. 위로 베어 올리는 순간 교체해 {term:技能}을 누르고 바로 돌아와 일반 공격을 길게 누른다. {chr:厄什栗}는 필드를 떠난 뒤에도 계속 쏘며 열에너지를 모은다. 난사에는 '복수의 불꽃' 25pt가 필요하다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 115,
+   "topic": "play",
+   "text": {
+    "en": "To learn it, the creator suggests leaving {chr:厄什栗}'s {term:技能} out at first: only switch out on the 4th strike, switch back and hold basic attack until the chainsaw comes out reliably. If {chr:考狄莱} starts again from her 1st strike, you probably came back too late.",
+    "zh-tw": "剛開始練，創作者建議先省掉{chr:厄什栗}的{term:技能}：第四段起跳切出去、馬上切回、長按普攻，先練到能穩定接出電鋸，再加上那一下。切回來後{chr:考狄莱}從第一段打起，多半是回來晚了。",
+    "ja": "練習の始めは{chr:厄什栗}の{term:技能}を省くよう制作者は勧める。4段目で交代し、すぐ戻って通常攻撃を長押しし、チェーンソーに安定してつながるようになってから足す。戻った{chr:考狄莱}が1段目から始めるなら、たいてい戻るのが遅い。",
+    "ko": "처음 연습할 때는 {chr:厄什栗}의 {term:技能}을 빼라고 제작자는 권한다. 4단에서 교체했다가 바로 돌아와 일반 공격을 길게 눌러 전기톱이 안정적으로 이어지면 그때 더한다. 돌아온 {chr:考狄莱}가 1단부터 시작하면 대개 늦게 돌아온 것이다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 148,
+   "topic": "play",
+   "text": {
+    "en": "If the chainsaw cuts once and stops, check Chainsaw Speed: 40 gives one cut, while both cuts and the flying blade need 80. At {dupe:0} it drops once she stops attacking, so the creator advises going above 80 before you switch out.",
+    "zh-tw": "電鋸只鋸一下就停，先看「鏈鋸轉速」：40 點只有一段切割，要 80 點才有兩段加飛鋸。{dupe:0}停手後轉速會慢慢掉，創作者建議切人前多攢一點，別卡著 80 點。",
+    "ja": "チェーンソーが1回で止まるなら「チェーンソー回転数」を確認する。40ptでは斬撃1回だけで、2回の斬撃と飛ぶ刃には80pt要る。{dupe:0}では攻撃をやめると下がっていくため、制作者は80ptちょうどではなく多めに溜めてから交代するよう勧める。",
+    "ko": "전기톱이 한 번만 베고 멈추면 '체인소 회전수'를 확인한다. 40pt면 한 번만 베고, 두 번 베기와 날아가는 톱날에는 80pt가 필요하다. {dupe:0}에서는 공격을 멈추면 서서히 떨어지므로 제작자는 80pt에 딱 맞추지 말고 넉넉히 모은 뒤 교체하라고 한다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 189,
+   "topic": "play",
+   "text": {
+    "en": "With {chr:考狄莱}'s {term:反应釜} full, the same switch brings {chr:厄什栗} in with her {term:奇袭技}, a flying kick. The creator does not wait for her to land: go back to {chr:考狄莱} at once and hold basic attack as before. The kick uses up that {term:反应釜} energy, so it will not come every time.",
+    "zh-tw": "{chr:考狄莱}的{term:反应釜}滿了，同一個切人時機會讓{chr:厄什栗}用{term:奇袭技}飛踢進場。創作者不等她落地就切回{chr:考狄莱}，照樣長按普攻接電鋸。這一腳會用掉攢好的{term:反应釜}能量，所以不是每次切都有。",
+    "ja": "{chr:考狄莱}の{term:反应釜}が満タンなら、同じタイミングの交代で{chr:厄什栗}が{term:奇袭技}の飛び蹴りで登場する。制作者は着地を待たずに{chr:考狄莱}へ戻り、同じように通常攻撃を長押しする。蹴りで{term:反应釜}エネルギーを使うため、毎回は出ない。",
+    "ko": "{chr:考狄莱}의 {term:反应釜}가 가득하면 같은 타이밍의 교체로 {chr:厄什栗}가 {term:奇袭技}인 날아차기로 등장한다. 제작자는 착지를 기다리지 않고 바로 {chr:考狄莱}로 돌아와 똑같이 일반 공격을 길게 누른다. 이 발차기는 모아 둔 {term:反应釜} 에너지를 쓰므로 매번 나오지는 않는다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 267,
+   "topic": "play",
+   "text": {
+    "en": "The trick the creator recommends to every {chr:考狄莱} player: once the {term:蓄力攻击} starts, keep basic attack held, switch to the next character, and only then let go. She finishes the cuts and the flying blade off the field; letting go first often cuts them short. On a phone, hold with the thumb and tap the portrait with another finger.",
+    "zh-tw": "創作者推薦所有{chr:考狄莱}玩家都學這招：{term:蓄力攻击}開始後按住普攻不放，先切到下一個角色再鬆手，她會在場下把切割和飛鋸打完；先鬆手再切人，後面的切割容易斷。手機上用拇指按住普攻，另一根手指點頭像。",
+    "ja": "制作者が{chr:考狄莱}を使う全員に勧めるコツ。{term:蓄力攻击}が始まったら通常攻撃を押したまま次のキャラクターに交代し、それから指を離す。すると残りの斬撃と飛ぶ刃を控えで出し切る。先に離すと途切れやすい。スマートフォンでは親指で押したまま、別の指でアイコンを押す。",
+    "ko": "제작자가 모든 {chr:考狄莱} 사용자에게 권하는 요령이다. {term:蓄力攻击}이 시작되면 일반 공격을 누른 채 다음 캐릭터로 교체하고 그다음에 손을 뗀다. 그러면 남은 베기와 날아가는 톱날을 필드 밖에서 마저 끝낸다. 먼저 손을 떼면 끊기기 쉽다. 휴대폰에서는 엄지로 누른 채 다른 손가락으로 초상화를 누른다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 393,
+   "topic": "play",
+   "text": {
+    "en": "The full sequence is not needed every time. When the enemy is about to be stunned and {chr:厄什栗} has enough heat and her {term:绝技}, the creator skips the shots in between: start the {term:蓄力攻击}, then switch to {chr:厄什栗} and use the {term:绝技}.",
+    "zh-tw": "不用每次都打完整套。敵人的暈眩條快滿、{chr:厄什栗}的熱能夠了、{term:绝技}也好了，創作者就省掉中間那幾槍：直接長按普攻，鋸上以後切{chr:厄什栗}開{term:绝技}。",
+    "ja": "毎回すべてを行う必要はない。敵がブレイク寸前で、{chr:厄什栗}の熱エネルギーと{term:绝技}が揃っていれば、制作者は途中の射撃を省き、{term:蓄力攻击}を始めたら{chr:厄什栗}に交代して{term:绝技}を使う。",
+    "ko": "매번 전체 연계를 할 필요는 없다. 적이 곧 그로기에 빠지고 {chr:厄什栗}의 열에너지와 {term:绝技}가 준비됐다면, 제작자는 중간 사격을 생략하고 {term:蓄力攻击}을 시작한 뒤 {chr:厄什栗}로 교체해 {term:绝技}를 쓴다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "rotation",
+   "at": 345,
+   "variant": {
+    "en": "Two turns for {chr:厄什栗} in one chainsaw combo",
+    "zh-tw": "一套電鋸裡{chr:厄什栗}上場兩次",
+    "ja": "チェーンソー1セット中に{chr:厄什栗}が2回登場",
+    "ko": "전기톱 한 세트 동안 {chr:厄什栗} 두 번 등장"
+   },
+   "steps": [
+    {
+     "who": "{chr:考狄莱}",
+     "do": "普攻*4",
+     "note": {
+      "en": "Switch out during the upward cut of the 4th strike",
+      "zh-tw": "第四段往上挑時切人",
+      "ja": "4段目の斬り上げ中に交代",
+      "ko": "4단의 올려베기 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能",
+     "note": {
+      "en": "Switch back at once",
+      "zh-tw": "點完馬上切回",
+      "ja": "すぐに戻る",
+      "ko": "바로 돌아간다"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Switch while still holding, then let go",
+      "zh-tw": "按住不放直接切人，切過去再鬆手",
+      "ja": "押したまま交代してから離す",
+      "ko": "누른 채로 교체한 뒤 손을 뗀다"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "note": {
+      "en": "Stays and attacks while the saw blades finish",
+      "zh-tw": "留在場上接著輸出，鋸片會自己打完",
+      "ja": "場に残って攻撃を続け、その間に刃が当たる",
+      "ko": "필드에 남아 공격을 이어 가고, 그동안 톱날이 마저 공격한다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "rotation",
+   "at": 411,
+   "variant": {
+    "en": "With {chr:馨西亚二世}, two {term:奇袭技} in a row",
+    "zh-tw": "加上{chr:馨西亚二世}，連續兩次{term:奇袭技}",
+    "ja": "{chr:馨西亚二世}入り、{term:奇袭技}を2連続",
+    "ko": "{chr:馨西亚二世} 포함, {term:奇袭技} 2연속"
+   },
+   "steps": [
+    {
+     "who": "{chr:考狄莱}",
+     "do": "普攻*4",
+     "note": {
+      "en": "Switch out during the upward cut of the 4th strike",
+      "zh-tw": "第四段往上挑時切人",
+      "ja": "4段目の斬り上げ中に交代",
+      "ko": "4단의 올려베기 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Her {term:反应釜} fills during this",
+      "zh-tw": "這時她的{term:反应釜}剛好攢滿",
+      "ja": "この間に{term:反应釜}が満タンになる",
+      "ko": "이때 {term:反应釜}가 가득 찬다"
+     }
+    },
+    {
+     "who": "{chr:馨西亚二世}",
+     "do": "奇袭技入场",
+     "note": {
+      "en": "Uses {chr:考狄莱}'s energy; her own {term:反应釜} is already full",
+      "zh-tw": "用的是{chr:考狄莱}的能量；她自己的{term:反应釜}本來就是滿的",
+      "ja": "{chr:考狄莱}のエネルギーを使う。自身の{term:反应釜}は既に満タン",
+      "ko": "{chr:考狄莱}의 에너지를 쓴다. 자신의 {term:反应釜}는 이미 가득 차 있다"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "奇袭技入场"
+    }
+   ],
+   "note": {
+    "en": "This run shows the double {term:奇袭技}. In a real fight, if {chr:馨西亚二世}'s team bonus is not up, the creator has her use the Boosted Leaping Strike before leaving; if the enemy is already down and {chr:馨西亚二世}'s {term:反应釜} is far from full, switch to {chr:厄什栗} without waiting for the kick.",
+    "zh-tw": "這段主要示範連續{term:奇袭技}。實戰中{chr:馨西亚二世}的全隊增傷還沒掛上，創作者會先補強化躍擊再走；敵人已經倒地、{chr:馨西亚二世}的{term:反应釜}還差很多，就直接切{chr:厄什栗}輸出，不為了那一腳乾等。",
+    "ja": "これは{term:奇袭技}2連続の実演。実戦で{chr:馨西亚二世}のチーム強化が付いていなければ、制作者は強化跳び上がり攻撃を出してから交代する。敵がすでに倒れていて{chr:馨西亚二世}の{term:反应釜}が満タンに程遠いなら、蹴りを待たずに{chr:厄什栗}へ交代する。",
+    "ko": "이 연계는 {term:奇袭技} 2연속 시연이다. 실전에서 {chr:馨西亚二世}의 팀 강화가 걸려 있지 않다면 제작자는 강화 도약 공격을 쓰고 나서 교체한다. 적이 이미 쓰러졌는데 {chr:馨西亚二世}의 {term:反应釜}가 한참 모자라면 발차기를 기다리지 않고 {chr:厄什栗}로 교체한다."
+   }
+  },
+  {
+   "source": "manyu-cordelia",
+   "subject": "cordelia",
+   "kind": "tip",
+   "reply": "323825818769",
+   "topic": "build",
+   "text": {
+    "en": "If {chr:考狄莱} is there only to stun and overlap, the creator replied, level 40 with the passive and 击破增势 unlocked is enough at first, and the main damage dealer comes first. Later, raise her {term:普攻}, then her {term:绝技}.",
+    "zh-tw": "創作者回覆，{chr:考狄莱}只拿來打暈眩、合軸的話，前期拉到 40 級，把被動和擊破增勢點出來就夠，資源優先給主 C；後面有餘力再補她的輸出，先升{term:普攻}，其次{term:绝技}。",
+    "ja": "制作者の返信では、{chr:考狄莱}をブレイクと動作の重ね合わせだけに使うなら、序盤はレベル40でパッシブと击破增势を解放すれば足り、素材はメイン火力を優先する。余裕ができたら{term:普攻}、次に{term:绝技}を上げる。",
+    "ko": "제작자는 {chr:考狄莱}를 그로기와 동작 겹치기 용도로만 쓴다면 초반에는 40레벨에 패시브와 击破增势만 열면 충분하고 재료는 메인 딜러에게 먼저 주라고 답했다. 여유가 생기면 {term:普攻}, 그다음 {term:绝技}를 올린다."
+   }
   }
  ]
 }

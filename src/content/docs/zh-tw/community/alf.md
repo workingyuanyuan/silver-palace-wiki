@@ -1,11 +1,11 @@
 ---
 title: "阿芙攻略"
-description: "15 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "16 份 Bilibili 玩家攻略對阿芙的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Alf guide"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、卡比恶灵的 15 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-29 讀取）"
+appliesTo: "1.0 版本，創作者體驗服；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、卡比恶灵的 16 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-29 讀取）"
 lastVerified: 2026-12-29
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -35,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-19）"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
@@ -103,6 +105,10 @@ sources:
 |  | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 作為4星，她的本性提升有限，不過4星獲取難度也低，只要玩得夠久總能點滿本性 6。 |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 建議 | 創作者不建議為了[阿芙](/zh-tw/characters/alf/)去抽[紅薔薇](/zh-tw/characters/red-rose/)，除非你是[灰姑娘](/zh-tw/characters/cinderella/)玩家：試算的期望值只高一點點，這個位置帶本性 5的[古科](/zh-tw/characters/gucia/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)或[摩戈](/zh-tw/characters/morgane/)都可以。 |
 
 ## 等級、技能與本性
 
@@ -191,6 +197,19 @@ sources:
 | --- | --- |
 | 技巧 | 動機推薦秩序與罰之謎，次選鏡中你我之謎，其他動機只有70%左右的水平；開荒期有能用的先用著，想培養好她還是建議搞一個秩序與罰之謎。 |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 動機 | 秩序與罰之謎 |
+| 套裝 | 生命偽像 |
+| 催化劑 | 濃硝酸 |
+| 啟示 | 直到死亡分離我們 |
+| 備註 | 創作者選這個催化劑是為了求穩，因為燃燒的諧振效應「極溫」只打一下。 |
+
+|  | 南边道友TEIO (2026-12-16) |
+| --- | --- |
+| 技巧 | 創作者在置頂留言說，[阿芙](/zh-tw/characters/alf/)基本必帶秩序與罰之謎：紙面上和下位動機的差距已經很明顯，而且她的諧振效應只打一下，諧振暴擊倍率高，實戰中多暴擊一次就容易超出試算的期望值。 |
+| 技巧 | 創作者回覆，[阿芙](/zh-tw/characters/alf/)即使帶了雷可司的專屬動機，也不適合穿服務與保護：部件詞條給的是電激傷害加成，她用不上。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | 動機 | 秩序與罰之謎 |
@@ -270,6 +289,19 @@ sources:
 | 成員 | [阿芙](/zh-tw/characters/alf/) + [摩戈](/zh-tw/characters/morgane/) + [汀思黎](/zh-tw/characters/tinsley/)或[考狄萊](/zh-tw/characters/cordelia/) + [菲斯](/zh-tw/characters/feys/)或[法索](/zh-tw/characters/firtho/) |
 | 備註 | 配隊圖上是考狄萊和法索；總覽卡則給出菲斯的配置，並寫壓制角色有汀選汀、無汀用考。卡上的入場順序：摩戈→支援角色→壓制角色→諧振主C。卡上：阿芙：秩序與罰之謎或求知欲之謎、啟示「直到死亡分離我們」、生命偽像，附記詞條諧振暴擊、諧振暴擊倍率、全技能等級、常規攻擊等級；汀思黎：隱密齒輪之謎、啟示「聖騎士之歌」、百年學術累積；考狄萊：青春期之謎、啟示「紅舞鞋」或「奉承與真心」、城市的螺絲；菲斯：小聰明之謎、啟示「鑽石項鍊」、侍從的準則，附記詞條無要求。 |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 理由 | 最後一位帶本性 5的[古科](/zh-tw/characters/gucia/)還是[馨西亞二世](/zh-tw/characters/cynthia-ii/)，創作者算出滑鏟 6 次時是 116.9 萬對 115 萬，差距不大。[馨西亞二世](/zh-tw/characters/cynthia-ii/)啟動快，適合只打一套爆發的競速；要打短軸循環，創作者傾向[古科](/zh-tw/characters/gucia/)，因為[馨西亞二世](/zh-tw/characters/cynthia-ii/)有 40 秒的限制。 |
+| 理由 | 創作者回覆，[考狄萊](/zh-tw/characters/cordelia/)不是必綁的：她的優勢是啟動時間最短、能自由合軸，本性還多給一點增傷，打短軸和競速時表現很好；正常打的話，擊破位換其他任意擊破角色都行。 |
+| 理由 | 創作者認為[摩戈](/zh-tw/characters/morgane/)前中期可以隨便配給[阿芙](/zh-tw/characters/alf/)，養成後收益會下滑：[阿芙](/zh-tw/characters/alf/)帶秩序與罰之謎加濃硝酸已有 91 諧振暴擊，本性 0的[摩戈](/zh-tw/characters/morgane/)給的加成會打折扣。 |
+
+### 滑鏟阿芙雙輔助隊
+
+|  | 南边道友TEIO (2026-12-16) |
+| --- | --- |
+| 成員 | [阿芙](/zh-tw/characters/alf/) + [考狄萊](/zh-tw/characters/cordelia/) + [紅薔薇](/zh-tw/characters/red-rose/) + [古科](/zh-tw/characters/gucia/)或[馨西亞二世](/zh-tw/characters/cynthia-ii/) |
+| 備註 | 創作者用本性 5的古科換下庫拉蒂，算出阿芙個人傷害在滑鏟 6、9、12 次時為 116.9 萬、136.6 萬、158.3 萬。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
 | --- | --- |
 | 技巧 | 創作者回覆說，2 號位換成[汀思黎](/zh-tw/characters/tinsley/)其實也可以，[阿芙](/zh-tw/characters/alf/)配她很不錯。 |
@@ -310,6 +342,13 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | 技巧 | 創作者說她的技能循環一輪略長，適合輪切角色；一輪循環完[灰姑娘](/zh-tw/characters/cinderella/)又有絕技，再切回去爆發。 |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 技巧 | 創作者滑鏟流的核心，是把 6 發連續射擊換成 6 次滑鏟射擊。以技能 13 級計，一次滑鏟的諧振累積（72.9% 對 14.35%）、絕技回能和反應釜能量都約等於連射 5 發；從空槽算起，6 次滑鏟能結算 4 次諧振效應，連射 6 發一次都結算不了。 |
+| 技巧 | 創作者提醒，[考狄萊](/zh-tw/characters/cordelia/)站場放技能很容易把體力用光，這時切[阿芙](/zh-tw/characters/alf/)，子彈滿了也沒體力滑鏟。要麼把[考狄萊](/zh-tw/characters/cordelia/)的流程往前挪，留時間回體力，要麼讓兩人穿插著打。 |
+| 技巧 | 創作者平時推薦一輪滑鏟 9 次：先鏟 6 次，接幾下普攻攢子彈、回體力，再補 3 次，站場 13.7 秒。趕時間就鏟 6 次便走（9.5 秒）；要打 12 次，則在開絕技之後把第二套普攻打完，再鏟 6 次（16.16 秒）。 |
+| 理由 | 創作者以本性 6的[阿芙](/zh-tw/characters/alf/)帶[考狄萊](/zh-tw/characters/cordelia/)、[紅薔薇](/zh-tw/characters/red-rose/)、[庫拉蒂](/zh-tw/characters/gratia/)試算，[阿芙](/zh-tw/characters/alf/)一套的個人傷害：連射 6 發 74.7 萬，滑鏟 6 次 101.7 萬、9 次 121.6 萬、12 次 140.8 萬。 |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
 | --- | --- |

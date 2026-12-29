@@ -1,12 +1,12 @@
 ---
 title: "红蔷薇攻略"
-description: "7 份 Bilibili 玩家攻略对红蔷薇的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "8 份 Bilibili 玩家攻略对红蔷薇的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Red Rose guide"
   - "紅薔薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "1.0 版本，创作者体验服；春风满马、绝不是dd、树池来了、I啊对对对I、葫闹、黑礼服え、卡比恶灵的 7 份攻略（Bilibili，2026-12-12 至 2026-12-27 发布，2026-12-14、2026-12-26、2026-12-27、2026-12-29 读取）"
+appliesTo: "1.0 版本，创作者体验服；春风满马、绝不是dd、树池来了、南边道友TEIO、I啊对对对I、葫闹、黑礼服え、卡比恶灵的 8 份攻略（Bilibili，2026-12-12 至 2026-12-27 发布，2026-12-14、2026-12-26、2026-12-27、2026-12-29 读取）"
 lastVerified: 2026-12-29
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：春风满马 2026-12-12、绝不是dd 2026-12-12。"
 sources:
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？（Bilibili，I啊对对对I，2026-12-22）"
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili，葫闹，2026-12-24）"
@@ -100,6 +102,13 @@ sources:
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | 技巧 | 低投入就能提供增益，专属动机可以往后放。 |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 动机 | 血洗礼之谜 |
+| 套装 | 群花与命运 |
+| 启示 | 红舞鞋 |
+| 备注 | 用于滑铲流阿芙队里的红蔷薇。 |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
 | --- | --- |

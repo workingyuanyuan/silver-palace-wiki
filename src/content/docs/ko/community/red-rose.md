@@ -1,12 +1,12 @@
 ---
 title: "붉은 장미 공략"
-description: "Bilibili 플레이어 공략 7건의 붉은 장미 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 8건의 붉은 장미 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Red Rose guide"
   - "紅薔薇攻略"
   - "红蔷薇攻略"
   - "レッドローズ攻略"
-appliesTo: "1.0 버전, 크리에이터 체험 서버; 春风满马, 绝不是dd, 树池来了, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵의 공략 7건(Bilibili, 2026-12-12~2026-12-27 게시, 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29 확인)"
+appliesTo: "1.0 버전, 크리에이터 체험 서버; 春风满马, 绝不是dd, 树池来了, 南边道友TEIO, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵의 공략 8건(Bilibili, 2026-12-12~2026-12-27 게시, 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29 확인)"
 lastVerified: 2026-12-29
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 春风满马 2026-12-12, 绝不是dd 2026-12-12이다."
 sources:
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1wcCfzfE8Y/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？ (Bilibili, I啊对对对I, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
@@ -100,6 +102,13 @@ sources:
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
 | --- | --- |
 | 팁 | 적은 투자로도 버프를 줄 수 있고, 전용 동기는 나중으로 미뤄도 된다. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 동기 | 피의 세례 수수께끼 |
+| 세트 | 꽃들과 운명 |
+| 깨달음 | 红舞鞋 |
+| 비고 | 슬라이딩 알프 팀의 붉은 장미 기준. |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
 | --- | --- |
