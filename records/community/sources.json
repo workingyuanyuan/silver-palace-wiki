@@ -687,6 +687,57 @@
    "server": "unknown",
    "version": "1.0",
    "conditions": "零本性。"
+  },
+  {
+   "id": "kabieling-all-builds",
+   "creator": "卡比恶灵",
+   "platform": "Bilibili",
+   "title": "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！",
+   "url": "https://www.bilibili.com/video/BV1ic2jzzEaW/",
+   "published": "2026-12-27",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "配装图：默认本性0、动机共感1，附记等级类+3、其余5级；每队每轮处决一次，交给输出位。灰姑娘试算：固定队友增益，敌防1300。",
+   "note": "20人配装图与乘区图在置顶评论 324403817089。创作者说明：与自己先前攻略不同处，以本期为准。"
+  },
+  {
+   "id": "changfeng-rex",
+   "creator": "长风ei",
+   "platform": "Bilibili",
+   "title": "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！",
+   "url": "https://www.bilibili.com/video/BV1GvSbz1EaA/",
+   "published": "2026-12-25",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "0本性雷可司。",
+   "note": "创作者回复：视频录制于法索修复之后。"
+  },
+  {
+   "id": "heilifu-red-rose",
+   "creator": "黑礼服え",
+   "platform": "Bilibili",
+   "title": "【白银之城】全网最全！红蔷薇前瞻评测，灰姑娘玩家到底要不要抽？竟然不是火队专辅？!",
+   "url": "https://www.bilibili.com/video/BV1on27zyEuS/",
+   "published": "2026-12-27",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "前瞻分析：红蔷薇的数据取自民间wiki，并非最终上线版本；配队试算固定0+1厄什栗与考狄莱，比较直伤。",
+   "note": "创作者称角色上线后会另做详细评测。"
+  },
+  {
+   "id": "manyu-feys",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】菲斯第二轮只开枪不出盾？半管慵懒也够用！6分钟掌握开盾、双雷与推箱技巧！",
+   "url": "https://www.bilibili.com/video/BV1oBULzGEwe/",
+   "published": "2026-12-19",
+   "read": "2026-12-29",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "零本性。"
   }
  ]
 }

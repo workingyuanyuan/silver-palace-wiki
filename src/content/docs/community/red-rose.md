@@ -1,13 +1,13 @@
 ---
 title: "Red Rose guide"
-description: "Player advice on Red Rose from 5 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Red Rose from 7 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "紅薔薇攻略"
   - "红蔷薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "Version 1.0, creator preview server; 5 guides by 春风满马, 绝不是dd, 树池来了, I啊对对对I, 葫闹 (Bilibili, published 2026-12-12 to 2026-12-24; read 2026-12-14, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, creator preview server; 7 guides by 春风满马, 绝不是dd, 树池来了, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 春风满马, 2026-12-12, 绝不是dd, 2026-12-12."
 sources:
   - title: "【白银之城】入坑教科书全面指南！零基础全系统入坑解析！系统介绍  卡池解析 角色介绍 玩法解析 (Bilibili, 春风满马, 2026-12-12)"
@@ -20,6 +20,10 @@ sources:
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
+  - title: "【白银之城】全网最全！红蔷薇前瞻评测，灰姑娘玩家到底要不要抽？竟然不是火队专辅？! (Bilibili, 黑礼服え, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1on27zyEuS/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -36,6 +40,11 @@ sources:
 | --- | --- |
 | Tip | Asked whether a heavily invested [Red Rose](/characters/red-rose/) could be the main DPS, the creator replied that she cannot really: even at 本性 6 with a maxed signature Motive her own damage stays far behind [Cinderella](/characters/cinderella/) at 本性 0 with hers. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| Reason | The creator sees [Red Rose](/characters/red-rose/) as an all-round damage support, not one reserved for Ignis teams: the team-wide 20% damage boost and 60% crit DMG serve any direct-damage main DPS, and only 10% Ignis damage is tied to the element. [Cinderella](/characters/cinderella/) is still the best match. |
+| Reason | The creator expects [Red Rose](/characters/red-rose/) to hold value well: the main buffs fit many teams, and even if a stronger all-round support arrives, a second team or an Ignis team still has a place for them. |
+
 ## Pulls
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
@@ -49,6 +58,12 @@ sources:
 | Advice | The creator tells free-to-play and light spenders to take a single [Red Rose](/characters/red-rose/) and stop, since only 本性 6 changes much. |
 | Advice | The creator's pull order: [Cinderella](/characters/cinderella/) herself, then [Red Rose](/characters/red-rose/) herself, then [Cinderella](/characters/cinderella/)'s 本性 1 and signature Motive, then her 本性 2, then [Red Rose](/characters/red-rose/)'s signature Motive, which is worth at least as much as her 本性 1. |
 | Advice | If you own [Cinderella](/characters/cinderella/) at 本性 0 with her signature Motive and can afford one more 5★, the creator prefers [Red Rose](/characters/red-rose/) to 本性 1; if [Cinderella](/characters/cinderella/) is already at 本性 1, going to 本性 2 adds more than [Red Rose](/characters/red-rose/) does. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| Advice | The creator recommends pulling [Red Rose](/characters/red-rose/), above all for players with [Cinderella](/characters/cinderella/), though having [Cinderella](/characters/cinderella/) is not required. The signature Motive is not essential: when short of resources, take only the character and use The Snow White Mystery. |
+| Tip | On copies, the creator values 本性 1, which raises the team's Ignis damage bonus from 10% to 30%, and 本性 2, whose 10% DEF ignore helps any team. |
+| Tip | The creator finds little use in 本性 3 and 本性 4, which raise a support's own damage. The team crit rate of 本性 5 is worth 0 to a fully built [Cinderella](/characters/cinderella/) with the signature Motive, already at 101%, but suits teams short of crit rate, such as the Detective's. |
 
 ## Level, skills and copies
 
@@ -76,6 +91,10 @@ sources:
 | 本性 6 | +21.24% · +55.27% |
 | Measured against | Expected team damage against the level below / against 本性 0. Cinderella at 本性 0, Red Rose, Firtho and Cordelia at 本性 2, Cinderella and Red Rose with their signature Motive; level 80 fully built against a level 110 enemy, calculated before Red Rose's release |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| Skill priority | Passive Skill |
+
 ## Motives and gear
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
@@ -99,6 +118,33 @@ sources:
 | Gear set | Flora and Fate |
 | Epiphanies | 红舞鞋 |
 | Note | The equipment used in the creator's calculation; the creator finds that she does not depend on her signature Motive. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| Motive | The Bloodbath Mystery, The Snow White Mystery |
+| Gear set | Flora and Fate |
+| Epiphanies | 红舞鞋, 神父与面包贼 |
+| Substats | 百分比攻击、小攻击 |
+| Note | The creator says every Skill except the passive can stay unlevelled, since levels do not change the buffs. The Ivory Tower Mystery at refinement 3 or above can replace The Snow White Mystery. |
+
+| Item | Gain: 黑礼服え (2026-12-27) |
+| --- | --- |
+| The Bloodbath Mystery | 约5% |
+| Measured against | The Snow White Mystery, in the creator's calculation for Cinderella, Cordelia, Cynthia II and Red Rose under ideal buffs |
+
+|  | 黑礼服え (2026-12-27) |
+| --- | --- |
+| Tip | The creator thinks 红舞鞋 can probably reach its three stacks through the roses that Ultimate leaves behind, but wants to test it. If it cannot, give 红舞鞋 to [Cordelia](/characters/cordelia/) and 神父与面包贼 to [Red Rose](/characters/red-rose/). |
+| Tip | The creator calls the build finished once ATK passes 2,000, which gives the team the full 60% crit DMG. Ultimate charge efficiency is worth keeping if it turns up but not worth chasing. |
+| Tip | In a [Cinderella](/characters/cinderella/) team, where ATK buffs are already diluted, the creator thinks the crit DMG of The Pre-Argent Light may beat Flora and Fate; but its pieces give no ATK, so 2,000 is harder to reach. To keep it simple, farm Flora and Fate. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Bloodbath Mystery |
+| Gear set | Flora and Fate |
+| Epiphanies | 红舞鞋, 神父与面包贼 |
+| Substats | 攻击补到 2000；差 85 以内可补固定攻击；缺大招再补效率 |
+| Note | The creator prefers 红舞鞋 when supporting Alf. With Cinderella, three stacks are hard to reach, so 神父与面包贼 can take its place for crit DMG. |
 
 ## Teams and rotations
 
@@ -134,6 +180,16 @@ sources:
 | Reason | Starting from [Cinderella](/characters/cinderella/) at 本性 0 with her signature Motive and [Cynthia II](/characters/cynthia-ii/), the creator's table puts team damage at +33.78% when a 本性 0 [Red Rose](/characters/red-rose/) without her signature Motive replaces [Cynthia II](/characters/cynthia-ii/), against +28.99% for [Cinderella](/characters/cinderella/)'s 本性 1. |
 | Reason | For two more 5★ from the same start, the table gives +77.84% for [Cinderella](/characters/cinderella/) at 本性 2 with [Cynthia II](/characters/cynthia-ii/), and +70.20% for [Cinderella](/characters/cinderella/) at 本性 1 with [Red Rose](/characters/red-rose/) instead of [Cynthia II](/characters/cynthia-ii/). |
 | Reason | Fielding [Red Rose](/characters/red-rose/) and [Cynthia II](/characters/cynthia-ii/) together in place of [Cordelia](/characters/cordelia/) raises damage per rotation, but the creator allows 35 seconds for it instead of 30, so with the same number of 5★ copies its damage per second ends up below the team that keeps [Cordelia](/characters/cordelia/) and drops [Cynthia II](/characters/cynthia-ii/); a faster rotation could reverse that. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| Reason | In the creator's table of [Cinderella](/characters/cinderella/) and [Cordelia](/characters/cordelia/) teams, [Cynthia II](/characters/cynthia-ii/) with [Red Rose](/characters/red-rose/) ranks first (100%). [Red Rose](/characters/red-rose/) with [Gratia](/characters/gratia/) reaches 93.13%, and the best team without [Red Rose](/characters/red-rose/), [Cynthia II](/characters/cynthia-ii/) with [Gratia](/characters/gratia/), 68.83%. [Red Rose](/characters/red-rose/) carries the signature Motive in these figures. |
+| Tip | The creator's table favours dropping the survival slot, but whether [Cinderella](/characters/cinderella/) then still gets one Ultimate per rotation has to be tested. Replacing only [Cynthia II](/characters/cynthia-ii/) already gains more than 20% in the creator's estimate. |
+| Tip | The creator also names two other teams: the Detective, [Tinsley](/characters/tinsley/), [Red Rose](/characters/red-rose/) and a survival character; and [Alf](/characters/alf/), [Morgane](/characters/morgane/), [Red Rose](/characters/red-rose/) and a survival character. The Detective gets nothing from the Ignis bonus, and [Alf](/characters/alf/)'s Resonance damage nothing from the crit DMG. |
+
+|  | 黑礼服え (2026-12-27) |
+| --- | --- |
+| Rotation | Tactical Assault entry → Skill → Charged Attack → Ultimate → switch. Judging from the preview stream, the creator expects this to take 3 to 4 seconds, not counting the time stop of Ultimate. |
 
 ## How to play
 

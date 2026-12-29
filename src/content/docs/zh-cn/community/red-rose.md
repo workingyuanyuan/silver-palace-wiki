@@ -1,13 +1,13 @@
 ---
 title: "红蔷薇攻略"
-description: "5 份 Bilibili 玩家攻略对红蔷薇的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "7 份 Bilibili 玩家攻略对红蔷薇的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Red Rose guide"
   - "紅薔薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "1.0 版本，创作者体验服；春风满马、绝不是dd、树池来了、I啊对对对I、葫闹的 5 份攻略（Bilibili，2026-12-12 至 2026-12-24 发布，2026-12-14、2026-12-26、2026-12-27 读取）"
-lastVerified: 2026-12-27
+appliesTo: "1.0 版本，创作者体验服；春风满马、绝不是dd、树池来了、I啊对对对I、葫闹、黑礼服え、卡比恶灵的 7 份攻略（Bilibili，2026-12-12 至 2026-12-27 发布，2026-12-14、2026-12-26、2026-12-27、2026-12-29 读取）"
+lastVerified: 2026-12-29
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：春风满马 2026-12-12、绝不是dd 2026-12-12。"
 sources:
   - title: "【白银之城】入坑教科书全面指南！零基础全系统入坑解析！系统介绍  卡池解析 角色介绍 玩法解析（Bilibili，春风满马，2026-12-12）"
@@ -20,6 +20,10 @@ sources:
     url: https://www.bilibili.com/video/BV1n7SKzfE9U/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili，葫闹，2026-12-24）"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
+  - title: "【白银之城】全网最全！红蔷薇前瞻评测，灰姑娘玩家到底要不要抽？竟然不是火队专辅？!（Bilibili，黑礼服え，2026-12-27）"
+    url: https://www.bilibili.com/video/BV1on27zyEuS/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## 定位与评价
@@ -36,6 +40,11 @@ sources:
 | --- | --- |
 | 技巧 | 被问到高投入的[红蔷薇](/zh-cn/characters/red-rose/)能否当主C，创作者回复不太能：即使本性 6加满突破专属动机，自身输出仍远低于本性 0加专属动机的[灰姑娘](/zh-cn/characters/cinderella/)。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| 理由 | 创作者认为[红蔷薇](/zh-cn/characters/red-rose/)是泛用增伤辅助，不是燃烧队专辅：全队 20% 伤害加深与 60% 暴伤能辅助任意直伤主C，只有 10% 燃烧伤害限定属性；最适配的主C仍是[灰姑娘](/zh-cn/characters/cinderella/)。 |
+| 理由 | 创作者看好[红蔷薇](/zh-cn/characters/red-rose/)的保值率：主要增益很泛用，就算之后出了更强的泛用辅助，也只是从一队退到二队，或专门辅助燃烧队。 |
+
 ## 抽取
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
@@ -49,6 +58,12 @@ sources:
 | 建议 | 创作者认为零课和微课玩家抽[红蔷薇](/zh-cn/characters/red-rose/)本体即可，因为她只有本性 6的提升较大。 |
 | 建议 | 创作者建议的抽取顺序：[灰姑娘](/zh-cn/characters/cinderella/)本体＞[红蔷薇](/zh-cn/characters/red-rose/)本体＞[灰姑娘](/zh-cn/characters/cinderella/)的本性 1和专属动机＞[灰姑娘](/zh-cn/characters/cinderella/)的本性 2＞[红蔷薇](/zh-cn/characters/red-rose/)的专属动机≥[红蔷薇](/zh-cn/characters/red-rose/)的本性 1。 |
 | 建议 | 已有本性 0加专属动机的[灰姑娘](/zh-cn/characters/cinderella/)、只能再抽一个五星时，创作者认为抽[红蔷薇](/zh-cn/characters/red-rose/)优于补本性 1；如果[灰姑娘](/zh-cn/characters/cinderella/)已是本性 1，补到本性 2的提升比[红蔷薇](/zh-cn/characters/red-rose/)大。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| 建议 | 创作者推荐抽[红蔷薇](/zh-cn/characters/red-rose/)，有[灰姑娘](/zh-cn/characters/cinderella/)的玩家最合适，没有也能抽。专属动机不是刚需，资源紧张时只补角色本体，带白雪公主之谜即可。 |
+| 技巧 | 本性方面，创作者看重本性 1和本性 2：本性 1把全队燃烧伤害加成从 10% 提高到 30%，本性 2让全队无视 10% 防御，哪队都能用。 |
+| 技巧 | 创作者认为本性 3、本性 4只加强辅助自身的伤害，意义不大；本性 5给全队的暴击率，对练满、带专属动机而已有 101% 暴击率的[灰姑娘](/zh-cn/characters/cinderella/)是 0 提升，适合侦探这类还缺暴击率的队伍。 |
 
 ## 等级、技能与本性
 
@@ -76,6 +91,10 @@ sources:
 | 本性 6 | +21.24% · +55.27% |
 | 比较基准 | 整队期望伤害，前者对比上一阶，后者对比本性 0。本性 0灰姑娘、红蔷薇、本性 2法索与考狄莱，两名五星都带专属动机；80 级练度全满，敌方 110 级，红蔷薇上线前测算 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| 技能加点顺序 | 被动技能 |
+
 ## 动机与装备
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
@@ -99,6 +118,33 @@ sources:
 | 套装 | 群花与命运 |
 | 启示 | 红舞鞋 |
 | 备注 | 这是创作者拉表时采用的配置；创作者认为她不绑定专属动机。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| 动机 | 血洗礼之谜、白雪公主之谜 |
+| 套装 | 群花与命运 |
+| 启示 | 红舞鞋、神父与面包贼 |
+| 副属性 | 百分比攻击、小攻击 |
+| 备注 | 创作者说除被动技能外全部可以不加点，因为加点不影响增伤。象牙塔之谜达到 3 阶以上时，也可以替换白雪公主之谜。 |
+
+| 项目 | 收益：黑礼服え (2026-12-27) |
+| --- | --- |
+| 血洗礼之谜 | 约5% |
+| 比较基准 | 白雪公主之谜；创作者以灰姑娘、考狄莱、馨西亚二世、红蔷薇在理想增益下试算 |
+
+|  | 黑礼服え (2026-12-27) |
+| --- | --- |
+| 技巧 | 创作者推测，绝技生成的玫瑰花大概率能让「红舞鞋」叠满三层，但仍要实测；真吃不满，就让[考狄莱](/zh-cn/characters/cordelia/)带「红舞鞋」，[红蔷薇](/zh-cn/characters/red-rose/)带「神父与面包贼」。 |
+| 技巧 | 创作者的毕业标准：攻击力堆过 2000，全队就能吃满 60% 暴伤。绝技充能的词条刷到就留，不必强求。 |
+| 技巧 | 在[灰姑娘](/zh-cn/characters/cinderella/)队里攻击加成已稀释得很严重，创作者认为比银河更早的光的暴伤可能胜过群花与命运；但它的散件不给攻击，更难堆到 2000。不想折腾就直接刷群花与命运。 |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| 动机 | 血洗礼之谜 |
+| 套装 | 群花与命运 |
+| 启示 | 红舞鞋、神父与面包贼 |
+| 副属性 | 攻击补到 2000；差 85 以内可补固定攻击；缺大招再补效率 |
+| 备注 | 创作者的选法：辅助阿芙优先「红舞鞋」；辅助灰姑娘时难以叠满三层，可换「神父与面包贼」补暴击伤害。 |
 
 ## 配队与出招顺序
 
@@ -134,6 +180,16 @@ sources:
 | 理由 | 以本性 0加专属动机的[灰姑娘](/zh-cn/characters/cinderella/)带[馨西亚二世](/zh-cn/characters/cynthia-ii/)为基准，创作者的表中，用本性 0、无专属动机的[红蔷薇](/zh-cn/characters/red-rose/)换下[馨西亚二世](/zh-cn/characters/cynthia-ii/)，整队伤害 +33.78%；补[灰姑娘](/zh-cn/characters/cinderella/)的本性 1则是 +28.99%。 |
 | 理由 | 同样的基准再投入两个五星：本性 2[灰姑娘](/zh-cn/characters/cinderella/)带[馨西亚二世](/zh-cn/characters/cynthia-ii/)是 +77.84%，本性 1[灰姑娘](/zh-cn/characters/cinderella/)以[红蔷薇](/zh-cn/characters/red-rose/)换下[馨西亚二世](/zh-cn/characters/cynthia-ii/)是 +70.20%（创作者的表）。 |
 | 理由 | 让[红蔷薇](/zh-cn/characters/red-rose/)与[馨西亚二世](/zh-cn/characters/cynthia-ii/)同队、换下[考狄莱](/zh-cn/characters/cordelia/)，一轮总伤更高，但创作者把循环估为 35 秒而非 30 秒，同样的五星数量下，每秒伤害因此低于保留[考狄莱](/zh-cn/characters/cordelia/)、换下[馨西亚二世](/zh-cn/characters/cynthia-ii/)的队伍；若手法能加速，则有机会反超。 |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1on27zyEuS/) (2026-12-27) |
+| --- | --- |
+| 理由 | 创作者试算[灰姑娘](/zh-cn/characters/cinderella/)＋[考狄莱](/zh-cn/characters/cordelia/)的队伍：[馨西亚二世](/zh-cn/characters/cynthia-ii/)＋[红蔷薇](/zh-cn/characters/red-rose/)最高（100%），[红蔷薇](/zh-cn/characters/red-rose/)＋[库拉蒂](/zh-cn/characters/gratia/)是 93.13%；没有[红蔷薇](/zh-cn/characters/red-rose/)的最高队伍是[馨西亚二世](/zh-cn/characters/cynthia-ii/)＋[库拉蒂](/zh-cn/characters/gratia/)，68.83%。[红蔷薇](/zh-cn/characters/red-rose/)均带专属动机。 |
+| 技巧 | 创作者的表里，换掉 4 号生存位是理论最优，但换掉后[灰姑娘](/zh-cn/characters/cinderella/)能不能一轮一次绝技还得实测；就算只替换[馨西亚二世](/zh-cn/characters/cynthia-ii/)，创作者估计也有 20% 以上的差距。 |
+| 技巧 | 创作者另外列出两队：侦探＋[汀思黎](/zh-cn/characters/tinsley/)＋[红蔷薇](/zh-cn/characters/red-rose/)＋生存位，以及[阿芙](/zh-cn/characters/alf/)＋[摩戈](/zh-cn/characters/morgane/)＋[红蔷薇](/zh-cn/characters/red-rose/)＋生存位。侦探吃不到燃烧增伤，[阿芙](/zh-cn/characters/alf/)的谐振伤害吃不到暴伤。 |
+
+|  | 黑礼服え (2026-12-27) |
+| --- | --- |
+| 出招顺序 | 奇袭技入场 → 技能 → 蓄力攻击 → 绝技 → 切人。创作者依前瞻直播的演示估计，去除绝技时停后约 3～4 秒就能完成。 |
 
 ## 操作
 

@@ -1,13 +1,13 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 21 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え, 长风ei, 南边道友TEIO (Bilibili, published 2026-12-12 to 2026-12-19; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, creator preview server; 21 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 黑礼服え, 长风ei, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -50,6 +50,8 @@ sources:
     url: https://www.bilibili.com/video/BV1taUqzdETK/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -122,6 +124,10 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
 | Reason | The creator calls her a general damage support who fits the fourth slot of any team, whether the direct-damage teams of the Detective and [Cinderella](/characters/cinderella/) or the Resonance teams of [Alf](/characters/alf/) and [Rex](/characters/rex/), and warns against playing her as the main DPS just because she is 5★. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Reason | In the creator's calculation, adding [Cynthia II](/characters/cynthia-ii/) at 本性 0 to a fully built Detective and [Susan](/characters/susan/) raises the Detective's damage per rotation by 27.23%, against 15.62% for [Feys](/characters/feys/) at 本性 6 and 10.98% at most for [Firtho](/characters/firtho/) at 本性 6. |
 
 ## Pulls
 
@@ -260,6 +266,14 @@ sources:
 | Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Duplicity Mystery, The Festival Drinks Mystery, The Fatuity Mystery |
 | Gear set | Born With a Silver Spoon |
 | Epiphanies | 变虫记 |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Daydream Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记, 银中剑 |
+| Substats | 缺大招补效率；补直伤可留全技能等级 |
+| Note | The creator uses 变虫记 in teams of mixed elements. A Alba team can take 银中剑, which adds 12% Alba damage when Ultimate hits. |
 
 ## Teams and rotations
 

@@ -1,12 +1,12 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 15 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Feys from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -37,8 +37,12 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】菲斯第二轮只开枪不出盾？半管慵懒也够用！6分钟掌握开盾、双雷与推箱技巧！ (Bilibili, 漫语-倾心, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1oBULzGEwe/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -96,6 +100,10 @@ sources:
 | --- | --- |
 | Reason | The creator says she gives the whole team shields and skill charge efficiency (技能积攒效率). |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Reason | The creator warns that a Detective, [Feys](/characters/feys/), Detective, [Susan](/characters/susan/) cycle runs past 50 seconds by the creator's timing, against about 47 with [Firtho](/characters/firtho/). Most buffs last 50 seconds, so they can run out. |
+
 ## Pulls
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -126,6 +134,14 @@ sources:
 | --- | --- |
 | Skill priority | Passive (点满) > 绝技准备效率 (点满) |
 | 本性 | 本性 2, 本性 5 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Skill |
+
+|  | 漫语-倾心 (2026-12-19) |
+| --- | --- |
+| Tip | The creator points out that at 本性 0 the shield restores no HP: the healing players see on others comes from 本性 1, and 本性 2 adds 10% ATK for the team. |
 
 ## Motives and gear
 
@@ -178,13 +194,20 @@ sources:
 | Epiphanies | 钻石项链 |
 | Substats | 绝技准备效率 |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
+| --- | --- |
+| Motive | The Clever Tricks Mystery |
+| Gear set | Retainer's Code |
+| Substats | 防御力百分比 |
+| Note | The creator picks these for a thicker shield, and says to unlock the passive too. For the team ATK of the set, enter with Tactical Assault first, then shield; if the enemy's first hit is about to land, shield at once instead. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Wild Ones Mystery |
-| Gear set | Born With a Silver Spoon |
-| Catalyst | Wolframite, Green Vitriol, Lotus Agate |
-| Epiphanies | 再见，骑士时代 |
-| Note | In the Detective's team, in place of Firtho. |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链, 神父与面包贼 |
+| Substats | 全技能等级 + 技能等级 + 防御% + 固定防御 |
+| Note | If Ultimate is not ready in time, the creator trades flat DEF for Ultimate charge efficiency, which costs about 2.6% of the Stress Relief shield. Beside the Detective, once shield and energy are enough, 神父与面包贼 adds crit DMG instead. |
 
 ## Teams and rotations
 
@@ -238,6 +261,17 @@ sources:
 | --- | --- |
 | Rotation | basic attack string; Ultimate → Skill (She enters her aiming state); hold basic attack (Hold basic attack until every bullet is spent); Standard Attack → switch (One more basic attack and you can switch straight out) |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator picks between the two survival characters by how you die: [Firtho](/characters/firtho/) heals back the HP lost bit by bit over a long fight, while [Feys](/characters/feys/) puts up a shield in advance when one combo from full HP would down you before [Firtho](/characters/firtho/) can come in. |
+
+### Detective team with Feys
+
+|  | 漫语-倾心 (2026-12-19) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
+| Note | The creator's order: Feys shields first, Susan uses Ultimate for the team's Gravitas damage bonus, Cordelia stuns the enemy, and the Detective comes in once it is down. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Tip | When [Firtho](/characters/firtho/) is needed in a [Cinderella](/characters/cinderella/) team, the creator puts [Feys](/characters/feys/) in her place beside the Detective. The rotation stays easy, but start-up takes about 10 seconds and the cycle is much slower than with [Firtho](/characters/firtho/). |
@@ -265,3 +299,11 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls her a general survival support who enters on Reactor energy, fires her Skill shots, uses her Ultimate and switches out. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
+| --- | --- |
+| Tip | With a full Languor bar, the creator taps Skill, then holds basic attack until the Stress Relief slam gives the team its shield, and switches out only after the shield bar appears. Tapping Skill again in the shooting state ends it with no shield. |
+| Tip | The creator finds a Tactical Assault entry the easiest way to shield from the second rotation on, since it refills Languor. With both bars empty and no Tactical Assault, use basic attacks before Skill: four fill the bar, and three (75 Languor) are enough if you tap. |
+| Tip | With only half a Languor bar, the creator taps basic attack instead of holding it: six taps turn 60 Languor into a full 120 Snooze, while holding stops at 60. Then let her slam before you leave. |
+| Tip | When an enemy closes in, the creator parries after the third basic attack: the push then costs no Languor, and if the enemy's hit lands during it, it gives 100 Snooze, one tap short of full; pushing too early gives nothing. The creator picks slow-swinging enemies for this, which leave time for the three basic attacks. |
+| Tip | The creator checks two things before shielding again: how much shield is left and how close the enemy is to being stunned. Reshield when the shield is gone and the boss has just got up; if the shield still holds and [Cordelia](/characters/cordelia/) is about to stun the enemy, leave the time to the Detective. |

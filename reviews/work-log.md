@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-29: four more Bilibili guides from the guide watch
+
+- 144 candidates. Taken: BV1ic2jzzEaW (卡比恶灵, builds of all 20 characters), BV1GvSbz1EaA (长风ei, Rex), BV1on27zyEuS (黑礼服え, Red Rose), BV1oBULzGEwe (漫语-倾心, Feys); 62 claims in five languages. 10 declined, one of them from the title and description alone (`records/community/seen.json`); 130 left unrecorded for a later run. No new creator.
+- Claude Opus 5.6 wrote the claims from captions, frames, the charts, the pinned comments and the creators' replies. 卡比恶灵's new builds replace that creator's older gear tables on seven pages, since a page shows a creator's newest guide per part. 黑礼服え's Red Rose figures rest on data from before the character's release.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 62 claims against clips, captions, frames, charts and comments: 56 ok, 6 partly, none wrong. The six reworded, except 雾宁 as the Detective in one team list, which follows the existing records. The three guides concerned (48 claims) read again: 45 ok, 3 partly (that name and two details missing in some languages, both added). After those edits and one from the prose review, 卡比恶灵's and 长风ei's 39 claims read once more, all ok.
+- Prose reader (Claude Sonnet via `claude -p`): 293 units over two runs, one flagged and reworded, none accepted. `pnpm verify` passes.
+
 ## 2026-12-27: four more Bilibili guides from the guide watch
 
 - 111 candidates. Taken: BV14ZSWzsEjA (葫闹, Red Rose and Cinderella), BV1GfUGzwEpo (南边道友TEIO, the Detective and Tinsley), BV1taUqzdETK (长风ei, Cinderella and Gratia), BV1ZpmZzbEWT (漫语-倾心, Firtho); 63 claims on 9 pages in five languages. 10 declined, nine of them from the title and listing alone (`records/community/seen.json`); 97 left unrecorded for a later run. The four creators added to the watch.

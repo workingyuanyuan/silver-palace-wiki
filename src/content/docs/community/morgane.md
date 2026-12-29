@@ -1,12 +1,12 @@
 ---
 title: "Morgane guide"
-description: "Player advice on Morgane from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Morgane from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "摩戈攻略"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -39,6 +39,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -180,6 +182,14 @@ sources:
 |  | 丸子 (2026-12-15) |
 | --- | --- |
 | Tip | The five-star Motive The Little Mermaid Mystery from the shop exchange also works, but the creator notes it needs renown (知名度) level 10, so it is not one to plan on early. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Love and Death Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Substats | 缺大招补效率；补伤害可留全技能等级 |
+| Note | The creator reaches ten stacks of 苦痛 before landing the Charged Attack, for the team's 18% Resonance crit rate. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
 
 ## Teams and rotations
 

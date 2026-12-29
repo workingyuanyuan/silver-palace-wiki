@@ -1,12 +1,12 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 26 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 27 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0, creator preview server; 26 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, 葫闹, 黑礼服え (Bilibili, published 2026-12-12 to 2026-12-25; read 2026-12-14, 2026-12-16, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, creator preview server; 27 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, 葫闹, 黑礼服え (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -61,6 +61,8 @@ sources:
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -204,14 +206,15 @@ sources:
 | Advice | The creator strongly recommends pulling one, also for her tragic backstory and well-shaped character arc. |
 | Advice | If you pulled [Tinsley](/characters/tinsley/) at launch, the creator says you can consider not pulling [Cinderella](/characters/cinderella/), since even pulled she cannot beat [Tinsley](/characters/tinsley/); use [Alf](/characters/alf/) for a second team in the abyss stages (深渊). |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
-| --- | --- |
-| Reason | The creator says high copies are not the huge jump others claim: from 本性 0 with refinement 1 of her signature Motive to 本性 6 with refinement 5, total damage rises by about 100%, or less. |
-
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | Reason | The creator advises against refining The Burning Stone Mystery: a finished build already sits near 101% CRIT Rate, so the added CRIT Rate is wasted, and refinement 1 to 5 adds 19.16% in all. |
 | Tip | If 本性 2 allows a third enhanced Charged Attack in one Ultimate, the creator's figure for it rises to +27.78%; the creator had not tested whether it does. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Reason | In the creator's calculation of one rotation, [Cinderella](/characters/cinderella/) at 本性 6 with refinement 5 of the signature Motive deals 2.73 times her own damage at 本性 0 with refinement 1, and 2.28 times at 本性 6 with refinement 1. That is with teammates' buffs fixed, one Execution per rotation and an enemy DEF of 1,300. |
+| Tip | Asked whether to go for 本性 1, 本性 2 or the signature Motive first, the creator answered the Motive. |
 
 ## Level, skills and copies
 
@@ -359,10 +362,6 @@ sources:
 |  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
 | --- | --- |
 | Skill priority | Passive Skill > Standard Attack > Skill > Ultimate > Tactical Assault |
-
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
-| --- | --- |
-| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
 
 | Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
 | --- | --- |
@@ -580,15 +579,6 @@ sources:
 | --- | --- |
 | Tip | The creator's Reactor chart, for [Cinderella](/characters/cinderella/) and Detective teams alike, starts from the auto-equip button: leave Tiger's Eye on the main DPS, move the other two down to the support, then add Hexogen to the main DPS. That puts Wolframite, Green Vitriol and Lotus Agate on the second character and Asphaltnium and Fluorescent Uranium on the third. |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
-| --- | --- |
-| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Undying Flesh Mystery |
-| Gear set | Embers and Flame |
-| Catalyst | Hexogen, Tiger's Eye |
-| Epiphanies | 灰姑娘 |
-| Substats | 全技能等级→普攻等级→暴击伤害→暴击率/攻击力百分比 |
-| Note | The substat order is the creator's correction in the pinned comment; the charts give other orders. |
-
 | Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
 | --- | --- |
 | The Little Red Riding Hood Mystery | 76.86% · 80.77% |
@@ -627,6 +617,14 @@ sources:
 |  | 黑礼服え (2026-12-25) |
 | --- | --- |
 | Reason | The creator takes Standard Attack level as the fourth substat because Standard Attack makes up 66.2% of her damage, Execution and enhanced Charged Attack included; without an Execution in the loop, ATK% may edge ahead. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Burning Stone Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 全技能等级 + 普攻等级 + 普通双暴 |
+| Note | With Gratia in the team and the Motive at refinement 5, the creator finds crit rate and ATK% worth about the same. |
 
 ## Teams and rotations
 

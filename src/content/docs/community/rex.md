@@ -1,12 +1,12 @@
 ---
 title: "Rex guide"
-description: "Player advice on Rex from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Rex from 19 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "雷可司攻略"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -43,6 +43,10 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV1GvSbz1EaA/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -170,6 +174,14 @@ sources:
 | --- | --- |
 | Tip | If you get [Rex](/characters/rex/) from the beginner banner (新手池), the creator says you can raise him without a second thought. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Skill priority | Passive Skill > Skill > Ultimate > Standard Attack > Tactical Assault |
+
+|  | 长风ei (2026-12-25) |
+| --- | --- |
+| Tip | The creator replied that 本性 1 and 本性 2 improve the loop: at 本性 1, Tactical Assault refills the whole energy bar, and at 本性 2, Skill costs none of it, once every 10 seconds. |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -235,6 +247,21 @@ sources:
 | Gear set | To Serve and Protect |
 | Epiphanies | 魔犬的诅咒, 雷霆之击 |
 | Note | The creator calls either Epiphanies fine: in the creator's test the clear took 2:41 with 魔犬的诅咒 and 2:42 with 雷霆之击. For the set, wear one that adds Resonance crit multiplier. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Motive | The Ordinance Mystery, The Doppelganger Mystery, The Peter Pan Mystery, The Hunted Hunter Mystery, The Unsung Merit Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
+| Substats | 谐振暴击、谐振倍率、全技能等级、攻击% |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Ordinance Mystery |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
+| Substats | 谐振双暴 + 全技能等级，第四条攻击% ≈ 普攻等级 |
+| Note | The creator picks Standard Attack level over ATK% when Rex performs the Execution and team buffs already add about 18% ATK or more throughout, and ATK% when a teammate does. If Resonance crit rate is still full without its substat, take both. |
 
 ## Teams and rotations
 
@@ -343,6 +370,15 @@ sources:
 | Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) or [Morgane](/characters/morgane/) |
 | Note | Lorin first for the suppression slot (压制位), Grimm as support, and the last slot filled by an all-round support such as Feys, Firtho or Morgane. |
 
+### Low-cost Rex team, 30-second loop
+
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Members | [Rex](/characters/rex/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) + [Firtho](/characters/firtho/) |
+| Note | The creator overlaps Rex's and Lorin's moves, since both need many long actions. The creator plays this loop with Firtho as they are after the fix. |
+| Opening | Lorin: Ultimate → Skill; Skill → Standard Attack ×2; Lorin: hold Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Firtho: hold Skill → Ultimate → Dodge → Standard Attack ×4 (Fills the Reactor); Grimm: Tactical Assault entry; Skill → Standard Attack ×2; Lorin: Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Grimm: Skill ×2 → Ultimate (After the second Skill has thrown its ball); Lorin: Tactical Assault entry → Skill → hold Skill (Fills the enemy's break bar); Tactical Assault entry → Skill → Execution (Enhanced; use the Execution after its last hit to skip the recovery); Skill ×2 → Ultimate → Skill → Standard Attack ×3; Skill (Enhanced, once the energy bar is nearly full) |
+| Loop | Firtho: Tactical Assault entry; Lorin: Ultimate → Skill (Use Ultimate during Firtho's Tactical Assault); Skill → Standard Attack ×2; Lorin: hold Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Firtho: hold Skill → Ultimate (Skip Ultimate if it is not ready); Grimm: Tactical Assault entry; Skill → Standard Attack ×2; Lorin: Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Grimm: Skill ×2 → Ultimate; Lorin: Tactical Assault entry → Skill (In the video Tactical Assault already breaks the enemy, so the held Skill comes later); Tactical Assault entry → Skill → Execution (Enhanced; Lorin's held Skill fits in meanwhile, and the Execution follows the last hit); Skill ×2 → Ultimate → Skill → Standard Attack ×3; Skill (Enhanced, once the energy bar is nearly full) |
+
 ## How to play
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
@@ -363,3 +399,8 @@ sources:
 | Tip | The creator uses his Ultimate to link back into the Skill-and-Standard Attack loop: finish a combo, use Ultimate, and go again once his resources are full. |
 | Tip | The creator says his Tactical Assault mainly serves to trigger the damage bonus of his signature Motive. |
 | Tip | The creator calls rage (怒意) his core resource: once it is full, chain Skill into Standard Attack for multi-hit damage while turning the anomaly bar for multi-hit bursts. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Tip | At 本性 0 the creator needs two enhanced Skill per rotation to fill the Reactor, which takes 6 core energy: Tactical Assault gives 1 and Ultimate 2, and the other 3 come from three rounds of Skill plus three basic attacks. |
+| Tip | To avoid pressing the wrong character's Skill, the creator keeps the button held after [Rex](/characters/rex/)'s Skill: switching to [Lorin](/characters/lorin/) after two basic attacks, or to [Firtho](/characters/firtho/) after the third, then releases their held Skill at once. If overlapping with [Lorin](/characters/lorin/) is too hard, finishing the third basic attack first costs about 1 second. |

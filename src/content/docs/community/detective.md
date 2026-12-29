@@ -1,13 +1,13 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 24 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 24 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-22; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, creator preview server; 25 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -58,6 +58,8 @@ sources:
     url: https://www.bilibili.com/video/BV1BRSFzuEGq/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -286,12 +288,13 @@ sources:
 | Reason | The reason given for the three pieces: part of the four-piece bonus of Queen's Divine Right needs more than 50% CRIT Rate, which is hard to reach; by the creator's calculation the swap comes out ahead. |
 | Tip | To keep 莫戈街惨案 up, the creator replied, make sure the Detective keeps entering with Tactical Assault, for example by filling the Reactor with [Susan](/characters/susan/) and switching over. |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Doppelganger Mystery |
 | Gear set | Queen's Divine Right |
-| Catalyst | Limestone, Hexogen |
-| Epiphanies | 莫戈街惨案 |
+| Epiphanies | 最后一叶, 莫戈街惨案 |
+| Substats | 全技能等级 + 普通双暴 + 攻击% |
+| Note | The creator wears three pieces of the set and a crit rate piece in slot 4. 最后一叶 is for steady single-target fights in the Firtho rotation, where a Skill hit puts 悲观 on the enemy and keeps it there; if you switch targets too often to keep it up, the creator uses 莫戈街惨案 for the time being. |
 
 ## Teams and rotations
 

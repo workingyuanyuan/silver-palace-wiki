@@ -1,13 +1,13 @@
 ---
 title: "Argos guide"
-description: "Player advice on Argos from 10 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Argos from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "爾閣攻略"
   - "尔阁攻略"
   - "アーガス攻略"
   - "아르고스 공략"
-appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -30,6 +30,8 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -117,6 +119,14 @@ sources:
 | Epiphanies | 丰草区的理发师 |
 | Substats | 绝技准备效率 |
 | Note | Motives: any except The Hunting Eye Mystery. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Festival Drinks Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 丰草区的理发师 |
+| Substats | 缺大招补效率；补伤害可留全技能等级 |
+| Note | The creator has Argos deal Glacies damage from off the field to raise the team's ATK, 4% a stack and at most three stacks. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
 
 ## Teams and rotations
 

@@ -34938,6 +34938,1423 @@
     "ja": "制作者の返信では、長押し{term:技能}の最初の回復が出たらすぐメインに交代してよい。その後12秒の継続回復は控えのキャラにも届く。",
     "ko": "제작자는 길게 누른 {term:技能}의 첫 회복이 들어오면 바로 메인 딜러로 교체해도 된다고 답했다. 이어지는 12초 지속 회복은 대기 중인 캐릭터에게도 적용된다."
    }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "detective",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:镜中你我之谜}"
+   ],
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "revelation": [
+    "最后一叶",
+    "莫戈街惨案"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 普通双暴 + 攻击%"
+   },
+   "note": {
+    "en": "The creator wears three pieces of the set and a crit rate piece in slot 4. 最后一叶 is for steady single-target fights in the {chr:法索} rotation, where a {term:技能} hit puts 悲观 on the enemy and keeps it there; if you switch targets too often to keep it up, the creator uses 莫戈街惨案 for the time being.",
+    "zh-tw": "創作者只穿三件套裝，4 號位改選暴擊率。「最後一葉」用在{chr:法索}輪椅軸、持續打單體時，靠{term:技能}命中後掛上「悲觀」；頻繁轉火、難以維持「悲觀」的話，創作者用「莫戈街慘案」過渡。",
+    "ja": "制作者はセットを3部位にとどめ、4番目の部位は会心率を選ぶ。「最后一叶」は{chr:法索}入りのローテーションで単体を攻撃し続け、{term:技能}の命中で付く「悲观」を維持できる場合向け。標的を頻繁に変えて維持しにくいなら、つなぎに「莫戈街惨案」を使う。",
+    "ko": "제작자는 세트를 3부위만 쓰고 4번 부위는 치명타 확률을 고른다. \"最后一叶\"은 {chr:法索} 로테이션으로 단일 적을 계속 때려 {term:技能} 적중으로 걸리는 \"悲观\"을 유지할 때 쓰고, 대상을 자주 바꿔 유지하기 어려우면 임시로 \"莫戈街惨案\"을 쓴다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cinderella",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:石中流火之谜}"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 普攻等级 + 普通双暴"
+   },
+   "note": {
+    "en": "With {chr:库拉蒂} in the team and the {term:动机} at refinement 5, the creator finds crit rate and ATK% worth about the same.",
+    "zh-tw": "創作者註明：配{chr:库拉蒂}、{term:动机}共感 5 時，暴擊率和攻擊力百分比的收益接近。",
+    "ja": "制作者によると、{chr:库拉蒂}と組み{term:动机}が共感5のときは、会心率と攻撃力%の価値がほぼ並ぶ。",
+    "ko": "제작자는 {chr:库拉蒂}와 함께 쓰고 {term:动机} 공감 5일 때 치명타 확률과 공격력%의 가치가 비슷하다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "alf",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:秩序与罚之谜}"
+   ],
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "revelation": [
+    "直到死亡分离我们"
+   ],
+   "stats": {
+    "sub": "谐振双暴 + 全技能等级，第四条攻击%"
+   },
+   "note": {
+    "en": "The creator assumes six slides per rotation. The fourth substat can also be {term:普攻} level if {chr:阿芙} performs the {term:处决}, or {term:技能} level if a teammate does.",
+    "zh-tw": "創作者以一輪六次滑鏟為準。第四條也可以換：自己{term:处决}時選{term:普攻}等級，隊友{term:处决}時選{term:技能}等級。",
+    "ja": "制作者は1周にスライディング6回を前提とする。4つ目のサブステータスは、自分で{term:处决}するなら{term:普攻}レベル、味方がするなら{term:技能}レベルでもよいという。",
+    "ko": "제작자는 한 사이클에 슬라이딩 6회를 전제로 한다. 네 번째 부 능력치는 직접 {term:处决}하면 {term:普攻} 레벨, 팀원이 하면 {term:技能} 레벨로 골라도 된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "bentham",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:办公室之谜}"
+   ],
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "revelation": [
+    "杀死汝爱"
+   ],
+   "stats": {
+    "sub": "谐振双暴 + 全技能等级，第四条普攻等级"
+   },
+   "note": {
+    "en": "The creator prefers {term:普攻} level as the fourth substat when {chr:边沁} performs the {term:处决}; if a teammate does, ATK% can stay.",
+    "zh-tw": "創作者的第四條：自己{term:处决}時優先{term:普攻}等級，隊友{term:处决}時可以留攻擊力百分比。",
+    "ja": "制作者は4つ目のサブステータスに、{chr:边沁}が{term:处决}するなら{term:普攻}レベルを優先し、味方がするなら攻撃力%を残してよいとする。",
+    "ko": "제작자는 네 번째 부 능력치로 {chr:边沁}이 직접 {term:处决}하면 {term:普攻} 레벨을 우선하고, 팀원이 하면 공격력%를 남겨도 된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "rex",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:秩序与罚之谜}"
+   ],
+   "suit": [
+    "{suit:服务与保护}"
+   ],
+   "revelation": [
+    "魔犬的诅咒"
+   ],
+   "stats": {
+    "sub": "谐振双暴 + 全技能等级，第四条攻击% ≈ 普攻等级"
+   },
+   "note": {
+    "en": "The creator picks {term:普攻} level over ATK% when {chr:雷可司} performs the {term:处决} and team buffs already add about 18% ATK or more throughout, and ATK% when a teammate does. If {term:谐振} crit rate is still full without its substat, take both.",
+    "zh-tw": "創作者的第四條：自己{term:处决}、全程加攻約 18% 以上時優先{term:普攻}等級，隊友{term:处决}時優先攻擊力百分比。卸下{term:谐振}暴擊詞條後仍然滿暴的話，兩條一起帶。",
+    "ja": "制作者は、{chr:雷可司}が{term:处决}し攻撃力バフが常時約18%以上あるなら{term:普攻}レベル、味方が{term:处决}するなら攻撃力%を優先する。{term:谐振}会心のサブステータスを外しても会心が最大なら、両方を付ける。",
+    "ko": "제작자는 {chr:雷可司}가 직접 {term:处决}하고 공격력 버프가 내내 약 18% 이상이면 {term:普攻} 레벨을, 팀원이 {term:处决}하면 공격력%를 우선한다. {term:谐振} 치명타 부 능력치를 빼도 치명타가 최대라면 둘 다 챙긴다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "tinsley",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:隐秘齿轮之谜}"
+   ],
+   "suit": [
+    "{suit:百年学术积累}",
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 技能等级 + 破势伤害 + 攻击%"
+   },
+   "note": {
+    "en": "The creator reaches nine stacks of the first set with four shots followed by a full-stack {term:绝技}. If you switch characters too often to reach nine, change to {suit:城市的螺丝}.",
+    "zh-tw": "創作者以四發接滿層{term:绝技}把第一套疊到九層；頻繁切人、湊不齊九層時，可換{suit:城市的螺丝}。",
+    "ja": "制作者は4発の後に最大スタックの{term:绝技}をつなぎ、1つ目のセットを9スタックにする。交代が多く9スタックに届かないなら{suit:城市的螺丝}に替えてよいという。",
+    "ko": "제작자는 네 발 뒤에 최대 중첩 {term:绝技}를 이어 첫 번째 세트를 9중첩까지 쌓는다. 교체가 잦아 9중첩을 못 채우면 {suit:城市的螺丝}로 바꿔도 된다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cordelia",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:繁盛辉光之谜}"
+   ],
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "奉承与真心",
+    "红舞鞋"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 普攻等级 + 破势伤害 + 攻击%"
+   },
+   "note": {
+    "en": "With 奉承与真心, the creator spends stamina before the double saw to raise {el:燃烧} damage by 24%. To support an {el:燃烧} team, 红舞鞋 is the alternative, stacked by the {el:燃烧} damage of {term:绝技}.",
+    "zh-tw": "帶「奉承與真心」時，創作者在打雙鋸前先消耗體力，{el:燃烧}傷害提高 24%；輔助{el:燃烧}隊時可換「紅舞鞋」，用{term:绝技}打出的{el:燃烧}傷害疊層。",
+    "ja": "「奉承与真心」では、制作者は2連のチェーンソーの前にスタミナを消費して{el:燃烧}ダメージを24%上げる。{el:燃烧}編成を支えるなら「红舞鞋」に替え、{term:绝技}の{el:燃烧}ダメージでスタックを溜める。",
+    "ko": "\"奉承与真心\"을 쓸 때 제작자는 이중 전기톱 전에 스태미나를 소모해 {el:燃烧} 피해를 24% 올린다. {el:燃烧} 팀을 보조할 때는 \"红舞鞋\"으로 바꿔 {term:绝技}의 {el:燃烧} 피해로 중첩을 쌓을 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "captain-kaboom",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:小大人之谜}"
+   ],
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "荒岛生存记"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 普攻等级 + 破势伤害 + 攻击%"
+   },
+   "note": {
+    "en": "The creator first applies 死亡之影 with {term:奇袭技}, then stacks {el:辐射} damage with the third-level {term:蓄力攻击}.",
+    "zh-tw": "創作者的用法：先用{term:奇袭技}掛上「死亡之影」，再用三級{term:蓄力攻击}疊{el:辐射}傷害。",
+    "ja": "制作者はまず{term:奇袭技}で「死亡之影」を付け、その後3段階目の{term:蓄力攻击}で{el:辐射}ダメージのスタックを溜める。",
+    "ko": "제작자는 먼저 {term:奇袭技}로 \"死亡之影\"을 걸고, 이어서 3단계 {term:蓄力攻击}으로 {el:辐射} 피해 중첩을 쌓는다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "lorin",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:生死相依之谜}"
+   ],
+   "suit": [
+    "{suit:精英主义}"
+   ],
+   "revelation": [
+    "雷霆之击"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 技能等级 + 破势伤害 + 攻击%"
+   },
+   "note": {
+    "en": "The creator taps {term:技能}, follows {term:绝技} with 银拳, and fills the stacks of 骑士梦 with successful dodges or parries.",
+    "zh-tw": "創作者的用法：短按{term:技能}，開{term:绝技}後接「銀拳」，靠成功的閃避或化解疊滿「騎士夢」。",
+    "ja": "制作者は{term:技能}を短押しし、{term:绝技}の後に「银拳」をつなぎ、回避やパリィの成功で「骑士梦」のスタックを最大まで溜める。",
+    "ko": "제작자는 {term:技能}을 짧게 누르고 {term:绝技} 뒤에 \"银拳\"을 이으며, 회피나 패링 성공으로 \"骑士梦\" 중첩을 가득 채운다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "firtho",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:心跳率之谜}"
+   ],
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 技能等级 + 生命% + 固定生命"
+   },
+   "note": {
+    "en": "If {term:绝技} is not ready in time, the creator trades flat HP for {term:绝技} charge efficiency, which costs about 2.6% of the healing.",
+    "zh-tw": "{term:绝技}跟不上時，創作者把固定生命換成{term:绝技}準備效率，整段治療少約 2.6%。",
+    "ja": "{term:绝技}が間に合わないとき、制作者は固定HPを{term:绝技}のチャージ効率に替える。回復量は合計で約2.6%減る。",
+    "ko": "{term:绝技}가 제때 차지 않으면 제작자는 고정 HP를 {term:绝技} 충전 효율로 바꾼다. 전체 치유량은 약 2.6% 줄어든다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "gratia",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:野家族之谜}"
+   ],
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 技能等级 + 生命% + 固定生命"
+   },
+   "note": {
+    "en": "If {term:绝技} is not ready in time, the creator trades flat HP for {term:绝技} charge efficiency, which costs about 3.0% of a new shield.",
+    "zh-tw": "{term:绝技}跟不上時，創作者把固定生命換成{term:绝技}準備效率，新盾少約 3.0%。",
+    "ja": "{term:绝技}が間に合わないとき、制作者は固定HPを{term:绝技}のチャージ効率に替える。新しく張るシールドは約3.0%減る。",
+    "ko": "{term:绝技}가 제때 차지 않으면 제작자는 고정 HP를 {term:绝技} 충전 효율로 바꾼다. 새 보호막은 약 3.0% 줄어든다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "feys",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:野家族之谜}"
+   ],
+   "suit": [
+    "{suit:侍从的准则}"
+   ],
+   "revelation": [
+    "钻石项链",
+    "神父与面包贼"
+   ],
+   "stats": {
+    "sub": "全技能等级 + 技能等级 + 防御% + 固定防御"
+   },
+   "note": {
+    "en": "If {term:绝技} is not ready in time, the creator trades flat DEF for {term:绝技} charge efficiency, which costs about 2.6% of the Stress Relief shield. Beside the Detective, once shield and energy are enough, 神父与面包贼 adds crit DMG instead.",
+    "zh-tw": "{term:绝技}跟不上時，創作者把固定防禦換成{term:绝技}準備效率，「釋放壓力」的盾少約 2.6%。輔助偵探、盾量和回能都夠時，可換「神父與麵包賊」補暴擊傷害。",
+    "ja": "{term:绝技}が間に合わないとき、制作者は固定防御力を{term:绝技}のチャージ効率に替える。「ストレス発散」のシールドは約2.6%減る。探偵を支える編成でシールドもエネルギーも足りるなら、「神父与面包贼」に替えて会心ダメージを補える。",
+    "ko": "{term:绝技}가 제때 차지 않으면 제작자는 고정 방어력을 {term:绝技} 충전 효율로 바꾼다. \"스트레스 해소\"의 보호막은 약 2.6% 줄어든다. 탐정을 보조하면서 보호막과 에너지가 충분하면 \"神父与面包贼\"으로 바꿔 치명타 피해를 보탤 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "red-rose",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:血洗礼之谜}"
+   ],
+   "suit": [
+    "{suit:群花与命运}"
+   ],
+   "revelation": [
+    "红舞鞋",
+    "神父与面包贼"
+   ],
+   "stats": {
+    "sub": "攻击补到 2000；差 85 以内可补固定攻击；缺大招再补效率"
+   },
+   "note": {
+    "en": "The creator prefers 红舞鞋 when supporting {chr:阿芙}. With {chr:厄什栗}, three stacks are hard to reach, so 神父与面包贼 can take its place for crit DMG.",
+    "zh-tw": "創作者的選法：輔助{chr:阿芙}優先「紅舞鞋」；輔助{chr:厄什栗}時難以疊滿三層，可換「神父與麵包賊」補暴擊傷害。",
+    "ja": "制作者は{chr:阿芙}を支えるなら「红舞鞋」を優先する。{chr:厄什栗}と組むと3スタックに届きにくいため、「神父与面包贼」に替えて会心ダメージを補える。",
+    "ko": "제작자는 {chr:阿芙}를 보조할 때 \"红舞鞋\"을 우선한다. {chr:厄什栗}과 함께하면 3중첩을 채우기 어려우니 \"神父与面包贼\"으로 바꿔 치명타 피해를 보탤 수 있다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "susan",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:死者降灵之谜}"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "少年的烦恼",
+    "神父与面包贼"
+   ],
+   "stats": {
+    "sub": "1200 攻击吃满加成；缺大招再补效率"
+   },
+   "note": {
+    "en": "Below 1,200 ATK, the creator uses 神父与面包贼 for the time being. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "攻擊力不足 1200 時，創作者先用「神父與麵包賊」過渡。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "攻撃力が1200に届かないうちは、制作者は「神父与面包贼」をつなぎに使う。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "공격력이 1200에 못 미치면 제작자는 \"神父与面包贼\"을 임시로 쓴다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:午间梦之谜}"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "变虫记",
+    "银中剑"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补直伤可留全技能等级"
+   },
+   "note": {
+    "en": "The creator uses 变虫记 in teams of mixed elements. A {el:纯化} team can take 银中剑, which adds 12% {el:纯化} damage when {term:绝技} hits.",
+    "zh-tw": "創作者在跨屬性隊用「變蟲記」；{el:纯化}隊可換「銀中劍」，{term:绝技}命中加 12% {el:纯化}傷害。",
+    "ja": "制作者は属性の混ざった編成で「变虫记」を使う。{el:纯化}編成なら「银中剑」に替えられ、{term:绝技}が命中すると{el:纯化}ダメージが12%上がる。",
+    "ko": "제작자는 속성이 섞인 팀에서 \"变虫记\"를 쓴다. {el:纯化} 팀이라면 \"银中剑\"으로 바꿀 수 있으며, {term:绝技}가 적중하면 {el:纯化} 피해가 12% 오른다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "skink",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:异鳞漂泊之谜}"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "卑鄙者的王冠"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补直伤可留全技能等级"
+   },
+   "note": {
+    "en": "The creator uses 卑鄙者的王冠 with two or three {el:辐射} characters alike. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "創作者在雙{el:辐射}、三{el:辐射}隊都用「卑鄙者的王冠」。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "制作者は{el:辐射}が2人でも3人でも「卑鄙者的王冠」を使う。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "제작자는 {el:辐射} 캐릭터가 둘이든 셋이든 \"卑鄙者的王冠\"을 쓴다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "morgane",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:爱与死之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "枯朽之屋的倒塌"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补伤害可留全技能等级"
+   },
+   "note": {
+    "en": "The creator reaches ten stacks of 苦痛 before landing the {term:蓄力攻击}, for the team's 18% {term:谐振} crit rate. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "創作者先疊滿 10 層「苦痛」再讓{term:蓄力攻击}命中，全隊{term:谐振}暴擊增加 18%。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "制作者は「苦痛」を10スタック溜めてから{term:蓄力攻击}を当て、チーム全員の{term:谐振}会心を18%上げる。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "제작자는 \"苦痛\"을 10중첩까지 쌓은 뒤 {term:蓄力攻击}을 적중시켜 팀 전체의 {term:谐振} 치명타를 18% 올린다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "gucia",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:象牙塔之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补伤害可留全技能等级"
+   },
+   "note": {
+    "en": "The creator lists this for a {el:纯化} {term:谐振} team, where holding {term:技能} makes enemies take more {el:纯化} damage. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "創作者的適用條件是{el:纯化}{term:谐振}隊，長按{term:技能}掛{el:纯化}易傷。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "制作者はこれを{el:纯化}の{term:谐振}編成向けとし、{term:技能}長押しで敵の受ける{el:纯化}ダメージを増やす。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "제작자는 이 구성을 {el:纯化} {term:谐振} 팀용으로 적었으며, {term:技能}을 길게 눌러 적이 받는 {el:纯化} 피해를 늘린다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "argos",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:庆典冷饮之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "丰草区的理发师"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补伤害可留全技能等级"
+   },
+   "note": {
+    "en": "The creator has {chr:尔阁} deal {el:凝结} damage from off the field to raise the team's ATK, 4% a stack and at most three stacks. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "創作者讓{chr:尔阁}在後台打{el:凝结}傷害給全隊加攻，每層 4%，最多三層。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "制作者は{chr:尔阁}に控えから{el:凝结}ダメージを与えさせ、チーム全員の攻撃力を1スタック4%、最大3スタック上げる。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "제작자는 {chr:尔阁}가 필드 밖에서 {el:凝结} 피해를 주게 해 팀 전체 공격력을 중첩당 4%, 최대 3중첩까지 올린다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "grimm",
+   "kind": "build",
+   "reply": "324403817089",
+   "motive": [
+    "{motive:庆典冷饮之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "小办事员之死",
+    "人间悲剧"
+   ],
+   "stats": {
+    "sub": "缺大招补效率；补伤害可留全技能等级"
+   },
+   "note": {
+    "en": "With 小办事员之死, the {el:电激} damage of {term:绝技} gives the team 12% ATK; 人间悲剧 is the creator's alternative for raising {chr:雷可司}'s {term:谐振} damage. The set needs 125% {term:绝技} charge efficiency before {term:奇袭技}.",
+    "zh-tw": "帶「小辦事員之死」時，{term:绝技}打出{el:电激}傷害給全隊加 12% 攻擊；想提高{chr:雷可司}的{term:谐振}傷害，創作者說也可選「人間悲劇」。套裝要{term:绝技}準備效率達到 125%，再放{term:奇袭技}。",
+    "ja": "「小办事员之死」では、{term:绝技}の{el:电激}ダメージでチーム全員の攻撃力が12%上がる。{chr:雷可司}の{term:谐振}ダメージを伸ばしたいなら、制作者は「人间悲剧」も選択肢とする。セットは{term:绝技}のチャージ効率を125%にしてから{term:奇袭技}を使う。",
+    "ko": "\"小办事员之死\"은 {term:绝技}의 {el:电激} 피해로 팀 전체 공격력을 12% 올린다. {chr:雷可司}의 {term:谐振} 피해를 높이고 싶다면 제작자는 \"人间悲剧\"도 선택지로 든다. 세트는 {term:绝技} 충전 효율을 125%까지 맞춘 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 46,
+   "topic": "pulls",
+   "text": {
+    "en": "In the creator's calculation of one rotation, {chr:厄什栗} at {dupe:6} with refinement 5 of the signature {term:动机} deals 2.73 times her own damage at {dupe:0} with refinement 1, and 2.28 times at {dupe:6} with refinement 1. That is with teammates' buffs fixed, one {term:处决} per rotation and an enemy DEF of 1,300.",
+    "zh-tw": "創作者試算一輪個人傷害：{chr:厄什栗}{dupe:6}配共感 5 的專屬{term:动机}，是{dupe:0}配共感 1 的 2.73 倍；{dupe:6}配共感 1 則是 2.28 倍。條件為隊友增益固定、每輪{term:处决}一次、敵人防禦 1300。",
+    "ja": "制作者の1周分の試算では、{chr:厄什栗}自身のダメージは{dupe:6}・専用{term:动机}共感5で、{dupe:0}・共感1の2.73倍、{dupe:6}・共感1では2.28倍になる。条件は味方のバフ固定、1周に{term:处决}1回、敵の防御力1300。",
+    "ko": "제작자가 한 사이클을 계산한 결과, {chr:厄什栗}의 개인 피해는 {dupe:6}에 전용 {term:动机} 공감 5일 때 {dupe:0}·공감 1의 2.73배, {dupe:6}·공감 1일 때 2.28배다. 조건은 팀원 버프 고정, 사이클당 {term:处决} 1회, 적 방어력 1300이다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cinderella",
+   "kind": "tip",
+   "reply": "324448962001",
+   "topic": "pulls",
+   "text": {
+    "en": "Asked whether to go for {dupe:1}, {dupe:2} or the signature {term:动机} first, the creator answered the {term:动机}.",
+    "zh-tw": "被問到優先{dupe:1}、{dupe:2}還是專屬{term:动机}，創作者回覆優先專屬{term:动机}。",
+    "ja": "{dupe:1}・{dupe:2}と専用{term:动机}のどれを優先すべきか問われ、制作者は専用{term:动机}と答えている。",
+    "ko": "{dupe:1}, {dupe:2}, 전용 {term:动机} 중 무엇이 먼저냐는 질문에 제작자는 전용 {term:动机}라고 답했다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "cynthia-ii",
+   "kind": "reason",
+   "at": 242,
+   "topic": "role",
+   "text": {
+    "en": "In the creator's calculation, adding {chr:馨西亚二世} at {dupe:0} to a fully built Detective and {chr:梭闪} raises the Detective's damage per rotation by 27.23%, against 15.62% for {chr:菲斯} at {dupe:6} and 10.98% at most for {chr:法索} at {dupe:6}.",
+    "zh-tw": "創作者試算：在練滿的偵探與{chr:梭闪}之外加入{dupe:0}的{chr:馨西亚二世}，偵探一輪傷害提升 27.23%；{dupe:6}的{chr:菲斯}是 15.62%，{dupe:6}的{chr:法索}最多 10.98%。",
+    "ja": "制作者の試算では、育成を終えた探偵と{chr:梭闪}に{dupe:0}の{chr:馨西亚二世}を加えると、探偵の1周のダメージが27.23%上がる。{dupe:6}の{chr:菲斯}は15.62%、{dupe:6}の{chr:法索}は最大10.98%。",
+    "ko": "제작자의 계산으로는 육성을 마친 탐정과 {chr:梭闪}에 {dupe:0} {chr:馨西亚二世}를 더하면 탐정의 사이클당 피해가 27.23% 오른다. {dupe:6} {chr:菲斯}는 15.62%, {dupe:6} {chr:法索}는 최대 10.98%다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "firtho",
+   "kind": "reason",
+   "at": 252,
+   "topic": "role",
+   "text": {
+    "en": "The creator rates {chr:法索} T0 because of the short time on the field. In the creator's calculation beside a fully built Detective and {chr:梭闪}, {chr:法索} at {dupe:0} gives the Detective 2.96% more damage per second than {chr:菲斯} at {dupe:0}; with both at {dupe:6}, {chr:菲斯} leads by 1.19%.",
+    "zh-tw": "創作者把{chr:法索}列為 T0，理由是站場時間短。搭配練滿的偵探與{chr:梭闪}試算：同為{dupe:0}，帶{chr:法索}時偵探的秒傷比帶{chr:菲斯}高 2.96%；同為{dupe:6}，則是{chr:菲斯}領先 1.19%。",
+    "ja": "制作者は{chr:法索}をT0とし、場に出る時間の短さを理由に挙げる。育成を終えた探偵と{chr:梭闪}に加えた試算では、どちらも{dupe:0}なら{chr:法索}入りの方が{chr:菲斯}入りより探偵の秒間ダメージが2.96%高く、どちらも{dupe:6}なら{chr:菲斯}入りが1.19%上回る。",
+    "ko": "제작자는 {chr:法索}를 T0로 두며 필드에 머무는 시간이 짧다는 점을 이유로 든다. 육성을 마친 탐정과 {chr:梭闪}에 더한 계산에서 둘 다 {dupe:0}이면 {chr:法索} 쪽이 {chr:菲斯} 쪽보다 탐정의 초당 피해가 2.96% 높고, 둘 다 {dupe:6}이면 {chr:菲斯} 쪽이 1.19% 앞선다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "feys",
+   "kind": "reason",
+   "at": 274,
+   "topic": "role",
+   "text": {
+    "en": "The creator warns that a Detective, {chr:菲斯}, Detective, {chr:梭闪} cycle runs past 50 seconds by the creator's timing, against about 47 with {chr:法索}. Most buffs last 50 seconds, so they can run out.",
+    "zh-tw": "創作者提醒：偵探、{chr:菲斯}、偵探、{chr:梭闪}這樣一輪，按創作者的計時會超過 50 秒，換成{chr:法索}則約 47 秒；多數增益持續 50 秒，很容易斷掉。",
+    "ja": "制作者は、探偵・{chr:菲斯}・探偵・{chr:梭闪}と回すと計測で50秒を超え、{chr:法索}なら約47秒だと注意する。バフの多くは50秒で切れるため、途切れやすいという。",
+    "ko": "제작자는 탐정, {chr:菲斯}, 탐정, {chr:梭闪} 순으로 돌리면 자신의 측정으로 50초를 넘기며, {chr:法索}로 바꾸면 약 47초라고 주의를 준다. 버프 대부분이 50초 지속이라 끊기기 쉽다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 305,
+   "topic": "gear",
+   "text": {
+    "en": "For the {term:启示} of every main DPS, the creator insists on three substats: all-skill level and the crit pair (normal crit for the Detective and {chr:厄什栗}, {term:谐振} crit for {chr:阿芙}, {chr:边沁} and {chr:雷可司}). The fourth is ATK% or {term:普攻} level.",
+    "zh-tw": "所有主C的{term:启示}，創作者認為有三條詞條一定要帶：全{term:技能}等級加雙暴（偵探、{chr:厄什栗}用普通雙暴，{chr:阿芙}、{chr:边沁}、{chr:雷可司}用{term:谐振}雙暴）；第四條在攻擊力百分比和{term:普攻}等級之間選。",
+    "ja": "メインアタッカーの{term:启示}について、制作者は3つのサブステータスを必須とする。全{term:技能}レベルと会心2種（探偵と{chr:厄什栗}は通常の会心、{chr:阿芙}・{chr:边沁}・{chr:雷可司}は{term:谐振}会心）。4つ目は攻撃力%か{term:普攻}レベルから選ぶ。",
+    "ko": "모든 메인 딜러의 {term:启示}에 대해 제작자는 부 능력치 세 가지를 필수로 꼽는다. 전체 {term:技能} 레벨과 치명타 두 종류(탐정과 {chr:厄什栗}은 일반 치명타, {chr:阿芙}, {chr:边沁}, {chr:雷可司}는 {term:谐振} 치명타)다. 네 번째는 공격력%와 {term:普攻} 레벨 중에서 고른다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 343,
+   "topic": "gear",
+   "text": {
+    "en": "The creator says useful substats differ little from one another in the fourth slot, so one that has already reached a high level can stay; there is no need to chase a perfect finish.",
+    "zh-tw": "創作者說第四條的有效詞條之間差距不大，已經刷到等級夠高的就能用著，不必追求完美畢業。",
+    "ja": "制作者は、4つ目の枠では有効なサブステータス同士の差が小さいので、高いレベルまで上がったものはそのまま使ってよく、完璧を目指す必要はないという。",
+    "ko": "제작자는 네 번째 자리의 유효한 부 능력치끼리는 차이가 크지 않으니 이미 높은 레벨까지 오른 것은 그대로 써도 되며 완벽을 좇을 필요가 없다고 한다."
+   }
+  },
+  {
+   "source": "kabieling-all-builds",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 351,
+   "topic": "gear",
+   "text": {
+    "en": "The creator gives the four suppressors {chr:汀思黎}, {chr:考狄莱}, {chr:咯噔队长} and {chr:劳伦} no crit substats and leaves the {term:处决} to the main DPS. Most supports need no particular substats; {chr:红蔷薇} is the main exception, needing ATK.",
+    "zh-tw": "創作者不給{chr:汀思黎}、{chr:考狄莱}、{chr:咯噔队长}、{chr:劳伦}四位壓制角色帶雙暴，{term:处决}交給主C。輔助大多不挑詞條，主要的例外是需要攻擊力的{chr:红蔷薇}。",
+    "ja": "制作者は制圧役の{chr:汀思黎}・{chr:考狄莱}・{chr:咯噔队长}・{chr:劳伦}に会心を付けず、{term:处决}はメインアタッカーに任せる。サポートの多くはサブステータスを選ばず、主な例外は攻撃力が必要な{chr:红蔷薇}。",
+    "ko": "제작자는 제압 역할인 {chr:汀思黎}, {chr:考狄莱}, {chr:咯噔队长}, {chr:劳伦}에게 치명타 부 능력치를 주지 않고 {term:处决}은 메인 딜러에게 맡긴다. 서포터는 대부분 부 능력치를 가리지 않으며, 주된 예외는 공격력이 필요한 {chr:红蔷薇}다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "build",
+   "at": 14,
+   "motive": [
+    "{motive:秩序与罚之谜}",
+    "{motive:镜中你我之谜}",
+    "{motive:小飞侠之谜}",
+    "{motive:围猎者之谜}",
+    "{motive:功勋之谜}"
+   ],
+   "suit": [
+    "{suit:服务与保护}"
+   ],
+   "revelation": [
+    "魔犬的诅咒"
+   ],
+   "stats": {
+    "sub": "谐振暴击、谐振倍率、全技能等级、攻击%"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ]
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "lorin",
+   "kind": "build",
+   "at": 17,
+   "motive": [
+    "{motive:形式主义之谜}",
+    "{motive:死者降灵之谜}",
+    "{motive:死体苏生之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "suit": [
+    "{suit:精英主义}"
+   ],
+   "revelation": [
+    "小办事员之死"
+   ],
+   "stats": {
+    "sub": "绝技充能效率"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "击破增势"
+    }
+   ],
+   "dupes": [
+    5
+   ]
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "grimm",
+   "kind": "build",
+   "at": 21,
+   "motive": [
+    "{motive:睡美人之谜}",
+    "{motive:闪光灯之谜}",
+    "{motive:假真心之谜}",
+    "{motive:庆典冷饮之谜}",
+    "{motive:糊涂之谜}"
+   ],
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "人间悲剧"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    }
+   ],
+   "dupes": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 25,
+   "motive": [
+    "{motive:心跳率之谜}",
+    "{motive:死体苏生之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "致命之胛"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "dupes": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "tip",
+   "reply": "328057649904",
+   "topic": "build",
+   "text": {
+    "en": "The creator replied that {dupe:1} and {dupe:2} improve the loop: at {dupe:1}, {term:奇袭技} refills the whole energy bar, and at {dupe:2}, {term:技能} costs none of it, once every 10 seconds.",
+    "zh-tw": "創作者回覆說{dupe:1}和{dupe:2}能優化循環：{dupe:1}的{term:奇袭技}會補滿能量條，{dupe:2}的{term:技能}不消耗能量條，每 10 秒一次。",
+    "ja": "制作者は返信で、{dupe:1}と{dupe:2}はループを改善するとしている。{dupe:1}では{term:奇袭技}でゲージが満タンになり、{dupe:2}では10秒に1回{term:技能}がゲージを消費しない。",
+    "ko": "제작자는 {dupe:1}과 {dupe:2}가 루프를 개선한다고 답했다. {dupe:1}은 {term:奇袭技}가 에너지 게이지를 가득 채우고, {dupe:2}는 10초에 한 번 {term:技能}이 게이지를 소모하지 않는다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "tip",
+   "at": 67,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:0} the creator needs two enhanced {term:技能} per rotation to fill the {term:反应釜}, which takes 6 core energy: {term:奇袭技} gives 1 and {term:绝技} 2, and the other 3 come from three rounds of {term:技能} plus three basic attacks.",
+    "zh-tw": "{dupe:0}時，創作者每輪要放兩次強化{term:技能}才能打滿{term:反应釜}，共需 6 點核心能量：{term:奇袭技}給 1 點、{term:绝技}給 2 點，剩下 3 點靠打三回「{term:技能}＋三下普攻」。",
+    "ja": "{dupe:0}では、制作者は{term:反应釜}を満たすために1周で強化{term:技能}を2回使う。必要なコアエネルギーは6で、{term:奇袭技}で1、{term:绝技}で2、残り3は「{term:技能}＋通常攻撃3回」を3セット行って得る。",
+    "ko": "{dupe:0}에서 제작자는 {term:反应釜}를 채우려고 사이클마다 강화 {term:技能}을 두 번 쓴다. 필요한 핵심 에너지는 6으로, {term:奇袭技}가 1, {term:绝技}가 2를 주고 나머지 3은 {term:技能}과 일반 공격 3회를 세 번 반복해 얻는다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "tip",
+   "at": 138,
+   "topic": "play",
+   "text": {
+    "en": "To avoid pressing the wrong character's {term:技能}, the creator keeps the button held after {chr:雷可司}'s {term:技能}: switching to {chr:劳伦} after two basic attacks, or to {chr:法索} after the third, then releases their held {term:技能} at once. If overlapping with {chr:劳伦} is too hard, finishing the third basic attack first costs about 1 second.",
+    "zh-tw": "創作者的防誤觸技巧：{chr:雷可司}放出{term:技能}後一直按住技能鍵，兩下普攻後切{chr:劳伦}、補完第三下後切{chr:法索}，都會直接放出長按{term:技能}。覺得與{chr:劳伦}合軸太難，也可以先打完第三下普攻再切，約慢 1 秒。",
+    "ja": "制作者の誤操作防止策は、{chr:雷可司}の{term:技能}の後もボタンを押し続けること。通常攻撃2回の後に{chr:劳伦}へ、3回目の後に{chr:法索}へ交代すると、すぐ長押し{term:技能}が出る。{chr:劳伦}との重ねが難しければ、3回目の通常攻撃まで打ってから交代してもよく、約1秒遅くなる。",
+    "ko": "제작자는 다른 캐릭터의 {term:技能}을 잘못 누르지 않도록 {chr:雷可司}의 {term:技能} 뒤에도 버튼을 계속 누르고 있는다. 일반 공격 두 번 뒤 {chr:劳伦}으로, 세 번째 뒤 {chr:法索}로 교체하면 길게 누른 {term:技能}이 바로 나간다. {chr:劳伦}과 겹치기가 어렵다면 세 번째 일반 공격까지 마치고 교체해도 되며 약 1초 느려진다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "lorin",
+   "kind": "tip",
+   "at": 92,
+   "topic": "play",
+   "text": {
+    "en": "Beside {chr:雷可司}, the creator breaks the enemy's toughness bar with two held {term:技能} from {chr:劳伦}, 4 points of core energy in all: three {term:技能} and one {term:绝技} per rotation.",
+    "zh-tw": "在{chr:雷可司}隊裡，創作者要{chr:劳伦}打兩次長按{term:技能}來打破敵人的盾條，共需 4 點核心能量，所以每輪打三次{term:技能}加一次{term:绝技}。",
+    "ja": "{chr:雷可司}編成で、制作者は{chr:劳伦}の長押し{term:技能}2回で敵のブレイクゲージを削り切る。必要なコアエネルギーは4なので、1周に{term:技能}3回と{term:绝技}1回を使う。",
+    "ko": "{chr:雷可司} 팀에서 제작자는 {chr:劳伦}의 길게 누르는 {term:技能} 두 번으로 적의 브레이크 게이지를 깬다. 핵심 에너지가 총 4 필요해 사이클마다 {term:技能} 세 번과 {term:绝技} 한 번을 쓴다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "team",
+   "at": 10,
+   "key": "雷可司平民队",
+   "label": {
+    "en": "Low-cost Rex team, 30-second loop",
+    "zh-tw": "雷可司平民隊 30 秒循環",
+    "ja": "レックス低コスト編成・30秒ループ",
+    "ko": "렉스 저비용 팀, 30초 루프"
+   },
+   "members": [
+    [
+     "{chr:雷可司}"
+    ],
+    [
+     "{chr:劳伦}"
+    ],
+    [
+     "{chr:格林}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "The creator overlaps {chr:雷可司}'s and {chr:劳伦}'s moves, since both need many long actions. The creator plays this loop with {chr:法索} as they are after the fix.",
+    "zh-tw": "創作者因為{chr:雷可司}和{chr:劳伦}要打的操作多、過程長，把兩人的動作合軸進行。創作者這套循環用的是修正之後的{chr:法索}。",
+    "ja": "制作者は、{chr:雷可司}と{chr:劳伦}はどちらも操作が多く動作も長いため、2人の動作を重ねて行う。制作者のこのローテーションは、修正後の{chr:法索}を使ったもの。",
+    "ko": "제작자는 {chr:雷可司}와 {chr:劳伦}이 모두 조작이 많고 동작이 길어 두 사람의 동작을 겹쳐 진행한다. 제작자의 이 사이클은 수정 이후의 {chr:法索}를 기준으로 한다."
+   }
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "rotation",
+   "at": 163,
+   "team": "雷可司平民队",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "啟動軸",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "{chr:劳伦}",
+     "do": "绝技 > 技能"
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能 > 普攻*2"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "长按技能",
+     "note": {
+      "en": "Switch in during the second basic attack",
+      "zh-tw": "在{chr:雷可司}第二下普攻時切入",
+      "ja": "{chr:雷可司}の2回目の通常攻撃中に交代",
+      "ko": "{chr:雷可司}의 두 번째 일반 공격 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "普攻",
+     "note": {
+      "en": "The third basic attack",
+      "zh-tw": "補上第三下普攻",
+      "ja": "3回目の通常攻撃",
+      "ko": "세 번째 일반 공격"
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技 > 闪避 > 普攻*4",
+     "note": {
+      "en": "Fills the {term:反应釜}",
+      "zh-tw": "打滿{term:反应釜}",
+      "ja": "{term:反应釜}を満たす",
+      "ko": "{term:反应釜}를 채운다"
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能 > 普攻*2"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "技能",
+     "note": {
+      "en": "Switch in during the second basic attack",
+      "zh-tw": "在{chr:雷可司}第二下普攻時切入",
+      "ja": "{chr:雷可司}の2回目の通常攻撃中に交代",
+      "ko": "{chr:雷可司}의 두 번째 일반 공격 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "普攻",
+     "note": {
+      "en": "The third basic attack",
+      "zh-tw": "補上第三下普攻",
+      "ja": "3回目の通常攻撃",
+      "ko": "세 번째 일반 공격"
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "技能*2 > 绝技",
+     "note": {
+      "en": "After the second {term:技能} has thrown its ball",
+      "zh-tw": "第二次{term:技能}的電球丟出後再放{term:绝技}",
+      "ja": "2回目の{term:技能}の電球を投げてから{term:绝技}",
+      "ko": "두 번째 {term:技能}의 전기 구체를 던진 뒤 {term:绝技}"
+     }
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "奇袭技入场 > 技能 > 长按技能",
+     "note": {
+      "en": "Fills the enemy's break bar",
+      "zh-tw": "打滿敵人盾條",
+      "ja": "敵のブレイクゲージを削り切る",
+      "ko": "적의 브레이크 게이지를 다 깎는다"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "奇袭技入场 > 技能 > 处决",
+     "note": {
+      "en": "Enhanced; use the {term:处决} after its last hit to skip the recovery",
+      "zh-tw": "強化{term:技能}；最後一下出傷後用{term:处决}取消後搖",
+      "ja": "強化{term:技能}。最後のヒットの後に{term:处决}で硬直を消す",
+      "ko": "강화 {term:技能}. 마지막 타격 뒤 {term:处决}으로 후딜을 끊는다"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能*2 > 绝技 > 技能 > 普攻*3"
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能",
+     "note": {
+      "en": "Enhanced, once the energy bar is nearly full",
+      "zh-tw": "能量條快滿時放強化{term:技能}",
+      "ja": "ゲージが満タンに近づいたら強化{term:技能}",
+      "ko": "에너지 게이지가 거의 차면 강화 {term:技能}"
+     }
+    }
+   ]
+  },
+  {
+   "source": "changfeng-rex",
+   "subject": "rex",
+   "kind": "rotation",
+   "at": 237,
+   "team": "雷可司平民队",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:法索}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "绝技 > 技能",
+     "note": {
+      "en": "Use {term:绝技} during {chr:法索}'s {term:奇袭技}",
+      "zh-tw": "在{chr:法索}放{term:奇袭技}時切入放{term:绝技}",
+      "ja": "{chr:法索}の{term:奇袭技}中に{term:绝技}を使う",
+      "ko": "{chr:法索}의 {term:奇袭技} 도중 {term:绝技}를 쓴다"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能 > 普攻*2"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "长按技能",
+     "note": {
+      "en": "Switch in during the second basic attack",
+      "zh-tw": "在{chr:雷可司}第二下普攻時切入",
+      "ja": "{chr:雷可司}の2回目の通常攻撃中に交代",
+      "ko": "{chr:雷可司}의 두 번째 일반 공격 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "普攻",
+     "note": {
+      "en": "The third basic attack",
+      "zh-tw": "補上第三下普攻",
+      "ja": "3回目の通常攻撃",
+      "ko": "세 번째 일반 공격"
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技",
+     "note": {
+      "en": "Skip {term:绝技} if it is not ready",
+      "zh-tw": "沒有{term:绝技}就不用放",
+      "ja": "{term:绝技}がなければ省く",
+      "ko": "{term:绝技}가 없으면 생략"
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能 > 普攻*2"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "技能",
+     "note": {
+      "en": "Switch in during the second basic attack",
+      "zh-tw": "在{chr:雷可司}第二下普攻時切入",
+      "ja": "{chr:雷可司}の2回目の通常攻撃中に交代",
+      "ko": "{chr:雷可司}의 두 번째 일반 공격 도중 교체"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "普攻",
+     "note": {
+      "en": "The third basic attack",
+      "zh-tw": "補上第三下普攻",
+      "ja": "3回目の通常攻撃",
+      "ko": "세 번째 일반 공격"
+     }
+    },
+    {
+     "who": "{chr:格林}",
+     "do": "技能*2 > 绝技"
+    },
+    {
+     "who": "{chr:劳伦}",
+     "do": "奇袭技入场 > 技能",
+     "note": {
+      "en": "In the video {term:奇袭技} already breaks the enemy, so the held {term:技能} comes later",
+      "zh-tw": "影片中{term:奇袭技}已直接打破盾條，長按{term:技能}留到後面補",
+      "ja": "動画では{term:奇袭技}で既にブレイクするため、長押し{term:技能}は後で使う",
+      "ko": "영상에서는 {term:奇袭技}로 이미 브레이크되어 길게 누르는 {term:技能}은 나중에 쓴다"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "奇袭技入场 > 技能 > 处决",
+     "note": {
+      "en": "Enhanced; {chr:劳伦}'s held {term:技能} fits in meanwhile, and the {term:处决} follows the last hit",
+      "zh-tw": "強化{term:技能}；期間補上{chr:劳伦}沒打的長按{term:技能}，出傷後接{term:处决}",
+      "ja": "強化{term:技能}。その間に{chr:劳伦}の長押し{term:技能}を挟み、ヒット後に{term:处决}",
+      "ko": "강화 {term:技能}. 그 사이 {chr:劳伦}의 길게 누르는 {term:技能}을 넣고, 타격 뒤 {term:处决}"
+     }
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能*2 > 绝技 > 技能 > 普攻*3"
+    },
+    {
+     "who": "{chr:雷可司}",
+     "do": "技能",
+     "note": {
+      "en": "Enhanced, once the energy bar is nearly full",
+      "zh-tw": "能量條快滿時放強化{term:技能}",
+      "ja": "ゲージが満タンに近づいたら強化{term:技能}",
+      "ko": "에너지 게이지가 거의 차면 강화 {term:技能}"
+     }
+    }
+   ]
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 58,
+   "topic": "role",
+   "text": {
+    "en": "The creator sees {chr:红蔷薇} as an all-round damage support, not one reserved for {el:燃烧} teams: the team-wide 20% damage boost and 60% crit DMG serve any direct-damage main DPS, and only 10% {el:燃烧} damage is tied to the element. {chr:厄什栗} is still the best match.",
+    "zh-tw": "創作者認為{chr:红蔷薇}是泛用增傷輔助，不是{el:燃烧}隊專輔：全隊 20% 傷害加深與 60% 暴傷能輔助任意直傷主C，只有 10% {el:燃烧}傷害限定屬性；最適配的主C仍是{chr:厄什栗}。",
+    "ja": "制作者は{chr:红蔷薇}を{el:燃烧}編成専用ではなく汎用のダメージサポートとみる。チーム全員へのダメージ増加20%と会心ダメージ60%は直接ダメージのメインアタッカーなら誰でも活かせ、属性が限られるのは{el:燃烧}ダメージ10%だけ。最も合うのはやはり{chr:厄什栗}だという。",
+    "ko": "제작자는 {chr:红蔷薇}를 {el:燃烧} 팀 전용이 아니라 범용 피해 서포터로 본다. 팀 전체 피해 증폭 20%와 치명타 피해 60%는 직접 피해 메인 딜러라면 누구에게나 통하고, 속성에 묶인 것은 {el:燃烧} 피해 10%뿐이다. 가장 잘 맞는 메인 딜러는 역시 {chr:厄什栗}라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 757,
+   "topic": "role",
+   "text": {
+    "en": "The creator expects {chr:红蔷薇} to hold value well: the main buffs fit many teams, and even if a stronger all-round support arrives, a second team or an {el:燃烧} team still has a place for them.",
+    "zh-tw": "創作者看好{chr:红蔷薇}的保值率：主要增益很泛用，就算之後出了更強的泛用輔助，也只是從一隊退到二隊，或專門輔助{el:燃烧}隊。",
+    "ja": "制作者は{chr:红蔷薇}の価値は長持ちするとみる。主なバフは汎用的で、より強い汎用サポートが出ても、第2編成に回るか{el:燃烧}編成専用になるだけだという。",
+    "ko": "제작자는 {chr:红蔷薇}의 가치가 오래갈 것으로 본다. 주요 버프가 범용적이라, 더 강한 범용 서포터가 나와도 2팀으로 옮기거나 {el:燃烧} 팀 전담이 될 뿐이라고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "pull",
+   "at": 124,
+   "text": {
+    "en": "The creator recommends pulling {chr:红蔷薇}, above all for players with {chr:厄什栗}, though having {chr:厄什栗} is not required. The signature {term:动机} is not essential: when short of resources, take only the character and use {motive:白雪公主之谜}.",
+    "zh-tw": "創作者推薦抽{chr:红蔷薇}，有{chr:厄什栗}的玩家最合適，沒有也能抽。專屬{term:动机}不是剛需，資源緊張時只補角色本體，帶{motive:白雪公主之谜}即可。",
+    "ja": "制作者は{chr:红蔷薇}を引くことを勧める。特に{chr:厄什栗}を持つ人に向くが、いなくても構わない。専用{term:动机}は必須ではなく、資源が足りなければ本体だけ引いて{motive:白雪公主之谜}を使えばよいという。",
+    "ko": "제작자는 {chr:红蔷薇}를 뽑으라고 권한다. {chr:厄什栗}가 있는 플레이어에게 가장 좋지만 없어도 괜찮다. 전용 {term:动机}는 필수가 아니니 자원이 부족하면 캐릭터만 뽑고 {motive:白雪公主之谜}를 쓰면 된다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 803,
+   "topic": "pulls",
+   "text": {
+    "en": "On copies, the creator values {dupe:1}, which raises the team's {el:燃烧} damage bonus from 10% to 30%, and {dupe:2}, whose 10% DEF ignore helps any team.",
+    "zh-tw": "本性方面，創作者看重{dupe:1}和{dupe:2}：{dupe:1}把全隊{el:燃烧}傷害加成從 10% 提高到 30%，{dupe:2}讓全隊無視 10% 防禦，哪隊都能用。",
+    "ja": "本性について制作者が評価するのは、チーム全員の{el:燃烧}ダメージ上昇を10%から30%に引き上げる{dupe:1}と、防御無視10%がどの編成でも役立つ{dupe:2}。",
+    "ko": "本性 중 제작자가 높이 보는 것은 팀 전체 {el:燃烧} 피해 증가를 10%에서 30%로 올리는 {dupe:1}과, 방어 무시 10%가 어느 팀에나 유용한 {dupe:2}다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 876,
+   "topic": "pulls",
+   "text": {
+    "en": "The creator finds little use in {dupe:3} and {dupe:4}, which raise a support's own damage. The team crit rate of {dupe:5} is worth 0 to a fully built {chr:厄什栗} with the signature {term:动机}, already at 101%, but suits teams short of crit rate, such as the Detective's.",
+    "zh-tw": "創作者認為{dupe:3}、{dupe:4}只加強輔助自身的傷害，意義不大；{dupe:5}給全隊的暴擊率，對練滿、帶專屬{term:动机}而已有 101% 暴擊率的{chr:厄什栗}是 0 提升，適合偵探這類還缺暴擊率的隊伍。",
+    "ja": "制作者は、サポート自身のダメージを上げる{dupe:3}と{dupe:4}にはあまり意味がないとする。{dupe:5}のチーム会心率は、育成を終え専用{term:动机}を持つ会心率101%の{chr:厄什栗}には伸びが0だが、探偵のように会心率が足りない編成には向くという。",
+    "ko": "제작자는 서포터 자신의 피해를 올리는 {dupe:3}과 {dupe:4}는 큰 의미가 없다고 본다. {dupe:5}의 팀 치명타 확률은 육성을 마치고 전용 {term:动机}를 갖춰 이미 101%인 {chr:厄什栗}에게는 향상이 0이지만, 탐정처럼 치명타 확률이 모자란 팀에는 맞는다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "build",
+   "at": 565,
+   "motive": [
+    "{motive:血洗礼之谜}",
+    "{motive:白雪公主之谜}"
+   ],
+   "suit": [
+    "{suit:群花与命运}"
+   ],
+   "revelation": [
+    "红舞鞋",
+    "神父与面包贼"
+   ],
+   "stats": {
+    "sub": "百分比攻击、小攻击"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    }
+   ],
+   "note": {
+    "en": "The creator says every {term:技能} except the passive can stay unlevelled, since levels do not change the buffs. {motive:象牙塔之谜} at refinement 3 or above can replace {motive:白雪公主之谜}.",
+    "zh-tw": "創作者說除被動技能外全部可以不加點，因為加點不影響增傷。{motive:象牙塔之谜}達到 3 階以上時，也可以替換{motive:白雪公主之谜}。",
+    "ja": "制作者は、レベルを上げてもバフは変わらないため、パッシブ以外はすべて上げなくてよいとする。{motive:象牙塔之谜}は共感3以上なら{motive:白雪公主之谜}の代わりになる。",
+    "ko": "제작자는 레벨을 올려도 버프가 달라지지 않으니 패시브 외에는 모두 올리지 않아도 된다고 한다. {motive:象牙塔之谜}는 공감 3 이상이면 {motive:白雪公主之谜}를 대신할 수 있다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "gain",
+   "at": 394,
+   "item": "{motive:血洗礼之谜}",
+   "value": "约5%",
+   "basis": {
+    "en": "{motive:白雪公主之谜}, in the creator's calculation for {chr:厄什栗}, {chr:考狄莱}, {chr:馨西亚二世} and {chr:红蔷薇} under ideal buffs",
+    "zh-tw": "{motive:白雪公主之谜}；創作者以{chr:厄什栗}、{chr:考狄莱}、{chr:馨西亚二世}、{chr:红蔷薇}在理想增益下試算",
+    "ja": "{motive:白雪公主之谜}。{chr:厄什栗}・{chr:考狄莱}・{chr:馨西亚二世}・{chr:红蔷薇}で理想的なバフを前提とした制作者の試算",
+    "ko": "{motive:白雪公主之谜}. {chr:厄什栗}, {chr:考狄莱}, {chr:馨西亚二世}, {chr:红蔷薇} 팀에서 이상적인 버프를 전제로 한 제작자의 계산"
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 569,
+   "topic": "gear",
+   "text": {
+    "en": "The creator calls the build finished once ATK passes 2,000, which gives the team the full 60% crit DMG. {term:绝技} charge efficiency is worth keeping if it turns up but not worth chasing.",
+    "zh-tw": "創作者的畢業標準：攻擊力堆過 2000，全隊就能吃滿 60% 暴傷。{term:绝技}充能的詞條刷到就留，不必強求。",
+    "ja": "制作者の完成の目安は攻撃力2000超えで、チーム全員が会心ダメージ60%を最大まで得られる。{term:绝技}のチャージ効率は付けば残す程度でよく、無理に狙わなくてよいという。",
+    "ko": "제작자의 완성 기준은 공격력 2000 이상으로, 이때 팀 전체가 치명타 피해 60%를 모두 받는다. {term:绝技} 충전 효율은 나오면 남기되 굳이 노릴 필요는 없다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 545,
+   "topic": "gear",
+   "text": {
+    "en": "The creator thinks 红舞鞋 can probably reach its three stacks through the roses that {term:绝技} leaves behind, but wants to test it. If it cannot, give 红舞鞋 to {chr:考狄莱} and 神父与面包贼 to {chr:红蔷薇}.",
+    "zh-tw": "創作者推測，{term:绝技}生成的玫瑰花大概率能讓「紅舞鞋」疊滿三層，但仍要實測；真吃不滿，就讓{chr:考狄莱}帶「紅舞鞋」，{chr:红蔷薇}帶「神父與麵包賊」。",
+    "ja": "制作者は、{term:绝技}で生まれるバラによって「红舞鞋」が3スタックに届く可能性が高いとみるが、実際に試す必要があるとする。届かなければ「红舞鞋」を{chr:考狄莱}に、「神父与面包贼」を{chr:红蔷薇}に持たせる。",
+    "ko": "제작자는 {term:绝技}가 남기는 장미로 \"红舞鞋\"이 3중첩에 도달할 가능성이 크다고 보지만 실제 테스트가 필요하다고 한다. 안 된다면 \"红舞鞋\"은 {chr:考狄莱}에게, \"神父与面包贼\"은 {chr:红蔷薇}에게 준다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 622,
+   "topic": "gear",
+   "text": {
+    "en": "In a {chr:厄什栗} team, where ATK buffs are already diluted, the creator thinks the crit DMG of {suit:比银河更早的光} may beat {suit:群花与命运}; but its pieces give no ATK, so 2,000 is harder to reach. To keep it simple, farm {suit:群花与命运}.",
+    "zh-tw": "在{chr:厄什栗}隊裡攻擊加成已稀釋得很嚴重，創作者認為{suit:比银河更早的光}的暴傷可能勝過{suit:群花与命运}；但它的散件不給攻擊，更難堆到 2000。不想折騰就直接刷{suit:群花与命运}。",
+    "ja": "{chr:厄什栗}編成では攻撃力バフの効きが既に薄いため、制作者は{suit:比银河更早的光}の会心ダメージが{suit:群花与命运}を上回る可能性があるとする。ただし各部位に攻撃力が付かず2000に届きにくい。手間を避けるなら{suit:群花与命运}でよいという。",
+    "ko": "{chr:厄什栗} 팀에서는 공격력 버프의 효율이 이미 크게 희석되어 제작자는 {suit:比银河更早的光}의 치명타 피해가 {suit:群花与命运}보다 나을 수 있다고 본다. 다만 각 부위에 공격력이 붙지 않아 2000을 맞추기 어렵다. 번거로운 게 싫으면 {suit:群花与命运}를 파밍하면 된다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "reason",
+   "at": 698,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's table of {chr:厄什栗} and {chr:考狄莱} teams, {chr:馨西亚二世} with {chr:红蔷薇} ranks first (100%). {chr:红蔷薇} with {chr:库拉蒂} reaches 93.13%, and the best team without {chr:红蔷薇}, {chr:馨西亚二世} with {chr:库拉蒂}, 68.83%. {chr:红蔷薇} carries the signature {term:动机} in these figures.",
+    "zh-tw": "創作者試算{chr:厄什栗}＋{chr:考狄莱}的隊伍：{chr:馨西亚二世}＋{chr:红蔷薇}最高（100%），{chr:红蔷薇}＋{chr:库拉蒂}是 93.13%；沒有{chr:红蔷薇}的最高隊伍是{chr:馨西亚二世}＋{chr:库拉蒂}，68.83%。{chr:红蔷薇}均帶專屬{term:动机}。",
+    "ja": "制作者が{chr:厄什栗}＋{chr:考狄莱}の編成を試算した表では、{chr:馨西亚二世}＋{chr:红蔷薇}が最高（100%）、{chr:红蔷薇}＋{chr:库拉蒂}が93.13%。{chr:红蔷薇}なしの最高は{chr:馨西亚二世}＋{chr:库拉蒂}の68.83%。{chr:红蔷薇}はいずれも専用{term:动机}を装備。",
+    "ko": "제작자가 {chr:厄什栗} + {chr:考狄莱} 팀을 계산한 표에서는 {chr:馨西亚二世} + {chr:红蔷薇}가 최고(100%)이고 {chr:红蔷薇} + {chr:库拉蒂}는 93.13%다. {chr:红蔷薇}가 없는 팀 중 최고는 {chr:馨西亚二世} + {chr:库拉蒂}의 68.83%다. {chr:红蔷薇}는 모두 전용 {term:动机}를 쓴 수치다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 705,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's table favours dropping the survival slot, but whether {chr:厄什栗} then still gets one {term:绝技} per rotation has to be tested. Replacing only {chr:馨西亚二世} already gains more than 20% in the creator's estimate.",
+    "zh-tw": "創作者的表裡，換掉 4 號生存位是理論最優，但換掉後{chr:厄什栗}能不能一輪一次{term:绝技}還得實測；就算只替換{chr:馨西亚二世}，創作者估計也有 20% 以上的差距。",
+    "ja": "制作者の表では生存枠を外すのが理論上の最善だが、それでも{chr:厄什栗}が1周に1回{term:绝技}を使えるかは実際に試す必要がある。{chr:馨西亚二世}と入れ替えるだけでも20%以上の差があると制作者はみる。",
+    "ko": "제작자의 표에서는 생존 자리를 빼는 것이 이론상 최선이지만, 그래도 {chr:厄什栗}가 사이클마다 {term:绝技}를 한 번 쓸 수 있는지는 테스트가 필요하다. {chr:馨西亚二世}만 바꿔도 20% 이상 차이가 난다고 제작자는 추산한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "tip",
+   "at": 724,
+   "topic": "teams",
+   "text": {
+    "en": "The creator also names two other teams: the Detective, {chr:汀思黎}, {chr:红蔷薇} and a survival character; and {chr:阿芙}, {chr:摩戈}, {chr:红蔷薇} and a survival character. The Detective gets nothing from the {el:燃烧} bonus, and {chr:阿芙}'s {term:谐振} damage nothing from the crit DMG.",
+    "zh-tw": "創作者另外列出兩隊：偵探＋{chr:汀思黎}＋{chr:红蔷薇}＋生存位，以及{chr:阿芙}＋{chr:摩戈}＋{chr:红蔷薇}＋生存位。偵探吃不到{el:燃烧}增傷，{chr:阿芙}的{term:谐振}傷害吃不到暴傷。",
+    "ja": "制作者は他に2編成を挙げる。探偵＋{chr:汀思黎}＋{chr:红蔷薇}＋生存役と、{chr:阿芙}＋{chr:摩戈}＋{chr:红蔷薇}＋生存役。探偵には{el:燃烧}ダメージ上昇が、{chr:阿芙}の{term:谐振}ダメージには会心ダメージが効かない。",
+    "ko": "제작자는 다른 두 팀도 든다. 탐정 + {chr:汀思黎} + {chr:红蔷薇} + 생존 캐릭터, 그리고 {chr:阿芙} + {chr:摩戈} + {chr:红蔷薇} + 생존 캐릭터다. 탐정은 {el:燃烧} 피해 증가를, {chr:阿芙}의 {term:谐振} 피해는 치명타 피해를 받지 못한다."
+   }
+  },
+  {
+   "source": "heilifu-red-rose",
+   "subject": "red-rose",
+   "kind": "rotation",
+   "at": 320,
+   "steps": [
+    {
+     "who": "{chr:红蔷薇}",
+     "do": "奇袭技入场 > 技能 > 蓄力攻击 > 绝技 > 切人"
+    }
+   ],
+   "note": {
+    "en": "Judging from the preview stream, the creator expects this to take 3 to 4 seconds, not counting the time stop of {term:绝技}.",
+    "zh-tw": "創作者依前瞻直播的演示估計，去除{term:绝技}時停後約 3～4 秒就能完成。",
+    "ja": "制作者は事前番組の実演から、{term:绝技}の時間停止を除いて3〜4秒で終わると見込む。",
+    "ko": "제작자는 사전 방송의 시연을 근거로 {term:绝技}의 시간 정지를 빼면 3~4초에 끝날 것으로 본다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 36,
+   "topic": "play",
+   "text": {
+    "en": "With a full Languor bar, the creator taps {term:技能}, then holds basic attack until the Stress Relief slam gives the team its shield, and switches out only after the shield bar appears. Tapping {term:技能} again in the shooting state ends it with no shield.",
+    "zh-tw": "「慵懶感」全滿時，創作者的開盾手法：點一下{term:技能}，再按住普攻，等「釋放壓力」下砸給全隊上盾，看見盾條才切人。架槍時再點一次{term:技能}會直接收招，拿不到盾。",
+    "ja": "「だらけた気分」が満タンなら、制作者は{term:技能}を短押しして通常攻撃を長押しし、「ストレス発散」の叩きつけでチームにシールドが付いたのを確認してから交代する。射撃状態でもう一度{term:技能}を押すと状態が終わり、シールドは付かない。",
+    "ko": "\"나른함\"이 가득하면 제작자는 {term:技能}을 짧게 누른 뒤 일반 공격을 길게 눌러 \"스트레스 해소\"의 내려찍기로 팀에 보호막이 생긴 것을 확인하고 교체한다. 사격 상태에서 {term:技能}을 다시 누르면 상태가 끝나 보호막을 얻지 못한다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 110,
+   "topic": "play",
+   "text": {
+    "en": "With only half a Languor bar, the creator taps basic attack instead of holding it: six taps turn 60 Languor into a full 120 Snooze, while holding stops at 60. Then let her slam before you leave.",
+    "zh-tw": "「慵懶感」只剩半管時，創作者改用點射：60 點「慵懶感」點射六次剛好攢滿 120 點「小憩時間」，長按只能攢到 60。攢滿後要讓她砸下去再走。",
+    "ja": "「だらけた気分」が半分しかないとき、制作者は通常攻撃を長押しせず短押しする。60ptで6回撃てば「ひと休み」が120ptの満タンになるが、長押しでは60止まり。溜まったら叩きつけさせてから交代する。",
+    "ko": "\"나른함\"이 절반뿐이면 제작자는 일반 공격을 길게 누르지 않고 짧게 끊어 누른다. 60pt로 여섯 번 쏘면 \"쪽잠 시간\"이 120pt로 가득 차지만, 길게 누르면 60에서 멈춘다. 다 차면 내려찍게 한 뒤 교체한다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 90,
+   "topic": "play",
+   "text": {
+    "en": "The creator finds a {term:奇袭技} entry the easiest way to shield from the second rotation on, since it refills Languor. With both bars empty and no {term:奇袭技}, use basic attacks before {term:技能}: four fill the bar, and three (75 Languor) are enough if you tap.",
+    "zh-tw": "創作者認為第二輪起用{term:奇袭技}進場開盾最省心，因為會補滿「慵懶感」。兩條都空、{term:奇袭技}又沒好時，先別按{term:技能}：普攻打完四段就滿，打算點射的話三段（75 點）就夠。",
+    "ja": "制作者は2周目以降、「だらけた気分」が満タンになる{term:奇袭技}での登場が最も楽だとする。両方のゲージが空で{term:奇袭技}も使えないなら、{term:技能}の前に通常攻撃を行う。4段で満タン、短押しで撃つなら3段（75pt）で足りる。",
+    "ko": "제작자는 두 번째 사이클부터 \"나른함\"을 가득 채워 주는 {term:奇袭技} 등장이 가장 편하다고 한다. 두 게이지가 모두 비고 {term:奇袭技}도 없으면 {term:技能} 전에 일반 공격을 한다. 4타면 가득 차고, 짧게 끊어 쏠 거라면 3타(75pt)로 충분하다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 160,
+   "topic": "play",
+   "text": {
+    "en": "When an enemy closes in, the creator parries after the third basic attack: the push then costs no Languor, and if the enemy's hit lands during it, it gives 100 Snooze, one tap short of full; pushing too early gives nothing. The creator picks slow-swinging enemies for this, which leave time for the three basic attacks.",
+    "zh-tw": "怪衝過來時，創作者在第三段普攻後接化解推箱：不花「慵懶感」，推的過程中剛好接到攻擊就得 100 點「小憩時間」，再點射一次就滿；推早了拿不到。創作者會挑出手慢的怪用這招，才有空打完三段普攻。",
+    "ja": "敵が迫ってきたら、制作者は通常攻撃3段目の後にパリィを押す。このときは「だらけた気分」を消費せず、押し出す間に敵の攻撃を受けると「ひと休み」が100pt入り、あと1発で満タンになる。早すぎると得られない。通常攻撃を3段打つ余裕がある、攻撃の遅い敵を選んで使うという。",
+    "ko": "적이 다가오면 제작자는 일반 공격 3타 뒤에 패링을 누른다. 이때는 \"나른함\"이 들지 않고, 미는 동안 적의 공격을 받으면 \"쪽잠 시간\" 100pt를 얻어 한 발만 더 쏘면 가득 찬다. 너무 일찍 밀면 얻지 못한다. 일반 공격 3타를 마칠 여유가 있는, 공격이 느린 적을 골라 쓴다고 한다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "at": 236,
+   "topic": "play",
+   "text": {
+    "en": "The creator checks two things before shielding again: how much shield is left and how close the enemy is to being stunned. Reshield when the shield is gone and the boss has just got up; if the shield still holds and {chr:考狄莱} is about to stun the enemy, leave the time to the Detective.",
+    "zh-tw": "創作者補盾只看兩點：自己還剩多少盾、敵人還差多少暈眩。盾碎了、首領剛起身就補；身上還有盾、{chr:考狄莱}再鋸一下就能打暈時，把時間留給偵探輸出。",
+    "ja": "制作者がシールドを張り直す前に見るのは、残りのシールドと、敵があとどれだけでスタンするかの2点。シールドが切れてボスが起き上がった直後なら張り直す。シールドが残っていて{chr:考狄莱}がもう一押しでスタンさせられるなら、時間は探偵の攻撃に回す。",
+    "ko": "제작자는 보호막을 다시 치기 전에 남은 보호막과 적이 기절까지 얼마나 남았는지 두 가지를 본다. 보호막이 깨지고 보스가 막 일어났다면 다시 친다. 보호막이 남아 있고 {chr:考狄莱}가 조금만 더 하면 기절시킬 수 있다면 그 시간을 탐정에게 준다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "team",
+   "at": 215,
+   "key": "侦探菲斯队",
+   "label": {
+    "en": "Detective team with Feys",
+    "zh-tw": "偵探菲斯隊",
+    "ja": "探偵・{chr:菲斯}編成",
+    "ko": "탐정·{chr:菲斯} 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:考狄莱}",
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The creator's order: {chr:菲斯} shields first, {chr:梭闪} uses {term:绝技} for the team's {el:重力} damage bonus, {chr:考狄莱} stuns the enemy, and the Detective comes in once it is down.",
+    "zh-tw": "創作者的順序：{chr:菲斯}先開盾，{chr:梭闪}放{term:绝技}給全隊加{el:重力}傷害，{chr:考狄莱}打暈眩，怪一倒地就換偵探輸出。",
+    "ja": "制作者の順番は、まず{chr:菲斯}がシールドを張り、{chr:梭闪}が{term:绝技}でチーム全員の{el:重力}ダメージを上げ、{chr:考狄莱}がスタンさせ、敵が倒れたら探偵に交代して攻撃する。",
+    "ko": "제작자의 순서는 {chr:菲斯}가 먼저 보호막을 치고, {chr:梭闪}가 {term:绝技}로 팀 전체의 {el:重力} 피해를 올리고, {chr:考狄莱}가 기절시킨 뒤, 적이 쓰러지면 탐정으로 교체해 공격하는 것이다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "reason",
+   "at": 262,
+   "topic": "teams",
+   "text": {
+    "en": "The creator picks between the two survival characters by how you die: {chr:法索} heals back the HP lost bit by bit over a long fight, while {chr:菲斯} puts up a shield in advance when one combo from full HP would down you before {chr:法索} can come in.",
+    "zh-tw": "創作者按「怎麼倒的」選生存位：一路被蹭血、拖到全隊殘血，用{chr:法索}把血抬回來；滿血挨一套就倒、{chr:法索}來不及切出來，就用{chr:菲斯}提前開盾。",
+    "ja": "制作者は倒され方で生存役を選ぶ。長期戦で少しずつHPを削られるなら{chr:法索}で回復し、HP満タンから一連の攻撃で倒され{chr:法索}に交代する暇もないなら、{chr:菲斯}で先にシールドを張っておく。",
+    "ko": "제작자는 어떻게 쓰러지는지에 따라 생존 캐릭터를 고른다. 긴 싸움에서 조금씩 HP가 깎인다면 {chr:法索}로 회복하고, HP가 가득한데도 한 번의 연속 공격에 쓰러져 {chr:法索}로 교체할 틈이 없다면 {chr:菲斯}로 미리 보호막을 친다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "build",
+   "at": 310,
+   "motive": [
+    "{motive:小聪明之谜}"
+   ],
+   "suit": [
+    "{suit:侍从的准则}"
+   ],
+   "stats": {
+    "sub": "防御力百分比"
+   },
+   "skills": [
+    {
+     "what": "技能"
+    }
+   ],
+   "note": {
+    "en": "The creator picks these for a thicker shield, and says to unlock the passive too. For the team ATK of the set, enter with {term:奇袭技} first, then shield; if the enemy's first hit is about to land, shield at once instead.",
+    "zh-tw": "創作者這樣選是為了讓盾更厚，並提醒記得解鎖被動。想吃到套裝的全隊攻擊力，要先用{term:奇袭技}進場再套盾；怪第一刀就要下來時，則先開盾保命。",
+    "ja": "制作者はシールドを厚くするためにこれらを選び、パッシブの解放も忘れないよう勧める。セットのチーム攻撃力を得るには、先に{term:奇袭技}で登場してからシールドを張る。敵の初撃が迫っているなら、先にシールドを張って身を守る。",
+    "ko": "제작자는 보호막을 두껍게 하려고 이렇게 고르며 패시브도 열어 두라고 한다. 세트의 팀 공격력을 얻으려면 먼저 {term:奇袭技}로 등장한 뒤 보호막을 친다. 적의 첫 공격이 곧 들어올 상황이면 보호막부터 친다."
+   }
+  },
+  {
+   "source": "manyu-feys",
+   "subject": "feys",
+   "kind": "tip",
+   "reply": "323874026721",
+   "topic": "build",
+   "text": {
+    "en": "The creator points out that at {dupe:0} the shield restores no HP: the healing players see on others comes from {dupe:1}, and {dupe:2} adds 10% ATK for the team.",
+    "zh-tw": "創作者提醒，{dupe:0}的{chr:菲斯}只給盾、不回血；別人開盾後隊友一直回血，靠的是{dupe:1}，{dupe:2}再給全隊加 10% 攻擊力。",
+    "ja": "制作者は、{dupe:0}ではシールドだけで回復はしないと注意する。他の人の{chr:菲斯}で味方が回復しているのは{dupe:1}の効果で、{dupe:2}ではさらにチームの攻撃力が10%上がる。",
+    "ko": "제작자는 {dupe:0}에서는 보호막만 주고 회복은 없다고 짚는다. 다른 사람의 {chr:菲斯}가 아군을 회복시키는 것은 {dupe:1} 덕분이며, {dupe:2}는 여기에 팀 공격력 10%를 더한다."
+   }
   }
  ]
 }

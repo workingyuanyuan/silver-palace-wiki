@@ -1,13 +1,13 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 21 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 22 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0, creator preview server; 21 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-19; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1taUqzdETK/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -172,10 +174,6 @@ sources:
 | Skill priority | Passive Skill > 击破增势 > Ultimate > Standard Attack > Tactical Assault > Skill |
 | 本性 | 本性 5 |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
-| --- | --- |
-| Skill priority | Standard Attack > Ultimate > Tactical Assault > Skill |
-
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -239,14 +237,13 @@ sources:
 | Epiphanies | 奉承与真心 |
 | Substats | 全技能等级 / 破势伤害 / 攻击% / 绝技效率 |
 
-|  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
-| Motive | The Prosperity Mystery, The Rite of Awakening Mystery, The Adolescence Mystery, The Shadowed Cult Mystery |
+| Motive | The Prosperity Mystery |
 | Gear set | Cogs of the City |
-| Catalyst | Wolframite, Lotus Agate |
-| Epiphanies | 苏生的怪物 |
-| Substats | 普攻等级、蓄力伤害、破势伤害、绝技效率、暴击伤害、暴击率、攻击力 |
-| Note | The first three Motive all come from banners; the creator says the 3★ The Shadowed Cult Mystery will do without them. Tactical Assault and Skill can stay unlevelled when resources are short. Catalyst as in the Alf team. The creator replied that 苏生的怪物 is a purple stopgap with no gold version. |
+| Epiphanies | 奉承与真心, 红舞鞋 |
+| Substats | 全技能等级 + 普攻等级 + 破势伤害 + 攻击% |
+| Note | With 奉承与真心, the creator spends stamina before the double saw to raise Ignis damage by 24%. To support an Ignis team, 红舞鞋 is the alternative, stacked by the Ignis damage of Ultimate. |
 
 ## Teams and rotations
 
