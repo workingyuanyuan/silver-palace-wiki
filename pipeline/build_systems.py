@@ -162,27 +162,27 @@ def q(s):
 
 E = {
     'en': ('Base stats', 'Level multipliers', 'Level',
-           'In Silver Palace, 89 enemy templates share one set of HP, ATK and DEF multipliers for levels 1–120.',
+           'In Silver Palace, {n} enemy templates share one set of HP, ATK and DEF multipliers for levels 1–120.',
            'A dash marks missing data. Base stats precede level scaling. Even at level 1, DEF is 1.05 times its base value.',
            'Multiply each base stat by its level multiplier. In [Challenges]({url}), apply the stage multiplier before dropping the fractional part.',
            'Stage stats include level growth and stage multipliers. [Base stats]({url}) exclude both.',),
     'zh-TW': ('基礎數值', '等級倍率', '等級',
-              '《白銀之城》的 89 個敵人原型共用 1 至 120 級的生命值、攻擊力與防禦力成長倍率。',
+              '《白銀之城》的 {n} 個敵人原型共用 1 至 120 級的生命值、攻擊力與防禦力成長倍率。',
               '「—」代表缺值。基礎數值不含等級倍率，1 級的防禦力就已是基礎值的 1.05 倍。',
               '各項基礎值乘以對應的等級倍率。[歷練]({url})中的敵人還要再乘以關卡倍率，最後才捨去小數。',
               '關卡數值已計入等級與關卡倍率，可能與敵人的[基礎數值]({url})不同。',),
     'zh-CN': ('基础数值', '等级倍率', '等级',
-              '《白银之城》的 89 个敌人原型共用 1 至 120 级的生命值、攻击力与防御力成长倍率。',
+              '《白银之城》的 {n} 个敌人原型共用 1 至 120 级的生命值、攻击力与防御力成长倍率。',
               '“—”代表缺失值。基础数值不含等级倍率，1 级的防御力就已是基础值的 1.05 倍。',
               '各项基础值乘以对应的等级倍率。[历练]({url})中的敌人还要再乘以关卡倍率，最后才舍去小数。',
               '关卡数值已计入等级与关卡倍率，可能与敌人的[基础数值]({url})不同。',),
     'ja': ('基礎値', 'レベル別の倍率', 'レベル',
-           '『白銀の城』では敵89種にレベル1～120のHP・攻撃力・防御力の共通の成長倍率が適用される。',
+           '『白銀の城』では敵{n}種にレベル1～120のHP・攻撃力・防御力の共通の成長倍率が適用される。',
            '「—」は欠損値を示す。基礎値にはレベル補正が含まれず、レベル1でも防御力は基礎値の1.05倍になる。',
            '各基礎値にレベル別の倍率を掛ける。[チャレンジ]({url})ではさらにステージ倍率を掛けてから小数点以下を切り捨てる。',
            'ステージごとの数値にはレベルとステージの倍率が反映されるため、敵の[基礎値]({url})とは異なる場合がある。',),
     'ko': ('기본 능력치', '레벨별 배율', '레벨',
-           '《실버 팰리스》의 적 89종은 1~120레벨에서 HP, 공격력, 방어력에 같은 성장 배율표를 사용한다.',
+           '《실버 팰리스》의 적 {n}종은 1~120레벨에서 HP, 공격력, 방어력에 같은 성장 배율표를 사용한다.',
            '‘—’는 값이 없는 항목이다. 기본 능력치에는 레벨 배율이 적용되지 않아 1레벨에서도 방어력은 기본값의 1.05배다.',
            '각 기본값에 레벨별 배율을 곱한다. [챌린지]({url})에서는 스테이지 배율까지 곱한 뒤 소수점 이하를 버린다.',
            '스테이지별 수치에는 레벨과 스테이지 배율이 적용되어 적의 [기본 능력치]({url})와 다를 수 있다.',),
@@ -196,6 +196,7 @@ def stat_cells(values):
 def enemies(rec, lang, headers):
     base, growth, level, desc, caveat, rule, _ = E[lang]
     title = rec['title'][lang]
+    desc = desc.format(n=sum(None not in row['base'] for row in rec['roster']))
     notes = Notes(lang, rec)
     mark = notes.cite(rec['file'])
     stage = notes.cite('dungeons_wiki_data.json')
