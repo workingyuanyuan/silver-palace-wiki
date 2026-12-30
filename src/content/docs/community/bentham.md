@@ -1,13 +1,13 @@
 ---
 title: "Bentham guide"
-description: "Player advice on Bentham from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Bentham from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "Version 1.0, creator preview server; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 漫语-倾心, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -34,6 +34,12 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略 (Bilibili, 丸子, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1HnmDzmEnX/
+  - title: "【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战 (Bilibili, 漫语-倾心, 2026-12-24)"
+    url: https://www.bilibili.com/video/BV1yMS4zxE1S/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1kQ27zWEbv/
 ---
 
 ## Role and rating
@@ -190,6 +196,20 @@ sources:
 | Tip | For her Motive the creator names the 4-star The Office Mystery, the monthly-pass The Undying Flesh Mystery and the shop-exchange The Little Red Riding Hood Mystery; [Cinderella](/characters/cinderella/)'s signature Motive also works, performing about like The Little Red Riding Hood Mystery on her because its numbers are so high, even though less than 30% of her damage is direct damage. |
 | Tip | The creator's Epiphanies is 杀死汝爱, which stacks a Glacies damage buff through Standard Attack and Skill and so suits her combo well; 岩窟恩仇记 comes out 3%–8% lower in comparison and can replace it. |
 
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Office Mystery |
+| Gear set | Illusion of Life |
+| Epiphanies | 杀死汝爱 |
+| Substats | 谐振双暴 + 全技能等级，第四条普攻等级 |
+| Note | The creator prefers Standard Attack level as the fourth substat when Bentham performs the Execution; if a teammate does, ATK% can stay. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Gear set | Illusion of Life, To Serve and Protect |
+| Epiphanies | 杀死汝爱 |
+| Note | On the creator's chart To Serve and Protect is only a stopgap while Resonance CRIT Rate is short; a finished build with Illusion of Life is 4% to 6% ahead. She cannot borrow Rex's signature Motive. |
+
 ## Teams and rotations
 
 ### Bentham ice Resonance team
@@ -262,6 +282,10 @@ sources:
 | --- | --- |
 | Rotation | Tactical Assault → Ultimate → Skill; Standard Attack ×2 → Execution → Dodge → Parry ×3 (Basic hits 3–4, Execution, hold Dodge, then parry follow-up hits 1–3); Skill → Standard Attack ×2 → Dodge → Parry ×3 (Skill, basic hits 3–4, hold Dodge, parry follow-up hits 1–3; repeat). The combo bar shown in the video and on the summary card; the creator's spoken 本性 1 loop starts from Skill without the opening Tactical Assault and Ultimate. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1yMS4zxE1S/) (2026-12-24) |
+| --- | --- |
+| Two rounds of kicks, 本性 3 or higher | hold basic attack (With 6 Liquid Assets; wait for the last kick); Ultimate (Refills all 6 at once); hold basic attack (Second round). The creator holds the Ultimate back while Liquid Assets remain: used with 5 in hand, it adds only 1. |
+
 ## How to play
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
@@ -279,3 +303,12 @@ sources:
 | Tip | During her Ultimate she sits and watches the guards fire if you do nothing, but the creator points out you can control her the moment she mounts. |
 | Tip | To play her as a damage dealer the creator's idea is simple: build up liquid assets (流动资产) and fire the enhanced charged follow-up. From 本性 1: the first part of Skill into Standard Attack hits 3–4, quickly the second part of Skill into hits 3–4, then hold Dodge to take the stance and hold the right mouse button for parry follow-up hits 1–3; the creator says this can be repeated endlessly. |
 | Tip | If you use the basic-attack follow-up instead of the parry follow-up, the creator notes her funds (资金) run short, so add a few Standard Attack hits first; with 本性 3 you can also cast the Ultimate in the gap when funds run out. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1yMS4zxE1S/) (2026-12-24) |
+| --- | --- |
+| Tip | The creator switches [Bentham](/characters/bentham/) out only after her last kick: once the held basic attack in the circle has spent 6 Liquid Assets in a row, she draws her leg back and kicks once more. The Zero Degrees burst is no cue, since it comes whenever Glacies Resonance fills, even with Liquid Assets left. |
+| Tip | Parrying inside the circle moves [Bentham](/characters/bentham/) forward and can catch a yellow-flash attack. Each parry strike spends 1 Liquid Asset, and it still counts toward the 6 for the last kick, so the creator parries once and goes straight back to holding basic attack; all three strikes are not needed. |
+| Tip | At 本性 3 or higher, 80 Funds fill all 6 Liquid Assets, but the creator does not press Skill twice in a row, which stops at 5: put two basic attacks, her 3rd and 4th strikes, between the two, or right after landing from the second. At 本性 4 those two hits also stack her Charged DMG. |
+| Tip | At 本性 1 or 本性 2, the creator needs both pairs of basic attacks: Skill and two basic attacks (3 Liquid Assets), Skill again (5), then two more after landing (6). Both 4th strikes have to hit. |
+| Tip | At 本性 0, two uses of Skill give only 4 Liquid Assets. The creator keeps using basic attacks, which return Funds, until the bar is back at 40, then uses Skill once more for the last 2; watch the bar, not the number of attacks. |
+| Tip | The creator brings [Bentham](/characters/bentham/) in once [Feys](/characters/feys/)'s Reactor is full. Her Tactical Assault gives no Liquid Assets, but with the passive unlocked it raises her own ATK by 6%, and using Skill next adds more. |

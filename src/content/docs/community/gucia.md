@@ -1,12 +1,12 @@
 ---
 title: "Gucia guide"
-description: "Player advice on Gucia from 10 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Gucia from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "古科攻略"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "Version 1.0, creator preview server; 10 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-15; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -29,6 +29,10 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -93,6 +97,10 @@ sources:
 | --- | --- |
 | Skill priority | Passive > 绝技准备效率 |
 
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| 本性 | 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -134,6 +142,21 @@ sources:
 | Epiphanies | 变虫记 |
 | Substats | 绝技充能效率 |
 | Note | Sets by team: Séance Whispers in Resonance Effect teams; The Pre-Argent Light or Born With a Silver Spoon in direct-damage teams. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Motive | The Snow White Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
+| Note | For Gucia as a support beside slide-style Alf. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Ivory Tower Mystery |
+| Gear set | Séance Whispers |
+| Epiphanies | 变虫记 |
+| Substats | 缺大招补效率；补伤害可留全技能等级 |
+| Note | The creator lists this for a Alba Resonance team, where holding Skill makes enemies take more Alba damage. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
 
 ## Teams and rotations
 

@@ -1,12 +1,12 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -53,6 +53,18 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1MUUVzZEcX/
+  - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
+    url: https://www.bilibili.com/video/BV14ZSWzsEjA/
+  - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1d4S7zHEzq/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -145,6 +157,14 @@ sources:
 | Reason | The creator says that at 本性 0, solo, one rotation of hers already deals far more total damage than any other damage dealer at launch, and that her combos hold several invincible stretches; the creator calls her the launch-version carry itself. |
 | Tip | With the end-game loadout shown in the video, the creator's solo dupe-0 rotation deals 692,368 damage, which the creator puts almost a tier ahead of the other main damage dealers; Execution and skill damage make up most of it. |
 
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator calls [Cinderella](/characters/cinderella/) the direct-damage character with the highest theoretical burst in the game and a clear DPS lead, and says her survivability and wide area also make the early game comfortable. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Reason | The creator rates her firmly T0, with simple play, even without [Red Rose](/characters/red-rose/) as a dedicated support; the drawback is that part of her strength sits in her signature Motive. |
+
 ## Pulls
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -191,6 +211,24 @@ sources:
 | --- | --- |
 | Advice | The creator strongly recommends pulling one, also for her tragic backstory and well-shaped character arc. |
 | Advice | If you pulled [Tinsley](/characters/tinsley/) at launch, the creator says you can consider not pulling [Cinderella](/characters/cinderella/), since even pulled she cannot beat [Tinsley](/characters/tinsley/); use [Alf](/characters/alf/) for a second team in the abyss stages (深渊). |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Advice | The creator pulls in this order: the character, her signature Motive, 本性 1, 本性 2, then 本性 6. Between the Motive and 本性 1, the Motive comes first. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Reason | The creator advises against refining The Burning Stone Mystery: a finished build already sits near 101% CRIT Rate, so the added CRIT Rate is wasted, and refinement 1 to 5 adds 19.16% in all. |
+| Tip | If 本性 2 allows a third enhanced Charged Attack in one Ultimate, the creator's figure for it rises to +27.78%; the creator had not tested whether it does. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Tip | Asked whether a 本性 0 [Cinderella](/characters/cinderella/) should get her signature Motive or [Red Rose](/characters/red-rose/) first, the creator answered that each adds a little over 20%. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Reason | In the creator's calculation of one rotation, [Cinderella](/characters/cinderella/) at 本性 6 with refinement 5 of the signature Motive deals 2.73 times her own damage at 本性 0 with refinement 1, and 2.28 times at 本性 6 with refinement 1. That is with teammates' buffs fixed, one Execution per rotation and an enemy DEF of 1,300. |
+| Tip | Asked whether to go for 本性 1, 本性 2 or the signature Motive first, the creator answered the Motive. |
 
 ## Level, skills and copies
 
@@ -334,6 +372,64 @@ sources:
 | Tip | Because Execution makes up a large share of a damage dealer's rotation in this game, the creator recommends levelling Standard Attack first, provided the creator experience server's situation carries over to the public release. |
 | Tip | The creator's skill-level order for her is Standard Attack > Skill > Ultimate > Tactical Assault; in the creator's figures, Standard Attack (Execution and enhanced Charged Attacks included) makes up 75.3% of her skill damage, Skill 18.4% and Ultimate 6.3%, and of all her damage 51.5% is skill damage without Execution, 33.7% Execution and 14.8% Resonance. |
 | Tip | At 本性 3 the creator notes that, using the 本性 2 rotation, the bonus to her follow-up (共燃于烬) from enhanced Charged Attack uses is maxed every time; 本性 4 and 本性 5 give an ATK boost and a team Ignis damage boost that the creator says are up for almost the whole rotation. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 1 | 20%左右 |
+| Measured against | Damage gain of the whole team |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 3 | 6%左右 |
+| Measured against | Gain in total damage |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 4 | 大概10%~12% |
+| Measured against | After teammates' buffs and her own ATK are counted in |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) | Conditions |
+| --- | --- | --- |
+| 本性 5 | 大概7% | With Cordelia |
+| 本性 5 | 6% | With Tinsley |
+| Measured against | Overall gain |  |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 6 | 大概35% |
+| Measured against | Damage gain of the whole team; about 42% for her alone |
+
+| Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| 本性 1 | +28.99% |
+| 本性 2 | +37.87% · +77.84% |
+| 本性 3 | +5.53% · +87.67% |
+| 本性 4 | +8.39% · +103.41% |
+| 本性 5 | +6.81% · +117.26% |
+| 本性 6 | +30.52% · +183.55% |
+| Measured against | Expected team damage against the level below / against 本性 0, the creator's corrected table. Cynthia II at 本性 0, Firtho and Cordelia at 本性 2, signature Motive; level 80 fully built against a level 110 enemy |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Skill priority | Standard Attack > Skill |
+
+| Item | Gain: 黑礼服え (2026-12-25) |
+| --- | --- |
+| 本性 1 | +13.99% |
+| 本性 2 | +20.70% |
+| 本性 3 | +29.21% |
+| 本性 4 | +40.97% |
+| 本性 5 | +49.61% |
+| 本性 6 | +94.47% |
+| Measured against | Two Skill, two enhanced Charged Attack and one Execution in one Ultimate, against 本性 0; Cinderella with The Burning Stone Mystery, Cordelia, Cynthia II, Firtho |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Skill priority | Passive Skill > Standard Attack > Skill > Ultimate > Tactical Assault |
 
 ## Motives and gear
 
@@ -515,6 +611,86 @@ sources:
 | --- | --- |
 | Tip | For launch the creator recommends her signature Motive The Burning Stone Mystery; with the full loadout and that Motive at refinement 1 (1阶), her crit rate is 101%. |
 | Tip | If you plan to pull her signature Motive to refinement 5 (5阶), the creator notes her crit rate overflows by 25%, so the crit-rate sub-stats on her Epiphanies can be swapped for ATK%, with the Catalyst Hexogen. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Undying Flesh Mystery, The Buried Coffin Mystery, The Toiling Bees Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 暴击、暴伤、普攻等级、全技能等级 |
+| Note | Standard Attack to 10 first. If materials are short, Skill can stop at 9 for now and Ultimate at 5 (at least 9 with 本性 3); Tactical Assault at 5 is enough. If you do not chase the ceiling of a single combo, the creator suggests 绝技准备效率 instead of all-skill level, for smoother loops and more slack. |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) | Conditions |
+| --- | --- | --- |
+| The Little Red Riding Hood Mystery | 约为专武的77% | Maxed out (拉满后) |
+| The Undying Flesh Mystery | 约为专武的68%~72% | At full refinement |
+| The Buried Coffin Mystery | 约为专武的68%~72% | At full refinement |
+| The Toiling Bees Mystery | 约为专武的68%~72% | At full refinement |
+| Measured against | Compared with The Burning Stone Mystery |  |
+
+|  | 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| Reason | The creator warns that these alternatives cannot reach high refinement early on, so having the signature Motive or not makes a very large difference at that stage. |
+| Tip | Asked which level substat to take, the creator chose Standard Attack level (常规攻击等级): [Cinderella](/characters/cinderella/)'s Charged Attack multipliers are part of that skill, so it raises them too. |
+
+| Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
+| --- | --- |
+| The Little Red Riding Hood Mystery | 76.86% · 80.77% |
+| The Undying Flesh Mystery | 74.50% · 81.69% |
+| The Buried Coffin Mystery | 70.15% · 73.63% |
+| The Toiling Bees Mystery | 68.80% · 70.94% |
+| Measured against | Share of the team damage with the signature The Burning Stone Mystery at 0 breakthroughs, Cinderella at 本性 0; first figure at 0 breakthroughs, second at 5, same team and level as the creator's 本性 table |
+
+| Item | Gain: 葫闹 (2026-12-24) |
+| --- | --- |
+| The Aberrant Mystery | 68.04% |
+| Measured against | Share of the team damage with the signature The Burning Stone Mystery at 0 breakthroughs, Cinderella at 本性 0; this 3★ Motive at 5 breakthroughs |
+
+|  | 葫闹 (2026-12-24) |
+| --- | --- |
+| Tip | After recalculating, the creator still finds Standard Attack level a better substat for her than ATK%. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Main stats | 攻击力百分比、燃烧伤害加成 |
+| Substats | 全技能等级／暴击率／暴击伤害／常规攻击等级 |
+| Note | The creator says one copy of The Burning Stone Mystery is enough; The Little Red Riding Hood Mystery is the free pick. Main stats are those of the 灰姑娘 Epiphanies. Max every skill in the end. |
+
+| Item | Gain: 黑礼服え (2026-12-25) | Conditions |
+| --- | --- | --- |
+| The Undying Flesh Mystery | 78.13% | Refinement 5 |
+| The Little Red Riding Hood Mystery | 73.38% | Refinement 1 |
+| The Buried Coffin Mystery | 71.27% | Refinement 5 |
+| The Aberrant Mystery | 62.23% | Refinement 5 |
+| The Burned to Cinders Mystery | 61.42% | Refinement 1 |
+| Measured against | Expected personal direct damage at level 80 and 本性 0, with The Burning Stone Mystery at refinement 1 as 100% |  |
+
+|  | 黑礼服え (2026-12-25) |
+| --- | --- |
+| Reason | The creator takes Standard Attack level as the fourth substat because Standard Attack makes up 66.2% of her damage, Execution and enhanced Charged Attack included; without an Execution in the loop, ATK% may edge ahead. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Undying Flesh Mystery, The Buried Coffin Mystery, The Toiling Bees Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 暴击 / 暴伤 / 全技能等级 / 普攻等级 |
+
+| Item | Gain: 长风ei (2026-12-26) | Conditions |
+| --- | --- | --- |
+| The Undying Flesh Mystery | 队伍总伤约专武的78.5% | Refinement 1 |
+| Measured against | Compared with The Burning Stone Mystery |  |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Burning Stone Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 全技能等级 + 普攻等级 + 普通双暴 |
+| Note | With Gratia in the team and the Motive at refinement 5, the creator finds crit rate and ATK% worth about the same. |
 
 ## Teams and rotations
 
@@ -732,6 +908,55 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) |
 
+### Basic Cinderella team
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+| Note | The three teammates named first are all given for free. For the highest ceiling the creator suggests Red Rose: two supports and one breaker, with no survival character. |
+| Rotation | Cynthia II: Supports put up their buffs first; Cordelia: Stay on the field until the enemy is stunned; Ultimate → Skill → Standard Attack ×4 → Charged Attack → Standard Attack ×3 → Charged Attack → Execution → Skill → Ultimate, second hit |
+
+|  | 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| During the stun, from 本性 2 | Charged Attack → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Charged Attack → Execution → Skill → Ultimate, second hit (Fill the heat before the stun) |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Reason | The creator calls [Cinderella](/characters/cinderella/), [Tinsley](/characters/tinsley/), [Cynthia II](/characters/cynthia-ii/) and [Gratia](/characters/gratia/) the strongest team in the game, and says [Firtho](/characters/firtho/) can stand in for [Gratia](/characters/gratia/). |
+| Tip | For two teams the creator pairs this one with the Detective, [Susan](/characters/susan/), [Firtho](/characters/firtho/) and [Cordelia](/characters/cordelia/). Without [Gratia](/characters/gratia/), move [Firtho](/characters/firtho/) here and give the Detective [Feys](/characters/feys/). |
+
+### Cinderella and Tinsley team
+
+|  | 卡比恶灵 (2026-12-21) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Firtho](/characters/firtho/) |
+| Note | On the chart: Tinsley The Unrecognised Gear Mystery, 圣骑士之歌, Centuries of Wisdom; Cynthia II The Daydream Mystery or The Festival Drinks Mystery, 变虫记, Born With a Silver Spoon; Firtho The Heart Rate Mystery, 通行的代价, Hippocratic Oath; Gratia The Wild Ones Mystery, 再见骑士时代, City Grime Alliance. The creator says Cynthia II, Firtho and Gratia need no investment here. |
+| With Gratia | Skill (Switch out as soon as it starts); Gratia: Ultimate → hold basic attack → Standard Attack ×2 → Skill (Leave on a full Reactor. Second loop: Skill, Ultimate, Standard Attack); Tinsley: Tactical Assault → hold basic attack (Leave when the weapon flashes; the rest of the string still comes out); Cynthia II: Ultimate → hold basic attack (Leave as the charge begins. In the second loop use Skill before Ultimate); Tinsley: hold basic attack → Skill → hold basic attack (Fill the ammo, enter firing mode and fire three shots; leave while the fourth charges); Skill (Back to Tinsley once it starts); Tinsley: Ultimate (Switch at once); Ultimate → Execution → Skill → hold basic attack → Standard Attack ×4 → hold basic attack → Skill → Standard Attack ×2 (Execution only if available. Then start over). For 本性 0. |
+| With Firtho | Skill (Switch out as soon as it starts); Firtho: Dodge → hold Skill → Ultimate → Standard Attack (Dodge in close first, and keep attacking, parrying or dodging until the Reactor is full. In the second loop it is full right after Ultimate); Tinsley: Tactical Assault → hold basic attack (Leave when the weapon flashes; the rest of the string still comes out); Cynthia II: Ultimate → hold basic attack (Leave as the charge begins. In the second loop use Skill before Ultimate); Tinsley: hold basic attack → Skill → hold basic attack (Fill the ammo, enter firing mode and fire three shots; leave while the fourth charges); Skill (Back to Tinsley once it starts); Tinsley: Ultimate (Switch at once); Ultimate → Execution → Skill → hold basic attack → Standard Attack ×4 → hold basic attack → Skill → Standard Attack ×2 (Execution only if available. Then start over). For 本性 0. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Reason | In the creator's damage table for [Cinderella](/characters/cinderella/) with her signature Motive and [Cordelia](/characters/cordelia/), [Cynthia II](/characters/cynthia-ii/) with [Gratia](/characters/gratia/) reaches 68.83% of the best team and [Cynthia II](/characters/cynthia-ii/) with [Firtho](/characters/firtho/) 65.57%; that best team uses [Red Rose](/characters/red-rose/), whose figures come from pre-release data. |
+| Tip | With [Red Rose](/characters/red-rose/), the creator would drop the healer or shielder only if [Cinderella](/characters/cinderella/) still gets Ultimate every loop; if charge is tight, keep that slot and replace [Cynthia II](/characters/cynthia-ii/) instead. |
+| Reason | The creator cuts [Firtho](/characters/firtho/)'s held Skill short and gives up the team ATK buff: her direct damage falls about 3.6%, but the loop shortens from 34–35 seconds to 29. |
+
+### Everyday team
+
+|  | 黑礼服え (2026-12-25) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) |
+| Note | On the chart: Cordelia The Little Mermaid Mystery, 神父与面包贼 or 红舞鞋, Cogs of the City; Cynthia II The Daydream Mystery, 变虫记, Born With a Silver Spoon; Firtho The Heart Rate Mystery, 通行的代价, Hippocratic Oath; Gratia The Chivalry Mystery or The Wild Ones Mystery, 再见，骑士时代, The Pre-Argent Light. |
+| Rotation | Skill (Switch out at once); Cordelia: hold Skill; Firtho: hold Skill → Ultimate → basic attack string (Release the hold at once. The full string is needed to fill the Reactor since the hotfix of the 24th); Cynthia II: Skill → Charged Attack → Ultimate (Leave on a full Reactor); Cordelia: Tactical Assault (During her slam, slip in Cinderella's Skill); Cordelia: Ultimate → Standard Attack → Charged Attack (Leave as the saw swings up); Ultimate → Charged Attack → Skill → Standard Attack → Charged Attack → Execution → Skill → Standard Attack (Ultimate ends here; the creator's run took 29.2 seconds) |
+
+### Cinderella and Gratia, 24-second loop
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
+| Note | 11 seconds of set-up, then a 24-second loop. The creator calls it advanced and suggests learning it in the four parts of the chart. Its total damage is about that of the creator's 30-second version, in less time. |
+| Opening | Skill; Cordelia: Ultimate → Standard Attack; Cynthia II: hold basic attack; Gratia: hold basic attack; Cordelia: Charged Attack; Cynthia II: Standard Attack ×4 (Switch as she lunges forward on the 4th strike); Gratia: Standard Attack ×2 (Switch as she jumps on the 2nd strike); Cynthia II: No input: she keeps rolling in her 4th strike and gains more Sweetness; Gratia: Skill (As she lands); Cynthia II: Ultimate (Cuts off her 4th strike); Gratia: Ultimate; Cynthia II: Tactical Assault entry; Cordelia: Tactical Assault entry; Skill; Cordelia: Skill (Fills the Reactor); Tactical Assault entry; Cynthia II: Skill (While Cinderella's Tactical Assault plays out); Ultimate → Skill → Charged Attack → Execution → Standard Attack ×4 → Charged Attack → Skill → Ultimate (The last Ultimate is pressed by hand to finish) |
+| Loop | Skill; Gratia: Tactical Assault entry (Switch to Cordelia while it plays out); Cordelia: Ultimate → Standard Attack; Cynthia II: hold basic attack; Gratia: hold basic attack; Cordelia: Charged Attack; Cynthia II: Standard Attack ×4 (Switch as she lunges forward on the 4th strike); Gratia: Standard Attack ×2 (Switch as she jumps on the 2nd strike); Cynthia II: No input: she keeps rolling in her 4th strike and gains more Sweetness; Gratia: Skill (As she lands); Cynthia II: Ultimate (Cuts off her 4th strike); Gratia: Ultimate; Cynthia II: Tactical Assault entry; Cordelia: Tactical Assault entry; Skill; Cordelia: Skill (Fills the Reactor); Tactical Assault entry; Cynthia II: Skill (While Cinderella's Tactical Assault plays out); Ultimate → Skill → Charged Attack → Execution → Standard Attack ×4 → Charged Attack → Skill → Ultimate (The last Ultimate is pressed by hand to finish) |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -810,3 +1035,27 @@ sources:
 | Tip | From 本性 1, the creator's best combo fits three quench-state Skill casts into the quench state (淬火状态), which changes her whole rotation. |
 | Tip | At 本性 2 she fits three sets of quench-state Skill plus enhanced Charged Attack into one quench state (淬火状态); since holding the left mouse button finishes the 4th Standard Attack hit and the enhanced Charged Attack by itself, the creator's simplified operation is Skill, then hold Standard Attack, repeated. |
 | Tip | In the pinned comment the creator notes that her heat values differ between the creator experience server and the public release, so the number of Standard Attack hits used to refill heat in the quench state has been adjusted as well. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Tip | For the simplest version, wait for the stun, use the Ultimate and repeat four basic attacks and a Charged Attack. The second part of the Ultimate goes off by itself if you forget to press it. |
+| Tip | To raise the ceiling further, the creator fills her heat before the stun, which gives one more enhanced Charged Attack while the enemy is down. |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
+| --- | --- |
+| Tip | The creator's advice outside Ultimate: press Skill as soon as there is any ammo and switch out at once: the volley finishes without her on the field. |
+| Tip | During Ultimate, holding basic attack chains the normal hits into the enhanced Charged Attack by itself; that attack hits twice, so wait for the second hit before the next move. |
+| Tip | At 本性 0, one Ultimate fits either one Skill and two enhanced Charged Attack or two Skill and one; the creator says two of each needs a special rotation. |
+| Tip | The Skill used during Ultimate can miss, so the creator advises getting close first; an Execution closes the distance when one is available. |
+| Tip | The creator advises breaking the enemy before using Ultimate: she is not invincible during it and can still be knocked out of her attacks. |
+| Tip | The creator puts the loss from playing her on auto at 8% damage. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
+| --- | --- |
+| Reason | By the creator's count only about 10% of her damage comes before Ultimate and 90% within its 12 seconds, so use the time before it to build her sword gauge and Ultimate charge, then stay on the field for all 12. |
+| Tip | After the opening Skill, the creator slips in a second one during [Cordelia](/characters/cordelia/)'s slam or held Charged Attack, and adds two basic attacks just before Ultimate, so that the enhanced Standard Attack does not get stuck afterwards. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Tip | The pinned comment saves 2 more seconds by reordering the middle: [Cynthia II](/characters/cynthia-ii/) Ultimate, [Cordelia](/characters/cordelia/) Tactical Assault, [Cinderella](/characters/cinderella/) Skill, [Gratia](/characters/gratia/) Ultimate, [Cynthia II](/characters/cynthia-ii/) Tactical Assault, [Cordelia](/characters/cordelia/) Skill, then straight to [Cinderella](/characters/cinderella/)'s Tactical Assault. The creator adds that [Cordelia](/characters/cordelia/)'s Tactical Assault also misses far less this way. |
+| Tip | If the loop stalls for lack of energy, the creator's reply blames too little of [Cynthia II](/characters/cynthia-ii/)'s 4th strike: let it run longer, or add another four basic attacks with her during [Cinderella](/characters/cinderella/)'s Ultimate. |

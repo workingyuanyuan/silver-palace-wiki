@@ -12,7 +12,7 @@ aliases:
   - "節奏榜"
   - "节奏榜"
   - "一图流"
-appliesTo: "Version 1.0, creator preview server; 5 guides by 绝不是dd, 丸子, 春风满马, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
+appliesTo: "Version 1.0; 5 guides by 绝不是dd, 丸子, 春风满马, 叫我棉被, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14)"
 lastVerified: 2026-12-14
 caveat: "A tier means something only within its own list: each creator uses a scale and criteria of their own. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:

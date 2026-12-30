@@ -1,13 +1,13 @@
 ---
 title: "Gratia guide"
-description: "Player advice on Gratia from 16 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Gratia from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume (Bilibili, published 2026-12-12 to 2026-12-16; read 2026-12-14, 2026-12-16, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0; 20 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -42,6 +42,14 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！ (Bilibili, 长风ei, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1d4S7zHEzq/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -136,6 +144,11 @@ sources:
 | --- | --- |
 | Tip | Of her dupes only 本性 5's team ATK bonus is useful; the rest raise her own damage, which matters little. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Skill priority | Passive Skill > Skill |
+| 本性 | 本性 2, 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -187,6 +200,27 @@ sources:
 | Gear set | City Grime Alliance |
 | Epiphanies | 再见，骑士时代 |
 | Note | In the Detective's team. The creator says that for an all-round survival and damage-boost slot this set is the one. |
+
+|  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
+| --- | --- |
+| Motive | The Chivalry Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
+| Note | For Gratia beside slide-style Alf. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
+| --- | --- |
+| Motive | The Chivalry Mystery, The Wild Ones Mystery, The Clever Tricks Mystery, The Resurrection Mystery, The Richness Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Wild Ones Mystery |
+| Gear set | City Grime Alliance |
+| Epiphanies | 再见，骑士时代 |
+| Substats | 全技能等级 + 技能等级 + 生命% + 固定生命 |
+| Note | If Ultimate is not ready in time, the creator trades flat HP for Ultimate charge efficiency, which costs about 3.0% of a new shield. |
 
 ## Teams and rotations
 
@@ -255,3 +289,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | Tip | Her Ultimate deepens the whole team's damage; once her 4th and 5th basic hits fill her muscle memory (肌肉记忆), Skill shields the team. Her special parry and second charge speed up the string: fill it, shield, switch out. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
+| --- | --- |
+| Tip | In a [Cinderella](/characters/cinderella/) team, the creator holds [Gratia](/characters/gratia/)'s basic attack and switches to [Cordelia](/characters/cordelia/) with the button still down, so that [Gratia](/characters/gratia/) finishes the whole charge in the background; in the opening, two basic attacks after she lands then fill the Reactor, while in the loop it is already full and the two attacks build her Ultimate. |

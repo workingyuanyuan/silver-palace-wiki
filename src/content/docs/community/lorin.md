@@ -1,13 +1,13 @@
 ---
 title: "Lorin guide"
-description: "Player advice on Lorin from 11 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Lorin from 13 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "勞倫攻略"
   - "劳伦攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "Version 1.0, creator preview server; 11 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了 (Bilibili, published 2026-12-12 to 2026-12-14; read 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.0; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -32,6 +32,10 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV1GvSbz1EaA/
+  - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
 
 ## Role and rating
@@ -106,6 +110,11 @@ sources:
 | --- | --- |
 | Tip | Skill points can be skipped while he is a stopgap; if spent, take 破势伤害 and 击破增势 in the Skill branch, then Skill, and last Ultimate and basic attack. His dupes all add damage, and the creator does not prioritise even 本性 5's team Fulmen damage bonus, even in Fulmen teams. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Skill priority | Passive Skill > 击破增势 |
+| 本性 | 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -147,6 +156,21 @@ sources:
 | Gear set | Elitism |
 | Epiphanies | 雷霆之击 |
 | Substats | 破势伤害/全技能等级/攻击百分比/技能等级 |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Motive | The Formalism Mystery, The Conjuring Mystery, The Resurrection Mystery, The Richness Mystery |
+| Gear set | Elitism |
+| Epiphanies | 小办事员之死 |
+| Substats | 绝技充能效率 |
+
+|  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
+| --- | --- |
+| Motive | The Entwined Fates Mystery |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
+| Substats | 全技能等级 + 技能等级 + 破势伤害 + 攻击% |
+| Note | The creator taps Skill, follows Ultimate with 银拳, and fills the stacks of 骑士梦 with successful dodges or parries. |
 
 ## Teams and rotations
 
@@ -212,3 +236,7 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV16gCQzzE3E/) (2026-12-14) |
 | --- | --- |
 | Reason | The creator's drawback: many enemies back-step and teleport, so [Lorin](/characters/lorin/)'s held enhanced Skill often punches the air in place, misses and slows the team's rotation; the creator accepts this from a 4-star. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
+| --- | --- |
+| Tip | Beside [Rex](/characters/rex/), the creator breaks the enemy's toughness bar with two held Skill from [Lorin](/characters/lorin/), 4 points of core energy in all: three Skill and one Ultimate per rotation. |

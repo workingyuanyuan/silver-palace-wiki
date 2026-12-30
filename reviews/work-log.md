@@ -2,6 +2,54 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-30: Bilibili guides on the Detective, Cinderella, Susan and Alf
+
+- 128 candidates. Taken: BV18c1fz2EHv (长风ei, the Detective's 26-second loop), BV1MUUVzZEcX (银城攻略事务所, Cinderella), BV1Z7SwzGEDf (漫语-倾心, Susan) and BV1QB1fznEen (QuichilOvO, Alf); 49 claims in five languages. 4 declined from the title and listing alone (`records/community/seen.json`); 120 left unrecorded for a later run. New creator in `watch.json`: QuichilOvO.
+- Claude Opus 5.6 wrote the claims from captions, sampled frames, the charts, the pinned comments and the creators' replies. The captions of BV1Z7SwzGEDf were unreadable to OCR, so its text comes from Bilibili's speech subtitles and frames. Part 2 of BV18c1fz2EHv (the same loop with Firtho) was not read; the claim on Firtho rests on the creator's reply. 长风ei's chart names the Epiphany 最后一页; the record has the game's name, 最后一叶. BV1MUUVzZEcX and BV1Z7SwzGEDf are older than the 12-24 update.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 49 claims against clips, captions, frames, charts and comments: 46 ok, 3 partly, none wrong. Two reworded; the third questioned 劳作群蜂, the client's own name, and stays. Those two read again: one ok, the other questioned only that same name. Four claims reworded after the prose review and a last reading were read again, all ok.
+- Prose reader (Claude Sonnet via `claude -p`): 205 units over two runs, one flagged and reworded, none accepted. `pnpm verify` passes.
+
+## 2026-12-30: Bilibili guides on Rex, the Detective, Cinderella and Cynthia II
+
+- 130 candidates. Taken: BV1kQ27zWEbv (I啊对对对I, Rex), BV1NY2FzCE5o (银城攻略事务所, the Detective), BV1d4S7zHEzq (长风ei, Cinderella's 24-second loop) and BV16rmSz5Ego (葫闹, Cynthia II); 56 claims in five languages. 3 declined, one of them from the title and listing alone (`records/community/seen.json`); 123 left unrecorded for a later run. New creator in `watch.json`: 银城攻略事务所.
+- Claude Opus 5.6 wrote the claims from captions, frames, the charts, the pinned comments and the creators' replies. 长风ei's 24-second loop replaces that creator's 30-second one on the pages, since a page shows a creator's newest guide per part. 葫闹's guide is older than the 12-24 update.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 56 claims against video, captions, frames, charts and comments: 48 ok, 8 partly, none wrong. The eight and one more reworded; the three guides concerned (41 claims) read again, all ok. After three claims were reworded for the prose review, the Rex and Detective claims (37) read once more, all ok. One Japanese phrase changed for `check_prose.py` was not read again.
+- Prose reader (Claude Sonnet via `claude -p`): 212 units over two runs, four flagged and reworded, none accepted. `pnpm verify` passes.
+
+## 2026-12-29: Bilibili guides on Alf, Bentham, Cynthia II and Cordelia
+
+- 130 candidates. Taken: BV1JcmSzkE3a (南边道友TEIO, Alf), BV1yMS4zxE1S (Bentham), BV1E7UTzRE7o (Cynthia II) and BV1s3URzPEhK (Cordelia; these three 漫语-倾心); 42 claims in five languages. 4 declined, two of them from the title and listing alone (`records/community/seen.json`); 122 left unrecorded for a later run. No new creator.
+- Claude Opus 5.6 wrote the claims from captions, frames, charts, the pinned comment and the creators' replies. The captions of BV1s3URzPEhK were unreadable to OCR, so its text comes from Bilibili's speech subtitles and frames. 南边道友TEIO's Alf guide is older than the 12-24 update, which another creator says narrowed Alf's shots after a slide.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 42 claims against clips, captions, frames and comments: 37 ok, 5 partly, none wrong. Four reworded and read again, all ok; the fifth questioned 提球, the client's own name, and stays. Two claims reworded once more for `check_prose.py` and read again, ok.
+- Prose reader (Claude Sonnet via `claude -p`): 174 units, none flagged, none accepted. `pnpm verify` passes.
+
+## 2026-12-29: four more Bilibili guides from the guide watch
+
+- 144 candidates. Taken: BV1ic2jzzEaW (卡比恶灵, builds of all 20 characters), BV1GvSbz1EaA (长风ei, Rex), BV1on27zyEuS (黑礼服え, Red Rose), BV1oBULzGEwe (漫语-倾心, Feys); 62 claims in five languages. 10 declined, one of them from the title and description alone (`records/community/seen.json`); 130 left unrecorded for a later run. No new creator.
+- Claude Opus 5.6 wrote the claims from captions, frames, the charts, the pinned comments and the creators' replies. 卡比恶灵's new builds replace that creator's older gear tables on seven pages, since a page shows a creator's newest guide per part. 黑礼服え's Red Rose figures rest on data from before the character's release.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 62 claims against clips, captions, frames, charts and comments: 56 ok, 6 partly, none wrong. The six reworded, except 雾宁 as the Detective in one team list, which follows the existing records. The three guides concerned (48 claims) read again: 45 ok, 3 partly (that name and two details missing in some languages, both added). After those edits and one from the prose review, 卡比恶灵's and 长风ei's 39 claims read once more, all ok.
+- Prose reader (Claude Sonnet via `claude -p`): 293 units over two runs, one flagged and reworded, none accepted. `pnpm verify` passes.
+
+## 2026-12-27: four more Bilibili guides from the guide watch
+
+- 111 candidates. Taken: BV14ZSWzsEjA (葫闹, Red Rose and Cinderella), BV1GfUGzwEpo (南边道友TEIO, the Detective and Tinsley), BV1taUqzdETK (长风ei, Cinderella and Gratia), BV1ZpmZzbEWT (漫语-倾心, Firtho); 63 claims on 9 pages in five languages. 10 declined, nine of them from the title and listing alone (`records/community/seen.json`); 97 left unrecorded for a later run. The four creators added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, frames, the pinned comments and the creators' replies. 葫闹's figures come from the corrected charts of the pinned comment, not from the video; 南边道友TEIO's gear advice follows the creator's correction.
+- Codex could not start in the sandbox and Gemini's quota was used up, so Claude Sonnet readers, the same model family as the writer, checked all 63 claims against captions, frames, charts and comments: 49 ok, 14 partly, none wrong. Those 14 and four others reworded and 18 read again: 15 ok, 3 partly (ambiguous wording); these three were reworded and not read again.
+- Prose reader (Claude Sonnet via `claude -p`): 219 units over two runs, none flagged. `pnpm verify` passes.
+
+## 2026-12-27: four Bilibili guides from the guide watch
+
+- 98 candidates. Taken: BV1awUfzdEn7 (卡比恶灵, Cinderella and Tinsley), BV1L5SuzbELX (黑礼服え, Cinderella), BV1BRSFzuEGq (松鼠游戏小屋, the Detective), BV17BSAzmEkw (艾莱-Aileseryas, Tinsley); 64 claims on 3 pages in five languages. 7 declined (`records/community/seen.json`); 87 left unrecorded for a later run. 松鼠游戏小屋 and 艾莱-Aileseryas added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, frames, the pinned comments and the creators' replies.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 64 claims against the videos and comments: 59 ok, 5 partly, none wrong; the five reworded. Its quota then ran out, so a Claude Sonnet reader checked 18 claims, among them those five, against captions, frames and charts: 16 ok, one wrong (黑礼服え's two basic attacks before the Ultimate serve the enhanced Standard Attack, not the enhanced Charged Attack; Gemini had passed it), one partly. Both fixed, and two small differences between languages; these last edits were compared with the captions by the writer only.
+- Prose reader (Claude Sonnet via `claude -p`): 304 units over three runs, 14 flagged for not naming the creator, all reworded, none accepted. `pnpm verify` passes.
+
+## 2026-12-26: four Bilibili guides from the guide watch
+
+- 107 candidates. Taken: BV1n7SKzfE9U (I啊对对对I, Red Rose), BV1J4mXzHEhn (黑礼服え, Cynthia II), BV1qhUVzuE8a (卡比恶灵, Alf and Cordelia), BV1GVUkz5ETf (卡比恶灵, Firtho, Feys and the Detective); 66 claims on 7 pages in five languages. 31 declined (`records/community/seen.json`); 72 left unrecorded for a later run. 卡比恶灵 and I啊对对对I added to the watch.
+- Claude Opus 5.6 wrote the claims from captions, speech, frames, the pinned comments and the creators' replies.
+- Checked by Gemini through `agy`: the 53 claims from the videos against the video itself, 42 ok, 11 partly, none wrong. Five of the 11 reworded and read again, all ok; one more narrowed to the creator's condition (Red Rose's third gear set) and not read again; the other five kept, since the part in doubt lies elsewhere in the same video. The 13 claims from comments, and two notes that gained a sentence from one, checked against the comment text: 13 ok, 2 partly, both reworded and read again, ok.
+- Prose reader (Claude Sonnet via `claude -p`): 270 units, one flagged and accepted (a substat cell whose table header names the creator). `pnpm verify` passes.
 ## 2026-12-29: both data pins moved (lab e5204866a9, SilverPalaceWiki 441e5d432e)
 
 - `pnpm upstream` reported new game data (e5204866a9, pinned a64e64f80d) and the game text source moved (441e5d432e, pinned 28dd237da4). An unattended run (Claude Opus 5.6) compared every pinned file of both repositories field by field. Lab: the eight files are byte-equal; its commits changed the calculator's own enemy targets and action timing files, which the pipeline does not read. SilverPalaceWiki: six of the seven files and `version.json` are byte-equal; `characters.json` gains six fields per attack (`attack_info`, `blood_type`, `cal_type`, `source_attr`, `source_summary`, `sub_type`), five counts and new `_meta` values, with no existing game value changed. `character_actions/` and `enemy_moves/` are new folders. The pipeline reads none of these additions. The game versions stay 1.0.0.25 and 1.0.0.41.
@@ -139,3 +187,7 @@ Who wrote and checked what. Newest first.
 - Left out: the Warrant's sale and period dates (time-limited), and the beta-test-only mechanics of the Combat Edition notice.
 - Independent check (Opus, read-only): 97 claims per language against each page's notices in its language and in English: 0 wrong, 9 fixed (rates tied to the two launch banners, 當期 kept, standard-pool exclusion named per item, "third-party accounts such as Google or Facebook", "usually" on the combat styles, a caveat that no cited notice gave, index sources). One inferred word ("real-time") removed before the check. The Korean launch FAQ's Windows 10 21H2 against 22H2 in the other four editions is stated on the requirements page.
 - Prose reader (Sonnet): 19 flags, 11 fixed by rewording; 5 index descriptions and 3 earlier Japanese community descriptions accepted. `pnpm verify` passes (270 pages).
+
+## 2026-12-30: review of the community batch before merging
+
+Claude Opus 5.6 corrected the batch from its records, the game data and two reviews by GPT-6.2 Sol. No video was opened again. Three sentences and the Feys-to-Firtho swap came from replies without ids and were removed, with Alf's old skills list and the third Red Rose set at 562 s. The three Cynthia II gains at 603 s now carry the source's test conditions. `build_community.py` names servers in a summary only when every guide's server is known. The second review compared the repaired rows with the records in all languages and corrected "uptime" in Japanese and Korean. The December 30 Rex, Detective, Cinderella and Cynthia II entry records one Japanese phrase that changed after the last source check.

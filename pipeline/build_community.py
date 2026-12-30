@@ -881,12 +881,13 @@ def build(rec):
             return t['sep'].join(dict.fromkeys(who(s) for s in srcs))
 
         def applies(srcs):
+            # The servers are named only when every guide's is known: one known server must not stand for all.
             vs = sorted({str(s['version']) for s in srcs}, key=lambda v: tuple(map(int, v.split('.'))))
             dates = sorted(s['published'] for s in srcs)
             one, two = t['dates']
             return t['applies'].format(
                 versions=t['sep'].join(t['vword'].format(v=v) for v in vs),
-                servers=''.join(t['lead'] + x for x in [t['sep'].join(dict.fromkeys(server(s) for s in sorted(srcs, key=lambda s: SERVERS.index(s['server'])) if s['server'] != 'unknown'))] if x),
+                servers=''.join(t['lead'] + x for x in [t['sep'].join(dict.fromkeys(server(s) for s in sorted(srcs, key=lambda s: SERVERS.index(s['server']))))] if x and all(s['server'] != 'unknown' for s in srcs)),
                 n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=plats(srcs), creators=creators(srcs),
                 dates=one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1]),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
