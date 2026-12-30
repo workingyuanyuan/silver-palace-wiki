@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-30: Bilibili guides on the Detective, Cinderella, Susan and Alf
+
+- 128 candidates. Taken: BV18c1fz2EHv (长风ei, the Detective's 26-second loop), BV1MUUVzZEcX (银城攻略事务所, Cinderella), BV1Z7SwzGEDf (漫语-倾心, Susan) and BV1QB1fznEen (QuichilOvO, Alf); 49 claims in five languages. 4 declined from the title and listing alone (`records/community/seen.json`); 120 left unrecorded for a later run. New creator in `watch.json`: QuichilOvO.
+- Claude Opus 5.6 wrote the claims from captions, sampled frames, the charts, the pinned comments and the creators' replies. The captions of BV1Z7SwzGEDf were unreadable to OCR, so its text comes from Bilibili's speech subtitles and frames. Part 2 of BV18c1fz2EHv (the same loop with Firtho) was not read; the claim on Firtho rests on the creator's reply. 长风ei's chart names the Epiphany 最后一页; the record has the game's name, 最后一叶. BV1MUUVzZEcX and BV1Z7SwzGEDf are older than the 12-24 update.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 49 claims against clips, captions, frames, charts and comments: 46 ok, 3 partly, none wrong. Two reworded; the third questioned 劳作群蜂, the client's own name, and stays. Those two read again: one ok, the other questioned only that same name. Four claims reworded after the prose review and a last reading were read again, all ok.
+- Prose reader (Claude Sonnet via `claude -p`): 205 units over two runs, one flagged and reworded, none accepted. `pnpm verify` passes.
+
 ## 2026-12-30: Bilibili guides on Rex, the Detective, Cinderella and Cynthia II
 
 - 130 candidates. Taken: BV1kQ27zWEbv (I啊对对对I, Rex), BV1NY2FzCE5o (银城攻略事务所, the Detective), BV1d4S7zHEzq (长风ei, Cinderella's 24-second loop) and BV16rmSz5Ego (葫闹, Cynthia II); 56 claims in five languages. 3 declined, one of them from the title and listing alone (`records/community/seen.json`); 123 left unrecorded for a later run. New creator in `watch.json`: 银城攻略事务所.

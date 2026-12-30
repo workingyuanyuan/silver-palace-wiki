@@ -1,12 +1,12 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 26 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 26 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+appliesTo: "Version 1.0, creator preview server; 28 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
 lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -58,8 +58,12 @@ sources:
     url: https://www.bilibili.com/video/BV1BRSFzuEGq/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清 (Bilibili, 漫语-倾心, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV18c1fz2EHv/
   - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1NY2FzCE5o/
 ---
@@ -198,6 +202,10 @@ sources:
 | --- | --- |
 | Tip | Asked why not Epiphanies 莫戈街惨案, the creator replied that 最后一叶 is stronger on a finished build, while 莫戈街惨案 is better early on. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Skill priority | Passive Skill > Skill > Standard Attack > Ultimate > Tactical Assault |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
 | --- | --- |
 | Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
@@ -315,6 +323,19 @@ sources:
 | Epiphanies | 最后一叶, 莫戈街惨案 |
 | Substats | 全技能等级 + 普通双暴 + 攻击% |
 | Note | The creator wears three pieces of the set and a crit rate piece in slot 4. 最后一叶 is for steady single-target fights in the Firtho rotation, where a Skill hit puts 悲观 on the enemy and keeps it there; if you switch targets too often to keep it up, the creator uses 莫戈街惨案 for the time being. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, The Peter Pan Mystery, The Hunted Hunter Mystery, The Hatching Fledgling Mystery, The Lucidity Mystery |
+| Catalyst | Golden Topaz, Hexogen |
+| Epiphanies | 最后一叶 |
+| Main stats | 部位3 重力增伤；部位4 暴击 |
+| Substats | 暴击、暴伤、全技能等级、技能等级/常规攻击≥攻击% |
+| Note | Loose pieces (3+1) instead of a full set: slot 3 from Queen's Divine Right with Gravitas DMG, slot 4 with CRIT Rate. The screenshot in the pinned comment has Limestone in the place of Golden Topaz. |
+
+|  | 长风ei (2026-12-28) |
+| --- | --- |
+| Reason | No need to replace pieces that already have ATK%: in the creator's table for the opening round, the team's total with the 26-second loop is 1,072,926 with Skill level as the substat, 0.8% lower with Standard Attack level and 1.3% lower with ATK%. |
 
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
 | --- | --- |
@@ -518,6 +539,15 @@ sources:
 | Opening, once | Ultimate → Charged Attack (Switch during the Charged Attack); Cordelia: Skill (Switch as you press it); Firtho: hold Skill → Ultimate (Release the hold at once. For the lazy opening on the chart, go straight from the Detective's Ultimate to Firtho and tap Skill three times); Susan: Tactical Assault → Skill → hold Skill → Ultimate (Enter on a full Reactor, then go back to the Detective) |
 | Loop | Skill ×2 → Standard Attack → Skill → hold Skill → Ultimate (Play Skill, Skill, Standard Attack, Skill twice, then hold Skill; do all that twice, then the four-input string once more, one Standard Attack and Ultimate. Use Ultimate the moment it is ready, without finishing the string); Firtho: Tactical Assault → hold Skill → Ultimate (Release the hold at once; use Ultimate if it is ready); Return on a full Reactor and repeat the same string; Susan: Tactical Assault → Skill → hold Skill → Ultimate (Then back to the Detective on a full Reactor). Slip Cordelia in while the Detective reloads after a Tactical Assault entry: Ultimate if ready, else one Skill, then straight out. Do not bring her in with Tactical Assault, and skip her when the enemy is already broken. |
 
+### Detective, 26-second loop
+
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) |
+| Note | An advanced loop with three enhanced Skill; played without hurry it still fits in 30 seconds. Firtho can take the place of Feys with almost the same inputs, the creator replied, as long as you fill the Reactor. |
+| Opening | Tinsley: hold basic attack (Switch as she starts charging); Feys: Standard Attack ×3; Skill ×3 → Standard Attack; Feys: Ultimate → Skill → hold basic attack; Susan: Tactical Assault entry; Skill ×2 → hold Skill (While Susan is still attacking); Tinsley: hold basic attack; Susan: Skill → hold Skill → Ultimate → hold basic attack (Hold basic attack; as she rolls, switch); Tactical Assault entry; Tinsley: hold basic attack (Basic attack stays held through both switches); Skill ×3 → Standard Attack; Tinsley: Skill → Standard Attack ×4 (Switch at the 4th charged shot); Skill ×2 → hold Skill; Tinsley: Ultimate; Feys: Tactical Assault entry; Skill ×3 → Standard Attack → Execution (Execution on the upward cut of the 3rd strike); Standard Attack → Skill ×2 → Standard Attack → hold Skill → Ultimate (The first basic attack regains a bullet) |
+| Loop | Tinsley: Tactical Assault entry; Skill ×3 → Standard Attack; Feys: Ultimate → Skill → hold basic attack; Susan: Tactical Assault entry; Skill ×2 → hold Skill (While Susan is still attacking); Tinsley: hold basic attack; Susan: Skill → hold Skill → Ultimate → hold basic attack (Hold basic attack; as she rolls, switch); Tactical Assault entry; Tinsley: hold basic attack (Basic attack stays held through both switches); Skill ×3 → Standard Attack; Tinsley: Skill → Standard Attack ×4 (Switch at the 4th charged shot); Skill ×2 → hold Skill; Tinsley: Ultimate; Feys: Tactical Assault entry; Skill ×3 → Standard Attack → Execution (Execution on the upward cut of the 3rd strike); Standard Attack → Skill ×2 → Standard Attack → hold Skill → Ultimate (The first basic attack regains a bullet) |
+
 ### Low-cost team
 
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
@@ -587,6 +617,18 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Tip | With this rotation and the creator's own build, the timed abyss took 1:10 on stage 5 and usually no more than a minute on stage 6; stage 7 was out of reach. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1Z7SwzGEDf/) (2026-12-22) |
+| --- | --- |
+| Tip | Playing beside [Susan](/characters/susan/), the creator switches out while the Detective is still dashing into the slash after two uses of Skill: it lands anyway and still returns two bullets, and [Susan](/characters/susan/) gets the time. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Reason | In the creator's table for the opening round, the 26-second loop with three enhanced Skill gives the team 1,072,926 damage; the 30-second loop with two gives 953,880. |
+| Reason | The creator gets to 26 seconds by letting the Detective, not [Tinsley](/characters/tinsley/), take [Susan](/characters/susan/)'s Tactical Assault chain in the opening, since the Detective's damage only starts after a Tactical Assault. [Tinsley](/characters/tinsley/) fills her gauge with three charged shots instead, overlapping with the Detective's attacks. |
+| Tip | When you switch to the Detective for two uses of Skill and a hold, the creator has you switch first and press Skill after: both at once can make the switch stutter. Before the string of three uses, pressing both together is fine and faster. |
+| Tip | After the Execution, hold Skill just before the last basic attack ends; if you wait until it is over, a third normal Skill tends to come out. If you cannot time it, the creator lets you swap the order of the held Skill and the Ultimate. |
+| Tip | The pinned comment says the loop can be used as it is with the male Detective too; only the basic attack and Execution at the end may need care with bullets. |
 
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
 | --- | --- |

@@ -1,13 +1,13 @@
 ---
 title: "Susan guide"
-description: "Player advice on Susan from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Susan from 18 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "梭閃攻略"
   - "梭闪攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 南边道友TEIO, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -40,8 +40,12 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清 (Bilibili, 漫语-倾心, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV18c1fz2EHv/
 ---
 
 ## Role and rating
@@ -112,6 +116,11 @@ sources:
 | Skill priority | Passive > 绝技准备效率 |
 | 本性 | 本性 1, 本性 3, 本性 5 |
 
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Skill priority | Passive Skill |
+| 本性 | 本性 1, 本性 3, 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -177,6 +186,14 @@ sources:
 | Substats | 1200 攻击吃满加成；缺大招再补效率 |
 | Note | Below 1,200 ATK, the creator uses 神父与面包贼 for the time being. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Motive | The Silent Rain Mystery, The Entwined Fates Mystery, The Richness Mystery |
+| Gear set | The Pre-Argent Light |
+| Catalyst | Asphaltnium, Fluorescent Uranium, Lotus Agate |
+| Epiphanies | 神父与面包贼, 少年的烦恼 |
+| Note | In the Detective's 26-second team. Once she has 1,200 ATK, the creator suggests considering 少年的烦恼, which adds 1.34% to the team's total damage. |
+
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -230,6 +247,11 @@ sources:
 | --- | --- |
 | Tip | In the creator's support comparison (Motive The Silent Rain Mystery at refinement 1), [Susan](/characters/susan/) raises damage at 本性 0 / 本性 6 by 24.3% / 49.8% for the Detective, against 12.6% to 14.2% for [Rex](/characters/rex/), [Cinderella](/characters/cinderella/), [Alf](/characters/alf/), [Bentham](/characters/bentham/) and [Tinsley](/characters/tinsley/). |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1Z7SwzGEDf/) (2026-12-22) |
+| --- | --- |
+| Full string, Susan alone | Standard Attack ×4 → Skill ×2 → hold Skill → hold basic attack (The first Skill is the free one after the 4th strike) |
+| Overlapping with the Detective | Skill (Lights one wing; her gauge refills off the field); Detective (The Raven's Beak): Skill ×2 → Standard Attack (Switch as the Detective dashes forward, before the slash lands); Skill → hold Skill → hold basic attack (Switch once the arrow is fired); Detective (The Raven's Beak): Skill (Fire once the enemies are pulled together) |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -243,3 +265,14 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator says she too enters on Reactor energy with her Tactical Assault, and that she can throw out Tactical Assault, enhanced Standard Attack, Skill and Ultimate in one go and switch out. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1Z7SwzGEDf/) (2026-12-22) |
+| --- | --- |
+| Tip | The creator warns against tapping Skill out of habit as she enters if you want the free Skill after the 4th strike: the next basic attack is then her 5th strike, so counting four from there does not bring it up. Start with basic attacks, and slow down at the 3rd so that you do not press on into the 5th. |
+| Tip | Against small groups the creator uses her Charged Attack to set up the Detective's shot: aim at the middle enemy so that the arrow drags the others in, then switch as soon as it is fired. If you wait until they are gathered, they have walked apart again before the Detective aims. |
+| Tip | Against an enemy that will not let you finish four strikes, the creator parries or dodges, counters, and taps basic attack once more: that is already the 4th strike, so go straight on to Skill. |
+| Tip | Do not leave after every two shots and a slash. If [Susan](/characters/susan/)'s gauge has not refilled, or the Detective's gravity gauge is nearly full, the creator fires the third Skill first, since that one gives 30 of it. |
+| Tip | If the previous character's Reactor is full, [Susan](/characters/susan/) enters with her Tactical Assault, which lights one wing; with her own gauge full, one tap of Skill lights the other. The creator warns not to press Ultimate together with the switch: that cuts the Tactical Assault off, so wait for the wing to light. |
+| Tip | In real fights you need not finish her string every time. With the enemy already stunned and the Detective ready, the creator brings in a 本性 0 [Susan](/characters/susan/), lets the Tactical Assault finish, uses the Ultimate and goes straight back: her two buffs last 50 seconds, and the half-filled wings can wait. |
+| Tip | From 本性 1 the arrow matters: it must hit the enemy the Detective is about to attack, not just the ones beside it. A boss hit some ten seconds ago needs no second arrow, since the Gravitas RES cut lasts 50 seconds, but a new wave does. |
+| Tip | At 本性 5 the held Skill also gives the team 15% Gravitas DMG for 50 seconds, so the creator reminds you to let the rain of arrows out before switching to the Detective. |

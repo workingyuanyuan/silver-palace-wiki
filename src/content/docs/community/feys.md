@@ -1,12 +1,12 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Feys from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -43,6 +43,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV18c1fz2EHv/
 ---
 
 ## Role and rating
@@ -143,6 +145,11 @@ sources:
 | --- | --- |
 | Tip | The creator points out that at 本性 0 the shield restores no HP: the healing players see on others comes from 本性 1, and 本性 2 adds 10% ATK for the team. |
 
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Skill priority | Passive Skill > Skill |
+| 本性 | 本性 2, 本性 5 |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -208,6 +215,13 @@ sources:
 | Epiphanies | 钻石项链, 神父与面包贼 |
 | Substats | 全技能等级 + 技能等级 + 防御% + 固定防御 |
 | Note | If Ultimate is not ready in time, the creator trades flat DEF for Ultimate charge efficiency, which costs about 2.6% of the Stress Relief shield. Beside the Detective, once shield and energy are enough, 神父与面包贼 adds crit DMG instead. |
+
+|  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
+| --- | --- |
+| Motive | The Chivalry Mystery, The Wild Ones Mystery, The Clever Tricks Mystery, The Silent Rain Mystery, The Richness Mystery |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 再见，骑士时代, 钻石项链 |
+| Note | In the Detective's 26-second team. The creator passes over Retainer's Code because its ATK bonus needs a Tactical Assault and then a shield, so the first round goes without it. |
 
 ## Teams and rotations
 

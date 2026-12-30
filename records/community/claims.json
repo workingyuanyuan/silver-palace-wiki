@@ -38473,6 +38473,1419 @@
     "ja": "サポートの育成について、制作者は重要なパッシブだけ解放すればよく、支援性能が上がらないものは解放しなくてもよいと返信した。メインアタッカーは最大まで上げる。",
     "ko": "서포터 육성에 대해 제작자는 핵심 패시브만 해금하면 되고 지원 능력이 늘지 않는 패시브는 찍지 않아도 된다고 답했다. 메인 딜러는 최대로 올린다."
    }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "build",
+   "at": 16,
+   "motive": [
+    "{motive:镜中你我之谜}",
+    "{motive:小飞侠之谜}",
+    "{motive:围猎者之谜}",
+    "{motive:雏鸟破壳之谜}",
+    "{motive:洞若观火之谜}"
+   ],
+   "revelation": [
+    "最后一叶"
+   ],
+   "catalyst": [
+    "{catalyst:金托帕}",
+    "{catalyst:黑索金}"
+   ],
+   "stats": {
+    "main": "部位3 重力增伤；部位4 暴击",
+    "sub": "暴击、暴伤、全技能等级、技能等级/常规攻击≥攻击%"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "Loose pieces (3+1) instead of a full set: slot 3 from {suit:天授君权} with {el:重力} DMG, slot 4 with CRIT Rate. The screenshot in the pinned comment has {catalyst:石灰岩} in the place of {catalyst:金托帕}.",
+    "zh-tw": "{term:行装}用散件 3+1，不湊整套：部位 3 用{suit:天授君权}的{el:重力}增傷，部位 4 用暴擊。置頂留言的截圖裝的是{catalyst:石灰岩}，不是{catalyst:金托帕}。",
+    "ja": "{term:行装}はセットで揃えず3+1のバラ装備。部位3は{suit:天授君权}の{el:重力}ダメージ、部位4は会心率。固定コメントの画像では{catalyst:金托帕}の代わりに{catalyst:石灰岩}を付けている。",
+    "ko": "{term:行装}은 세트를 맞추지 않고 3+1 낱개로 쓴다. 3번 부위는 {suit:天授君权}의 {el:重力} 피해, 4번 부위는 치명타 확률이다. 고정 댓글의 화면에는 {catalyst:金托帕} 대신 {catalyst:石灰岩}이 장착되어 있다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 24,
+   "topic": "gear",
+   "text": {
+    "en": "No need to replace pieces that already have ATK%: in the creator's table for the opening round, the team's total with the 26-second loop is 1,072,926 with {term:技能} level as the substat, 0.8% lower with {term:普攻} level and 1.3% lower with ATK%.",
+    "zh-tw": "已經刷好攻擊力百分比的可以繼續用：創作者的啟動輪總傷表裡，26 秒打法以{term:技能}等級為副詞條是 1,072,926，換成常規攻擊等級少 0.8%，換成攻擊力百分比少 1.3%。",
+    "ja": "攻撃力%が付いた装備はそのまま使ってよい。制作者の表では、26秒ループの開幕1周のチーム総ダメージは{term:技能}レベルのサブステータスで1,072,926、{term:普攻}レベルなら0.8%減、攻撃力%なら1.3%減。",
+    "ko": "이미 공격력%가 붙은 장비는 계속 써도 된다. 제작자의 표에서 26초 루프의 시작 라운드 팀 총피해는 {term:技能} 레벨 부옵션일 때 1,072,926이고, {term:普攻} 레벨이면 0.8%, 공격력%면 1.3% 낮다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 24,
+   "topic": "play",
+   "text": {
+    "en": "In the creator's table for the opening round, the 26-second loop with three enhanced {term:技能} gives the team 1,072,926 damage; the 30-second loop with two gives 953,880.",
+    "zh-tw": "創作者的啟動輪總傷表裡，26 秒三強化{term:技能}的隊伍總傷是 1,072,926，30 秒雙強化{term:技能}是 953,880。",
+    "ja": "制作者の表では、開幕1周のチーム総ダメージは強化{term:技能}3回の26秒ループが1,072,926、2回の30秒ループが953,880。",
+    "ko": "제작자의 표에서 시작 라운드의 팀 총피해는 강화 {term:技能} 3회의 26초 루프가 1,072,926, 2회의 30초 루프가 953,880이다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "team",
+   "at": 10,
+   "key": "侦探26秒",
+   "label": {
+    "en": "Detective, 26-second loop",
+    "zh-tw": "偵探 26 秒循環隊",
+    "ja": "探偵の26秒ループ編成",
+    "ko": "탐정 26초 루프 팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:菲斯}",
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "An advanced loop with three enhanced {term:技能}; played without hurry it still fits in 30 seconds. {chr:法索} can take the place of {chr:菲斯} with almost the same inputs, the creator replied, as long as you fill the {term:反应釜}.",
+    "zh-tw": "進階打法，一輪三次強化{term:技能}；不趕時間慢慢打，也能在 30 秒內打完。創作者回覆，{chr:菲斯}可以直接換成{chr:法索}，操作幾乎一樣，注意把{term:反应釜}打滿。",
+    "ja": "強化{term:技能}を3回入れる上級者向けの手順。急がなくても30秒以内に収まる。{chr:菲斯}は{chr:法索}に替えても操作はほぼ同じで、{term:反应釜}を満タンにすることだけ気を付ければよいと制作者は返信している。",
+    "ko": "강화 {term:技能}을 3번 넣는 상급 루프로, 서두르지 않아도 30초 안에 끝난다. {chr:菲斯}를 {chr:法索}로 바꿔도 조작은 거의 같으며 {term:反应釜}만 가득 채우면 된다고 제작자는 답했다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 116,
+   "team": "侦探26秒",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "啟動軸",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Switch as she starts charging",
+      "zh-tw": "開始蓄力就切人",
+      "ja": "チャージを始めたら交代",
+      "ko": "차지를 시작하면 교체"
+     }
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "普攻*3"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "绝技 > 技能 > 长按普攻"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 长按技能",
+     "note": {
+      "en": "While {chr:梭闪} is still attacking",
+      "zh-tw": "在{chr:梭闪}的{term:奇袭技}期間切入",
+      "ja": "{chr:梭闪}の{term:奇袭技}の間に",
+      "ko": "{chr:梭闪}의 {term:奇袭技} 도중에"
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能 > 长按技能 > 绝技 > 长按普攻",
+     "note": {
+      "en": "Hold basic attack; as she rolls, switch",
+      "zh-tw": "長按普攻，出現翻滾動作就切人",
+      "ja": "通常攻撃を長押しし、転がる動作が出たら交代",
+      "ko": "일반 공격을 길게 누르고 구르는 동작이 나오면 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Basic attack stays held through both switches",
+      "zh-tw": "兩次切人期間普攻一直按住",
+      "ja": "2回の交代の間も通常攻撃は押したまま",
+      "ko": "두 번 교체하는 동안 일반 공격을 계속 누른다"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能 > 普攻*4",
+     "note": {
+      "en": "Switch at the 4th charged shot",
+      "zh-tw": "第四下蓄力射擊時切人",
+      "ja": "4発目のチャージ射撃で交代",
+      "ko": "4번째 차지 사격 때 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 长按技能"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻 > 处决",
+     "note": {
+      "en": "{term:处决} on the upward cut of the 3rd strike",
+      "zh-tw": "普攻第三下上挑後接{term:处决}",
+      "ja": "通常攻撃3段目の斬り上げの後に{term:处决}",
+      "ko": "일반 공격 3타의 올려베기 뒤 {term:处决}"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "普攻 > 技能*2 > 普攻 > 长按技能 > 绝技",
+     "note": {
+      "en": "The first basic attack regains a bullet",
+      "zh-tw": "先打一下普攻補一發子彈",
+      "ja": "最初の通常攻撃で弾を1発補う",
+      "ko": "첫 일반 공격으로 탄환 1발을 채운다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "rotation",
+   "at": 226,
+   "team": "侦探26秒",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:汀思黎}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "绝技 > 技能 > 长按普攻"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 长按技能",
+     "note": {
+      "en": "While {chr:梭闪} is still attacking",
+      "zh-tw": "在{chr:梭闪}的{term:奇袭技}期間切入",
+      "ja": "{chr:梭闪}の{term:奇袭技}の間に",
+      "ko": "{chr:梭闪}의 {term:奇袭技} 도중에"
+     }
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻"
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能 > 长按技能 > 绝技 > 长按普攻",
+     "note": {
+      "en": "Hold basic attack; as she rolls, switch",
+      "zh-tw": "長按普攻，出現翻滾動作就切人",
+      "ja": "通常攻撃を長押しし、転がる動作が出たら交代",
+      "ko": "일반 공격을 길게 누르고 구르는 동작이 나오면 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "长按普攻",
+     "note": {
+      "en": "Basic attack stays held through both switches",
+      "zh-tw": "兩次切人期間普攻一直按住",
+      "ja": "2回の交代の間も通常攻撃は押したまま",
+      "ko": "두 번 교체하는 동안 일반 공격을 계속 누른다"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "技能 > 普攻*4",
+     "note": {
+      "en": "Switch at the 4th charged shot",
+      "zh-tw": "第四下蓄力射擊時切人",
+      "ja": "4発目のチャージ射撃で交代",
+      "ko": "4번째 차지 사격 때 교체"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*2 > 长按技能"
+    },
+    {
+     "who": "{chr:汀思黎}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:菲斯}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "技能*3 > 普攻 > 处决",
+     "note": {
+      "en": "{term:处决} on the upward cut of the 3rd strike",
+      "zh-tw": "普攻第三下上挑後接{term:处决}",
+      "ja": "通常攻撃3段目の斬り上げの後に{term:处决}",
+      "ko": "일반 공격 3타의 올려베기 뒤 {term:处决}"
+     }
+    },
+    {
+     "who": "{chr:雾宁}",
+     "do": "普攻 > 技能*2 > 普攻 > 长按技能 > 绝技",
+     "note": {
+      "en": "The first basic attack regains a bullet",
+      "zh-tw": "先打一下普攻補一發子彈",
+      "ja": "最初の通常攻撃で弾を1発補う",
+      "ko": "첫 일반 공격으로 탄환 1발을 채운다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 84,
+   "topic": "play",
+   "text": {
+    "en": "The creator gets to 26 seconds by letting the Detective, not {chr:汀思黎}, take {chr:梭闪}'s {term:奇袭技} chain in the opening, since the Detective's damage only starts after a {term:奇袭技}. {chr:汀思黎} fills her gauge with three charged shots instead, overlapping with the Detective's attacks.",
+    "zh-tw": "創作者壓到 26 秒的關鍵：偵探放過{term:奇袭技}才算進入輸出流程，所以啟動時讓偵探接在{chr:梭闪}後面放{term:奇袭技}，{chr:汀思黎}首輪不放，改用三次蓄力攢滿能量條，和偵探的輸出重疊。",
+    "ja": "26秒に縮める要点は、探偵の本格的な攻撃が{term:奇袭技}の後に始まること。そこで開幕は{chr:梭闪}の次に{chr:汀思黎}ではなく探偵が{term:奇袭技}を出し、{chr:汀思黎}はチャージ攻撃3回でゲージを満たして探偵の攻撃と重ねる、と制作者は説明する。",
+    "ko": "26초로 줄이는 핵심은 탐정의 본격적인 공격이 {term:奇袭技} 뒤에 시작된다는 점이라고 제작자는 설명한다. 그래서 시작 때 {chr:梭闪} 다음에 {chr:汀思黎}가 아니라 탐정이 {term:奇袭技}를 쓰고, {chr:汀思黎}는 차지 3번으로 게이지를 채워 탐정의 공격과 겹친다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 139,
+   "topic": "play",
+   "text": {
+    "en": "When you switch to the Detective for two uses of {term:技能} and a hold, the creator has you switch first and press {term:技能} after: both at once can make the switch stutter. Before the string of three uses, pressing both together is fine and faster.",
+    "zh-tw": "切偵探打兩次{term:技能}加長按{term:技能}時，創作者建議先把人切出來再按{term:技能}，同時按可能會卡住切人；後面切偵探打三次{term:技能}時，兩個鍵可以一起按，銜接更快。",
+    "ja": "探偵に交代して{term:技能}2回と長押しを出すときは、交代してから{term:技能}を押すよう制作者は勧める。同時に押すと交代が引っかかることがある。{term:技能}3回の連携の前なら同時押しでよく、その方が速い。",
+    "ko": "탐정으로 교체해 {term:技能} 2번과 길게 누르기를 쓸 때는 먼저 교체한 뒤 {term:技能}을 누르라고 제작자는 권한다. 동시에 누르면 교체가 걸릴 수 있다. {term:技能} 3번을 쓰는 연계 앞에서는 동시에 눌러도 되고 그편이 더 빠르다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 209,
+   "topic": "play",
+   "text": {
+    "en": "After the {term:处决}, hold {term:技能} just before the last basic attack ends; if you wait until it is over, a third normal {term:技能} tends to come out. If you cannot time it, the creator lets you swap the order of the held {term:技能} and the {term:绝技}.",
+    "zh-tw": "{term:处决}之後那段，要在普攻快結束前就長按{term:技能}；等普攻打完再按，容易打成第三下{term:技能}。抓不準的話，創作者說可以把長按{term:技能}和{term:绝技}的順序對調。",
+    "ja": "{term:处决}の後は、最後の通常攻撃が終わる直前に{term:技能}を長押しする。終わってから押すと3回目の{term:技能}が出やすい。難しければ、長押しの{term:技能}と{term:绝技}の順を入れ替えてもよいと制作者は言う。",
+    "ko": "{term:处决} 뒤에는 마지막 일반 공격이 끝나기 직전에 {term:技能}을 길게 누른다. 다 끝난 뒤 누르면 세 번째 {term:技能}이 나가기 쉽다. 타이밍이 어려우면 길게 누르는 {term:技能}과 {term:绝技}의 순서를 바꿔도 된다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "328457285952",
+   "topic": "play",
+   "text": {
+    "en": "The pinned comment says the loop can be used as it is with the male Detective too; only the basic attack and {term:处决} at the end may need care with bullets.",
+    "zh-tw": "置頂留言說，男偵探也可以直接照這套軸打，只有最後的普攻接{term:处决}那裡可能要注意子彈。",
+    "ja": "固定コメントによれば、男性の探偵でも手順はそのまま使える。最後の通常攻撃から{term:处决}のところで弾の補充に気を付ければよいという。",
+    "ko": "고정 댓글에 따르면 남성 탐정도 이 루프를 그대로 쓸 수 있으며, 마지막의 일반 공격과 {term:处决} 부분에서 탄환 확보만 주의하면 된다고 한다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 35,
+   "motive": [
+    "{motive:隐秘齿轮之谜}",
+    "{motive:灰姑娘之谜}",
+    "{motive:生死相依之谜}",
+    "{motive:形式主义之谜}",
+    "{motive:重金之谜}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "suit": [
+    "{suit:百年学术积累}"
+   ],
+   "catalyst": [
+    "{catalyst:压缩钨}",
+    "{catalyst:绿硫矾}"
+   ],
+   "stats": {
+    "sub": "全技能等级 / 破势伤害 / 攻击% / 技能等级"
+   },
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "击破增势"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "dupes": [
+    5
+   ],
+   "note": {
+    "en": "In the Detective's 26-second team.",
+    "zh-tw": "用於偵探 26 秒循環隊。",
+    "ja": "探偵の26秒ループ編成での装備。",
+    "ko": "탐정 26초 루프 팀 기준."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "susan",
+   "kind": "build",
+   "at": 39,
+   "motive": [
+    "{motive:无声雨之谜}",
+    "{motive:生死相依之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "revelation": [
+    "神父与面包贼",
+    "少年的烦恼"
+   ],
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "catalyst": [
+    "{catalyst:沥青铀}",
+    "{catalyst:荧光铀}",
+    "{catalyst:红莲玉}"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    }
+   ],
+   "dupes": [
+    1,
+    3,
+    5
+   ],
+   "note": {
+    "en": "In the Detective's 26-second team. Once she has 1,200 ATK, the creator suggests considering 少年的烦恼, which adds 1.34% to the team's total damage.",
+    "zh-tw": "用於偵探 26 秒循環隊。後期攻擊力到 1,200 後，創作者建議考慮換成《少年的煩惱》，隊伍總傷多 1.34%。",
+    "ja": "探偵の26秒ループ編成での装備。攻撃力が1,200に届いたら「少年的烦恼」への変更を検討するとよく、チーム総ダメージが1.34%上がるという。",
+    "ko": "탐정 26초 루프 팀 기준. 공격력이 1,200에 이르면 '少年的烦恼'로 바꾸는 것을 고려하라고 하며, 팀 총피해가 1.34% 오른다고 한다."
+   }
+  },
+  {
+   "source": "changfeng-detective-26s",
+   "subject": "feys",
+   "kind": "build",
+   "at": 50,
+   "motive": [
+    "{motive:骑士精神之谜}",
+    "{motive:野家族之谜}",
+    "{motive:小聪明之谜}",
+    "{motive:无声雨之谜}",
+    "{motive:醇厚之谜}"
+   ],
+   "revelation": [
+    "再见，骑士时代",
+    "钻石项链"
+   ],
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "skills": [
+    {
+     "what": "被动技能"
+    },
+    {
+     "what": "技能"
+    }
+   ],
+   "dupes": [
+    2,
+    5
+   ],
+   "note": {
+    "en": "In the Detective's 26-second team. The creator passes over {suit:侍从的准则} because its ATK bonus needs a {term:奇袭技} and then a shield, so the first round goes without it.",
+    "zh-tw": "用於偵探 26 秒循環隊。創作者不選{suit:侍从的准则}，是因為要{term:奇袭技}加護盾才拿得到攻擊力加成，首輪吃不到。",
+    "ja": "探偵の26秒ループ編成での装備。{suit:侍从的准则}を選ばないのは、攻撃力上昇に{term:奇袭技}とシールドの両方が要り、1周目には得られないためだという。",
+    "ko": "탐정 26초 루프 팀 기준. {suit:侍从的准则}를 고르지 않는 이유는 공격력 증가에 {term:奇袭技}와 보호막이 모두 필요해 첫 라운드에는 받지 못하기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 8,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls {chr:厄什栗} the direct-damage character with the highest theoretical burst in the game and a clear DPS lead, and says her survivability and wide area also make the early game comfortable.",
+    "zh-tw": "創作者稱{chr:厄什栗}是全遊戲理論爆發最高、DPS 斷檔領先的直傷 C；站場生存能力強、技能範圍大，開荒期也很舒服。",
+    "ja": "制作者は{chr:厄什栗}を、理論上の瞬間火力がゲーム中最高でDPSも群を抜く直接ダメージのアタッカーと評する。場に立ったままの生存力と広い攻撃範囲で、序盤も楽だという。",
+    "ko": "제작자는 {chr:厄什栗}를 이론상 순간 화력이 게임에서 가장 높고 DPS도 크게 앞서는 직접 피해 딜러로 평가한다. 필드 생존력이 좋고 스킬 범위가 넓어 초반도 편하다고 한다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "build",
+   "at": 147,
+   "motive": [
+    "{motive:石中流火之谜}",
+    "{motive:小红帽之谜}",
+    "{motive:不朽皮囊之谜}",
+    "{motive:地下棺椁之谜}",
+    "{motive:劳作群蜂之谜}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "stats": {
+    "sub": "暴击、暴伤、普攻等级、全技能等级"
+   },
+   "skills": [
+    {
+     "what": "普攻"
+    },
+    {
+     "what": "技能"
+    },
+    {
+     "what": "绝技"
+    },
+    {
+     "what": "奇袭技"
+    }
+   ],
+   "note": {
+    "en": "{term:普攻} to 10 first. If materials are short, {term:技能} can stop at 9 for now and {term:绝技} at 5 (at least 9 with {dupe:3}); {term:奇袭技} at 5 is enough. If you do not chase the ceiling of a single combo, the creator suggests {term:绝技准备效率} instead of all-skill level, for smoother loops and more slack.",
+    "zh-tw": "{term:普攻}優先點滿；缺材料時{term:技能}先到 9 級、{term:绝技}先到 5 級（有{dupe:3}則至少 9 級），{term:奇袭技} 5 級就夠。不太在乎打一套的上限的話，創作者建議把全技能等級換成{term:绝技准备效率}，循環更順、容錯更高。",
+    "ja": "{term:普攻}を最優先で最大に。素材が足りなければ{term:技能}はひとまず9、{term:绝技}は5（{dupe:3}があれば9以上）、{term:奇袭技}は5で足りる。1セットの上限にこだわらないなら、全スキルレベルを{term:绝技准备效率}に替えるとループが回しやすく、余裕も出るという。",
+    "ko": "{term:普攻}을 가장 먼저 최대로 올린다. 재료가 부족하면 {term:技能}은 우선 9, {term:绝技}는 5({dupe:3}이면 최소 9), {term:奇袭技}는 5면 충분하다. 한 세트의 상한을 크게 따지지 않는다면 전체 스킬 레벨 대신 {term:绝技准备效率}을 쓰는 편이 루프가 매끄럽고 여유도 생긴다고 한다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "reply": "328343687968",
+   "topic": "gear",
+   "text": {
+    "en": "Asked which level substat to take, the creator chose Standard Attack level (常规攻击等级): {chr:厄什栗}'s {term:蓄力攻击} multipliers are part of that skill, so it raises them too.",
+    "zh-tw": "被問到該選普攻等級還是常規攻擊等級，創作者選常規攻擊等級：{chr:厄什栗}的重擊倍率寫在普攻裡，所以重擊傷害也吃得到加成。",
+    "ja": "どのレベルのサブステータスを選ぶか聞かれ、制作者は常規攻撃レベル（常规攻击等级）と答えた。{chr:厄什栗}の{term:蓄力攻击}の倍率は通常攻撃に含まれるので、そちらも上がるためだという。",
+    "ko": "어떤 레벨 부옵션을 고르냐는 질문에 제작자는 일반적인 공격 레벨(常规攻击等级)이라고 답했다. {chr:厄什栗}의 {term:蓄力攻击} 배율이 일반 공격에 포함되어 있어 함께 오르기 때문이다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 186,
+   "item": "{motive:小红帽之谜}",
+   "value": "约为专武的77%",
+   "cond": {
+    "en": "Maxed out (拉满后)",
+    "zh-tw": "拉滿後",
+    "ja": "最大まで上げた場合（拉满后）",
+    "ko": "최대로 올렸을 때(拉满后)"
+   },
+   "basis": {
+    "en": "Compared with {motive:石中流火之谜}",
+    "zh-tw": "與{motive:石中流火之谜}相比",
+    "ja": "{motive:石中流火之谜}との比較",
+    "ko": "{motive:石中流火之谜}와 비교"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 199,
+   "item": "{motive:不朽皮囊之谜}",
+   "value": "约为专武的68%~72%",
+   "cond": {
+    "en": "At full refinement",
+    "zh-tw": "共感滿階",
+    "ja": "精錬最大",
+    "ko": "재련 최대"
+   },
+   "basis": {
+    "en": "Compared with {motive:石中流火之谜}",
+    "zh-tw": "與{motive:石中流火之谜}相比",
+    "ja": "{motive:石中流火之谜}との比較",
+    "ko": "{motive:石中流火之谜}와 비교"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 199,
+   "item": "{motive:地下棺椁之谜}",
+   "value": "约为专武的68%~72%",
+   "cond": {
+    "en": "At full refinement",
+    "zh-tw": "共感滿階",
+    "ja": "精錬最大",
+    "ko": "재련 최대"
+   },
+   "basis": {
+    "en": "Compared with {motive:石中流火之谜}",
+    "zh-tw": "與{motive:石中流火之谜}相比",
+    "ja": "{motive:石中流火之谜}との比較",
+    "ko": "{motive:石中流火之谜}와 비교"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 199,
+   "item": "{motive:劳作群蜂之谜}",
+   "value": "约为专武的68%~72%",
+   "cond": {
+    "en": "At full refinement",
+    "zh-tw": "共感滿階",
+    "ja": "精錬最大",
+    "ko": "재련 최대"
+   },
+   "basis": {
+    "en": "Compared with {motive:石中流火之谜}",
+    "zh-tw": "與{motive:石中流火之谜}相比",
+    "ja": "{motive:石中流火之谜}との比較",
+    "ko": "{motive:石中流火之谜}와 비교"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 205,
+   "topic": "gear",
+   "text": {
+    "en": "The creator warns that these alternatives cannot reach high refinement early on, so having the signature {term:动机} or not makes a very large difference at that stage.",
+    "zh-tw": "創作者提醒，開服前期這幾個下位{term:动机}不可能升到高階，所以有沒有專屬{term:动机}，差距會非常大。",
+    "ja": "制作者は、序盤はこれらの代わりの{term:动机}を高い段階まで上げられないため、専用{term:动机}の有無で非常に大きな差が出ると注意する。",
+    "ko": "제작자는 초반에는 이 대체 {term:动机}들을 높은 단계까지 올릴 수 없어 전용 {term:动机}가 있느냐에 따라 차이가 매우 크다고 주의를 준다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 290,
+   "key": "灰姑娘基础队",
+   "label": {
+    "en": "Basic Cinderella team",
+    "zh-tw": "灰姑娘基礎隊",
+    "ja": "シンデレラの基本編成",
+    "ko": "신데렐라 기본 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:考狄莱}",
+     "{chr:汀思黎}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}",
+     "{chr:菲斯}"
+    ]
+   ],
+   "note": {
+    "en": "The three teammates named first are all given for free. For the highest ceiling the creator suggests {chr:红蔷薇}: two supports and one breaker, with no survival character.",
+    "zh-tw": "每個位置的首選隊友都是免費贈送的。追求上限的話，創作者建議用{chr:红蔷薇}組成二支援一壓制的純暴力隊，不帶生存位。",
+    "ja": "各枠の先頭に挙げた味方3人はいずれも無料で手に入る。上限を求めるなら、{chr:红蔷薇}を入れて支援2人・ブレイク役1人とし、生存役を置かない編成を勧める。",
+    "ko": "각 자리의 첫 번째 동료 셋은 모두 무료로 받는다. 상한을 노린다면 {chr:红蔷薇}를 넣어 생존 캐릭터 없이 지원 2명과 브레이크 1명으로 짜라고 한다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 324,
+   "team": "灰姑娘基础队",
+   "steps": [
+    {
+     "who": "{chr:馨西亚二世}",
+     "note": {
+      "en": "Supports put up their buffs first",
+      "zh-tw": "先讓支援角色上好增益",
+      "ja": "先にサポートがバフを付ける",
+      "ko": "먼저 서포터가 버프를 건다"
+     }
+    },
+    {
+     "who": "{chr:考狄莱}",
+     "note": {
+      "en": "Stay on the field until the enemy is stunned",
+      "zh-tw": "站場把敵人打進暈眩",
+      "ja": "敵がブレイクするまで攻撃する",
+      "ko": "적이 그로기에 빠질 때까지 공격한다"
+     }
+    },
+    {
+     "who": "{chr:厄什栗}",
+     "do": "绝技 > 技能 > 普攻*4 > 重击 > 普攻*3 > 重击 > 处决 > 技能 > 大招2段"
+    }
+   ]
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 116,
+   "topic": "play",
+   "text": {
+    "en": "For the simplest version, wait for the stun, use the {term:绝技} and repeat four basic attacks and a {term:蓄力攻击}. The second part of the {term:绝技} goes off by itself if you forget to press it.",
+    "zh-tw": "最簡單的打法：等敵人暈眩後開{term:绝技}，一直重複四下普攻加重擊。二段{term:绝技}忘了按也沒關係，狀態結束時會自動放出。",
+    "ja": "一番簡単なのは、敵がブレイクしたら{term:绝技}を使い、通常攻撃4回と{term:蓄力攻击}を繰り返すこと。{term:绝技}の2段目は押し忘れても、状態が終わると自動で発動する。",
+    "ko": "가장 간단한 방법은 적이 그로기에 빠지면 {term:绝技}를 쓰고 일반 공격 4번과 {term:蓄力攻击}을 반복하는 것이다. {term:绝技} 2단은 누르는 것을 잊어도 상태가 끝날 때 자동으로 나간다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "tip",
+   "at": 132,
+   "topic": "play",
+   "text": {
+    "en": "To raise the ceiling further, the creator fills her heat before the stun, which gives one more enhanced {term:蓄力攻击} while the enemy is down.",
+    "zh-tw": "想再提高上限，創作者會在敵人暈眩前先攢滿一管熱能，這樣暈眩期間能多打一次強化重擊。",
+    "ja": "さらに上限を伸ばすなら、ブレイク前に熱エネルギーを満タンにしておく。そうすればブレイク中に強化{term:蓄力攻击}が1回増えるという。",
+    "ko": "상한을 더 높이려면 그로기 전에 열에너지를 가득 채워 둔다. 그러면 그로기 중 강화 {term:蓄力攻击}을 한 번 더 쓸 수 있다고 한다."
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "rotation",
+   "at": 390,
+   "variant": {
+    "en": "During the stun, from {dupe:2}",
+    "zh-tw": "{dupe:2}起，暈眩期間",
+    "ja": "{dupe:2}以降、ブレイク中",
+    "ko": "{dupe:2}부터, 그로기 중"
+   },
+   "steps": [
+    {
+     "who": "{chr:厄什栗}",
+     "do": "重击 > 技能 > 普攻 > 重击 > 技能 > 普攻 > 重击 > 处决 > 技能 > 大招2段",
+     "note": {
+      "en": "Fill the heat before the stun",
+      "zh-tw": "暈眩前先攢滿一管熱能",
+      "ja": "ブレイク前に熱エネルギーを満タンにしておく",
+      "ko": "그로기 전에 열에너지를 가득 채워 둔다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 366,
+   "item": "{dupe:1}",
+   "value": "20%左右",
+   "basis": {
+    "en": "Damage gain of the whole team",
+    "zh-tw": "全隊傷害提升",
+    "ja": "チーム全体のダメージ上昇",
+    "ko": "팀 전체 피해 상승"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 418,
+   "item": "{dupe:3}",
+   "value": "6%左右",
+   "basis": {
+    "en": "Gain in total damage",
+    "zh-tw": "總傷提升",
+    "ja": "総ダメージの上昇",
+    "ko": "총피해 상승"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 429,
+   "item": "{dupe:4}",
+   "value": "大概10%~12%",
+   "basis": {
+    "en": "After teammates' buffs and her own ATK are counted in",
+    "zh-tw": "計入隊友增益與自身攻擊力的稀釋",
+    "ja": "味方のバフと自身の攻撃力による目減りを含む",
+    "ko": "동료 버프와 자신의 공격력에 따른 희석을 반영"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 440,
+   "item": "{dupe:5}",
+   "value": "大概7%",
+   "cond": {
+    "en": "With {chr:考狄莱}",
+    "zh-tw": "壓制位為{chr:考狄莱}",
+    "ja": "{chr:考狄莱}と組む場合",
+    "ko": "{chr:考狄莱}와 함께"
+   },
+   "basis": {
+    "en": "Overall gain",
+    "zh-tw": "整體提升",
+    "ja": "全体の上昇",
+    "ko": "전체 상승"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 445,
+   "item": "{dupe:5}",
+   "value": "6%",
+   "cond": {
+    "en": "With {chr:汀思黎}",
+    "zh-tw": "壓制位為{chr:汀思黎}",
+    "ja": "{chr:汀思黎}と組む場合",
+    "ko": "{chr:汀思黎}와 함께"
+   },
+   "basis": {
+    "en": "Overall gain",
+    "zh-tw": "整體提升",
+    "ja": "全体の上昇",
+    "ko": "전체 상승"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "gain",
+   "at": 471,
+   "item": "{dupe:6}",
+   "value": "大概35%",
+   "basis": {
+    "en": "Damage gain of the whole team; about 42% for her alone",
+    "zh-tw": "全隊傷害提升；單看她自己約 42%",
+    "ja": "チーム全体のダメージ上昇。本人だけなら約42%",
+    "ko": "팀 전체 피해 상승. 본인만 보면 약 42%"
+   }
+  },
+  {
+   "source": "yincheng-cinderella",
+   "subject": "cinderella",
+   "kind": "pull",
+   "at": 479,
+   "text": {
+    "en": "The creator pulls in this order: the character, her signature {term:动机}, {dupe:1}, {dupe:2}, then {dupe:6}. Between the {term:动机} and {dupe:1}, the {term:动机} comes first.",
+    "zh-tw": "創作者建議的抽取順序：本體、專屬{term:动机}、{dupe:1}、{dupe:2}、{dupe:6}；{term:动机}和{dupe:1}之間優先{term:动机}。",
+    "ja": "制作者の引く順は、本人、専用{term:动机}、{dupe:1}、{dupe:2}、{dupe:6}。{term:动机}と{dupe:1}なら{term:动机}を優先する。",
+    "ko": "제작자가 제시하는 뽑기 순서는 캐릭터, 전용 {term:动机}, {dupe:1}, {dupe:2}, {dupe:6}이다. {term:动机}와 {dupe:1} 중에서는 {term:动机}를 우선한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "rotation",
+   "at": 108,
+   "variant": {
+    "en": "Full string, {chr:梭闪} alone",
+    "zh-tw": "{chr:梭闪}單人完整連招",
+    "ja": "{chr:梭闪}単独のフルコンボ",
+    "ko": "{chr:梭闪} 단독 전체 연계"
+   },
+   "steps": [
+    {
+     "who": "{chr:梭闪}",
+     "do": "普攻*4 > 技能*2 > 长按技能 > 长按普攻",
+     "note": {
+      "en": "The first {term:技能} is the free one after the 4th strike",
+      "zh-tw": "第一下{term:技能}是第四段普攻送的，不耗資源",
+      "ja": "1回目の{term:技能}は4段目の後に無料で出せる分",
+      "ko": "첫 {term:技能}은 4타 뒤에 무료로 쓰는 것이다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 81,
+   "topic": "play",
+   "text": {
+    "en": "The creator warns against tapping {term:技能} out of habit as she enters if you want the free {term:技能} after the 4th strike: the next basic attack is then her 5th strike, so counting four from there does not bring it up. Start with basic attacks, and slow down at the 3rd so that you do not press on into the 5th.",
+    "zh-tw": "想拿第四段普攻送的免費{term:技能}，創作者提醒別一上場就習慣性先按{term:技能}：接著點普攻會先出第五段，從這裡數四下是等不到的。要從普攻起手，打到第三下時放慢，免得手快又按出第五段。",
+    "ja": "4段目の後の無料の{term:技能}を狙うなら、登場してすぐ癖で{term:技能}を押さないよう制作者は注意する。次の通常攻撃が5段目になるため、そこから4回数えても出ない。通常攻撃から始め、3回目で少し間を置くと5段目まで押してしまわずに済む。",
+    "ko": "4타 뒤의 무료 {term:技能}을 노린다면 등장하자마자 습관적으로 {term:技能}을 누르지 말라고 제작자는 주의를 준다. 다음 일반 공격이 5타로 나가므로 거기서 네 번을 세어도 나오지 않는다. 일반 공격으로 시작하고, 3타에서 조금 늦춰 5타까지 눌러 버리지 않게 한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 159,
+   "topic": "play",
+   "text": {
+    "en": "Against an enemy that will not let you finish four strikes, the creator parries or dodges, counters, and taps basic attack once more: that is already the 4th strike, so go straight on to {term:技能}.",
+    "zh-tw": "遇到不讓你安穩打完四下普攻的敵人，創作者會先化解或閃避、打出反擊，再點一下普攻：這一下就是第四段，直接接{term:技能}。",
+    "ja": "通常攻撃を4回打たせてくれない敵には、パリィか回避から反撃し、もう一度通常攻撃を押す。それがそのまま4段目になるので、すぐ{term:技能}につなげると制作者は言う。",
+    "ko": "일반 공격 4번을 다 칠 틈을 주지 않는 적에게는 패링이나 회피 뒤 반격하고 일반 공격을 한 번 더 누른다. 이것이 바로 4타이므로 곧장 {term:技能}으로 이어 간다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 120,
+   "topic": "play",
+   "text": {
+    "en": "Against small groups the creator uses her {term:蓄力攻击} to set up the Detective's shot: aim at the middle enemy so that the arrow drags the others in, then switch as soon as it is fired. If you wait until they are gathered, they have walked apart again before the Detective aims.",
+    "zh-tw": "清小怪時，創作者用{chr:梭闪}的{term:蓄力攻击}替偵探鋪路：先朝中間那隻射，把兩邊的怪拽過來，箭一出手就換偵探開槍。等怪聚好了才切人掏槍，牠們早就散開了。",
+    "ja": "小さな敵の群れには、{term:蓄力攻击}で探偵の射撃の下準備をする。中央の敵を狙って左右の敵を引き寄せ、矢を放ったらすぐ探偵に交代して撃つ。集まるのを待ってから交代すると、構える前に敵が散ってしまうという。",
+    "ko": "작은 적 무리에는 {term:蓄力攻击}으로 탐정의 사격을 준비한다. 가운데 적을 겨냥해 양옆의 적을 끌어당기고, 화살을 쏘자마자 탐정으로 교체해 쏜다. 다 모인 뒤에 교체하면 조준하기 전에 적이 흩어진다고 한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "rotation",
+   "at": 184,
+   "variant": {
+    "en": "Overlapping with the Detective",
+    "zh-tw": "與偵探合軸",
+    "ja": "探偵との重ね合わせ",
+    "ko": "탐정과 동작 겹치기"
+   },
+   "steps": [
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能",
+     "note": {
+      "en": "Lights one wing; her gauge refills off the field",
+      "zh-tw": "亮起一邊翅膀，單點送遞在後台也會恢復",
+      "ja": "片方の翼が点く。ゲージは控えでも回復する",
+      "ko": "한쪽 날개가 켜진다. 게이지는 필드 밖에서도 회복된다"
+     }
+    },
+    {
+     "who": "{chr:海基}",
+     "do": "技能*2 > 普攻",
+     "note": {
+      "en": "Switch as the Detective dashes forward, before the slash lands",
+      "zh-tw": "後翻再往前衝時就切人，不用等刀砍到",
+      "ja": "後ろに跳んで前へ突進する瞬間に交代。斬撃が当たるのを待たない",
+      "ko": "뒤로 젖혔다가 앞으로 돌진할 때 교체. 베기가 맞기를 기다리지 않는다"
+     }
+    },
+    {
+     "who": "{chr:梭闪}",
+     "do": "技能 > 长按技能 > 长按普攻",
+     "note": {
+      "en": "Switch once the arrow is fired",
+      "zh-tw": "箭射出去就切人",
+      "ja": "矢を放ったら交代",
+      "ko": "화살을 쏘면 교체"
+     }
+    },
+    {
+     "who": "{chr:海基}",
+     "do": "技能",
+     "note": {
+      "en": "Fire once the enemies are pulled together",
+      "zh-tw": "等怪被拽到一起正好開槍",
+      "ja": "敵が集まったところで撃つ",
+      "ko": "적이 모였을 때 쏜다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 227,
+   "topic": "play",
+   "text": {
+    "en": "Do not leave after every two shots and a slash. If {chr:梭闪}'s gauge has not refilled, or the Detective's gravity gauge is nearly full, the creator fires the third {term:技能} first, since that one gives 30 of it.",
+    "zh-tw": "不用每次打完兩槍一刀就急著切人。{chr:梭闪}的單點送遞還沒回滿，或偵探的重力勢能就差一點時，創作者會先把第三段{term:技能}打出去，這一槍給 30 點勢能。",
+    "ja": "2発と斬撃のたびに急いで交代しなくてよい。{chr:梭闪}のゲージが戻っていないときや、探偵の重力ゲージがあと少しのときは、先に{term:技能}3段目を撃つ。これだけで30溜まるという。",
+    "ko": "두 발과 베기 뒤에 매번 서둘러 교체할 필요는 없다. {chr:梭闪}의 게이지가 다 차지 않았거나 탐정의 중력 게이지가 조금 모자라면, 30이 차는 {term:技能} 3단을 먼저 쏜다고 한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 282,
+   "topic": "play",
+   "text": {
+    "en": "If the previous character's {term:反应釜} is full, {chr:梭闪} enters with her {term:奇袭技}, which lights one wing; with her own gauge full, one tap of {term:技能} lights the other. The creator warns not to press {term:绝技} together with the switch: that cuts the {term:奇袭技} off, so wait for the wing to light.",
+    "zh-tw": "上一個角色的{term:反应釜}滿了，{chr:梭闪}會用{term:奇袭技}進場，打完就亮半邊翅膀；她自己的單點送遞也滿的話，再點一下{term:技能}就齊了。創作者提醒，別把{term:绝技}和換人鍵一起按，會打斷{term:奇袭技}，等翅膀亮了再放。",
+    "ja": "前のキャラクターの{term:反应釜}が満タンなら、{chr:梭闪}は{term:奇袭技}で登場し、打ち終えると片方の翼が点く。自身のゲージも満タンなら{term:技能}1回でもう片方も点く。{term:绝技}を交代と同時に押すと{term:奇袭技}が中断されるので、翼が点くまで待つよう制作者は注意する。",
+    "ko": "앞 캐릭터의 {term:反应釜}가 가득 차 있으면 {chr:梭闪}는 {term:奇袭技}로 등장하고, 끝나면 한쪽 날개가 켜진다. 자신의 게이지도 가득하면 {term:技能} 한 번으로 나머지도 켜진다. {term:绝技}를 교체와 함께 누르면 {term:奇袭技}가 끊기므로 날개가 켜질 때까지 기다리라고 제작자는 주의를 준다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 319,
+   "topic": "play",
+   "text": {
+    "en": "In real fights you need not finish her string every time. With the enemy already stunned and the Detective ready, the creator brings in a {dupe:0} {chr:梭闪}, lets the {term:奇袭技} finish, uses the {term:绝技} and goes straight back: her two buffs last 50 seconds, and the half-filled wings can wait.",
+    "zh-tw": "實戰不用每次把整套打完。敵人已經暈眩、偵探也準備好時，創作者切{dupe:0}的{chr:梭闪}，打完{term:奇袭技}、開{term:绝技}就換回偵探：兩個加成都有 50 秒，剩下半邊翅膀空著就好。",
+    "ja": "実戦で毎回すべて打ち切る必要はない。敵がすでにブレイクし探偵の準備もできていれば、{dupe:0}の{chr:梭闪}は{term:奇袭技}を打ち終えて{term:绝技}を使ったらすぐ探偵に戻る。2つのバフは50秒続くので、残り半分の翼は空のままでよいという。",
+    "ko": "실전에서 매번 전체 연계를 끝낼 필요는 없다. 적이 이미 그로기이고 탐정도 준비됐다면, {dupe:0} {chr:梭闪}는 {term:奇袭技}를 마치고 {term:绝技}를 쓴 뒤 바로 탐정으로 돌아간다. 두 버프가 50초 지속되므로 남은 반쪽 날개는 비워 둬도 된다고 한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 357,
+   "topic": "play",
+   "text": {
+    "en": "From {dupe:1} the arrow matters: it must hit the enemy the Detective is about to attack, not just the ones beside it. A boss hit some ten seconds ago needs no second arrow, since the {el:重力} RES cut lasts 50 seconds, but a new wave does.",
+    "zh-tw": "開了{dupe:1}，最後那支箭就要重視：必須射中偵探接下來要打的敵人，只串到旁邊的小怪就白費了。十幾秒前射過的首領不用補，{el:重力}抗性降低有 50 秒；換了一波怪就要重新射。",
+    "ja": "{dupe:1}からは最後の矢が重要になる。探偵がこれから攻撃する敵に当てること。横の雑魚だけに当たっては意味がない。{el:重力}耐性低下は50秒続くので、十数秒前に当てたボスには撃ち直さなくてよいが、次の敵の群れには改めて撃つ。",
+    "ko": "{dupe:1}부터는 마지막 화살이 중요하다. 탐정이 곧 공격할 적을 맞혀야 하며, 옆의 작은 적만 맞히면 소용이 없다. {el:重力} 내성 감소는 50초 지속되므로 십여 초 전에 맞힌 보스에게는 다시 쏠 필요가 없지만, 다음 무리에는 새로 쏴야 한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 402,
+   "topic": "play",
+   "text": {
+    "en": "At {dupe:5} the held {term:技能} also gives the team 15% {el:重力} DMG for 50 seconds, so the creator reminds you to let the rain of arrows out before switching to the Detective.",
+    "zh-tw": "到了{dupe:5}，長按{term:技能}的箭雨也會給全隊加 15% {el:重力}傷害，持續 50 秒；創作者提醒，要讓偵探吃滿加成，記得下完箭雨再走。",
+    "ja": "{dupe:5}では{term:技能}長押しの矢の雨もチームの{el:重力}ダメージを50秒間15%上げる。探偵にバフをすべて乗せるなら、矢の雨を降らせてから交代するよう制作者は念を押す。",
+    "ko": "{dupe:5}에서는 {term:技能}을 길게 눌러 쏘는 화살비도 50초 동안 팀의 {el:重力} 피해를 15% 올린다. 탐정이 버프를 모두 받게 하려면 화살비를 내린 뒤 교체하라고 제작자는 당부한다."
+   }
+  },
+  {
+   "source": "manyu-susan",
+   "subject": "detective",
+   "kind": "tip",
+   "at": 190,
+   "topic": "play",
+   "text": {
+    "en": "Playing beside {chr:梭闪}, the creator switches out while the Detective is still dashing into the slash after two uses of {term:技能}: it lands anyway and still returns two bullets, and {chr:梭闪} gets the time.",
+    "zh-tw": "和{chr:梭闪}合軸時，創作者打完兩次{term:技能}接普攻，偵探還在往前衝就切人：這一刀照樣會砍到，兩顆子彈照拿，省下的時間給{chr:梭闪}。",
+    "ja": "{chr:梭闪}と動作を重ねるとき、制作者は{term:技能}2回の後の斬撃で探偵が突進している間に交代する。斬撃はそのまま当たって弾も2発戻り、浮いた時間を{chr:梭闪}に使える。",
+    "ko": "{chr:梭闪}와 동작을 겹칠 때 제작자는 {term:技能} 2번 뒤 탐정이 베기로 돌진하는 도중에 교체한다. 베기는 그대로 맞고 탄환 2발도 돌려받으며, 남는 시간은 {chr:梭闪}가 쓴다."
+   }
+  },
+  {
+   "source": "quichilovo-alf-38s",
+   "subject": "alf",
+   "kind": "team",
+   "at": 37,
+   "key": "阿芙38秒双大",
+   "label": {
+    "en": "{chr:阿芙}, 38 seconds with 21 slides",
+    "zh-tw": "{chr:阿芙} 38 秒 21 鏟隊",
+    "ja": "{chr:阿芙}の38秒・スライディング21回編成",
+    "ko": "{chr:阿芙} 38초 슬라이딩 21회 팀"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:摩戈}"
+    ],
+    [
+     "{chr:古科}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "Two uses of her {term:绝技} per loop; smoother switches bring it to 36 seconds. The order works with these four at any 本性, the creator replied, but give {chr:库拉蒂} a {term:动机} that charges the {term:绝技}.",
+    "zh-tw": "一輪開兩次{term:绝技}；銜接熟練可壓到 36 秒。創作者回覆，只要是這四個人，本性高低不影響流程，但{chr:库拉蒂}要帶有充能的{term:动机}。",
+    "ja": "1周に{term:绝技}を2回使う。つなぎに慣れれば36秒まで縮む。この4人なら本性の段階によらず手順は同じだが、{chr:库拉蒂}には{term:绝技}エネルギーを補う{term:动机}を持たせるよう制作者は返信している。",
+    "ko": "한 바퀴에 {term:绝技}를 두 번 쓰며, 연결에 익숙해지면 36초까지 줄어든다. 이 네 명이면 本性과 상관없이 순서는 같지만 {chr:库拉蒂}에게는 {term:绝技} 에너지를 채워 주는 {term:动机}를 주라고 제작자는 답했다."
+   }
+  },
+  {
+   "source": "quichilovo-alf-38s",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 18,
+   "team": "阿芙38秒双大",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "啟動軸",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 重击"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "重击"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "技能*3",
+     "note": {
+      "en": "Three slides, a dodge after the first two",
+      "zh-tw": "3 鏟，前兩鏟接閃避",
+      "ja": "スライディング3回。最初の2回は直後に回避",
+      "ko": "슬라이딩 3번, 앞의 2번은 직후에 회피"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "普攻*2",
+     "note": {
+      "en": "Her 4th and 5th strikes",
+      "zh-tw": "普攻第四、五段",
+      "ja": "通常攻撃の4・5段目",
+      "ko": "일반 공격 4·5타"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "技能*2",
+     "note": {
+      "en": "Two slides, a dodge after the first",
+      "zh-tw": "2 鏟，第一鏟接閃避",
+      "ja": "スライディング2回。1回目は直後に回避",
+      "ko": "슬라이딩 2번, 첫 번째는 직후에 회피"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "重击",
+     "note": {
+      "en": "Second charge stage",
+      "zh-tw": "二段蓄力",
+      "ja": "2段階目のチャージ",
+      "ko": "2단계 차지"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "重击"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "note": {
+      "en": "Switch in and out, no input",
+      "zh-tw": "只切人，不操作",
+      "ja": "交代するだけで操作なし",
+      "ko": "교체만 하고 조작 없음"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "技能 > 绝技",
+     "note": {
+      "en": "One slide",
+      "zh-tw": "1 鏟",
+      "ja": "スライディング1回",
+      "ko": "슬라이딩 1번"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "长按技能"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 重击"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "技能*6 > 普攻*2 > 技能*3 > 重击",
+     "note": {
+      "en": "Six slides, two basic attacks, three slides; dodge after every slide but the last of each group",
+      "zh-tw": "6 鏟、普攻兩段、再 3 鏟；每組除最後一鏟外都接閃避",
+      "ja": "スライディング6回、通常攻撃2回、さらに3回。各組の最後以外は直後に回避",
+      "ko": "슬라이딩 6번, 일반 공격 2번, 다시 3번. 각 묶음의 마지막을 빼고 직후에 회피"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 处决 > 绝技 > 重击 > 技能*6 > 重击",
+     "note": {
+      "en": "Six slides, a dodge after each of the first five",
+      "zh-tw": "6 鏟，前 5 鏟接閃避",
+      "ja": "スライディング6回。最初の5回は直後に回避",
+      "ko": "슬라이딩 6번, 앞의 5번은 직후에 회피"
+     }
+    }
+   ]
+  },
+  {
+   "source": "quichilovo-alf-38s",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 23,
+   "team": "阿芙38秒双大",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "重击 > 绝技"
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "绝技 > 重击"
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "绝技 > 技能"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "note": {
+      "en": "Switch in and out, no input",
+      "zh-tw": "只切人，不操作",
+      "ja": "交代するだけで操作なし",
+      "ko": "교체만 하고 조작 없음"
+     }
+    },
+    {
+     "who": "{chr:库拉蒂}",
+     "do": "重击",
+     "note": {
+      "en": "Second charge stage",
+      "zh-tw": "二段蓄力",
+      "ja": "2段階目のチャージ",
+      "ko": "2단계 차지"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 技能*6 > 绝技 > 重击",
+     "note": {
+      "en": "Six slides, a dodge after each of the first five",
+      "zh-tw": "6 鏟，前 5 鏟接閃避",
+      "ja": "スライディング6回。最初の5回は直後に回避",
+      "ko": "슬라이딩 6번, 앞의 5번은 직후에 회피"
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "长按技能"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 技能*6 > 普攻*2 > 技能*3 > 重击",
+     "note": {
+      "en": "Six slides, two basic attacks, three slides; dodge after every slide but the last of each group",
+      "zh-tw": "6 鏟、普攻兩段、再 3 鏟；每組除最後一鏟外都接閃避",
+      "ja": "スライディング6回、通常攻撃2回、さらに3回。各組の最後以外は直後に回避",
+      "ko": "슬라이딩 6번, 일반 공격 2번, 다시 3번. 각 묶음의 마지막을 빼고 직후에 회피"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 处决 > 绝技 > 重击 > 技能*6 > 重击",
+     "note": {
+      "en": "Six slides, a dodge after each of the first five",
+      "zh-tw": "6 鏟，前 5 鏟接閃避",
+      "ja": "スライディング6回。最初の5回は直後に回避",
+      "ko": "슬라이딩 6번, 앞의 5번은 직후에 회피"
+     }
+    }
+   ]
+  },
+  {
+   "source": "quichilovo-alf-38s",
+   "subject": "alf",
+   "kind": "reason",
+   "reply": "328395377216",
+   "topic": "teams",
+   "text": {
+    "en": "Asked about {chr:法索} in {chr:库拉蒂}'s place, the creator replied that it does not matter in a short rotation but hardly works in this long one, where using {term:绝技} twice leaves the energy just enough: {chr:法索}'s passive gives 15 less charge, and {chr:库拉蒂}'s gear set charges as well. With {chr:法索}, drop to one {term:绝技} or use the second when it is ready.",
+    "zh-tw": "被問到能否用{chr:法索}代替{chr:库拉蒂}，創作者回覆短軸無所謂，這種長軸不太行：循環的充能剛剛好，{chr:法索}的被動比{chr:库拉蒂}少 15 充能，{chr:库拉蒂}的套裝也有充能。真要換，就降級只開一次{term:绝技}，或好了再放。",
+    "ja": "{chr:库拉蒂}を{chr:法索}に替えられるか聞かれ、制作者は短い手順なら構わないが、この長い手順では難しいと答えた。エネルギーがちょうど足りる配分で、{chr:法索}のパッシブは15少なく、{chr:库拉蒂}はセット効果でも補えるため。替えるなら{term:绝技}を1回に減らすか、溜まり次第使う。",
+    "ko": "{chr:库拉蒂} 대신 {chr:法索}를 써도 되냐는 질문에 제작자는 짧은 사이클이면 상관없지만 이 긴 사이클에는 맞지 않는다고 답했다. 에너지가 딱 맞게 도는데 {chr:法索}의 패시브는 충전이 15 적고 {chr:库拉蒂}는 세트로도 충전하기 때문이다. 바꾼다면 {term:绝技}를 한 번만 쓰거나 차는 대로 쓴다."
+   }
+  },
+  {
+   "source": "quichilovo-alf-38s",
+   "subject": "alf",
+   "kind": "reason",
+   "reply": "328431970416",
+   "topic": "role",
+   "text": {
+    "en": "By the creator's reply, {chr:阿芙}'s ceiling at {dupe:6} is about that of {chr:厄什栗} at {dupe:0} with her signature {term:动机}, {chr:馨西亚二世} and {chr:库拉蒂}, not that of a {dupe:2} {chr:厄什栗}.",
+    "zh-tw": "創作者回覆，{dupe:6}{chr:阿芙}的上限大約等於{dupe:0}帶專屬{term:动机}的{chr:厄什栗}，而且是帶{chr:馨西亚二世}和{chr:库拉蒂}的隊伍，談不上和{dupe:2}的{chr:厄什栗}比。",
+    "ja": "制作者の返信では、{dupe:6}の{chr:阿芙}の上限は、専用{term:动机}を持つ{dupe:0}の{chr:厄什栗}（{chr:馨西亚二世}・{chr:库拉蒂}と編成）と同程度で、{dupe:2}の{chr:厄什栗}と比べるものではない。",
+    "ko": "제작자의 답변에 따르면 {dupe:6} {chr:阿芙}의 상한은 전용 {term:动机}를 든 {dupe:0} {chr:厄什栗}({chr:馨西亚二世}, {chr:库拉蒂}와 함께)와 비슷한 정도이며, {dupe:2} {chr:厄什栗}와 견줄 수준은 아니다."
+   }
   }
  ]
 }

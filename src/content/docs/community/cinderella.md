@@ -1,11 +1,11 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 27 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0, creator preview server; 27 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 卡比恶灵, 葫闹, 黑礼服え, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30)"
+appliesTo: "Version 1.0, creator preview server; 28 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30)"
 lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -53,6 +53,8 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
@@ -155,6 +157,10 @@ sources:
 | Reason | The creator says that at 本性 0, solo, one rotation of hers already deals far more total damage than any other damage dealer at launch, and that her combos hold several invincible stretches; the creator calls her the launch-version carry itself. |
 | Tip | With the end-game loadout shown in the video, the creator's solo dupe-0 rotation deals 692,368 damage, which the creator puts almost a tier ahead of the other main damage dealers; Execution and skill damage make up most of it. |
 
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Reason | The creator calls [Cinderella](/characters/cinderella/) the direct-damage character with the highest theoretical burst in the game and a clear DPS lead, and says her survivability and wide area also make the early game comfortable. |
+
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | Reason | The creator rates her firmly T0, with simple play, even without [Red Rose](/characters/red-rose/) as a dedicated support; the drawback is that part of her strength sits in her signature Motive. |
@@ -205,6 +211,10 @@ sources:
 | --- | --- |
 | Advice | The creator strongly recommends pulling one, also for her tragic backstory and well-shaped character arc. |
 | Advice | If you pulled [Tinsley](/characters/tinsley/) at launch, the creator says you can consider not pulling [Cinderella](/characters/cinderella/), since even pulled she cannot beat [Tinsley](/characters/tinsley/); use [Alf](/characters/alf/) for a second team in the abyss stages (深渊). |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Advice | The creator pulls in this order: the character, her signature Motive, 本性 1, 本性 2, then 本性 6. Between the Motive and 本性 1, the Motive comes first. |
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
@@ -362,6 +372,36 @@ sources:
 | Tip | Because Execution makes up a large share of a damage dealer's rotation in this game, the creator recommends levelling Standard Attack first, provided the creator experience server's situation carries over to the public release. |
 | Tip | The creator's skill-level order for her is Standard Attack > Skill > Ultimate > Tactical Assault; in the creator's figures, Standard Attack (Execution and enhanced Charged Attacks included) makes up 75.3% of her skill damage, Skill 18.4% and Ultimate 6.3%, and of all her damage 51.5% is skill damage without Execution, 33.7% Execution and 14.8% Resonance. |
 | Tip | At 本性 3 the creator notes that, using the 本性 2 rotation, the bonus to her follow-up (共燃于烬) from enhanced Charged Attack uses is maxed every time; 本性 4 and 本性 5 give an ATK boost and a team Ignis damage boost that the creator says are up for almost the whole rotation. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Skill priority | Standard Attack > Skill > Ultimate > Tactical Assault |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 1 | 20%左右 |
+| Measured against | Damage gain of the whole team |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 3 | 6%左右 |
+| Measured against | Gain in total damage |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 4 | 大概10%~12% |
+| Measured against | After teammates' buffs and her own ATK are counted in |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) | Conditions |
+| --- | --- | --- |
+| 本性 5 | 大概7% | With Cordelia |
+| 本性 5 | 6% | With Tinsley |
+| Measured against | Overall gain |  |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| 本性 6 | 大概35% |
+| Measured against | Damage gain of the whole team; about 42% for her alone |
 
 | Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
 | --- | --- |
@@ -571,6 +611,27 @@ sources:
 | --- | --- |
 | Tip | For launch the creator recommends her signature Motive The Burning Stone Mystery; with the full loadout and that Motive at refinement 1 (1阶), her crit rate is 101%. |
 | Tip | If you plan to pull her signature Motive to refinement 5 (5阶), the creator notes her crit rate overflows by 25%, so the crit-rate sub-stats on her Epiphanies can be swapped for ATK%, with the Catalyst Hexogen. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Motive | The Burning Stone Mystery, The Little Red Riding Hood Mystery, The Undying Flesh Mystery, The Buried Coffin Mystery, The Toiling Bees Mystery |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Substats | 暴击、暴伤、普攻等级、全技能等级 |
+| Note | Standard Attack to 10 first. If materials are short, Skill can stop at 9 for now and Ultimate at 5 (at least 9 with 本性 3); Tactical Assault at 5 is enough. If you do not chase the ceiling of a single combo, the creator suggests 绝技准备效率 instead of all-skill level, for smoother loops and more slack. |
+
+| Item | Gain: 银城攻略事务所 (2026-12-19) | Conditions |
+| --- | --- | --- |
+| The Little Red Riding Hood Mystery | 约为专武的77% | Maxed out (拉满后) |
+| The Undying Flesh Mystery | 约为专武的68%~72% | At full refinement |
+| The Buried Coffin Mystery | 约为专武的68%~72% | At full refinement |
+| The Toiling Bees Mystery | 约为专武的68%~72% | At full refinement |
+| Measured against | Compared with The Burning Stone Mystery |  |
+
+|  | 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| Reason | The creator warns that these alternatives cannot reach high refinement early on, so having the signature Motive or not makes a very large difference at that stage. |
+| Tip | Asked which level substat to take, the creator chose Standard Attack level (常规攻击等级): [Cinderella](/characters/cinderella/)'s Charged Attack multipliers are part of that skill, so it raises them too. |
 
 | Item | Gain: [葫闹](https://www.bilibili.com/video/BV14ZSWzsEjA/) (2026-12-24) |
 | --- | --- |
@@ -847,6 +908,18 @@ sources:
 | --- | --- |
 | Members | [Cinderella](/characters/cinderella/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Feys](/characters/feys/) |
 
+### Basic Cinderella team
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cynthia II](/characters/cynthia-ii/) + [Cordelia](/characters/cordelia/) or [Tinsley](/characters/tinsley/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) or [Feys](/characters/feys/) |
+| Note | The three teammates named first are all given for free. For the highest ceiling the creator suggests Red Rose: two supports and one breaker, with no survival character. |
+| Rotation | Cynthia II: Supports put up their buffs first; Cordelia: Stay on the field until the enemy is stunned; Ultimate → Skill → Standard Attack ×4 → Charged Attack → Standard Attack ×3 → Charged Attack → Execution → Skill → Ultimate, second hit |
+
+|  | 银城攻略事务所 (2026-12-19) |
+| --- | --- |
+| During the stun, from 本性 2 | Charged Attack → Skill → Standard Attack → Charged Attack → Skill → Standard Attack → Charged Attack → Execution → Skill → Ultimate, second hit (Fill the heat before the stun) |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
 | --- | --- |
 | Reason | The creator calls [Cinderella](/characters/cinderella/), [Tinsley](/characters/tinsley/), [Cynthia II](/characters/cynthia-ii/) and [Gratia](/characters/gratia/) the strongest team in the game, and says [Firtho](/characters/firtho/) can stand in for [Gratia](/characters/gratia/). |
@@ -962,6 +1035,11 @@ sources:
 | Tip | From 本性 1, the creator's best combo fits three quench-state Skill casts into the quench state (淬火状态), which changes her whole rotation. |
 | Tip | At 本性 2 she fits three sets of quench-state Skill plus enhanced Charged Attack into one quench state (淬火状态); since holding the left mouse button finishes the 4th Standard Attack hit and the enhanced Charged Attack by itself, the creator's simplified operation is Skill, then hold Standard Attack, repeated. |
 | Tip | In the pinned comment the creator notes that her heat values differ between the creator experience server and the public release, so the number of Standard Attack hits used to refill heat in the quench state has been adjusted as well. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
+| --- | --- |
+| Tip | For the simplest version, wait for the stun, use the Ultimate and repeat four basic attacks and a Charged Attack. The second part of the Ultimate goes off by itself if you forget to press it. |
+| Tip | To raise the ceiling further, the creator fills her heat before the stun, which gives one more enhanced Charged Attack while the enemy is down. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
 | --- | --- |

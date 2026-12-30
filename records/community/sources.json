@@ -838,6 +838,57 @@
    "server": "unknown",
    "version": "1.0",
    "conditions": "演示全程为标准模式。"
+  },
+  {
+   "id": "changfeng-detective-26s",
+   "creator": "长风ei",
+   "platform": "Bilibili",
+   "title": "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！",
+   "url": "https://www.bilibili.com/video/BV18c1fz2EHv/",
+   "published": "2026-12-28",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "队伍总伤按启动轮计；侦探装备为【最后一叶】+散件3+1。",
+   "note": "流程图见置顶评论 328457285952。图中启示写作「最后一页」，按游戏内名称记为「最后一叶」。视频的反应釜图标注金托帕，置顶评论的截图装的是石灰岩。P2 为带法索的打法，未逐帧读取。"
+  },
+  {
+   "id": "yincheng-cinderella",
+   "creator": "银城攻略事务所",
+   "platform": "Bilibili",
+   "title": "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！",
+   "url": "https://www.bilibili.com/video/BV1MUUVzZEcX/",
+   "published": "2026-12-19",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "本性提升除另注明外为全队提升的估算值。"
+  },
+  {
+   "id": "manyu-susan",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清",
+   "url": "https://www.bilibili.com/video/BV1Z7SwzGEDf/",
+   "published": "2026-12-22",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "演示用的梭闪为零本性，另说明第一、三、五本性的打法变化。",
+   "note": "字幕取自 B 站语音字幕并对照画面。"
+  },
+  {
+   "id": "quichilovo-alf-38s",
+   "creator": "QuichilOvO",
+   "platform": "Bilibili",
+   "title": "【白银之城】全网最高dps循环？阿芙38s21铲2大轴教学，比肩冒烟厄。",
+   "url": "https://www.bilibili.com/video/BV1QB1fznEen/",
+   "published": "2026-12-28",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "创作者的拉表默认4星角色满命；视频因素材卡顿打了38秒，DPS按36秒计。",
+   "note": "创作者在简介中称古科当时有bug。简介：满命带专属动机的阿芙等条件下，36秒轴DPS 6.84万，38秒不到6.5万。"
   }
  ]
 }

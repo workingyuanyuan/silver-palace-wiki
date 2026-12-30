@@ -1,11 +1,11 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 17 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0, creator preview server; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29, 2026-12-30)"
+appliesTo: "Version 1.0, creator preview server; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵, I啊对对对I, QuichilOvO (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29, 2026-12-30)"
 lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -43,6 +43,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】全网最高dps循环？阿芙38s21铲2大轴教学，比肩冒烟厄。 (Bilibili, QuichilOvO, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1QB1fznEen/
 ---
 
 ## Role and rating
@@ -101,6 +103,10 @@ sources:
 | --- | --- |
 | Reason | The creator considers her worth building for everyone: a solid main DPS for a second team, and an excellent secondary DPS in a [Cinderella](/characters/cinderella/) team. |
 | Tip | In replies the creator admits that her numbers are on the low side and that, for all the effort, she falls short of a casually played Detective. |
+
+|  | [QuichilOvO](https://www.bilibili.com/video/BV1QB1fznEen/) (2026-12-28) |
+| --- | --- |
+| Reason | By the creator's reply, [Alf](/characters/alf/)'s ceiling at 本性 6 is about that of [Cinderella](/characters/cinderella/) at 本性 0 with her signature Motive, [Cynthia II](/characters/cynthia-ii/) and [Gratia](/characters/gratia/), not that of a 本性 2 [Cinderella](/characters/cinderella/). |
 
 ## Pulls
 
@@ -323,6 +329,19 @@ sources:
 | Members | [Alf](/characters/alf/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
 | Note | The creator presents it as a team of three free characters to spare resources. A fourth such as Firtho or Feys helps when the Ultimate charge falls short. Catalyst on the chart: Cordelia Wolframite and Lotus Agate, Cynthia II Asphaltnium and Fluorescent Uranium. |
 | Rotation | hold Skill → Dodge → Charged Skill → Ultimate → Charged Skill (Slide six times (hold Skill, dodge at once) before the first charged skill. Do not open with Ultimate; use it to cut the recovery); Cynthia II: Skill → Ultimate → hold basic attack (Switch out as the hold begins, without waiting for the hit); Cordelia: Ultimate → hold basic attack (Switch out once the charge starts); basic attack string → hold Skill → Dodge → Charged Skill (Attack until the gauge is refilled, then slide six times); Cynthia II: Skill (It need not hit; it times the return so that Alf enters with Tactical Assault); Tactical Assault → hold Skill → Dodge → Charged Skill (Six slides again); Cordelia: Skill → Standard Attack → Parry → Standard Attack (No need to finish the string: return to Alf as soon as the Reactor is full and start over). The creator's principle is to give Alf as much Reactor energy as possible, and every Execution as well. |
+
+|  | [QuichilOvO](https://www.bilibili.com/video/BV1QB1fznEen/) (2026-12-28) |
+| --- | --- |
+| Reason | Asked about [Firtho](/characters/firtho/) in [Gratia](/characters/gratia/)'s place, the creator replied that it does not matter in a short rotation but hardly works in this long one, where using Ultimate twice leaves the energy just enough: [Firtho](/characters/firtho/)'s passive gives 15 less charge, and [Gratia](/characters/gratia/)'s gear set charges as well. With [Firtho](/characters/firtho/), drop to one Ultimate or use the second when it is ready. |
+
+### Alf, 38 seconds with 21 slides
+
+|  | QuichilOvO (2026-12-28) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Morgane](/characters/morgane/) + [Gucia](/characters/gucia/) + [Gratia](/characters/gratia/) |
+| Note | Two uses of her Ultimate per loop; smoother switches bring it to 36 seconds. The order works with these four at any 本性, the creator replied, but give Gratia a Motive that charges the Ultimate. |
+| Opening | Morgane: Skill; Gratia: Skill; Gucia: Ultimate; Gratia: Ultimate → Charged Attack; Morgane: Charged Attack; Skill ×3 (Three slides, a dodge after the first two); Gratia: Standard Attack ×2 (Her 4th and 5th strikes); Skill ×2 (Two slides, a dodge after the first); Gratia: Charged Attack (Second charge stage); Gucia: Tactical Assault entry; Morgane: Ultimate; Gucia: Charged Attack; Morgane: Switch in and out, no input; Skill → Ultimate (One slide); Gucia: hold Skill; Tactical Assault entry → Charged Attack; Morgane: Tactical Assault entry; Skill ×6 → Standard Attack ×2 → Skill ×3 → Charged Attack (Six slides, two basic attacks, three slides; dodge after every slide but the last of each group); Gucia: Tactical Assault entry; Morgane: Skill; Tactical Assault entry → Execution → Ultimate → Charged Attack → Skill ×6 → Charged Attack (Six slides, a dodge after each of the first five) |
+| Loop | Gratia: Tactical Assault entry; Morgane: Charged Attack → Ultimate; Gucia: Ultimate → Charged Attack; Gratia: Ultimate → Skill; Morgane: Switch in and out, no input; Gratia: Charged Attack (Second charge stage); Tactical Assault entry → Skill ×6 → Ultimate → Charged Attack (Six slides, a dodge after each of the first five); Morgane: Tactical Assault entry; Gucia: hold Skill; Tactical Assault entry → Skill ×6 → Standard Attack ×2 → Skill ×3 → Charged Attack (Six slides, two basic attacks, three slides; dodge after every slide but the last of each group); Gucia: Tactical Assault entry; Morgane: Skill; Tactical Assault entry → Execution → Ultimate → Charged Attack → Skill ×6 → Charged Attack (Six slides, a dodge after each of the first five) |
 
 ## How to play
 
