@@ -6,7 +6,7 @@ aliases:
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 28 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
 lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -543,8 +543,8 @@ sources:
 
 |  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
 | --- | --- |
-| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) or [Firtho](/characters/firtho/) |
-| Note | An advanced loop with three enhanced Skill; played without hurry it still fits in 30 seconds. Firtho can take the place of Feys with almost the same inputs, the creator replied, as long as you fill the Reactor. |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Susan](/characters/susan/) + [Feys](/characters/feys/) |
+| Note | An advanced loop with three enhanced Skill; played without hurry it still fits in 30 seconds. |
 | Opening | Tinsley: hold basic attack (Switch as she starts charging); Feys: Standard Attack ×3; Skill ×3 → Standard Attack; Feys: Ultimate → Skill → hold basic attack; Susan: Tactical Assault entry; Skill ×2 → hold Skill (While Susan is still attacking); Tinsley: hold basic attack; Susan: Skill → hold Skill → Ultimate → hold basic attack (Hold basic attack; as she rolls, switch); Tactical Assault entry; Tinsley: hold basic attack (Basic attack stays held through both switches); Skill ×3 → Standard Attack; Tinsley: Skill → Standard Attack ×4 (Switch at the 4th charged shot); Skill ×2 → hold Skill; Tinsley: Ultimate; Feys: Tactical Assault entry; Skill ×3 → Standard Attack → Execution (Execution on the upward cut of the 3rd strike); Standard Attack → Skill ×2 → Standard Attack → hold Skill → Ultimate (The first basic attack regains a bullet) |
 | Loop | Tinsley: Tactical Assault entry; Skill ×3 → Standard Attack; Feys: Ultimate → Skill → hold basic attack; Susan: Tactical Assault entry; Skill ×2 → hold Skill (While Susan is still attacking); Tinsley: hold basic attack; Susan: Skill → hold Skill → Ultimate → hold basic attack (Hold basic attack; as she rolls, switch); Tactical Assault entry; Tinsley: hold basic attack (Basic attack stays held through both switches); Skill ×3 → Standard Attack; Tinsley: Skill → Standard Attack ×4 (Switch at the 4th charged shot); Skill ×2 → hold Skill; Tinsley: Ultimate; Feys: Tactical Assault entry; Skill ×3 → Standard Attack → Execution (Execution on the upward cut of the 3rd strike); Standard Attack → Skill ×2 → Standard Attack → hold Skill → Ultimate (The first basic attack regains a bullet) |
 

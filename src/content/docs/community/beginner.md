@@ -11,7 +11,7 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "Version 1.0, creator preview server; 24 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
+appliesTo: "Version 1.0; 24 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 卡特亚, 2026-12-12 (creator preview server), 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:

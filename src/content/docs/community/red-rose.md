@@ -6,7 +6,7 @@ aliases:
   - "红蔷薇攻略"
   - "レッドローズ攻略"
   - "붉은 장미 공략"
-appliesTo: "Version 1.0, creator preview server; 8 guides by 春风满马, 绝不是dd, 树池来了, 南边道友TEIO, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29)"
+appliesTo: "Version 1.0; 8 guides by 春风满马, 绝不是dd, 树池来了, 南边道友TEIO, I啊对对对I, 葫闹, 黑礼服え, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-26, 2026-12-27, 2026-12-29)"
 lastVerified: 2026-12-29
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 春风满马, 2026-12-12, 绝不是dd, 2026-12-12."
 sources:
@@ -113,8 +113,8 @@ sources:
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1n7SKzfE9U/) (2026-12-22) |
 | --- | --- |
 | Motive | The Snow White Mystery, The Ivory Tower Mystery, The Bloodbath Mystery |
-| Gear set | The Pre-Argent Light, Born With a Silver Spoon, Flora and Fate |
-| Note | The creator's order for free-to-play and monthly-pass players: The Snow White Mystery first, The Ivory Tower Mystery until you have it. The signature The Bloodbath Mystery is stronger, but only by about 8% in a Cinderella team. If a teammate already wears The Pre-Argent Light, switch to Born With a Silver Spoon; if both are taken in a fire team, Flora and Fate. |
+| Gear set | The Pre-Argent Light, Born With a Silver Spoon |
+| Note | The creator's order for free-to-play and monthly-pass players: The Snow White Mystery first, The Ivory Tower Mystery until you have it. The signature The Bloodbath Mystery is stronger, but only by about 8% in a Cinderella team. If a teammate already wears The Pre-Argent Light, switch to Born With a Silver Spoon. |
 
 | Item | Gain: I啊对对对I (2026-12-22) |
 | --- | --- |

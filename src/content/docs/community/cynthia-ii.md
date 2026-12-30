@@ -6,7 +6,7 @@ aliases:
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 23 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 葫闹, 黑礼服え, 南边道友TEIO, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+appliesTo: "Version 1.0; 23 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 葫闹, 黑礼服え, 南边道友TEIO, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
 lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -147,7 +147,7 @@ sources:
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
-| Tip | The creator finds her usable at 本性 0 and the gains from more copies modest. 本性 2, 本性 4 and 本性 6 add nothing in the test above, though the creator says 本性 2 all but stops her vulnerability debuff from running out in practice. |
+| Tip | The creator finds her usable at 本性 0 and the gains from more copies modest. 本性 2, 本性 4 and 本性 6 add nothing in the creator's one-Skill calculation, though the creator says 本性 2 all but stops her vulnerability debuff from running out in practice. |
 
 ## Level, skills and copies
 
@@ -194,7 +194,7 @@ sources:
 | 本性 1 | +5.1% |
 | 本性 3 | +5.3% |
 | 本性 5 | +4.9% |
-| Measured against | One held Skill of the Detective, against the previous 本性; team Detective (The Raven's Claws), Cynthia II (亡者归途), Susan, Feys |
+| Measured against | Expected damage of one held Skill of the Detective, against the previous 本性, with the vulnerability debuff on, the Ultimate used and gear fixed; Cynthia II's own damage and changes in uptime are not counted; team Detective (The Raven's Claws), Cynthia II (亡者归途), Susan, Feys |
 
 |  | 黑礼服え (2026-12-17) |
 | --- | --- |

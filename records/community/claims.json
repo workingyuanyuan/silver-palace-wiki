@@ -31011,17 +31011,16 @@
    ],
    "suit": [
     "{suit:比银河更早的光}",
-    "{suit:天生银汤匙}",
-    "{suit:群花与命运}"
+    "{suit:天生银汤匙}"
    ],
    "dupes": [
     0
    ],
    "note": {
-    "en": "The creator's order for free-to-play and monthly-pass players: {motive:白雪公主之谜} first, {motive:象牙塔之谜} until you have it. The signature {motive:血洗礼之谜} is stronger, but only by about 8% in a {chr:厄什栗} team. If a teammate already wears {suit:比银河更早的光}, switch to {suit:天生银汤匙}; if both are taken in a fire team, {suit:群花与命运}.",
-    "zh-tw": "這是創作者給零氪與月卡玩家的順序：首選{motive:白雪公主之谜}，拿到之前先用{motive:象牙塔之谜}；專屬的{motive:血洗礼之谜}更強，但在{chr:厄什栗}隊只高約 8%。隊友已經穿{suit:比银河更早的光}就換{suit:天生银汤匙}，火隊裡兩套都有人穿時再考慮{suit:群花与命运}。",
-    "ja": "無課金・月パス向けの制作者の順番。第一候補は{motive:白雪公主之谜}、手に入るまでは{motive:象牙塔之谜}。専用の{motive:血洗礼之谜}の方が強いが、{chr:厄什栗}編成で約8%の差にとどまる。味方が{suit:比银河更早的光}を装備済みなら{suit:天生银汤匙}、燃焼編成で両方とも使われていれば{suit:群花与命运}。",
-    "ko": "무과금·월정액 유저를 위한 제작자의 순서. 1순위는 {motive:白雪公主之谜}, 얻기 전까지는 {motive:象牙塔之谜}. 전용 {motive:血洗礼之谜}가 더 강하지만 {chr:厄什栗} 팀에서 약 8% 차이에 그친다. 팀원이 이미 {suit:比银河更早的光}을 착용했다면 {suit:天生银汤匙}, 연소 팀에서 둘 다 쓰고 있다면 {suit:群花与命运}."
+    "en": "The creator's order for free-to-play and monthly-pass players: {motive:白雪公主之谜} first, {motive:象牙塔之谜} until you have it. The signature {motive:血洗礼之谜} is stronger, but only by about 8% in a {chr:厄什栗} team. If a teammate already wears {suit:比银河更早的光}, switch to {suit:天生银汤匙}.",
+    "zh-tw": "這是創作者給零氪與月卡玩家的順序：首選{motive:白雪公主之谜}，拿到之前先用{motive:象牙塔之谜}；專屬的{motive:血洗礼之谜}更強，但在{chr:厄什栗}隊只高約 8%。隊友已經穿{suit:比银河更早的光}就換{suit:天生银汤匙}。",
+    "ja": "無課金・月パス向けの制作者の順番。第一候補は{motive:白雪公主之谜}、手に入るまでは{motive:象牙塔之谜}。専用の{motive:血洗礼之谜}の方が強いが、{chr:厄什栗}編成で約8%の差にとどまる。味方が{suit:比银河更早的光}を装備済みなら{suit:天生银汤匙}。",
+    "ko": "무과금·월정액 유저를 위한 제작자의 순서. 1순위는 {motive:白雪公主之谜}, 얻기 전까지는 {motive:象牙塔之谜}. 전용 {motive:血洗礼之谜}가 더 강하지만 {chr:厄什栗} 팀에서 약 8% 차이에 그친다. 팀원이 이미 {suit:比银河更早的光}을 착용했다면 {suit:天生银汤匙}."
    }
   },
   {
@@ -31420,10 +31419,10 @@
    "item": "{dupe:1}",
    "value": "+5.1%",
    "basis": {
-    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
-    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
-    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
-    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+    "en": "Expected damage of one held {term:技能} of the Detective, against the previous 本性, with the vulnerability debuff on, the {term:绝技} used and gear fixed; {chr:馨西亚二世}'s own damage and changes in uptime are not counted; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}的期望傷害，與前一階本性相比；已掛易傷並開{term:绝技}，配裝固定，未計{chr:馨西亚二世}自身輸出與覆蓋時間的變化；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回の期待ダメージを、1つ前の本性と比較。被ダメージ増加のデバフを付与し{term:绝技}を使った状態、装備は固定で、{chr:馨西亚二世}自身のダメージと持続時間の変化は含まない。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회의 기대 피해, 이전 本性 대비. 받는 피해 증가 디버프를 걸고 {term:绝技}를 쓴 상태에 장비는 고정이며, {chr:馨西亚二世} 자신의 피해와 지속 시간 변화는 포함하지 않는다. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
    }
   },
   {
@@ -31434,10 +31433,10 @@
    "item": "{dupe:3}",
    "value": "+5.3%",
    "basis": {
-    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
-    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
-    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
-    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+    "en": "Expected damage of one held {term:技能} of the Detective, against the previous 本性, with the vulnerability debuff on, the {term:绝技} used and gear fixed; {chr:馨西亚二世}'s own damage and changes in uptime are not counted; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}的期望傷害，與前一階本性相比；已掛易傷並開{term:绝技}，配裝固定，未計{chr:馨西亚二世}自身輸出與覆蓋時間的變化；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回の期待ダメージを、1つ前の本性と比較。被ダメージ増加のデバフを付与し{term:绝技}を使った状態、装備は固定で、{chr:馨西亚二世}自身のダメージと持続時間の変化は含まない。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회의 기대 피해, 이전 本性 대비. 받는 피해 증가 디버프를 걸고 {term:绝技}를 쓴 상태에 장비는 고정이며, {chr:馨西亚二世} 자신의 피해와 지속 시간 변화는 포함하지 않는다. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
    }
   },
   {
@@ -31448,10 +31447,10 @@
    "item": "{dupe:5}",
    "value": "+4.9%",
    "basis": {
-    "en": "One held {term:技能} of the Detective, against the previous 本性; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
-    "zh-tw": "偵探單次長按{term:技能}，與前一階本性相比；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
-    "ja": "主人公の長押し{term:技能}1回、1つ前の本性との比較。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
-    "ko": "주인공의 길게 누르는 {term:技能} 1회, 이전 本性 대비. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
+    "en": "Expected damage of one held {term:技能} of the Detective, against the previous 本性, with the vulnerability debuff on, the {term:绝技} used and gear fixed; {chr:馨西亚二世}'s own damage and changes in uptime are not counted; team {chr:雾宁}, {chr:馨西亚二世} (亡者归途), {chr:梭闪}, {chr:菲斯}",
+    "zh-tw": "偵探單次長按{term:技能}的期望傷害，與前一階本性相比；已掛易傷並開{term:绝技}，配裝固定，未計{chr:馨西亚二世}自身輸出與覆蓋時間的變化；隊伍{chr:雾宁}、{chr:馨西亚二世}（「亡者歸途」）、{chr:梭闪}、{chr:菲斯}",
+    "ja": "主人公の長押し{term:技能}1回の期待ダメージを、1つ前の本性と比較。被ダメージ増加のデバフを付与し{term:绝技}を使った状態、装備は固定で、{chr:馨西亚二世}自身のダメージと持続時間の変化は含まない。編成は{chr:雾宁}、{chr:馨西亚二世}（「亡者归途」）、{chr:梭闪}、{chr:菲斯}",
+    "ko": "주인공의 길게 누르는 {term:技能} 1회의 기대 피해, 이전 本性 대비. 받는 피해 증가 디버프를 걸고 {term:绝技}를 쓴 상태에 장비는 고정이며, {chr:馨西亚二世} 자신의 피해와 지속 시간 변화는 포함하지 않는다. 팀은 {chr:雾宁}, {chr:馨西亚二世}('亡者归途'), {chr:梭闪}, {chr:菲斯}"
    }
   },
   {
@@ -31461,10 +31460,10 @@
    "at": 604,
    "topic": "pulls",
    "text": {
-    "en": "The creator finds her usable at {dupe:0} and the gains from more copies modest. {dupe:2}, {dupe:4} and {dupe:6} add nothing in the test above, though the creator says {dupe:2} all but stops her vulnerability debuff from running out in practice.",
-    "zh-tw": "創作者說她{dupe:0}就能玩，本性提升相對保守。{dupe:2}、{dupe:4}、{dupe:6}在上述試算中提升為 0，不過創作者說點開{dupe:2}後，實戰中幾乎不會斷易傷。",
-    "ja": "制作者は彼女を{dupe:0}から使えるとし、本性による伸びは控えめだという。{dupe:2}、{dupe:4}、{dupe:6}は上記の試算では0%だが、{dupe:2}があれば実戦で被ダメージ増加のデバフがほぼ切れなくなるとする。",
-    "ko": "제작자는 그녀가 {dupe:0}부터 쓸 만하고 本性 향상 폭은 크지 않다고 한다. {dupe:2}, {dupe:4}, {dupe:6}은 위 계산에서 0%지만, {dupe:2}를 열면 실전에서 받는 피해 증가 디버프가 거의 끊기지 않는다고 한다."
+    "en": "The creator finds her usable at {dupe:0} and the gains from more copies modest. {dupe:2}, {dupe:4} and {dupe:6} add nothing in the creator's one-{term:技能} calculation, though the creator says {dupe:2} all but stops her vulnerability debuff from running out in practice.",
+    "zh-tw": "創作者說她{dupe:0}就能玩，本性提升相對保守。{dupe:2}、{dupe:4}、{dupe:6}在創作者的單次{term:技能}試算中提升為 0，不過創作者說點開{dupe:2}後，實戰中幾乎不會斷易傷。",
+    "ja": "制作者は彼女を{dupe:0}から使えるとし、本性による伸びは控えめだという。{dupe:2}、{dupe:4}、{dupe:6}は{term:技能}1回の試算では0%だが、{dupe:2}があれば実戦で被ダメージ増加のデバフがほぼ切れなくなるとする。",
+    "ko": "제작자는 그녀가 {dupe:0}부터 쓸 만하고 本性 향상 폭은 크지 않다고 한다. {dupe:2}, {dupe:4}, {dupe:6}은 {term:技能} 1회 계산에서 0%지만, {dupe:2}를 열면 실전에서 받는 피해 증가 디버프가 거의 끊기지 않는다고 한다."
    }
   },
   {
@@ -31545,25 +31544,11 @@
    "stats": {
     "sub": "技能等级、技能伤害、谐振暴击倍率、谐振暴击、攻击力"
    },
-   "skills": [
-    {
-     "what": "技能"
-    },
-    {
-     "what": "普攻"
-    },
-    {
-     "what": "绝技"
-    },
-    {
-     "what": "奇袭技"
-    }
-   ],
    "note": {
-    "en": "The creator ranks {term:普攻} and {term:绝技} equal. {term:普攻} is worth levels even if you never use it, because she performs many {term:处决}s. In a reply the creator lowered the priority of the {term:技能} damage substat a little.",
-    "zh-tw": "創作者把{term:普攻}和{term:绝技}排在同一級；她要打不少{term:处决}，所以就算不打{term:普攻}也可以點它的等級。創作者回覆說，詞條裡的{term:技能}傷害優先級可以下調一點。",
-    "ja": "制作者は{term:普攻}と{term:绝技}を同順位とする。{term:处决}を多用するため、{term:普攻}を使わなくてもレベルを上げる価値があるという。返信では、サブステータスの{term:技能}ダメージの優先度を少し下げてよいとしている。",
-    "ko": "제작자는 {term:普攻}과 {term:绝技}를 같은 순위로 둔다. {term:处决}을 많이 쓰므로 {term:普攻}을 쓰지 않더라도 레벨을 올릴 만하다고 한다. 답글에서는 부 능력치 중 {term:技能} 피해의 우선순위를 조금 낮춰도 된다고 했다."
+    "en": "The creator ranks {term:普攻} and {term:绝技} equal. {term:普攻} is worth levels even if you never use it, because she performs many {term:处决}s.",
+    "zh-tw": "創作者把{term:普攻}和{term:绝技}排在同一級；她要打不少{term:处决}，所以就算不打{term:普攻}也可以點它的等級。",
+    "ja": "制作者は{term:普攻}と{term:绝技}を同順位とする。{term:处决}を多用するため、{term:普攻}を使わなくてもレベルを上げる価値があるという。",
+    "ko": "제작자는 {term:普攻}과 {term:绝技}를 같은 순위로 둔다. {term:处决}을 많이 쓰므로 {term:普攻}을 쓰지 않더라도 레벨을 올릴 만하다고 한다."
    }
   },
   {
@@ -31763,10 +31748,10 @@
     }
    ],
    "note": {
-    "en": "The first three {term:动机} all come from banners; the creator says the 3★ {motive:秘教之谜} will do without them. {term:奇袭技} and {term:技能} can stay unlevelled when resources are short. {term:催化剂} as in the {chr:阿芙} team. The creator replied that 苏生的怪物 is a purple stopgap with no gold version.",
-    "zh-tw": "前三把{term:动机}都要從卡池抽取，創作者說沒有就先用三星的{motive:秘教之谜}湊合。沒資源時{term:奇袭技}和{term:技能}完全不用點。{term:催化剂}為{chr:阿芙}隊中的配置。創作者回覆說「蘇生的怪物」是紫色的過渡{term:启示}，沒有金色。",
-    "ja": "上位3つの{term:动机}はすべてガチャ産で、なければ★3の{motive:秘教之谜}で代用できるという。素材が足りなければ{term:奇袭技}と{term:技能}は上げなくてよい。{term:催化剂}は{chr:阿芙}編成でのもの。返信によれば「苏生的怪物」は紫のつなぎ用で、金はない。",
-    "ko": "상위 세 {term:动机}는 모두 뽑기로 얻으며, 없으면 3★ {motive:秘教之谜}로 버틸 수 있다고 한다. 자원이 부족하면 {term:奇袭技}와 {term:技能}은 올리지 않아도 된다. {term:催化剂}는 {chr:阿芙} 팀 기준. 답글에 따르면 '苏生的怪物'은 보라색 임시용이며 금색은 없다."
+    "en": "The first three {term:动机} all come from banners; the creator says the 3★ {motive:秘教之谜} will do without them. {term:奇袭技} and {term:技能} can stay unlevelled when resources are short. {term:催化剂} as in the {chr:阿芙} team.",
+    "zh-tw": "前三把{term:动机}都要從卡池抽取，創作者說沒有就先用三星的{motive:秘教之谜}湊合。沒資源時{term:奇袭技}和{term:技能}完全不用點。{term:催化剂}為{chr:阿芙}隊中的配置。",
+    "ja": "上位3つの{term:动机}はすべてガチャ産で、なければ★3の{motive:秘教之谜}で代用できるという。素材が足りなければ{term:奇袭技}と{term:技能}は上げなくてよい。{term:催化剂}は{chr:阿芙}編成でのもの。",
+    "ko": "상위 세 {term:动机}는 모두 뽑기로 얻으며, 없으면 3★ {motive:秘教之谜}로 버틸 수 있다고 한다. 자원이 부족하면 {term:奇袭技}와 {term:技能}은 올리지 않아도 된다. {term:催化剂}는 {chr:阿芙} 팀 기준."
    }
   },
   {
@@ -38570,15 +38555,14 @@
      "{chr:梭闪}"
     ],
     [
-     "{chr:菲斯}",
-     "{chr:法索}"
+     "{chr:菲斯}"
     ]
    ],
    "note": {
-    "en": "An advanced loop with three enhanced {term:技能}; played without hurry it still fits in 30 seconds. {chr:法索} can take the place of {chr:菲斯} with almost the same inputs, the creator replied, as long as you fill the {term:反应釜}.",
-    "zh-tw": "進階打法，一輪三次強化{term:技能}；不趕時間慢慢打，也能在 30 秒內打完。創作者回覆，{chr:菲斯}可以直接換成{chr:法索}，操作幾乎一樣，注意把{term:反应釜}打滿。",
-    "ja": "強化{term:技能}を3回入れる上級者向けの手順。急がなくても30秒以内に収まる。{chr:菲斯}は{chr:法索}に替えても操作はほぼ同じで、{term:反应釜}を満タンにすることだけ気を付ければよいと制作者は返信している。",
-    "ko": "강화 {term:技能}을 3번 넣는 상급 루프로, 서두르지 않아도 30초 안에 끝난다. {chr:菲斯}를 {chr:法索}로 바꿔도 조작은 거의 같으며 {term:反应釜}만 가득 채우면 된다고 제작자는 답했다."
+    "en": "An advanced loop with three enhanced {term:技能}; played without hurry it still fits in 30 seconds.",
+    "zh-tw": "進階打法，一輪三次強化{term:技能}；不趕時間慢慢打，也能在 30 秒內打完。",
+    "ja": "強化{term:技能}を3回入れる上級者向けの手順。急がなくても30秒以内に収まる。",
+    "ko": "강화 {term:技能}을 3번 넣는 상급 루프로, 서두르지 않아도 30초 안에 끝난다."
    }
   },
   {
