@@ -50,6 +50,12 @@ Who wrote and checked what. Newest first.
 - Claude Opus 5.6 wrote the claims from captions, speech, frames, the pinned comments and the creators' replies.
 - Checked by Gemini through `agy`: the 53 claims from the videos against the video itself, 42 ok, 11 partly, none wrong. Five of the 11 reworded and read again, all ok; one more narrowed to the creator's condition (Red Rose's third gear set) and not read again; the other five kept, since the part in doubt lies elsewhere in the same video. The 13 claims from comments, and two notes that gained a sentence from one, checked against the comment text: 13 ok, 2 partly, both reworded and read again, ok.
 - Prose reader (Claude Sonnet via `claude -p`): 270 units, one flagged and accepted (a substat cell whose table header names the creator). `pnpm verify` passes.
+## 2026-12-29: both data pins moved (lab e5204866a9, SilverPalaceWiki 441e5d432e)
+
+- `pnpm upstream` reported new game data (e5204866a9, pinned a64e64f80d) and the game text source moved (441e5d432e, pinned 28dd237da4). An unattended run (Claude Opus 5.6) compared every pinned file of both repositories field by field. Lab: the eight files are byte-equal; its commits changed the calculator's own enemy targets and action timing files, which the pipeline does not read. SilverPalaceWiki: six of the seven files and `version.json` are byte-equal; `characters.json` gains six fields per attack (`attack_info`, `blood_type`, `cal_type`, `source_attr`, `source_summary`, `sub_type`), five counts and new `_meta` values, with no existing game value changed. `character_actions/` and `enemy_moves/` are new folders. The pipeline reads none of these additions. The game versions stay 1.0.0.25 and 1.0.0.41.
+- The whole pipeline, rerun from an empty cache with its cross-checks, changed only the commit in records and source links; the Systems index and elements pages got the same link change by hand. A script compared every changed file under `src/` and `records/` with its old text after swapping the two commits: 163 files, 1,346 lines, no other change. `lastVerified` stays.
+- The prose reader had 0 units to read. `pnpm verify` passes.
+
 ## 2026-12-26: enemies and Challenge stats
 
 - Codex generated five editions from SilverPalaceWiki 28dd237da4 (client 1.0.0.41). The source update is a separate change.

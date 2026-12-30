@@ -6,9 +6,9 @@ caveat: "‘—’는 값이 없는 항목이다. 기본 능력치에는 레벨 
 lastVerified: 2026-12-26
 sources:
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/enemies.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json
 ---
 
 ## 기본 능력치
@@ -245,5 +245,5 @@ sources:
 | 119 | ×526.9163 | ×46.8644 | ×6.9500 |
 | 120 | ×546.8235 | ×47.6558 | ×7.0000 |
 
-[^1]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json)
-[^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
+[^1]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json)
+[^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json)

@@ -6,11 +6,11 @@ caveat: "Case Review stages cost 60 Vitality and allow 3 runs a week shared by b
 lastVerified: 2026-12-26
 sources:
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/enemies.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json
 ---
 
 ## Tabs
@@ -709,6 +709,6 @@ Opens after 「Major Case - Burned to Cinders」.
 | 「The Eternal and the Ephemeral V」 | Vita et Mors | 70101 | 70 | 197,388 | 511 | 900 |
 | 「The Eternal and the Ephemeral VI」 | Vita et Mors | 70101 | 80 | 297,740 | 609 | 1,000 |
 
-[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/dungeons_wiki_data.json)
-[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/items.json)
-[^3]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/28dd237da42ff14b8b30883fa5a2d789831b3ec8/WikiOutput/enemies.json)
+[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json)
+[^3]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json)
