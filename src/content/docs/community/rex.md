@@ -1,12 +1,12 @@
 ---
 title: "Rex guide"
-description: "Player advice on Rex from 19 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Rex from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "雷可司攻略"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "Version 1.0, creator preview server; 19 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 20 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 长风ei, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -47,6 +47,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1kQ27zWEbv/
 ---
 
 ## Role and rating
@@ -118,6 +120,10 @@ sources:
 | --- | --- |
 | Tip | The creator calls [Rex](/characters/rex/) the only pure damage dealer among the standard characters: his Standard Attack feels very good, attacks quickly and is easy to pick up. |
 
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Reason | By the creator's reckoning, [Rex](/characters/rex/) at 本性 1 with his signature Motive, beside 本性 0 [Morgane](/characters/morgane/), [Grimm](/characters/grimm/) and [Firtho](/characters/firtho/), is in the leading group in the Abyss (深渊): steadily above [Cinderella](/characters/cinderella/) at 本性 0 with her signature but without [Red Rose](/characters/red-rose/), and above [Alf](/characters/alf/) with a 4-star Motive. A 本性 1 [Cinderella](/characters/cinderella/) with her signature and [Red Rose](/characters/red-rose/), or a 本性 6 speedrun [Alf](/characters/alf/) with his signature, has a somewhat higher ceiling. |
+
 ## Pulls
 
 |  | [黑礼服え](https://www.bilibili.com/video/BV11ZCDzmES1/) (2026-12-14) |
@@ -131,6 +137,10 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Advice | The creator says it is best to pull his signature Motive (专武) as well, though even with it he is not especially strong. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Tip | Comparing him with the Detective, the creator says it depends on whether you have his signature Motive and [Morgane](/characters/morgane/): with the signature plus [Morgane](/characters/morgane/), or [Grimm](/characters/grimm/) and [Gucia](/characters/gucia/), he clears the high Abyss (深渊) floors more easily than a Detective short of supports, since Resonance ignores DEF; at 本性 0 without the signature he has little advantage over a well-built 本性 6 Detective with The Doppelganger Mystery. |
 
 ## Level, skills and copies
 
@@ -181,6 +191,10 @@ sources:
 |  | 长风ei (2026-12-25) |
 | --- | --- |
 | Tip | The creator replied that 本性 1 and 本性 2 improve the loop: at 本性 1, Tactical Assault refills the whole energy bar, and at 本性 2, Skill costs none of it, once every 10 seconds. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Reason | The creator puts +1 to all skill levels first on his Epiphanies: in the creator's own measurements, each level of his damaging skills fills the Resonance ring about 8% faster, so level 10 fills it about twice as fast as level 1. |
 
 ## Motives and gear
 
@@ -262,6 +276,19 @@ sources:
 | Epiphanies | 魔犬的诅咒 |
 | Substats | 谐振双暴 + 全技能等级，第四条攻击% ≈ 普攻等级 |
 | Note | The creator picks Standard Attack level over ATK% when Rex performs the Execution and team buffs already add about 18% ATK or more throughout, and ATK% when a teammate does. If Resonance crit rate is still full without its substat, take both. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
+| Substats | 全技能等级 > 谐振暴击、谐振暴伤 > 大攻击力 |
+| Note | On the creator's chart this pairing is 17% to 20% ahead of Illusion of Life. |
+
+|  | I啊对对对I (2026-12-28) |
+| --- | --- |
+| Reason | After CRIT Rate, the creator aims for 200% Resonance CRIT DMG: below it a Resonance crit can still land with no bonus at all, which is one reason his damage swings so much; from 200% every crit is at least doubled. |
+| Tip | For the fourth Epiphanies slot the creator accepts either Skill level or ATK%: fully rolled, Skill level adds about 11.3% and 34% ATK about 11.5%, so keep whichever reaches a high roll first. |
+| Tip | The creator treats 50% Resonance CRIT Rate as the entry line, where the full bonuses of To Serve and Protect and 魔犬的诅咒 switch on, not as the place to stop: every point still pays well until 100% in combat. With [Morgane](/characters/morgane/) and a 本性 2 [Firtho](/characters/firtho/) he is close to that already, so those Epiphanies slots can go to other stats. |
 
 ## Teams and rotations
 
@@ -379,6 +406,33 @@ sources:
 | Opening | Lorin: Ultimate → Skill; Skill → Standard Attack ×2; Lorin: hold Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Firtho: hold Skill → Ultimate → Dodge → Standard Attack ×4 (Fills the Reactor); Grimm: Tactical Assault entry; Skill → Standard Attack ×2; Lorin: Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Grimm: Skill ×2 → Ultimate (After the second Skill has thrown its ball); Lorin: Tactical Assault entry → Skill → hold Skill (Fills the enemy's break bar); Tactical Assault entry → Skill → Execution (Enhanced; use the Execution after its last hit to skip the recovery); Skill ×2 → Ultimate → Skill → Standard Attack ×3; Skill (Enhanced, once the energy bar is nearly full) |
 | Loop | Firtho: Tactical Assault entry; Lorin: Ultimate → Skill (Use Ultimate during Firtho's Tactical Assault); Skill → Standard Attack ×2; Lorin: hold Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Firtho: hold Skill → Ultimate (Skip Ultimate if it is not ready); Grimm: Tactical Assault entry; Skill → Standard Attack ×2; Lorin: Skill (Switch in during the second basic attack); Standard Attack (The third basic attack); Grimm: Skill ×2 → Ultimate; Lorin: Tactical Assault entry → Skill (In the video Tactical Assault already breaks the enemy, so the held Skill comes later); Tactical Assault entry → Skill → Execution (Enhanced; Lorin's held Skill fits in meanwhile, and the Execution follows the last hit); Skill ×2 → Ultimate → Skill → Standard Attack ×3; Skill (Enhanced, once the energy bar is nearly full) |
 
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Tip | The creator warns against The Pre-Argent Light on supports beside [Rex](/characters/rex/): its ordinary CRIT DMG does nothing for Resonance. One of them wears Séance Whispers instead, and one set in the team is enough. |
+| Reason | The creator calls [Morgane](/characters/morgane/) the best support for a Resonance team: at 本性 0 she gives 18% Resonance CRIT Rate and 12% more damage, and 本性 1 adds 36% Resonance CRIT DMG. Without her, [Gucia](/characters/gucia/) together with a 本性 2 [Firtho](/characters/firtho/) serves as the replacement. |
+| Tip | With [Grimm](/characters/grimm/) and [Firtho](/characters/firtho/) already in the team, the creator's calculation puts [Morgane](/characters/morgane/) in the last slot about 25% to 30% above a toughness breaker; [Tinsley](/characters/tinsley/) replaces her only in stages that force you to break a shield. |
+
+### Team without Morgane or Tinsley
+
+|  | I啊对对对I (2026-12-28) |
+| --- | --- |
+| Members | [Rex](/characters/rex/) + [Grimm](/characters/grimm/) + [Gucia](/characters/gucia/) + [Firtho](/characters/firtho/) |
+| Note | In the creator's calculation this reaches over 95% of the team with a 本性 0 Morgane, given Séance Whispers on Gucia, ideally 本性 2 on Firtho, and one or two more steps of Resonance CRIT Rate on Rex's Epiphanies. Lorin in place of Gucia comes out more than 20% lower. |
+
+### 本性 2 team with the signature Motive
+
+|  | I啊对对对I (2026-12-28) |
+| --- | --- |
+| Members | [Rex](/characters/rex/) + [Grimm](/characters/grimm/) + [Gucia](/characters/gucia/) or [Tinsley](/characters/tinsley/) + [Firtho](/characters/firtho/) |
+| Note | For a player without Morgane, the creator gives the version with Gucia the highest damage; Tinsley, at 本性 0 with a signature, is for breaking shields and handling mechanics, and is also enough for the Abyss (深渊). Neither takes Cynthia II or Gratia from the first team. |
+
+|  | I啊对对对I (2026-12-28) |
+| --- | --- |
+| 本性 0, Ultimate ready | Tactical Assault entry → Ultimate → Skill ×3 (Tactical Assault gives one star and Ultimate fills both red bars; the third Skill is free once three stars are lit) |
+| 本性 0, no Ultimate | Tactical Assault entry → Standard Attack ×4 → Skill → hold basic attack → Standard Attack ×2 → Skill ×2 (A tap can replace the held attack; both refill one red bar) |
+| 本性 1 | Tactical Assault entry → Skill ×3 (Do not use Ultimate on landing: Tactical Assault has already filled both red bars); Ultimate → Skill ×2 → Standard Attack ×4 → Skill ×2 (Ultimate once the bars are empty) |
+| 本性 2 | Tactical Assault entry → Skill ×3 → Ultimate → Skill ×3. The creator describes this one without having played 本性 2. |
+
 ## How to play
 
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
@@ -404,3 +458,8 @@ sources:
 | --- | --- |
 | Tip | At 本性 0 the creator needs two enhanced Skill per rotation to fill the Reactor, which takes 6 core energy: Tactical Assault gives 1 and Ultimate 2, and the other 3 come from three rounds of Skill plus three basic attacks. |
 | Tip | To avoid pressing the wrong character's Skill, the creator keeps the button held after [Rex](/characters/rex/)'s Skill: switching to [Lorin](/characters/lorin/) after two basic attacks, or to [Firtho](/characters/firtho/) after the third, then releases their held Skill at once. If overlapping with [Lorin](/characters/lorin/) is too hard, finishing the third basic attack first costs about 1 second. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Tip | The creator's first warning: the red lightning that ends his three-star Skill hits a narrow area, so it misses small enemies that hug him and enemies that move a lot. Have a breaker stun the enemy first, or face a slow, bulky boss, where his invincible frames let him stand and hit. |
+| Tip | The second warning: a full Fulmen ring pays out over five more hits, and leaving early loses the rest. The creator's trick is to switch to [Tinsley](/characters/tinsley/), who lands the five hits within the 10 seconds it lasts: the damage still counts by [Rex](/characters/rex/)'s stats, and she stuns the enemy as well. [Lorin](/characters/lorin/) is not advised, being of the same element. |

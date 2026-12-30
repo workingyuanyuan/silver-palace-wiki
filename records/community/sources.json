@@ -788,6 +788,56 @@
    "server": "unknown",
    "version": "1.0",
    "conditions": "演示用的考狄莱为1本性。"
+  },
+  {
+   "id": "iaduiduiduii-rex",
+   "creator": "I啊对对对I",
+   "platform": "Bilibili",
+   "title": "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？",
+   "url": "https://www.bilibili.com/video/BV1kQ27zWEbv/",
+   "published": "2026-12-28",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "公式与数据均基于公测配置环境测算。",
+   "note": "配装与手法见片尾四张定格图（14:13 起）。谐振暴击、暴伤的分段概率是机制，未取。创作者回复说魔犬的贴图截错，以文字为准。"
+  },
+  {
+   "id": "yincheng-detective",
+   "creator": "银城攻略事务所",
+   "platform": "Bilibili",
+   "title": "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！",
+   "url": "https://www.bilibili.com/video/BV1NY2FzCE5o/",
+   "published": "2026-12-28",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "本性提升为全队提升，各阶单独计算，不作累加。"
+  },
+  {
+   "id": "changfeng-cinderella-24s",
+   "creator": "长风ei",
+   "platform": "Bilibili",
+   "title": "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！",
+   "url": "https://www.bilibili.com/video/BV1d4S7zHEzq/",
+   "published": "2026-12-26",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "",
+   "note": "流程图见置顶评论 328432460704。"
+  },
+  {
+   "id": "hunao-cynthia-ii",
+   "creator": "葫闹",
+   "platform": "Bilibili",
+   "title": "白银之城馨西亚二世：免费赠送的超强神辅助！强度简评与手法介绍",
+   "url": "https://www.bilibili.com/video/BV16rmSz5Ego/",
+   "published": "2026-12-16",
+   "read": "2026-12-30",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "演示全程为标准模式。"
   }
  ]
 }

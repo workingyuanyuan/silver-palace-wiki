@@ -1,12 +1,12 @@
 ---
 title: "Grimm guide"
-description: "Player advice on Grimm from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Grimm from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "格林攻略"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -39,6 +39,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1kQ27zWEbv/
 ---
 
 ## Role and rating
@@ -240,3 +242,7 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | Tip | The creator calls him a dedicated Fulmen support with a simpler loop than [Susan](/characters/susan/): he needs no Reactor energy for a Tactical Assault entry and can switch in at any time; two Skill hits and his Ultimate fill his buffs, then switch back to the main damage dealer to burst. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Tip | With [Rex](/characters/rex/), the creator treats [Grimm](/characters/grimm/) purely as a quick-switch support: set up the tracking and the camera batteries, use Ultimate for the team's 8% damage bonus, and leave at once. Staying to use basic attacks fills the Fulmen ring with weaker stats and lowers its damage. |

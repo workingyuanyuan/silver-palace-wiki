@@ -1,13 +1,13 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 23 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0, creator preview server; 22 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 黑礼服え, 长风ei, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 23 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 葫闹, 黑礼服え, 南边道友TEIO, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -44,14 +44,16 @@ sources:
     url: https://www.bilibili.com/video/BV1E7UTzRE7o/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "白银之城馨西亚二世：免费赠送的超强神辅助！强度简评与手法介绍 (Bilibili, 葫闹, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV16rmSz5Ego/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流 (Bilibili, 黑礼服え, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
-  - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！ (Bilibili, 长风ei, 2026-12-19)"
-    url: https://www.bilibili.com/video/BV1taUqzdETK/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
@@ -123,6 +125,12 @@ sources:
 | --- | --- |
 | Tip | The creator rates [Cynthia II](/characters/cynthia-ii/) as a very good support: she puts a debuff on enemies, raises her teammates' damage, and her Passive lets teammates block one hit, so she keeps them alive too. |
 
+|  | [葫闹](https://www.bilibili.com/video/BV16rmSz5Ego/) (2026-12-16) |
+| --- | --- |
+| Reason | The creator rates her very highly: among the strongest general supports that players who spend nothing or little can get. |
+| Reason | By numbers alone, the creator finds her 15% and 12% for any team already above the 4-star supports built for one element, which give 10% to that element and 8% overall. |
+| Reason | The creator counts the uptime of her effects as practically 100%: Sweetness needs 40 seconds to fill, just as long as the effect it pays for lasts. |
+
 |  | [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
 | Reason | The creator calls her a general damage support who fits the fourth slot of any team, whether the direct-damage teams of the Detective and [Cinderella](/characters/cinderella/) or the Resonance teams of [Alf](/characters/alf/) and [Rex](/characters/rex/), and warns against playing her as the main DPS just because she is 5★. |
@@ -177,6 +185,10 @@ sources:
 | Tip | The creator levels her until she survives first and thinks of her own damage later: raising Standard Attack and Skill increases only that, and the team's 12% does not grow with Skill level. |
 | Tip | The creator finds her worth building at 本性 0. 本性 1 doubles the bomb's effect to 30%, but it still has to be thrown; from 本性 2 the Ultimate applies it too, so the bomb can be saved while the Boosted Leaping Strike is still needed. |
 
+|  | [葫闹](https://www.bilibili.com/video/BV16rmSz5Ego/) (2026-12-16) |
+| --- | --- |
+| Tip | On leveling supports, the creator replied to unlock only the key passives, and that those adding no support strength can even be skipped; the main DPS is raised to the maximum. |
+
 | Item | Gain: [黑礼服え](https://www.bilibili.com/video/BV1J4mXzHEhn/) (2026-12-17) |
 | --- | --- |
 | 本性 1 | +5.1% |
@@ -189,7 +201,7 @@ sources:
 | Tip | Since skill levels do not raise her buffs, the creator says she can go without any, even the passive. If her Ultimate charges too slowly, take the branch nodes for charge efficiency; level Skill and Ultimate only if you want damage from her. |
 | Tip | To a viewer whose other guides name 银中剑 as her Epiphanies, the creator replied that there is no Alba main DPS for it to help. |
 
-|  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | Skill priority | Passive Skill |
 | 本性 | 本性 1, 本性 3, 本性 5 |
@@ -275,7 +287,7 @@ sources:
 | Epiphanies | 变虫记 |
 | Note | The creator marks The Festival Drinks Mystery and The Sleeping Beauty Mystery as stand-ins until you have The Daydream Mystery, and says a support's Motive needs no levels. |
 
-|  | [长风ei](https://www.bilibili.com/video/BV1taUqzdETK/) (2026-12-19) |
+|  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Duplicity Mystery, The Festival Drinks Mystery, The Fatuity Mystery |
 | Gear set | Born With a Silver Spoon |
@@ -427,6 +439,12 @@ sources:
 | Tip | Sweetness takes 40 seconds to fill by itself and builds at 25 per second while she rolls in her 4th basic strike. A few points short with the boss still standing, the creator waits or uses the Ultimate meanwhile; if Sweetness has only just run out when the boss is stunned and [Cinderella](/characters/cinderella/) is ready, [Cinderella](/characters/cinderella/) goes first instead of losing that time to building it. |
 | Tip | Before bringing her back, the creator asks which of the two effects is missing. The 12% stays on the team through switches; the 15% stays on the enemy the bomb hit, so a new enemy needs a new one. In a pack, aim at the toughest; if they stand apart, gather them with the Ultimate first. |
 | Tip | For players in simplified mode who cannot hit the dial, the creator's way around it is to wait until the Reactor is full and enter with Tactical Assault: Fluffiness fills at once and one Boosted Leaping Strike gives the bonus, so there is no need to change to classic mode for her. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV16rmSz5Ego/) (2026-12-16) |
+| --- | --- |
+| Tip | In standard mode the creator plays her almost entirely with basic attacks: they build Sweetness and bring out the big ball by themselves, so Skill is pressed only for the timing dial, and once Sweetness is full, holding basic attack throws the bomb. |
+| Tip | With another character opening the fight, the creator's shortest routine is to switch her in with Tactical Assault, use Ultimate to gather the enemies, then hold basic attack; both of her effects are then up. |
+| Tip | The creator replied that a Tactical Assault entry already fills Fluffiness, and that against a boss with super armor even the Ultimate can be skipped. |
 
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |

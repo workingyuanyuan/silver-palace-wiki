@@ -1,13 +1,13 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 26 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0, creator preview server; 25 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 26 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -60,6 +60,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1NY2FzCE5o/
 ---
 
 ## Role and rating
@@ -132,6 +134,10 @@ sources:
 | --- | --- |
 | Reason | The creator says [Detective (The Raven's Claws)](/characters/detective/), the protagonist every player has, mainly loops a held Skill into her Ultimate, fits a first team for early progress and a second team in the abyss, and is middling among the main DPS available at launch. |
 
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
+| --- | --- |
+| Reason | The creator says the Detective's ceiling is nowhere near the limited [Cinderella](/characters/cinderella/)'s, but the controls are very simple and the damage is enough for every stage. |
+
 ## Pulls
 
 |  | [绝不是dd](https://www.bilibili.com/video/BV1wcCfzfE8Y/) (2026-12-12) |
@@ -191,6 +197,20 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Tip | Asked why not Epiphanies 莫戈街惨案, the creator replied that 最后一叶 is stronger on a finished build, while 莫戈街惨案 is better early on. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
+| --- | --- |
+| Skill priority | Skill > Standard Attack > Ultimate > Tactical Assault |
+
+| Item | Gain: 银城攻略事务所 (2026-12-28) |
+| --- | --- |
+| 本性 1 | 约12% |
+| 本性 2 | 约5% |
+| 本性 3 | 4%–5% |
+| 本性 4 | 约3% |
+| 本性 5 | 5%–6% |
+| 本性 6 | 约13% |
+| Measured against | Damage gain of the whole team, each level counted alone, not added up |
 
 ## Motives and gear
 
@@ -295,6 +315,23 @@ sources:
 | Epiphanies | 最后一叶, 莫戈街惨案 |
 | Substats | 全技能等级 + 普通双暴 + 攻击% |
 | Note | The creator wears three pieces of the set and a crit rate piece in slot 4. 最后一叶 is for steady single-target fights in the Firtho rotation, where a Skill hit puts 悲观 on the enemy and keeps it there; if you switch targets too often to keep it up, the creator uses 莫戈街惨案 for the time being. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
+| --- | --- |
+| Motive | The Doppelganger Mystery, The Lucidity Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 莫戈街惨案, 最后一叶 |
+| Substats | 暴击、暴伤、攻击力百分比、全技能等级 |
+| Note | The creator finds the two Epiphanies about equal and takes Skill to level 10 first; Standard Attack and Ultimate can wait at 9 to save materials, and Tactical Assault at 5. |
+
+| Item | Gain: 银城攻略事务所 (2026-12-28) |
+| --- | --- |
+| The Lucidity Mystery | 约为专武的 80% |
+| Measured against | Compared with The Doppelganger Mystery |
+
+|  | 银城攻略事务所 (2026-12-28) |
+| --- | --- |
+| Tip | Asked whether to wear the set rather than loose CRIT Rate pieces, the creator confirmed the set. |
 
 ## Teams and rotations
 
@@ -481,6 +518,21 @@ sources:
 | Opening, once | Ultimate → Charged Attack (Switch during the Charged Attack); Cordelia: Skill (Switch as you press it); Firtho: hold Skill → Ultimate (Release the hold at once. For the lazy opening on the chart, go straight from the Detective's Ultimate to Firtho and tap Skill three times); Susan: Tactical Assault → Skill → hold Skill → Ultimate (Enter on a full Reactor, then go back to the Detective) |
 | Loop | Skill ×2 → Standard Attack → Skill → hold Skill → Ultimate (Play Skill, Skill, Standard Attack, Skill twice, then hold Skill; do all that twice, then the four-input string once more, one Standard Attack and Ultimate. Use Ultimate the moment it is ready, without finishing the string); Firtho: Tactical Assault → hold Skill → Ultimate (Release the hold at once; use Ultimate if it is ready); Return on a full Reactor and repeat the same string; Susan: Tactical Assault → Skill → hold Skill → Ultimate (Then back to the Detective on a full Reactor). Slip Cordelia in while the Detective reloads after a Tactical Assault entry: Ultimate if ready, else one Skill, then straight out. Do not bring her in with Tactical Assault, and skip her when the enemy is already broken. |
 
+### Low-cost team
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
+| --- | --- |
+| Members | [Detective (The Raven's Beak)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Susan](/characters/susan/) or [Firtho](/characters/firtho/) or [Feys](/characters/feys/) |
+| Note | The creator replaces Susan with Firtho or Feys for more survivability. |
+
+### High-investment team
+
+|  | 银城攻略事务所 (2026-12-28) |
+| --- | --- |
+| Members | [Detective (The Raven's Beak)](/characters/detective/) + [Tinsley](/characters/tinsley/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) or [Susan](/characters/susan/) |
+| Note | Susan instead of Gratia for more damage. The creator calls this the Detective team with the highest ceiling. |
+| Rotation | Cynthia II: The supports put up their buffs first; Skill ×2 → Standard Attack → Skill (Twice, to fill the gravity gauge); Tinsley: Tactical Assault entry (Stun the enemy); Tactical Assault entry → hold Skill → Skill ×2 → Standard Attack → Skill → Standard Attack; Skill ×2 → Standard Attack → Skill → Standard Attack → Ultimate → Execution (The stun ends just after the Execution) |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -535,3 +587,8 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1GVUkz5ETf/) (2026-12-22) |
 | --- | --- |
 | Tip | With this rotation and the creator's own build, the timed abyss took 1:10 on stage 5 and usually no more than a minute on stage 6; stage 7 was out of reach. |
+
+|  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
+| --- | --- |
+| Tip | The basic string is two uses of Skill, one basic attack, then the third Skill: after the second Skill the basic attack goes straight to its fifth strike, which the third Skill needs. |
+| Tip | The creator warns that the string during the stun has to be quick, or the Execution loses one stack of the passive's ATK bonus. |

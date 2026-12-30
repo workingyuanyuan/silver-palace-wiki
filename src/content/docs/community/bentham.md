@@ -1,13 +1,13 @@
 ---
 title: "Bentham guide"
-description: "Player advice on Bentham from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Bentham from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "Version 1.0, creator preview server; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 漫语-倾心, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, creator preview server; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 漫语-倾心, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -38,6 +38,8 @@ sources:
     url: https://www.bilibili.com/video/BV1yMS4zxE1S/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1kQ27zWEbv/
 ---
 
 ## Role and rating
@@ -201,6 +203,12 @@ sources:
 | Epiphanies | 杀死汝爱 |
 | Substats | 谐振双暴 + 全技能等级，第四条普攻等级 |
 | Note | The creator prefers Standard Attack level as the fourth substat when Bentham performs the Execution; if a teammate does, ATK% can stay. |
+
+|  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
+| --- | --- |
+| Gear set | Illusion of Life, To Serve and Protect |
+| Epiphanies | 杀死汝爱 |
+| Note | On the creator's chart To Serve and Protect is only a stopgap while Resonance CRIT Rate is short; a finished build with Illusion of Life is 4% to 6% ahead. She cannot borrow Rex's signature Motive. |
 
 ## Teams and rotations
 

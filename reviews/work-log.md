@@ -2,6 +2,13 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-30: Bilibili guides on Rex, the Detective, Cinderella and Cynthia II
+
+- 130 candidates. Taken: BV1kQ27zWEbv (I啊对对对I, Rex), BV1NY2FzCE5o (银城攻略事务所, the Detective), BV1d4S7zHEzq (长风ei, Cinderella's 24-second loop) and BV16rmSz5Ego (葫闹, Cynthia II); 56 claims in five languages. 3 declined, one of them from the title and listing alone (`records/community/seen.json`); 123 left unrecorded for a later run. New creator in `watch.json`: 银城攻略事务所.
+- Claude Opus 5.6 wrote the claims from captions, frames, the charts, the pinned comments and the creators' replies. 长风ei's 24-second loop replaces that creator's 30-second one on the pages, since a page shows a creator's newest guide per part. 葫闹's guide is older than the 12-24 update.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy`, all 56 claims against video, captions, frames, charts and comments: 48 ok, 8 partly, none wrong. The eight and one more reworded; the three guides concerned (41 claims) read again, all ok. After three claims were reworded for the prose review, the Rex and Detective claims (37) read once more, all ok. One Japanese phrase changed for `check_prose.py` was not read again.
+- Prose reader (Claude Sonnet via `claude -p`): 212 units over two runs, four flagged and reworded, none accepted. `pnpm verify` passes.
+
 ## 2026-12-29: Bilibili guides on Alf, Bentham, Cynthia II and Cordelia
 
 - 130 candidates. Taken: BV1JcmSzkE3a (南边道友TEIO, Alf), BV1yMS4zxE1S (Bentham), BV1E7UTzRE7o (Cynthia II) and BV1s3URzPEhK (Cordelia; these three 漫语-倾心); 42 claims in five languages. 4 declined, two of them from the title and listing alone (`records/community/seen.json`); 122 left unrecorded for a later run. No new creator.
