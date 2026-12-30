@@ -8,7 +8,7 @@ sources:
   - title: "Official site, Characters (text table)"
     url: https://silverpalace.elementagames.com/en-us/roles
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-roster.json
 ---
 
 | Character | Occupation | Rarity | Element[^1] |
@@ -34,4 +34,4 @@ sources:
 | [Skink](/characters/skink/) | Strategist | 4★ | Radiatio |
 | [Tinsley](/characters/tinsley/) | Star Student | 5★ | Alba |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-roster.json)

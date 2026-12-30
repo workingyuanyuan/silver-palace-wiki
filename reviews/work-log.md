@@ -2,6 +2,12 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-31: both data pins moved (lab c70734c3d8, SilverPalaceWiki 0543246dee)
+
+- `pnpm upstream` reported new game data (c70734c3d8, pinned e5204866a9) and the game text source moved (0543246dee, pinned 441e5d432e). An unattended run (Claude Opus 5.6) compared every pinned file of both repositories. Lab: seven of the eight files are byte-equal; `release-roster.json` differs in one value, the calculator's stack cap of Gucia's 本性 2 team buff (`combatAffixes`, 3 to 1), which the pipeline does not read and no page states; the game text beside it is unchanged. Its `enemies.json`, the calculator's own targets, is not read either. SilverPalaceWiki: the seven files and `version.json` are byte-equal; `WikiOutput/combat/` is a new folder, not read. The game versions stay 1.0.0.25 and 1.0.0.41.
+- The whole pipeline, rerun from an empty cache with its cross-checks, changed only the commit in records and source links; the Systems index and elements pages got the same link change by script. A script compared every changed file under `src/` and `records/` with its old text after swapping the two commits: 163 files, 1,346 lines, no other change. `lastVerified` stays.
+- The prose reader had 0 units to read. `pnpm verify` passes.
+
 ## 2026-12-30: Bilibili guides on the Detective, Cinderella, Susan and Alf
 
 - 128 candidates. Taken: BV18c1fz2EHv (长风ei, the Detective's 26-second loop), BV1MUUVzZEcX (银城攻略事务所, Cinderella), BV1Z7SwzGEDf (漫语-倾心, Susan) and BV1QB1fznEen (QuichilOvO, Alf); 49 claims in five languages. 4 declined from the title and listing alone (`records/community/seen.json`); 120 left unrecorded for a later run. New creator in `watch.json`: QuichilOvO.

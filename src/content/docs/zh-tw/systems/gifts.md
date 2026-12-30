@@ -6,9 +6,9 @@ caveat: "送出角色偏好的禮物可得兩倍默契；默契達到一定階�
 lastVerified: 2026-12-25
 sources:
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json
 ---
 
 ## 上限
@@ -57,5 +57,5 @@ sources:
 | 「銀質寶石松香盒」 | 5★ | 1,000 | [紅薔薇](/zh-tw/characters/red-rose/) |
 | 「液銀生物生態瓶」 | 5★ | 1,000 | [古科](/zh-tw/characters/gucia/) |
 
-[^1]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json)
-[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json)
+[^1]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)
+[^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json)

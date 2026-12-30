@@ -6,9 +6,9 @@ caveat: "触媒の名前と効果はゲームクライアント1.0.0.41版のも
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/reactor.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/reactor.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json
 ---
 
 ## リアクター
@@ -75,5 +75,5 @@ sources:
 | 「ウラニナイト」 | 「奇襲が命中すると、その敵に【創傷】を付与する。【創傷】：被ダメージが3%上昇する（20秒間持続）。」[^2] |
 | 「蛍光ウラン」 | 「【創傷】を付与する触媒と同時に装着すると、【創傷】の持続時間が50秒に延長される。」[^2] |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-catalysts.json)
-[^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/reactor.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json)
+[^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json)
