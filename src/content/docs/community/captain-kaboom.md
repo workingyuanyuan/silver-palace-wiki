@@ -1,13 +1,13 @@
 ---
 title: "Captain Kaboom guide"
-description: "Player advice on Captain Kaboom from 14 Bilibili guides: rating, level and skills, Motives and gear, teams."
+description: "Player advice on Captain Kaboom from 15 Bilibili guides: rating, level and skills, Motives and gear, teams."
 aliases:
   - "咯噔隊長攻略"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
   - "덜커덩 팀장 공략"
-appliesTo: "Version 1.0; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了, 卡比恶灵, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -38,6 +38,8 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -184,6 +186,14 @@ sources:
 | Epiphanies | 荒岛生存记 |
 | Substats | 全技能等级 + 普攻等级 + 破势伤害 + 攻击% |
 | Note | The creator first applies 死亡之影 with Tactical Assault, then stacks Radiatio damage with the third-level Charged Attack. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Cogs of the City |
+| Epiphanies | 荒岛生存记 |
+| Main stats | 先整备 副武器（破势伤害）、项链（攻击%） |
+| Substats | 先留 破势伤害、蓄力攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| Note | The creator keeps charging against whichever enemy Tactical Assault hit. Holding the attack button right after Skill goes straight into the second charge stage. |
 
 ## Teams and rotations
 

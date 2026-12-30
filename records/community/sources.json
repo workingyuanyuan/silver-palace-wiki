@@ -889,6 +889,58 @@
    "version": "1.0",
    "conditions": "创作者的拉表默认4星角色满命；视频因素材卡顿打了38秒，DPS按36秒计。",
    "note": "创作者在简介中称古科当时有bug。简介：满命带专属动机的阿芙等条件下，36秒轴DPS 6.84万，38秒不到6.5万。"
+  },
+  {
+   "id": "manyu-all-builds",
+   "creator": "漫语-倾心",
+   "platform": "Bilibili",
+   "title": "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！",
+   "url": "https://www.bilibili.com/video/BV1U52AzpETo/",
+   "published": "2026-12-29",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "每人一图：四件套与优先整备的部位、启示、四条附记（先留前两条）。",
+   "note": "无红蔷薇；没有动机建议。"
+  },
+  {
+   "id": "heilifu-free-motives",
+   "creator": "黑礼服え",
+   "platform": "Bilibili",
+   "title": "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？",
+   "url": "https://www.bilibili.com/video/BV1DbUDzPEps/",
+   "published": "2026-12-23",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "动机对比为80级；侦探对比：二本性、均放出完整绝技。",
+   "note": "灰姑娘与红蔷薇的动机建议由创作者较新的攻略代替，未重复记录。"
+  },
+  {
+   "id": "abilaoshi-alf-teams",
+   "creator": "阿B老师258",
+   "platform": "Bilibili",
+   "title": "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！",
+   "url": "https://www.bilibili.com/video/BV1L3SEzHEpy/",
+   "published": "2026-12-26",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "分数只比单次伤害：中高练度、已带四件套和启示、不带深渊buff；两队各自以自己的基准为100，不能横着比。12月24日更新后。",
+   "note": "当期深渊增益的部分有时限，未记录。"
+  },
+  {
+   "id": "hunao-cynthia-detective",
+   "creator": "葫闹",
+   "platform": "Bilibili",
+   "title": "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！",
+   "url": "https://www.bilibili.com/video/BV18WSuzHEfx/",
+   "published": "2026-12-25",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "拉表环境：轮椅轴、我方80级练度全满、敌方110级、没有环境增减益；红蔷薇上线前的测算。",
+   "note": "口述「最后一叶」比「莫戈街惨案」强9%到10%，表格为100%对93.27%；记录采用表格数值。"
   }
  ]
 }

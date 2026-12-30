@@ -1,12 +1,12 @@
 ---
 title: "Grimm guide"
-description: "Player advice on Grimm from 16 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Grimm from 17 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "格林攻略"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "Version 1.0; 16 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, I啊对对对I, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -41,6 +41,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -177,6 +179,14 @@ sources:
 | Epiphanies | 小办事员之死, 人间悲剧 |
 | Substats | 缺大招补效率；补伤害可留全技能等级 |
 | Note | With 小办事员之死, the Fulmen damage of Ultimate gives the team 12% ATK; 人间悲剧 is the creator's alternative for raising Rex's Resonance damage. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Séance Whispers |
+| Epiphanies | 小办事员之死 |
+| Main stats | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| Substats | 先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级 |
+| Note | Reach 125% 绝技准备效率 before Tactical Assault. After the second Skill marks the enemy, the creator switches out with some battery left; without it he takes no photo when a teammate uses Tactical Assault. |
 
 ## Teams and rotations
 

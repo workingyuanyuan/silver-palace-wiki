@@ -1,13 +1,13 @@
 ---
 title: "Lorin guide"
-description: "Player advice on Lorin from 13 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Lorin from 14 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "勞倫攻略"
   - "劳伦攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "Version 1.0; 13 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0; 14 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 长风ei, 卡比恶灵, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -36,6 +36,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -171,6 +173,14 @@ sources:
 | Epiphanies | 雷霆之击 |
 | Substats | 全技能等级 + 技能等级 + 破势伤害 + 攻击% |
 | Note | The creator taps Skill, follows Ultimate with 银拳, and fills the stacks of 骑士梦 with successful dodges or parries. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Elitism |
+| Epiphanies | 雷霆之击 |
+| Main stats | 先整备 副武器（破势伤害）、项链（攻击%） |
+| Substats | 先留 破势伤害、技能攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| Note | One successful dodge or parry fills all five stacks of the Epiphany. Otherwise the creator builds two points of 战斗本能 with uppercuts, then holds Skill for the heavy hit. |
 
 ## Teams and rotations
 

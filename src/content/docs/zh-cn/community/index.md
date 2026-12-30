@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《白银之城》玩家攻略，出自 67 部 Bilibili 视频：强度榜、新手建议、20 名角色的攻略。"
+description: "《白银之城》玩家攻略，出自 71 部 Bilibili 视频：强度榜、新手建议、20 名角色的攻略。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -10,8 +10,8 @@ aliases:
   - "白银之城攻略"
   - "白銀の城 攻略"
   - "실버 팰리스 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、漫语-倾心、葫闹、南边道友TEIO、长风ei、卡比恶灵、银城攻略事务所、艾莱-Aileseryas、松鼠游戏小屋、I啊对对对I、QuichilOvO的 67 份攻略（Bilibili，2026-12-12 至 2026-12-28 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、春风满马、钓钩钧XJ、绝不是dd、卡特亚、打游戏的老二、凉夏喵、梦轩dada、叫我棉被、丸子、午觉已到、小琨爱小蛊、在下油甘、黑礼服え、老懂是我了_DongGaming、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、漫语-倾心、葫闹、南边道友TEIO、长风ei、卡比恶灵、银城攻略事务所、艾莱-Aileseryas、松鼠游戏小屋、I啊对对对I、阿B老师258、QuichilOvO的 71 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、冰糖小堃 2026-12-12、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、卡特亚 2026-12-12（创作者体验服）、打游戏的老二 2026-12-12（创作者体验服）、凉夏喵 2026-12-12、梦轩dada 2026-12-12（创作者体验服）、叫我棉被 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）、午觉已到 2026-12-12、小琨爱小蛊 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -126,6 +126,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清（Bilibili，漫语-倾心，2026-12-22）"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili，葫闹，2026-12-24）"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战（Bilibili，漫语-倾心，2026-12-24）"
@@ -134,6 +136,10 @@ sources:
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？（Bilibili，黑礼服え，2026-12-25）"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili，葫闹，2026-12-25）"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili，长风ei，2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全网最全！红蔷薇前瞻评测，灰姑娘玩家到底要不要抽？竟然不是火队专辅？!（Bilibili，黑礼服え，2026-12-27）"
@@ -148,6 +154,8 @@ sources:
     url: https://www.bilibili.com/video/BV1QB1fznEen/
   - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！（Bilibili，银城攻略事务所，2026-12-28）"
     url: https://www.bilibili.com/video/BV1NY2FzCE5o/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 攻略
@@ -235,10 +243,13 @@ sources:
 | I啊对对对I | [【白银之城】下半红蔷薇到底抽不抽？0+0够不够用？](https://www.bilibili.com/video/BV1n7SKzfE9U/) | 2026-12-22 | — | 1.0 版本 | [红蔷薇攻略](/zh-cn/community/red-rose/) |
 | 卡比恶灵 | [全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略／一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切](https://www.bilibili.com/video/BV1GVUkz5ETf/) | 2026-12-22 | — | 1.0 版本 | [侦探攻略](/zh-cn/community/detective/)、[法索攻略](/zh-cn/community/firtho/)、[菲斯攻略](/zh-cn/community/feys/) |
 | 漫语-倾心 | [【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清](https://www.bilibili.com/video/BV1Z7SwzGEDf/) | 2026-12-22 | — | 1.0 版本 | [侦探攻略](/zh-cn/community/detective/)、[梭闪攻略](/zh-cn/community/susan/) |
+| 黑礼服え | [【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？](https://www.bilibili.com/video/BV1DbUDzPEps/) | 2026-12-23 | — | 1.0 版本 | [新手攻略](/zh-cn/community/beginner/)、[侦探攻略](/zh-cn/community/detective/)、[阿芙攻略](/zh-cn/community/alf/)、[尔阁攻略](/zh-cn/community/argos/)、[库拉蒂攻略](/zh-cn/community/gratia/)、[雷可司攻略](/zh-cn/community/rex/)、[边沁攻略](/zh-cn/community/bentham/)、[古科攻略](/zh-cn/community/gucia/)、[摩戈攻略](/zh-cn/community/morgane/)、[考狄莱攻略](/zh-cn/community/cordelia/)、[汀思黎攻略](/zh-cn/community/tinsley/) |
 | 葫闹 | [全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级](https://www.bilibili.com/video/BV14ZSWzsEjA/) | 2026-12-24 | — | 1.0 版本 | [灰姑娘攻略](/zh-cn/community/cinderella/)、[红蔷薇攻略](/zh-cn/community/red-rose/) |
 | 漫语-倾心 | [【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战](https://www.bilibili.com/video/BV1yMS4zxE1S/) | 2026-12-24 | — | 1.0 版本 | [边沁攻略](/zh-cn/community/bentham/) |
 | 长风ei | [【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！](https://www.bilibili.com/video/BV1GvSbz1EaA/) | 2026-12-25 | — | 1.0 版本 | [法索攻略](/zh-cn/community/firtho/)、[劳伦攻略](/zh-cn/community/lorin/)、[雷可司攻略](/zh-cn/community/rex/)、[格林攻略](/zh-cn/community/grimm/) |
 | 黑礼服え | [【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？](https://www.bilibili.com/video/BV1L5SuzbELX/) | 2026-12-25 | — | 1.0 版本 | [灰姑娘攻略](/zh-cn/community/cinderella/) |
+| 葫闹 | [红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！](https://www.bilibili.com/video/BV18WSuzHEfx/) | 2026-12-25 | — | 1.0 版本 | [侦探攻略](/zh-cn/community/detective/)、[灰姑娘攻略](/zh-cn/community/cinderella/)、[馨西亚二世攻略](/zh-cn/community/cynthia-ii/) |
+| 阿B老师258 | [【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！](https://www.bilibili.com/video/BV1L3SEzHEpy/) | 2026-12-26 | — | 1.0 版本 | [阿芙攻略](/zh-cn/community/alf/)、[灰姑娘攻略](/zh-cn/community/cinderella/)、[馨西亚二世攻略](/zh-cn/community/cynthia-ii/)、[法索攻略](/zh-cn/community/firtho/)、[库拉蒂攻略](/zh-cn/community/gratia/)、[古科攻略](/zh-cn/community/gucia/)、[摩戈攻略](/zh-cn/community/morgane/)、[考狄莱攻略](/zh-cn/community/cordelia/) |
 | 长风ei | [【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！](https://www.bilibili.com/video/BV1d4S7zHEzq/) | 2026-12-26 | — | 1.0 版本 | [灰姑娘攻略](/zh-cn/community/cinderella/)、[馨西亚二世攻略](/zh-cn/community/cynthia-ii/)、[库拉蒂攻略](/zh-cn/community/gratia/)、[考狄莱攻略](/zh-cn/community/cordelia/) |
 | 黑礼服え | [【白银之城】全网最全！红蔷薇前瞻评测，灰姑娘玩家到底要不要抽？竟然不是火队专辅？!](https://www.bilibili.com/video/BV1on27zyEuS/) | 2026-12-27 | — | 1.0 版本 | [红蔷薇攻略](/zh-cn/community/red-rose/) |
 | 卡比恶灵 | [【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！](https://www.bilibili.com/video/BV1ic2jzzEaW/) | 2026-12-27 | — | 1.0 版本 | [新手攻略](/zh-cn/community/beginner/)、[侦探攻略](/zh-cn/community/detective/)、[阿芙攻略](/zh-cn/community/alf/)、[尔阁攻略](/zh-cn/community/argos/)、[灰姑娘攻略](/zh-cn/community/cinderella/)、[馨西亚二世攻略](/zh-cn/community/cynthia-ii/)、[法索攻略](/zh-cn/community/firtho/)、[劳伦攻略](/zh-cn/community/lorin/)、[红蔷薇攻略](/zh-cn/community/red-rose/)、[库拉蒂攻略](/zh-cn/community/gratia/)、[雷可司攻略](/zh-cn/community/rex/)、[边沁攻略](/zh-cn/community/bentham/)、[格林攻略](/zh-cn/community/grimm/)、[咯噔队长攻略](/zh-cn/community/captain-kaboom/)、[古科攻略](/zh-cn/community/gucia/)、[摩戈攻略](/zh-cn/community/morgane/)、[考狄莱攻略](/zh-cn/community/cordelia/)、[梭闪攻略](/zh-cn/community/susan/)、[菲斯攻略](/zh-cn/community/feys/)、[蓝舌攻略](/zh-cn/community/skink/)、[汀思黎攻略](/zh-cn/community/tinsley/) |
@@ -246,3 +257,4 @@ sources:
 | I啊对对对I | [【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？](https://www.bilibili.com/video/BV1kQ27zWEbv/) | 2026-12-28 | — | 1.0 版本 | [阿芙攻略](/zh-cn/community/alf/)、[雷可司攻略](/zh-cn/community/rex/)、[边沁攻略](/zh-cn/community/bentham/)、[格林攻略](/zh-cn/community/grimm/)、[摩戈攻略](/zh-cn/community/morgane/) |
 | QuichilOvO | [【白银之城】全网最高dps循环？阿芙38s21铲2大轴教学，比肩冒烟厄。](https://www.bilibili.com/video/BV1QB1fznEen/) | 2026-12-28 | — | 1.0 版本 | [阿芙攻略](/zh-cn/community/alf/) |
 | 银城攻略事务所 | [【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！](https://www.bilibili.com/video/BV1NY2FzCE5o/) | 2026-12-28 | — | 1.0 版本 | [侦探攻略](/zh-cn/community/detective/) |
+| 漫语-倾心 | [【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！](https://www.bilibili.com/video/BV1U52AzpETo/) | 2026-12-29 | — | 1.0 版本 | [侦探攻略](/zh-cn/community/detective/)、[阿芙攻略](/zh-cn/community/alf/)、[尔阁攻略](/zh-cn/community/argos/)、[灰姑娘攻略](/zh-cn/community/cinderella/)、[馨西亚二世攻略](/zh-cn/community/cynthia-ii/)、[法索攻略](/zh-cn/community/firtho/)、[劳伦攻略](/zh-cn/community/lorin/)、[库拉蒂攻略](/zh-cn/community/gratia/)、[雷可司攻略](/zh-cn/community/rex/)、[边沁攻略](/zh-cn/community/bentham/)、[格林攻略](/zh-cn/community/grimm/)、[咯噔队长攻略](/zh-cn/community/captain-kaboom/)、[古科攻略](/zh-cn/community/gucia/)、[摩戈攻略](/zh-cn/community/morgane/)、[考狄莱攻略](/zh-cn/community/cordelia/)、[梭闪攻略](/zh-cn/community/susan/)、[菲斯攻略](/zh-cn/community/feys/)、[蓝舌攻略](/zh-cn/community/skink/)、[汀思黎攻略](/zh-cn/community/tinsley/) |

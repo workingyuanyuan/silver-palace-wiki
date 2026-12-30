@@ -1,12 +1,12 @@
 ---
 title: "Firtho guide"
-description: "Player advice on Firtho from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Firtho from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0; 20 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0; 22 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei, 阿B老师258 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -47,8 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -150,10 +154,6 @@ sources:
 
 |  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
 | --- | --- |
-| Skill priority | Skill |
-
-|  | 漫语-倾心 (2026-12-18) |
-| --- | --- |
 | Reason | By the creator's estimate for 10,000 max HP at 本性 0 with no healing bonuses, one full held Skill heals a teammate about 776 at level 1, 1,140 at level 6 and 1,552 at level 10, about half of it as the skill ends and the rest over 12 seconds. |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
@@ -208,18 +208,17 @@ sources:
 | Epiphanies | 亡者归途 |
 | Note | In the Detective's team. The creator calls her complete at 本性 0; only for a Resonance radiation team are her 本性 somewhat worth it. |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
-| --- | --- |
-| Motive | The Heart Rate Mystery, The Resurrection Mystery, The Richness Mystery |
-| Gear set | Hippocratic Oath |
-| Epiphanies | 亡者归途 |
-| Note | The Resurrection Mystery, from a quest and named in a reply, and the 3★ The Richness Mystery are stopgaps. With 亡者归途, let her enter with Tactical Assault when you can. After Skill, look at her max HP and healing bonus. |
-
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
 | --- | --- |
 | Motive | The Heart Rate Mystery, The Resurrection Mystery, The Richness Mystery |
 | Gear set | Hippocratic Oath |
 | Epiphanies | 致命之胛 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 致命之胛 |
+| Note | Support in Alf's team. The Epiphany raises the team's Resonance crit multiplier by 19.2%, but needs 140% 绝技准备效率 and only works on those healed. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
@@ -228,6 +227,14 @@ sources:
 | Epiphanies | 亡者归途 |
 | Substats | 全技能等级 + 技能等级 + 生命% + 固定生命 |
 | Note | If Ultimate is not ready in time, the creator trades flat HP for Ultimate charge efficiency, which costs about 2.6% of the healing. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Hippocratic Oath |
+| Epiphanies | 亡者归途 |
+| Main stats | 先整备 饰品（治疗）、项链（生命%） |
+| Substats | 先留 生命值百分比、技能等级；其次 全技能等级、绝技准备效率 |
+| Note | For more healing per injection, the creator upgrades the set's accessory first, since substats cannot roll a healing bonus. |
 
 ## Teams and rotations
 

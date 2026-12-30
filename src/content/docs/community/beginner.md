@@ -1,6 +1,6 @@
 ---
 title: "Beginner guide"
-description: "Silver Palace beginner advice from 24 Bilibili guides: rating, pulls, level and skills, Motives and gear."
+description: "Silver Palace beginner advice from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear."
 aliases:
   - "新手攻略"
   - "初心者攻略"
@@ -11,8 +11,8 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "Version 1.0; 24 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0; 25 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 卡特亚, 2026-12-12 (creator preview server), 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -61,6 +61,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
 ---
@@ -204,6 +206,10 @@ sources:
 | Tip | By the creator's estimate one reroll of an Epiphanies's extra lines (附记) costs about 30 stamina when farming the highest-level stage, so finished lines are hard to get and the creator advises against spending much on them early. |
 | Tip | The creator's general extra lines by role: direct-damage characters crit rate, crit damage, ATK% and all skills; effect characters Resonance crit rate, Resonance crit multiplier, all skills and ATK%; stagger (破韧) characters 破势伤害, ATK%, all skills, and 绝技准备效率 or ATK; supports 绝技准备效率. |
 | Tip | The creator uses these general lines early to save stamina and time, and swaps them later when going for a finished build. |
+
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | Of the six five-star Motive exchangeable for 古董币 at renown level 10, the creator finds The Little Mermaid Mystery useful in many teams, and tells most players to skip The Sleeping Beauty Mystery. |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |

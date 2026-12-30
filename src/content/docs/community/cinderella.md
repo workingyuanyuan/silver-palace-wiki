@@ -1,12 +1,12 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 31 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 31 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -61,10 +61,16 @@ sources:
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！ (Bilibili, 葫闹, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -220,6 +226,10 @@ sources:
 | --- | --- |
 | Reason | The creator advises against refining The Burning Stone Mystery: a finished build already sits near 101% CRIT Rate, so the added CRIT Rate is wasted, and refinement 1 to 5 adds 19.16% in all. |
 | Tip | If 本性 2 allows a third enhanced Charged Attack in one Ultimate, the creator's figure for it rises to +27.78%; the creator had not tested whether it does. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| Advice | Weighing a [Cinderella](/characters/cinderella/) team and a Detective team together, from 本性 0 [Cinderella](/characters/cinderella/) with her signature Motive: for one more five-star the creator pulls [Red Rose](/characters/red-rose/) at 本性 0, for two, [Red Rose](/characters/red-rose/) and 本性 1 for [Cinderella](/characters/cinderella/). [Red Rose](/characters/red-rose/) takes [Cynthia II](/characters/cynthia-ii/)'s place, who replaces [Feys](/characters/feys/) beside the Detective. The sheet has each team fight a boss with 2 million HP, without stage buffs. |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
@@ -692,6 +702,14 @@ sources:
 | Substats | 全技能等级 + 普攻等级 + 普通双暴 |
 | Note | With Gratia in the team and the Motive at refinement 5, the creator finds crit rate and ATK% worth about the same. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Embers and Flame |
+| Epiphanies | 灰姑娘 |
+| Main stats | 先整备 饰品（暴击率）、副武器（燃烧伤害） |
+| Substats | 先留 暴击率、暴击伤害；其次 全技能等级、常规攻击等级 |
+| Note | The creator finds these four substats enough for the melee attacks after quenching. If you mostly stay in gun form and strafe, change the last one to ATK%. |
+
 ## Teams and rotations
 
 ### Cinderella fire direct-damage team
@@ -947,6 +965,17 @@ sources:
 | Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) |
 | Note | On the chart: Cordelia The Little Mermaid Mystery, 神父与面包贼 or 红舞鞋, Cogs of the City; Cynthia II The Daydream Mystery, 变虫记, Born With a Silver Spoon; Firtho The Heart Rate Mystery, 通行的代价, Hippocratic Oath; Gratia The Chivalry Mystery or The Wild Ones Mystery, 再见，骑士时代, The Pre-Argent Light. |
 | Rotation | Skill (Switch out at once); Cordelia: hold Skill; Firtho: hold Skill → Ultimate → basic attack string (Release the hold at once. The full string is needed to fill the Reactor since the hotfix of the 24th); Cynthia II: Skill → Charged Attack → Ultimate (Leave on a full Reactor); Cordelia: Tactical Assault (During her slam, slip in Cinderella's Skill); Cordelia: Ultimate → Standard Attack → Charged Attack (Leave as the saw swings up); Ultimate → Charged Attack → Skill → Standard Attack → Charged Attack → Execution → Skill → Standard Attack (Ultimate ends here; the creator's run took 29.2 seconds) |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| Tip | Asked whether [Red Rose](/characters/red-rose/) should replace [Cordelia](/characters/cordelia/) instead of [Cynthia II](/characters/cynthia-ii/), the creator advised against it: damage in a single loop is higher, but once the rotation runs past 35 seconds, DPS falls below the usual 30-second loop in which she replaces [Cynthia II](/characters/cynthia-ii/). |
+
+### Cinderella team beside an Alf team
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Members | [Cinderella](/characters/cinderella/) + [Cordelia](/characters/cordelia/) + [Cynthia II](/characters/cynthia-ii/) + [Gratia](/characters/gratia/) |
+| Note | The creator compared all 20 sets of three teammates out of six and took this one as 100. One without Red Rose reaches 102 but takes Firtho, whom Alf's team needs more. With Red Rose, not yet released when it was calculated, the best is 142. Only Cinderella's single-hit damage is compared, at 200% crit damage. |
 
 ### Cinderella and Gratia, 24-second loop
 

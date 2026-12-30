@@ -1,12 +1,12 @@
 ---
 title: "Feys guide"
-description: "Player advice on Feys from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Feys from 19 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "菲斯攻略"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "Version 1.0; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -45,6 +45,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -139,10 +141,6 @@ sources:
 
 |  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
 | --- | --- |
-| Skill priority | Skill |
-
-|  | 漫语-倾心 (2026-12-19) |
-| --- | --- |
 | Tip | The creator points out that at 本性 0 the shield restores no HP: the healing players see on others comes from 本性 1, and 本性 2 adds 10% ATK for the team. |
 
 |  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
@@ -201,13 +199,6 @@ sources:
 | Epiphanies | 钻石项链 |
 | Substats | 绝技准备效率 |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
-| --- | --- |
-| Motive | The Clever Tricks Mystery |
-| Gear set | Retainer's Code |
-| Substats | 防御力百分比 |
-| Note | The creator picks these for a thicker shield, and says to unlock the passive too. For the team ATK of the set, enter with Tactical Assault first, then shield; if the enemy's first hit is about to land, shield at once instead. |
-
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Wild Ones Mystery |
@@ -222,6 +213,14 @@ sources:
 | Gear set | Born With a Silver Spoon |
 | Epiphanies | 再见，骑士时代, 钻石项链 |
 | Note | In the Detective's 26-second team. The creator passes over Retainer's Code because its ATK bonus needs a Tactical Assault and then a shield, so the first round goes without it. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Retainer's Code |
+| Epiphanies | 钻石项链 |
+| Main stats | 先整备 副武器（绝技效率）；头部可暂缓 |
+| Substats | 先留 防御力百分比、技能等级；其次 全技能等级、绝技准备效率 |
+| Note | The creator points out that her shield scales with DEF, while the necklace and accessory only give HP. Let her put the shield on a teammate while she is on the field before you switch, or the Epiphany does not trigger. |
 
 ## Teams and rotations
 

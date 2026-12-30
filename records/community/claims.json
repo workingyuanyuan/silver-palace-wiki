@@ -39870,6 +39870,1176 @@
     "ja": "制作者の返信では、{dupe:6}の{chr:阿芙}の上限は、専用{term:动机}を持つ{dupe:0}の{chr:厄什栗}（{chr:馨西亚二世}・{chr:库拉蒂}と編成）と同程度で、{dupe:2}の{chr:厄什栗}と比べるものではない。",
     "ko": "제작자의 답변에 따르면 {dupe:6} {chr:阿芙}의 상한은 전용 {term:动机}를 든 {dupe:0} {chr:厄什栗}({chr:馨西亚二世}, {chr:库拉蒂}와 함께)와 비슷한 정도이며, {dupe:2} {chr:厄什栗}와 견줄 수준은 아니다."
    }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "detective",
+   "kind": "build",
+   "at": 41,
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "revelation": [
+    "莫戈街惨案",
+    "最后一叶"
+   ],
+   "stats": {
+    "main": "先整备 副武器（重力伤害）、项链（攻击%）",
+    "sub": "先留 暴击率、暴击伤害；其次 全技能等级、攻击力百分比"
+   },
+   "note": {
+    "en": "莫戈街惨案 is for switching in often with {term:奇袭技}. To land one heavy shot on a stunned enemy, the creator changes to 最后一叶: hit with {term:技能} first, then fire at the same enemy within 8 seconds. Crit rate must be above 50%, not exactly 50%, for the set's extra 12% damage.",
+    "zh-tw": "「莫戈街慘案」適合常切出來打{term:奇袭技}；想等敵人暈眩再轟一槍，創作者改用「最後一葉」：先用{term:技能}命中，8 秒內對同一目標開重槍。暴擊率要高於 50%，剛好 50% 吃不到套裝額外的 12% 增傷。",
+    "ja": "「莫戈街惨案」は{term:奇袭技}で頻繁に登場する場合向け。スタンした敵に重い一発を撃ち込むなら、制作者は「最后一叶」に替え、先に{term:技能}を当てて8秒以内に同じ敵を撃つ。セットの追加12%ダメージには会心率が50%ちょうどではなく50%超必要。",
+    "ko": "\"莫戈街惨案\"은 {term:奇袭技}로 자주 등장할 때 쓴다. 기절한 적에게 강한 한 발을 노린다면 제작자는 \"最后一叶\"으로 바꿔 {term:技能}을 먼저 맞히고 8초 안에 같은 적을 쏜다. 세트의 추가 피해 12%를 받으려면 치명타 확률이 딱 50%가 아니라 50%를 넘어야 한다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "susan",
+   "kind": "build",
+   "at": 53,
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "少年的烦恼"
+   ],
+   "stats": {
+    "main": "先整备 头部（固定攻击）；缺效率时副武器",
+    "sub": "先留 攻击力百分比、绝技准备效率；其次 蓄力攻击伤害、全技能等级"
+   },
+   "note": {
+    "en": "The creator's example with five-star gear at its initial stats: 100% base, 21% from the Epiphany and 22.5% from the secondary weapon make 143.5% {term:绝技准备效率}, past the 125% the set needs. Once there, add ATK.",
+    "zh-tw": "創作者以五星裝備的初始屬性舉例：基礎 100%，加啟示 21% 和副武器 22.5%，{term:绝技准备效率}已有 143.5%，超過套裝要求的 125%；夠用之後就補攻擊。",
+    "ja": "制作者の例では、星5装備の初期値だけで基礎100%に啓示の21%とサブ武器の22.5%が加わり、{term:绝技准备效率}は143.5%となってセットに必要な125%を超える。足りたら攻撃力を伸ばす。",
+    "ko": "제작자의 예시로는 5성 장비 초기 능력치만으로 기본 100%에 깨달음 21%와 보조 무기 22.5%가 더해져 {term:绝技准备效率}이 143.5%가 되어 세트 조건인 125%를 넘는다. 충분해지면 공격력을 올린다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "feys",
+   "kind": "build",
+   "at": 71,
+   "suit": [
+    "{suit:侍从的准则}"
+   ],
+   "revelation": [
+    "钻石项链"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）；头部可暂缓",
+    "sub": "先留 防御力百分比、技能等级；其次 全技能等级、绝技准备效率"
+   },
+   "note": {
+    "en": "The creator points out that her shield scales with DEF, while the necklace and accessory only give HP. Let her put the shield on a teammate while she is on the field before you switch, or the Epiphany does not trigger.",
+    "zh-tw": "創作者提醒她的盾看防禦，項鍊和飾品卻只加生命；要等她在前場把盾套到隊友身上再換人，才能觸發啟示。",
+    "ja": "制作者によると、シールドは防御力を参照するのに、ネックレスとアクセサリーで上がるのはHPだけ。啓示を発動させるには、彼女が前に出ている間に味方へシールドを付けてから交代する。",
+    "ko": "제작자는 보호막이 방어력에 비례하는데 목걸이와 장신구는 HP만 올린다고 짚는다. 깨달음을 발동하려면 필드에 있는 동안 팀원에게 보호막을 준 뒤 교체해야 한다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "bentham",
+   "kind": "build",
+   "at": 82,
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "revelation": [
+    "杀死汝爱"
+   ],
+   "stats": {
+    "main": "先整备 项链（攻击%）、饰品（谐振暴伤）",
+    "sub": "先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级"
+   },
+   "note": {
+    "en": "These substats are for the {el:凝结} {term:谐振} build. If you mainly hold the attack button to kick, the creator keeps normal crit rate, crit damage, ATK% and charged damage instead, as a separate Epiphany.",
+    "zh-tw": "這套附記用於{el:凝结}{term:谐振}（零度）打法；喜歡按住普攻一路踢的話，創作者改留普通暴擊率、暴擊傷害、攻擊力百分比和蓄力傷害，兩套分開練。",
+    "ja": "このサブステータスは{el:凝结}{term:谐振}（零度）向け。通常攻撃を長押しして蹴り続けるなら、制作者は通常の会心率・会心ダメージ・攻撃力%・チャージダメージを選び、啓示を別に育てる。",
+    "ko": "이 부 능력치는 {el:凝结} {term:谐振}(零度) 운용용이다. 일반 공격을 길게 눌러 발차기 위주로 싸운다면 제작자는 일반 치명타 확률, 치명타 피해, 공격력%, 차지 피해를 남기고 깨달음을 따로 키운다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 99,
+   "suit": [
+    "{suit:街头泥土联盟}"
+   ],
+   "revelation": [
+    "再见，骑士时代"
+   ],
+   "stats": {
+    "main": "先整备 项链（生命%）、饰品（生命%）",
+    "sub": "先留 生命值百分比、技能等级；其次 全技能等级、绝技准备效率"
+   },
+   "note": {
+    "en": "The creator stacks HP because her shield scales with it, and builds up the set's stacks with {el:凝结} damage before giving the shield: the more stacks, the larger the teammate's bonus.",
+    "zh-tw": "她的盾看生命，所以創作者堆生命；先用{el:凝结}傷害把套裝的花簇攢多再給盾，拿盾的隊友加成更高。",
+    "ja": "シールドがHPを参照するため、制作者はHPを伸ばす。先に{el:凝结}ダメージでセットのスタックを溜めてからシールドを付けると、受け取る味方の強化が大きくなる。",
+    "ko": "보호막이 HP에 비례하므로 제작자는 HP를 올린다. 먼저 {el:凝结} 피해로 세트 중첩을 쌓은 뒤 보호막을 주면 받는 팀원의 버프가 커진다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "argos",
+   "kind": "build",
+   "at": 108,
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "丰草区的理发师"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、头部（固定攻击）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级"
+   },
+   "note": {
+    "en": "The first set supports {chr:边沁}'s {el:凝结} {term:谐振} build, the second a build around the kicks. Either needs 125% {term:绝技准备效率} before {term:奇袭技}.",
+    "zh-tw": "第一套輔助{chr:边沁}的{el:凝结}{term:谐振}（零度）打法，主打踢擊則換第二套；兩套都要{term:绝技准备效率}達到 125% 再打{term:奇袭技}。",
+    "ja": "1つ目は{chr:边沁}の{el:凝结}{term:谐振}（零度）を、2つ目は蹴り主体の型を支えるセット。どちらも{term:绝技准备效率}を125%にしてから{term:奇袭技}を使う。",
+    "ko": "첫 번째 세트는 {chr:边沁}의 {el:凝结} {term:谐振}(零度) 운용을, 두 번째는 발차기 위주 운용을 보조한다. 둘 다 {term:绝技准备效率} 125%를 채운 뒤 {term:奇袭技}를 써야 한다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "cinderella",
+   "kind": "build",
+   "at": 117,
+   "suit": [
+    "{suit:火与烬}"
+   ],
+   "revelation": [
+    "灰姑娘"
+   ],
+   "stats": {
+    "main": "先整备 饰品（暴击率）、副武器（燃烧伤害）",
+    "sub": "先留 暴击率、暴击伤害；其次 全技能等级、常规攻击等级"
+   },
+   "note": {
+    "en": "The creator finds these four substats enough for the melee attacks after quenching. If you mostly stay in gun form and strafe, change the last one to ATK%.",
+    "zh-tw": "淬火後追著敵人砍，創作者認為這四條就夠用；如果主要端槍掃射，就把最後一條換成攻擊力百分比。",
+    "ja": "焼き入れ（淬火）後に敵を追って斬る戦い方なら、制作者はこの4つで十分とする。銃を構えて掃射することが多いなら、最後の1つを攻撃力%に替える。",
+    "ko": "담금질(淬火) 후 적을 쫓아 베는 방식이라면 제작자는 이 네 가지로 충분하다고 본다. 총을 들고 난사하는 일이 많다면 마지막 하나를 공격력%로 바꾼다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "alf",
+   "kind": "build",
+   "at": 128,
+   "suit": [
+    "{suit:生命伪像}"
+   ],
+   "revelation": [
+    "直到死亡分离我们"
+   ],
+   "stats": {
+    "main": "先整备 项链（攻击%）、饰品（谐振暴伤）",
+    "sub": "先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级"
+   },
+   "note": {
+    "en": "For her {el:燃烧} {term:谐振} build. Consider normal crit rate and crit damage only when you rely on the direct damage of her shots. The Epiphany stacks per {term:技能} use: a shot that shows several numbers counts once.",
+    "zh-tw": "用於{el:燃烧}{term:谐振}（極溫）打法；靠霰彈打直傷時，才考慮普通雙暴。啟示按{term:技能}的施放次數疊層，一槍跳出好幾個數字也只算一次。",
+    "ja": "{el:燃烧}{term:谐振}（极温）向け。通常の会心率と会心ダメージは、散弾の直接ダメージで戦う場合にだけ検討する。啓示は{term:技能}の使用回数で溜まり、1発で数字が複数出ても1回と数える。",
+    "ko": "{el:燃烧} {term:谐振}(极温) 운용용이다. 산탄의 직접 피해로 싸울 때만 일반 치명타 확률과 치명타 피해를 고려한다. 깨달음은 {term:技能} 사용 횟수로 쌓여, 한 발에 숫자가 여러 개 떠도 한 번으로 친다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "cordelia",
+   "kind": "build",
+   "at": 137,
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "奉承与真心"
+   ],
+   "stats": {
+    "main": "先整备 副武器（破势伤害）、项链（攻击%）",
+    "sub": "先留 破势伤害、蓄力攻击伤害；其次 攻击力百分比、绝技准备效率"
+   },
+   "note": {
+    "en": "The creator notes that riding her motorcycle spends stamina, which triggers the Epiphany. The 500 the set asks for is {term:击破增势}; {term:破势伤害} from substats does not count toward it.",
+    "zh-tw": "創作者指出她騎車本來就耗體力，正好觸發啟示。套裝要求的 500 看的是{term:击破增势}，附記的{term:破势伤害}不算。",
+    "ja": "制作者によると、バイクに乗ると消費するスタミナで啓示が発動する。セットが求める500は{term:击破增势}のことで、サブステータスの{term:破势伤害}は数えない。",
+    "ko": "제작자는 오토바이를 타면 스태미나가 소모되어 깨달음이 발동한다고 설명한다. 세트가 요구하는 500은 {term:击破增势} 수치이며, 부 능력치의 {term:破势伤害}는 포함되지 않는다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "rex",
+   "kind": "build",
+   "at": 147,
+   "suit": [
+    "{suit:服务与保护}"
+   ],
+   "revelation": [
+    "魔犬的诅咒"
+   ],
+   "stats": {
+    "main": "先整备 饰品（谐振暴击）、副武器（电激伤害）",
+    "sub": "先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级"
+   },
+   "note": {
+    "en": "The creator aims for 50% {term:谐振} crit rate, exactly 50% being enough to trigger 雷霆之怒; normal crit rate does not count. The Epiphany then works at full HP too, so there is no need to take hits on purpose.",
+    "zh-tw": "創作者以{term:谐振}暴擊率 50% 為目標，剛好 50% 就能觸發「雷霆之怒」，普通暴擊率不算；觸發後啟示滿血也有效，不必故意挨打。",
+    "ja": "制作者は{term:谐振}会心率50%を目標とする。ちょうど50%で「雷霆之怒」が発動し、通常の会心率は数えない。発動後はHPが満タンでも啓示が働くので、わざと攻撃を受ける必要はない。",
+    "ko": "제작자는 {term:谐振} 치명타 확률 50%를 목표로 한다. 딱 50%면 \"雷霆之怒\"가 발동하며 일반 치명타 확률은 치지 않는다. 발동 후에는 HP가 가득해도 깨달음이 작동하므로 일부러 맞을 필요가 없다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "lorin",
+   "kind": "build",
+   "at": 159,
+   "suit": [
+    "{suit:精英主义}"
+   ],
+   "revelation": [
+    "雷霆之击"
+   ],
+   "stats": {
+    "main": "先整备 副武器（破势伤害）、项链（攻击%）",
+    "sub": "先留 破势伤害、技能攻击伤害；其次 攻击力百分比、绝技准备效率"
+   },
+   "note": {
+    "en": "One successful dodge or parry fills all five stacks of the Epiphany. Otherwise the creator builds two points of 战斗本能 with uppercuts, then holds {term:技能} for the heavy hit.",
+    "zh-tw": "閃避或化解成功一次，啟示直接疊滿 5 層；平時創作者用上勾拳攢夠 2 點「戰鬥本能」，再長按{term:技能}打重擊。",
+    "ja": "回避かパリィに1回成功すると、啓示の5スタックが一度に溜まる。普段はアッパーで「战斗本能」を2つ溜め、{term:技能}長押しで重い一撃を出すのが制作者の使い方。",
+    "ko": "회피나 패링에 한 번 성공하면 깨달음 5중첩이 바로 가득 찬다. 평소에 제작자는 어퍼컷으로 \"战斗本能\" 2개를 모은 뒤 {term:技能}을 길게 눌러 강타를 날린다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "grimm",
+   "kind": "build",
+   "at": 168,
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "小办事员之死"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、头部（固定攻击）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级"
+   },
+   "note": {
+    "en": "Reach 125% {term:绝技准备效率} before {term:奇袭技}. After the second {term:技能} marks the enemy, the creator switches out with some battery left; without it he takes no photo when a teammate uses {term:奇袭技}.",
+    "zh-tw": "{term:绝技准备效率}達到 125% 再打{term:奇袭技}。二段{term:技能}掛上追蹤後，創作者會留一些電池再換人，否則隊友打{term:奇袭技}時他不會拍照。",
+    "ja": "{term:绝技准备效率}を125%にしてから{term:奇袭技}を使う。2段目の{term:技能}で追跡を付けた後、制作者は電池を残して交代する。残っていないと、味方の{term:奇袭技}に合わせた撮影が起きない。",
+    "ko": "{term:绝技准备效率} 125%를 채운 뒤 {term:奇袭技}를 쓴다. 2단계 {term:技能}로 추적을 건 뒤 제작자는 배터리를 남기고 교체한다. 남아 있지 않으면 팀원이 {term:奇袭技}를 쓸 때 사진을 찍지 않는다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "tinsley",
+   "kind": "build",
+   "at": 175,
+   "suit": [
+    "{suit:百年学术积累}"
+   ],
+   "revelation": [
+    "圣骑士之歌"
+   ],
+   "stats": {
+    "main": "先整备 副武器（破势伤害）、饰品（纯化伤害）",
+    "sub": "先留 破势伤害、技能攻击伤害；其次 攻击力百分比、绝技准备效率"
+   },
+   "note": {
+    "en": "Mark the enemy with a charged hit first, then use {term:技能} on that same enemy; after changing targets, the creator charges again to renew the mark.",
+    "zh-tw": "先用蓄力命中給敵人掛上標記，再對同一目標用{term:技能}；中途換目標時，創作者會重新補一次蓄力。",
+    "ja": "先にチャージ攻撃を当てて敵に印を付け、同じ敵に{term:技能}を使う。途中で標的を替えたら、制作者はチャージをもう一度当て直す。",
+    "ko": "먼저 차지 공격을 맞혀 적에게 표식을 남기고 같은 적에게 {term:技能}을 쓴다. 도중에 대상을 바꾸면 제작자는 차지를 다시 맞혀 표식을 새로 건다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 183,
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "银中剑",
+    "变虫记"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、饰品（纯化伤害）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级"
+   },
+   "note": {
+    "en": "The creator changes 银中剑 to 变虫记 when she supports a damage dealer of another element, as in a Detective team.",
+    "zh-tw": "輔助其他屬性的主C時（例如跟偵探組隊），創作者把「銀中劍」換成「變蟲記」。",
+    "ja": "探偵の編成など、別の属性のアタッカーを支えるときは、制作者は「银中剑」を「变虫记」に替える。",
+    "ko": "탐정 팀처럼 다른 속성의 딜러를 보조할 때 제작자는 \"银中剑\"을 \"变虫记\"로 바꾼다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "gucia",
+   "kind": "build",
+   "at": 191,
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、头部（固定攻击）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级"
+   },
+   "note": {
+    "en": "The second set is for direct-damage teams. The creator holds {term:技能} once her 学术热忱 is full, and has {chr:汀思黎} attack the enemy it hit.",
+    "zh-tw": "配直傷隊友時可換第二套。創作者攢滿「學術熱忱」後長按{term:技能}，打中哪個目標，就讓{chr:汀思黎}上去打哪個。",
+    "ja": "直接ダメージ編成では2つ目のセットに替えてよい。制作者は「学术热忱」を溜め切ってから{term:技能}を長押しし、当たった敵を{chr:汀思黎}に攻撃させる。",
+    "ko": "직접 피해 팀에서는 두 번째 세트로 바꿔도 된다. 제작자는 \"学术热忱\"을 가득 채운 뒤 {term:技能}을 길게 누르고, 맞은 적을 {chr:汀思黎}가 공격하게 한다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 200,
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "亡者归途"
+   ],
+   "stats": {
+    "main": "先整备 饰品（治疗）、项链（生命%）",
+    "sub": "先留 生命值百分比、技能等级；其次 全技能等级、绝技准备效率"
+   },
+   "note": {
+    "en": "For more healing per injection, the creator upgrades the set's accessory first, since substats cannot roll a healing bonus.",
+    "zh-tw": "想一針多補一點，創作者優先整備套裝的飾品，因為附記刷不出治療加成。",
+    "ja": "1回の注射の回復量を増やすため、制作者はセットのアクセサリーを最優先で強化する。サブステータスには治療ボーナスが付かないため。",
+    "ko": "주사 한 번의 회복량을 늘리려고 제작자는 세트의 장신구를 먼저 강화한다. 부 능력치에는 치유 보너스가 붙지 않기 때문이다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "captain-kaboom",
+   "kind": "build",
+   "at": 209,
+   "suit": [
+    "{suit:城市的螺丝}"
+   ],
+   "revelation": [
+    "荒岛生存记"
+   ],
+   "stats": {
+    "main": "先整备 副武器（破势伤害）、项链（攻击%）",
+    "sub": "先留 破势伤害、蓄力攻击伤害；其次 攻击力百分比、绝技准备效率"
+   },
+   "note": {
+    "en": "The creator keeps charging against whichever enemy {term:奇袭技} hit. Holding the attack button right after {term:技能} goes straight into the second charge stage.",
+    "zh-tw": "創作者的用法：{term:奇袭技}打中誰，接著就對誰蓄力；放完{term:技能}按住普攻，可以直接接二級蓄力。",
+    "ja": "制作者は{term:奇袭技}が当たった敵にそのままチャージ攻撃を続ける。{term:技能}の直後に攻撃ボタンを長押しすると、2段階目のチャージに直接つながる。",
+    "ko": "제작자는 {term:奇袭技}가 맞은 적에게 계속 차지 공격을 한다. {term:技能} 직후 공격 버튼을 길게 누르면 바로 2단계 차지로 이어진다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "skink",
+   "kind": "build",
+   "at": 216,
+   "suit": [
+    "{suit:降灵的私语}",
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "卑鄙者的王冠"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、头部（固定攻击）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级"
+   },
+   "note": {
+    "en": "The first set is for {term:谐振} teams, the second for supporting {chr:咯噔队长}'s direct damage. With {chr:咯噔队长} and {chr:法索} the team has three {el:辐射} characters, so the Epiphany gives them 9% {el:辐射} damage.",
+    "zh-tw": "輔助{term:谐振}用第一套，輔助{chr:咯噔队长}打直傷換第二套。加上{chr:咯噔队长}和{chr:法索}正好三名{el:辐射}角色，啟示給他們 9% {el:辐射}傷害。",
+    "ja": "{term:谐振}編成なら1つ目、{chr:咯噔队长}の直接ダメージを支えるなら2つ目のセット。{chr:咯噔队长}と{chr:法索}を合わせて{el:辐射}が3人になり、啓示で{el:辐射}ダメージが9%上がる。",
+    "ko": "{term:谐振} 팀에서는 첫 번째, {chr:咯噔队长}의 직접 피해를 보조할 때는 두 번째 세트를 쓴다. {chr:咯噔队长}, {chr:法索}와 함께하면 {el:辐射} 캐릭터가 셋이 되어 깨달음이 {el:辐射} 피해 9%를 준다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "morgane",
+   "kind": "build",
+   "at": 225,
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "枯朽之屋的倒塌"
+   ],
+   "stats": {
+    "main": "先整备 副武器（绝技效率）、头部（固定攻击）",
+    "sub": "先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级"
+   },
+   "note": {
+    "en": "Do not switch back to her too soon: her flower lasts 15 seconds but bursts early if she returns, so the creator lets teammates act first to get more hits from it.",
+    "zh-tw": "別太快切回她：巨花持續 15 秒，提前換回會先炸掉。想讓花多打幾下，創作者會先讓隊友在場上忙一會兒。",
+    "ja": "すぐに彼女へ戻さないこと。花は15秒続くが、早く戻すと先に爆発する。ヒット数を増やすため、制作者はしばらく味方に行動させる。",
+    "ko": "너무 빨리 다시 교체하지 않는다. 꽃은 15초 동안 유지되지만 일찍 돌아오면 먼저 터지므로, 제작자는 타격 수를 늘리려고 한동안 팀원이 움직이게 한다."
+   }
+  },
+  {
+   "source": "manyu-all-builds",
+   "subject": "detective",
+   "kind": "tip",
+   "reply": "324574601233",
+   "topic": "gear",
+   "text": {
+    "en": "Asked how to pass 50% crit rate with {suit:天授君权}, the creator replied that maxed substats give 40.8%, the base 5% and the two talent nodes at levels 75 and 80 another 3.6% each, 53% in all. Falling short early on is normal; the set's 15% {term:技能} damage is enough until then.",
+    "zh-tw": "被問到帶{suit:天授君权}怎麼湊到 50% 暴擊率，創作者回覆：附記拉滿 40.8%，自帶 5%，75 級和 80 級的兩個天賦節點各加 3.6%，合計 53%。前期湊不到很正常，先吃套裝的 15% {term:技能}增傷即可。",
+    "ja": "{suit:天授君权}で会心率50%を超える方法を聞かれ、制作者はサブステータス最大で40.8%、基礎5%、レベル75と80の天賦が3.6%ずつで計53%と答えた。序盤に届かないのは普通で、それまではセットの{term:技能}ダメージ15%で十分という。",
+    "ko": "{suit:天授君权}로 치명타 확률 50%를 넘기는 법을 묻자 제작자는 부 능력치 최대 40.8%, 기본 5%, 75·80레벨 재능 노드 각 3.6%로 총 53%라고 답했다. 초반에 못 채우는 것은 정상이며 그때까지는 세트의 {term:技能} 피해 15%면 충분하다고 한다."
+   }
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "beginner",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "Of the six five-star {term:动机} exchangeable for 古董币 at renown level 10, the creator finds {motive:小美人鱼之谜} useful in many teams, and tells most players to skip {motive:睡美人之谜}.",
+    "zh-tw": "知名度 10 級可用古董幣兌換的六張五星{term:动机}裡，創作者認為{motive:小美人鱼之谜}非常泛用，{motive:睡美人之谜}大部分玩家可以略過。",
+    "ja": "知名度10級で古董币と交換できる星5{term:动机}6種のうち、制作者は{motive:小美人鱼之谜}を非常に汎用性が高いとし、{motive:睡美人之谜}はほとんどのプレイヤーに不要と見る。",
+    "ko": "명성(知名度) 10레벨에 古董币로 교환할 수 있는 5성 {term:动机} 6종 가운데 제작자는 {motive:小美人鱼之谜}가 매우 범용적이라고 보고, {motive:睡美人之谜}는 대부분 건너뛰어도 된다고 한다."
+   },
+   "at": 327
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "argos",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator considers exchanging for {motive:睡美人之谜} only for {chr:尔阁} in a {el:凝结} team without a highly refined four-star of his own; {motive:庆典冷饮之谜} also gives the team 5% ATK for the time being.",
+    "zh-tw": "只有練{el:凝结}隊的{chr:尔阁}、又缺高階四星專屬時，創作者才考慮兌換{motive:睡美人之谜}；{motive:庆典冷饮之谜}也能先給全隊 5% 攻擊過渡。",
+    "ja": "制作者が{motive:睡美人之谜}の交換を検討するのは、{el:凝结}編成の{chr:尔阁}に精錬の進んだ専用星4がない場合だけ。{motive:庆典冷饮之谜}でも当面は全員の攻撃力を5%上げられる。",
+    "ko": "제작자는 {el:凝结} 팀의 {chr:尔阁}에게 공감이 높은 전용 4성이 없을 때만 {motive:睡美人之谜} 교환을 고려한다. {motive:庆典冷饮之谜}도 당분간 팀 공격력 5%를 준다."
+   },
+   "at": 34
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "bentham",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "{motive:小红帽之谜} also fits {chr:边沁}, but with a highly refined or already levelled {motive:办公室之谜} the creator sees no hurry to exchange for it: the four-star has less base ATK, yet holds up well at high refinement.",
+    "zh-tw": "{chr:边沁}也能帶{motive:小红帽之谜}，但已有高共感或養好的{motive:办公室之谜}時，創作者建議先不換：四星基礎攻擊低一些，高階時仍能與它較量。",
+    "ja": "{chr:边沁}も{motive:小红帽之谜}を装備できるが、共感の高い、または育成済みの{motive:办公室之谜}があるなら、制作者は交換を急がないよう勧める。星4は基礎攻撃力こそ低いが、共感が高ければ十分に張り合える。",
+    "ko": "{chr:边沁}도 {motive:小红帽之谜}를 쓸 수 있지만, 공감이 높거나 이미 키운 {motive:办公室之谜}가 있다면 제작자는 서둘러 바꾸지 않아도 된다고 한다. 4성은 기본 공격력이 낮아도 공감이 높으면 충분히 겨룰 만하다."
+   },
+   "at": 84
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "gucia",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator lists {motive:白雪公主之谜} as an option for {chr:古科} too.",
+    "zh-tw": "創作者認為{motive:白雪公主之谜}也是{chr:古科}的可選{term:动机}。",
+    "ja": "制作者は{motive:白雪公主之谜}を{chr:古科}の選択肢としても挙げる。",
+    "ko": "제작자는 {motive:白雪公主之谜}를 {chr:古科}의 선택지로도 꼽는다."
+   },
+   "at": 156
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "gratia",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator advises against {motive:灰姑娘之谜} on {chr:库拉蒂}, since it only boosts the wearer. Use her signature first; without it, a four-star that gives the whole team ATK when she shields: {motive:野家族之谜} or {motive:小聪明之谜}.",
+    "zh-tw": "創作者不建議{chr:库拉蒂}帶{motive:灰姑娘之谜}，因為只增幅自己；有專屬先帶專屬，沒有就選套盾時給全隊加攻的四星{motive:野家族之谜}或{motive:小聪明之谜}。",
+    "ja": "{motive:灰姑娘之谜}は装備者しか強化しないため、制作者は{chr:库拉蒂}に勧めない。専用があれば専用、なければシールド付与で全員の攻撃力を上げる星4の{motive:野家族之谜}か{motive:小聪明之谜}を選ぶ。",
+    "ko": "{motive:灰姑娘之谜}는 착용자만 강화하므로 제작자는 {chr:库拉蒂}에게 권하지 않는다. 전용이 있으면 전용을, 없으면 보호막을 줄 때 팀 전체 공격력을 올리는 4성 {motive:野家族之谜}나 {motive:小聪明之谜}를 고른다."
+   },
+   "at": 179
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "tinsley",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator sees {motive:灰姑娘之谜} as a stand-in for her signature {term:动机} when you want more damage from {chr:汀思黎} herself; with the signature, ignore it.",
+    "zh-tw": "創作者認為{motive:灰姑娘之谜}可當{chr:汀思黎}專屬{term:动机}的下位替代，適合想補她自身輸出時用；有專屬就直接忽略。",
+    "ja": "{chr:汀思黎}自身の火力を補いたいとき、制作者は{motive:灰姑娘之谜}を専用{term:动机}の代わりになると見る。専用があれば不要。",
+    "ko": "제작자는 {chr:汀思黎} 자신의 딜을 보강하고 싶을 때 {motive:灰姑娘之谜}를 전용 {term:动机} 대신 쓸 수 있다고 본다. 전용이 있으면 무시해도 된다."
+   },
+   "at": 190
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "cordelia",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "For supporting {chr:厄什栗}, the creator puts {motive:小美人鱼之谜} on {chr:考狄莱}: {term:奇袭技} plus {term:绝技} gives the whole team 8% ATK, more useful than a {term:动机} that raises only her own damage. A refinement 5 {motive:繁盛辉光之谜} gives 10%, so with one you can save the 古董币.",
+    "zh-tw": "輔助{chr:厄什栗}時，創作者讓{chr:考狄莱}帶{motive:小美人鱼之谜}：{term:奇袭技}加{term:绝技}就能給全隊 8% 攻擊，比只加自身傷害的{term:动机}更合適。{motive:繁盛辉光之谜}共感 5 可給 10%，已有的話能省下古董幣。",
+    "ja": "{chr:厄什栗}を支える{chr:考狄莱}に、制作者は{motive:小美人鱼之谜}を持たせる。{term:奇袭技}と{term:绝技}で全員の攻撃力が8%上がり、自分のダメージだけを上げる{term:动机}より役立つため。共感5の{motive:繁盛辉光之谜}なら10%なので、持っていれば古董币を節約できる。",
+    "ko": "{chr:厄什栗}를 보조할 때 제작자는 {chr:考狄莱}에게 {motive:小美人鱼之谜}를 준다. {term:奇袭技}와 {term:绝技}로 팀 전체 공격력이 8% 올라, 자기 피해만 올리는 {term:动机}보다 낫기 때문이다. 공감 5 {motive:繁盛辉光之谜}는 10%를 주므로 이미 있으면 古董币를 아낄 수 있다."
+   },
+   "at": 205
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "morgane",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "Without her signature {motive:爱与死之谜}, the creator's first alternative for {chr:摩戈} is {motive:小美人鱼之谜}.",
+    "zh-tw": "{chr:摩戈}沒有專屬的{motive:爱与死之谜}時，創作者首選的替代是{motive:小美人鱼之谜}。",
+    "ja": "{chr:摩戈}に専用の{motive:爱与死之谜}がない場合、制作者が最初に挙げる代わりは{motive:小美人鱼之谜}。",
+    "ko": "{chr:摩戈}에게 전용 {motive:爱与死之谜}가 없을 때 제작자가 첫손에 꼽는 대안은 {motive:小美人鱼之谜}다."
+   },
+   "at": 246
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 288,
+   "item": "{motive:小飞侠之谜}",
+   "value": "109.80%–110.04%",
+   "basis": {
+    "en": "The Detective's direct damage in one rotation at refinement 1, against {motive:洞若观火之谜} at refinement 5 = 100%; level 80, {dupe:2}, a full {term:绝技}, without counting the {term:技能} damage bonus after {term:奇袭技}",
+    "zh-tw": "偵探單輪直傷，共感 1，以共感 5 的{motive:洞若观火之谜}為 100%；80 級、{dupe:2}、都放出完整{term:绝技}，不計{term:奇袭技}後的{term:技能}增傷",
+    "ja": "探偵の1周の直接ダメージ。共感1で、共感5の{motive:洞若观火之谜}を100%とする。レベル80、{dupe:2}、{term:绝技}を最後まで発動、{term:奇袭技}後の{term:技能}ダメージ増加は含まない",
+    "ko": "탐정의 한 사이클 직접 피해. 공감 1이며 공감 5 {motive:洞若观火之谜}를 100%로 본다. 80레벨, {dupe:2}, {term:绝技}를 끝까지 사용, {term:奇袭技} 뒤의 {term:技能} 피해 증가는 제외"
+   }
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "detective",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "With {motive:镜中你我之谜} the creator tells Detective players to skip the exchange, since it is stronger than {motive:小飞侠之谜}; if you use {motive:洞若观火之谜}, {motive:小飞侠之谜} is worth considering.",
+    "zh-tw": "偵探已有{motive:镜中你我之谜}就不用換，創作者認為它強於{motive:小飞侠之谜}；用的是{motive:洞若观火之谜}的話，可以考慮兌換{motive:小飞侠之谜}。",
+    "ja": "探偵に{motive:镜中你我之谜}があれば交換は不要で、制作者は{motive:小飞侠之谜}より強いと見る。{motive:洞若观火之谜}を使っているなら、{motive:小飞侠之谜}を検討してよい。",
+    "ko": "탐정에게 {motive:镜中你我之谜}가 있으면 교환할 필요가 없으며, 제작자는 이것이 {motive:小飞侠之谜}보다 강하다고 본다. {motive:洞若观火之谜}를 쓰고 있다면 {motive:小飞侠之谜}를 고려할 만하다."
+   },
+   "at": 259
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "rex",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator offers {motive:小飞侠之谜} as a stand-in when {chr:雷可司} lacks his signature {term:动机}.",
+    "zh-tw": "{chr:雷可司}沒有專屬{term:动机}時，創作者認為可用{motive:小飞侠之谜}替代。",
+    "ja": "{chr:雷可司}に専用{term:动机}がなければ、制作者は{motive:小飞侠之谜}を代わりに挙げる。",
+    "ko": "{chr:雷可司}에게 전용 {term:动机}가 없으면 제작자는 {motive:小飞侠之谜}를 대안으로 든다."
+   },
+   "at": 297
+  },
+  {
+   "source": "heilifu-free-motives",
+   "subject": "alf",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "With {motive:求知欲之谜}, the creator sees no hurry to exchange for {motive:小飞侠之谜}: its {term:技能} damage bonus does not raise {chr:阿芙}'s {el:燃烧} {term:谐振} burst, while the {el:燃烧} damage of {motive:求知欲之谜} does.",
+    "zh-tw": "{chr:阿芙}已有{motive:求知欲之谜}時，創作者建議先不換{motive:小飞侠之谜}：後者的{term:技能}增傷加不到{el:燃烧}{term:谐振}（極溫）的爆發，前者的{el:燃烧}傷害加得到。",
+    "ja": "{motive:求知欲之谜}があるなら、制作者は{motive:小飞侠之谜}への交換を急がなくてよいとする。後者の{term:技能}ダメージ増加は{chr:阿芙}の{el:燃烧}{term:谐振}（极温）の瞬間火力に乗らないが、前者の{el:燃烧}ダメージは乗るため。",
+    "ko": "{motive:求知欲之谜}가 있다면 제작자는 {motive:小飞侠之谜}로 서둘러 바꾸지 않아도 된다고 한다. 후자의 {term:技能} 피해 증가는 {chr:阿芙}의 {el:燃烧} {term:谐振}(极温) 폭발에 적용되지 않지만 전자의 {el:燃烧} 피해는 적용되기 때문이다."
+   },
+   "at": 303
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "team",
+   "at": 203,
+   "key": "阿芙古科摩戈法索",
+   "label": {
+    "en": "{chr:阿芙} team after the December 24 update",
+    "zh-tw": "{chr:阿芙}隊（12 月 24 日更新後）",
+    "ja": "{chr:阿芙}編成（12月24日の更新後）",
+    "ko": "{chr:阿芙} 팀 (12월 24일 업데이트 이후)"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:古科}",
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:摩戈}",
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:法索}",
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "The creator scores the full team, with {dupe:2} {chr:古科} and {dupe:2} {chr:法索}, 119. Without {chr:法索} at {dupe:2}, {chr:库拉蒂} gives 113; without {chr:摩戈}, {chr:馨西亚二世} 106; without {chr:古科}, {chr:考狄莱} 100. Score of a single {el:燃烧} {term:谐振} hit, not DPS; medium to high investment with four-piece sets and Epiphanies, no stage buffs.",
+    "zh-tw": "創作者給滿配（{dupe:2}{chr:古科}、{dupe:2}{chr:法索}）119 分；沒有{dupe:2}{chr:法索}換{chr:库拉蒂} 113，沒有{chr:摩戈}換{chr:馨西亚二世} 106，沒有{chr:古科}換{chr:考狄莱} 100。只比單次{el:燃烧}{term:谐振}（極溫）傷害，不是 DPS；中高練度、已帶四件套和啟示，不計關卡增益。",
+    "ja": "{dupe:2}の{chr:古科}と{dupe:2}の{chr:法索}がいる完成形を制作者は119とする。{dupe:2}の{chr:法索}がいなければ{chr:库拉蒂}で113、{chr:摩戈}がいなければ{chr:馨西亚二世}で106、{chr:古科}がいなければ{chr:考狄莱}で100。{el:燃烧}{term:谐振}（极温）1回分のダメージの比較で、DPSではない。中〜高育成、4セットと啓示込み、ステージのバフなし。",
+    "ko": "제작자는 {dupe:2} {chr:古科}와 {dupe:2} {chr:法索}를 갖춘 완성형을 119점으로 본다. {dupe:2} {chr:法索}가 없으면 {chr:库拉蒂}로 113, {chr:摩戈}가 없으면 {chr:馨西亚二世}로 106, {chr:古科}가 없으면 {chr:考狄莱}로 100이다. {el:燃烧} {term:谐振}(极温) 1회 피해만 비교한 값으로 DPS가 아니다. 중상위 육성, 4세트와 깨달음 포함, 스테이지 버프 제외."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "reason",
+   "topic": "teams",
+   "text": {
+    "en": "The creator scores {chr:馨西亚二世} 118 and {dupe:2} {chr:古科} 119 as the second member of {chr:阿芙}'s team, almost the same, and picks {chr:古科} because the {chr:厄什栗} team needs {chr:馨西亚二世}.",
+    "zh-tw": "{chr:阿芙}隊的二號位，創作者算出{chr:馨西亚二世} 118、{dupe:2}{chr:古科} 119，幾乎一樣；選{chr:古科}是因為{chr:厄什栗}隊也需要{chr:馨西亚二世}。",
+    "ja": "{chr:阿芙}の編成の2番手について、制作者の計算は{chr:馨西亚二世}が118、{dupe:2}の{chr:古科}が119とほぼ同じ。{chr:阿芙}に{chr:古科}を回すのは、{chr:厄什栗}の編成にも{chr:馨西亚二世}が必要だから。",
+    "ko": "{chr:阿芙} 팀의 두 번째 자리에 대한 제작자의 계산은 {chr:馨西亚二世} 118, {dupe:2} {chr:古科} 119로 거의 같다. {chr:阿芙}에게 {chr:古科}를 주는 이유는 {chr:厄什栗} 팀에도 {chr:馨西亚二世}가 필요하기 때문이다."
+   },
+   "at": 95
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "en": "When fielding both teams, the creator gives {chr:库拉蒂} and {chr:考狄莱} to {chr:厄什栗}, {dupe:2} {chr:法索} and {chr:古科} to {chr:阿芙}. Each team's score drops from 100 and 119: to 97 and 113 if {chr:库拉蒂} and {chr:法索} swap, to 88 and 100 if {chr:考狄莱} goes to {chr:阿芙} and {chr:汀思黎} fills in, her own damage not counted.",
+    "zh-tw": "同時組兩隊時，創作者把{chr:库拉蒂}、{chr:考狄莱}給{chr:厄什栗}，{dupe:2}{chr:法索}、{chr:古科}給{chr:阿芙}，兩隊各為 100 和 119 分。{chr:库拉蒂}與{chr:法索}對調會變成 97 和 113；{chr:考狄莱}改給{chr:阿芙}、由{chr:汀思黎}頂上則是 88 和 100（未算{chr:汀思黎}自己的傷害）。",
+    "ja": "2編成を同時に組むとき、制作者は{chr:库拉蒂}と{chr:考狄莱}を{chr:厄什栗}に、{dupe:2}の{chr:法索}と{chr:古科}を{chr:阿芙}に回し、それぞれ100と119とする。{chr:库拉蒂}と{chr:法索}を入れ替えると97と113、{chr:考狄莱}を{chr:阿芙}に回して{chr:汀思黎}で補うと88と100（{chr:汀思黎}自身のダメージは含まない）。",
+    "ko": "두 팀을 함께 짤 때 제작자는 {chr:库拉蒂}와 {chr:考狄莱}를 {chr:厄什栗}에게, {dupe:2} {chr:法索}와 {chr:古科}를 {chr:阿芙}에게 주며 각각 100점과 119점이다. {chr:库拉蒂}와 {chr:法索}를 맞바꾸면 97과 113, {chr:考狄莱}를 {chr:阿芙}에게 주고 {chr:汀思黎}로 메우면 88과 100이 된다({chr:汀思黎} 자신의 피해는 제외)."
+   },
+   "at": 171
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 280,
+   "team": "阿芙古科摩戈法索",
+   "variant": {
+    "en": "Opening, about 8 seconds",
+    "zh-tw": "啟動軸，約 8 秒",
+    "ja": "開幕、約8秒",
+    "ko": "시작, 약 8초"
+   },
+   "steps": [
+    {
+     "who": "{chr:古科}",
+     "do": "绝技"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能",
+     "note": {
+      "en": "Switch as soon as the beam starts; it keeps firing",
+      "zh-tw": "光束一拉出來就切人，光束會繼續打",
+      "ja": "光線が出たらすぐ交代。光線は撃ち続ける",
+      "ko": "광선이 나오자마자 교체. 광선은 계속 나간다"
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技 > 普攻",
+     "note": {
+      "en": "Fills the {term:反应釜}",
+      "zh-tw": "把{term:反应釜}打滿",
+      "ja": "{term:反应釜}を満タンにする",
+      "ko": "{term:反应釜}를 가득 채운다"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场",
+     "note": {
+      "en": "Touch and leave",
+      "zh-tw": "碰一下就走",
+      "ja": "一瞬だけ出て交代",
+      "ko": "잠깐 나왔다가 교체"
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按普攻 > 绝技"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "绝技 > 长按普攻 > 技能*6 > 长按普攻"
+    }
+   ],
+   "note": {
+    "en": "The creator arranged it from the measured length of each part; the whole order had not been tried in a real fight.",
+    "zh-tw": "創作者按各段實測時長排出，整套順序還沒有實戰過。",
+    "ja": "各部分の実測時間から制作者が組んだもので、通しでの実戦では試していない。",
+    "ko": "각 구간의 실측 시간으로 제작자가 짠 것이며, 전체 순서를 실전에서 써 보지는 않았다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 296,
+   "team": "阿芙古科摩戈法索",
+   "variant": {
+    "en": "Loop, 12 seconds",
+    "zh-tw": "循環軸，12 秒",
+    "ja": "ループ、12秒",
+    "ko": "루프, 12초"
+   },
+   "steps": [
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场 > 长按普攻 > 长按技能",
+     "note": {
+      "en": "About 4 seconds; leave once the {term:反应釜} is full",
+      "zh-tw": "約 4 秒，{term:反应釜}滿了就走",
+      "ja": "約4秒。{term:反应釜}が溜まったら交代",
+      "ko": "약 4초. {term:反应釜}가 차면 교체"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场 > 技能*6 > 长按普攻",
+     "note": {
+      "en": "About 8 seconds, six slides and one spray; add {term:处决} and {term:绝技} whenever available",
+      "zh-tw": "約 8 秒，六鏟一噴；{term:处决}和{term:绝技}能用就用",
+      "ja": "約8秒。スライディング6回と放射1回。{term:处决}と{term:绝技}は使えるときに使う",
+      "ko": "약 8초. 슬라이딩 6번과 분사 1번. {term:处决}과 {term:绝技}는 쓸 수 있을 때 쓴다"
+     }
+    }
+   ],
+   "note": {
+    "en": "After two loops, bring in {chr:摩戈} and {chr:法索} once more, since their bonuses last 50 seconds.",
+    "zh-tw": "轉兩圈後再請{chr:摩戈}和{chr:法索}補一次，因為加成只有 50 秒。",
+    "ja": "2周したら{chr:摩戈}と{chr:法索}をもう一度出す。強化は50秒しか続かないため。",
+    "ko": "두 바퀴 돌면 {chr:摩戈}와 {chr:法索}를 한 번 더 부른다. 버프가 50초만 유지되기 때문이다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "alf",
+   "kind": "tip",
+   "topic": "play",
+   "text": {
+    "en": "{chr:阿芙} freezes for a moment after her spray. The creator found that dodging does not cancel it and switching has to wait, but {term:绝技} or {term:处决} cuts the recovery at once.",
+    "zh-tw": "{chr:阿芙}噴完會愣一下；創作者試過，按閃避沒用，切人也要等她起身，但接{term:绝技}或{term:处决}，後搖直接消失。",
+    "ja": "{chr:阿芙}は放射の後に一瞬止まる。制作者によると回避では消せず、交代も起き上がるまで待つが、{term:绝技}か{term:处决}をつなげば隙がすぐ消える。",
+    "ko": "{chr:阿芙}는 분사 뒤에 잠시 멈춘다. 제작자에 따르면 회피로는 끊기지 않고 교체도 일어날 때까지 기다려야 하지만, {term:绝技}나 {term:处决}을 이으면 후딜레이가 바로 사라진다."
+   },
+   "at": 348
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "gucia",
+   "kind": "reason",
+   "topic": "role",
+   "text": {
+    "en": "The creator has {chr:古科} take over filling the {term:反应釜}, since {chr:法索}'s quick charge at the start was fixed on December 24: she fills it once in about 4.5 seconds, so the next character enters with {term:奇袭技}.",
+    "zh-tw": "12 月 24 日更新修掉{chr:法索}開場的快速充能後，創作者改由{chr:古科}接手攢{term:反应釜}：約 4.5 秒攢滿一次，下一位就能帶著{term:奇袭技}進場。",
+    "ja": "{chr:法索}の開幕の急速充填が12月24日に修正されたため、制作者は{term:反应釜}を溜める役を{chr:古科}に替えた。約4.5秒で1回溜まり、次のキャラが{term:奇袭技}で登場できる。",
+    "ko": "{chr:法索}의 시작 급속 충전이 12월 24일에 수정되어, 제작자는 {term:反应釜}를 채우는 역할을 {chr:古科}에게 맡긴다. 약 4.5초에 한 번 채워 다음 캐릭터가 {term:奇袭技}로 등장할 수 있다."
+   },
+   "at": 361
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "gucia",
+   "kind": "gain",
+   "at": 59,
+   "item": "{dupe:1}",
+   "value": {
+    "en": "Chance of a ×5 or higher {el:燃烧} {term:谐振} hit: 13% → 21.5%",
+    "zh-tw": "{el:燃烧}{term:谐振}（極溫）抽到 5 倍以上的機率：13% → 21.5%",
+    "ja": "{el:燃烧}{term:谐振}（极温）が5倍以上になる確率：13%→21.5%",
+    "ko": "{el:燃烧} {term:谐振}(极温)이 5배 이상 나올 확률: 13% → 21.5%"
+   },
+   "basis": {
+    "en": "In {chr:阿芙}'s team; 97.2% {term:谐振} crit rate and fully geared supports",
+    "zh-tw": "在{chr:阿芙}隊；{term:谐振}暴擊率 97.2%、輔助裝備全滿",
+    "ja": "{chr:阿芙}の編成。{term:谐振}会心率97.2%、サポートの装備は最大",
+    "ko": "{chr:阿芙} 팀 기준. {term:谐振} 치명타 확률 97.2%, 서포터 장비 최대"
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 101,
+   "item": "{dupe:1}",
+   "value": "119 → 130",
+   "basis": {
+    "en": "Against {dupe:0}, in {chr:阿芙}'s team with {dupe:2} {chr:古科}. Score of a single {el:燃烧} {term:谐振} hit, not DPS; medium to high investment with four-piece sets and Epiphanies, no stage buffs",
+    "zh-tw": "對比{dupe:0}，{chr:阿芙}隊、配{dupe:2}{chr:古科}。只比單次{el:燃烧}{term:谐振}（極溫）傷害，不是 DPS；中高練度、已帶四件套和啟示，不計關卡增益",
+    "ja": "{dupe:0}との比較。{dupe:2}の{chr:古科}がいる{chr:阿芙}の編成。{el:燃烧}{term:谐振}（极温）1回分のダメージの比較で、DPSではない。中〜高育成、4セットと啓示込み、ステージのバフなし",
+    "ko": "{dupe:0} 대비. {dupe:2} {chr:古科}가 있는 {chr:阿芙} 팀. {el:燃烧} {term:谐振}(极温) 1회 피해만 비교한 값으로 DPS가 아니다. 중상위 육성, 4세트와 깨달음 포함, 스테이지 버프 제외"
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "morgane",
+   "kind": "gain",
+   "at": 101,
+   "item": "{dupe:2}",
+   "value": "119 → 139",
+   "basis": {
+    "en": "Against {dupe:0}, in {chr:阿芙}'s team with {dupe:2} {chr:古科}. Score of a single {el:燃烧} {term:谐振} hit, not DPS; medium to high investment with four-piece sets and Epiphanies, no stage buffs",
+    "zh-tw": "對比{dupe:0}，{chr:阿芙}隊、配{dupe:2}{chr:古科}。只比單次{el:燃烧}{term:谐振}（極溫）傷害，不是 DPS；中高練度、已帶四件套和啟示，不計關卡增益",
+    "ja": "{dupe:0}との比較。{dupe:2}の{chr:古科}がいる{chr:阿芙}の編成。{el:燃烧}{term:谐振}（极温）1回分のダメージの比較で、DPSではない。中〜高育成、4セットと啓示込み、ステージのバフなし",
+    "ko": "{dupe:0} 대비. {dupe:2} {chr:古科}가 있는 {chr:阿芙} 팀. {el:燃烧} {term:谐振}(极温) 1회 피해만 비교한 값으로 DPS가 아니다. 중상위 육성, 4세트와 깨달음 포함, 스테이지 버프 제외"
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "gucia",
+   "kind": "build",
+   "reply": "324297384641",
+   "suit": [
+    "{suit:降灵的私语}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "note": {
+    "en": "Support in {chr:阿芙}'s team. The video gave her {suit:天生银汤匙}; the creator corrected the set in a reply, but fears that without it she may be slow to charge {term:绝技}.",
+    "zh-tw": "在{chr:阿芙}隊當輔助時的配置。影片裡給的是{suit:天生银汤匙}，創作者在留言更正為這套，但擔心脫下後{term:绝技}可能充不上來。",
+    "ja": "{chr:阿芙}の編成でサポートを務めるときの装備。動画では{suit:天生银汤匙}だったが、制作者がコメントでこのセットに訂正した。ただし外すと{term:绝技}が溜まりにくいかもしれないとも述べる。",
+    "ko": "{chr:阿芙} 팀에서 서포터로 쓸 때의 장비. 영상에서는 {suit:天生银汤匙}였으나 제작자가 댓글에서 이 세트로 정정했다. 다만 그것을 빼면 {term:绝技} 충전이 부족할 수 있다고 우려한다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "morgane",
+   "kind": "build",
+   "reply": "324297384641",
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "枯朽之屋的倒塌"
+   ],
+   "note": {
+    "en": "Support in {chr:阿芙}'s team. The video gave her {suit:降灵的私语}; the creator corrected the set in a reply.",
+    "zh-tw": "在{chr:阿芙}隊當輔助時的配置。影片裡給的是{suit:降灵的私语}，創作者在留言更正為這套。",
+    "ja": "{chr:阿芙}の編成でサポートを務めるときの装備。動画では{suit:降灵的私语}だったが、制作者がコメントでこのセットに訂正した。",
+    "ko": "{chr:阿芙} 팀에서 서포터로 쓸 때의 장비. 영상에서는 {suit:降灵的私语}였으나 제작자가 댓글에서 이 세트로 정정했다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "firtho",
+   "kind": "build",
+   "at": 216,
+   "suit": [
+    "{suit:医者的宣誓}"
+   ],
+   "revelation": [
+    "致命之胛"
+   ],
+   "note": {
+    "en": "Support in {chr:阿芙}'s team. The Epiphany raises the team's {term:谐振} crit multiplier by 19.2%, but needs 140% {term:绝技准备效率} and only works on those healed.",
+    "zh-tw": "在{chr:阿芙}隊當輔助時的配置。啟示讓全隊{term:谐振}暴擊倍率加 19.2%，但{term:绝技准备效率}要 140%，而且要治療到隊友才生效。",
+    "ja": "{chr:阿芙}の編成での装備。啓示で全員の{term:谐振}会心倍率が19.2%上がるが、{term:绝技准备效率}140%が必要で、治療した相手にだけ効く。",
+    "ko": "{chr:阿芙} 팀에서 쓰는 장비. 깨달음이 팀의 {term:谐振} 치명타 배율을 19.2% 올리지만 {term:绝技准备效率} 140%가 필요하고 치유한 대상에게만 적용된다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "cordelia",
+   "kind": "build",
+   "at": 216,
+   "suit": [
+    "{suit:群花与命运}"
+   ],
+   "revelation": [
+    "神父与面包贼"
+   ],
+   "note": {
+    "en": "Support in {chr:厄什栗}'s team, where the creator picks gear that raises the team's ATK and crit damage.",
+    "zh-tw": "在{chr:厄什栗}隊當輔助時的配置，創作者選的是給全隊加攻擊和暴傷的裝備。",
+    "ja": "{chr:厄什栗}の編成での装備。制作者は全員の攻撃力と会心ダメージを上げるものを選ぶ。",
+    "ko": "{chr:厄什栗} 팀에서 쓰는 장비. 제작자는 팀의 공격력과 치명타 피해를 올리는 것을 고른다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "cynthia-ii",
+   "kind": "build",
+   "at": 216,
+   "suit": [
+    "{suit:天生银汤匙}"
+   ],
+   "revelation": [
+    "变虫记"
+   ],
+   "note": {
+    "en": "Support in {chr:厄什栗}'s team. 变虫记 does not stack with a second copy: by the creator's scores, {chr:馨西亚二世} and {chr:古科} in one team lose 4 points on it. With only one copy, give it to either team; the other loses less than 4%.",
+    "zh-tw": "在{chr:厄什栗}隊當輔助時的配置。兩本「變蟲記」不疊加：創作者算過，{chr:馨西亚二世}和{chr:古科}同隊光這本就虧 4 分。只有一本時給哪隊都行，缺的那隊少不到 4%。",
+    "ja": "{chr:厄什栗}の編成での装備。「变虫记」は2冊あっても重複せず、制作者の計算では{chr:馨西亚二世}と{chr:古科}を同じ編成に入れるとこれだけで4点損をする。1冊しかなければどちらに渡してもよく、ない側の低下は4%未満。",
+    "ko": "{chr:厄什栗} 팀에서 쓰는 장비. \"变虫记\"은 두 권이 중첩되지 않아, 제작자의 계산으로 {chr:馨西亚二世}와 {chr:古科}를 한 팀에 넣으면 이것만으로 4점 손해다. 한 권뿐이면 어느 팀에 줘도 되며, 없는 팀의 손실은 4% 미만이다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "gratia",
+   "kind": "build",
+   "at": 216,
+   "suit": [
+    "{suit:比银河更早的光}"
+   ],
+   "revelation": [
+    "丰草区的理发师"
+   ],
+   "note": {
+    "en": "Support in {chr:厄什栗}'s team; the set needs 125% {term:绝技准备效率}.",
+    "zh-tw": "在{chr:厄什栗}隊當輔助時的配置；套裝需要{term:绝技准备效率} 125%。",
+    "ja": "{chr:厄什栗}の編成での装備。セットには{term:绝技准备效率}125%が必要。",
+    "ko": "{chr:厄什栗} 팀에서 쓰는 장비. 세트에는 {term:绝技准备效率} 125%가 필요하다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "cinderella",
+   "kind": "team",
+   "at": 205,
+   "key": "灰姑娘考狄莱馨西亚库拉蒂",
+   "label": {
+    "en": "Cinderella team beside an {chr:阿芙} team",
+    "zh-tw": "與{chr:阿芙}隊並用的灰姑娘隊",
+    "ja": "{chr:阿芙}編成と併用するシンデレラ編成",
+    "ko": "{chr:阿芙} 팀과 함께 쓰는 신데렐라 팀"
+   },
+   "members": [
+    [
+     "{chr:厄什栗}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:馨西亚二世}"
+    ],
+    [
+     "{chr:库拉蒂}"
+    ]
+   ],
+   "note": {
+    "en": "The creator compared all 20 sets of three teammates out of six and took this one as 100. One without {chr:红蔷薇} reaches 102 but takes {chr:法索}, whom {chr:阿芙}'s team needs more. With {chr:红蔷薇}, not yet released when it was calculated, the best is 142. Only {chr:厄什栗}'s single-hit damage is compared, at 200% crit damage.",
+    "zh-tw": "創作者把六名隊友選三的 20 種搭法全算過，以這組為 100 分。不含{chr:红蔷薇}的最高是 102 分，但要用掉{chr:法索}，而{chr:阿芙}隊更缺；加入{chr:红蔷薇}（計算於上線前）最高 142 分。只比{chr:厄什栗}的單次傷害，暴擊傷害按 200% 算。",
+    "ja": "制作者は味方6人から3人を選ぶ20通りをすべて計算し、この組を100とした。{chr:红蔷薇}なしの最高は102だが、{chr:阿芙}の編成により必要な{chr:法索}を使ってしまう。計算時に未実装だった{chr:红蔷薇}を入れると最高142。{chr:厄什栗}の1回のダメージだけを、会心ダメージ200%で比べた値。",
+    "ko": "제작자는 팀원 여섯 중 셋을 고르는 20가지 조합을 모두 계산해 이 조합을 100으로 잡았다. {chr:红蔷薇} 없이 가장 높은 조합은 102지만 {chr:阿芙} 팀에 더 필요한 {chr:法索}를 쓴다. 계산 당시 미출시였던 {chr:红蔷薇}를 넣으면 최고 142다. {chr:厄什栗}의 1회 피해만 치명타 피해 200%로 비교한 값이다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "gratia",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator tested how to stack 丰草区的理发师 on {chr:库拉蒂}: use her {term:绝技}, then switch her out, and it reaches full stacks off the field.",
+    "zh-tw": "創作者測過{chr:库拉蒂}怎麼疊「豐草區的理髮師」：開{term:绝技}後切人，放在後台就能疊滿。",
+    "ja": "制作者は{chr:库拉蒂}で「丰草区的理发师」を溜める方法を試した。{term:绝技}を使って交代すれば、控えにいる間に最大まで溜まる。",
+    "ko": "제작자는 {chr:库拉蒂}로 \"丰草区的理发师\"를 쌓는 법을 시험했다. {term:绝技}를 쓰고 교체하면 뒤에 있는 동안 최대까지 쌓인다."
+   },
+   "reply": "324468132401"
+  },
+  {
+   "source": "abilaoshi-alf-teams",
+   "subject": "morgane",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "en": "The creator replied that {chr:摩戈}'s 本性 are very strong, the first two above all, while at {dupe:0} she is only average.",
+    "zh-tw": "創作者回覆，{chr:摩戈}的本性非常強，尤其是前兩個；{dupe:0}的話確實一般。",
+    "ja": "制作者の返信では、{chr:摩戈}の本性はとても強く、特に最初の2つが効く。{dupe:0}では平凡だという。",
+    "ko": "제작자는 {chr:摩戈}의 本性이 매우 강하며 특히 앞의 두 개가 그렇고, {dupe:0}에서는 평범하다고 답했다."
+   },
+   "reply": "324451297569"
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "build",
+   "at": 43,
+   "motive": [
+    "{motive:镜中你我之谜}"
+   ],
+   "suit": [
+    "{suit:天授君权}"
+   ],
+   "revelation": [
+    "最后一叶"
+   ],
+   "stats": {
+    "sub": "全技能等级+3、技能等级+3、暴击率、暴击伤害"
+   },
+   "note": {
+    "en": "The creator wears three pieces plus a loose crit rate accessory. Counting that as 100%, the full four-piece set gives 97.69%, or 84.75% if crit rate falls short of the set's 50% condition. ATK% instead of {term:技能} level is only slightly worse, not worth re-rolling.",
+    "zh-tw": "創作者穿三件套裝，加一件暴擊率散件飾品。以此為 100%，四件套是 97.69%，暴擊率沒達到套裝的 50% 條件時只有 84.75%。{term:技能}等級換成攻擊力百分比只差一點，已經選了就不必重刷。",
+    "ja": "制作者は3部位に、セット外の会心率アクセサリーを組み合わせる。これを100%とすると4セットは97.69%、会心率がセットの条件50%に届かなければ84.75%。{term:技能}レベルの代わりに攻撃力%でも差はわずかで、付け直す必要はない。",
+    "ko": "제작자는 세트 3부위에 세트 외 치명타 확률 장신구를 더한다. 이를 100%로 보면 4세트는 97.69%, 치명타 확률이 세트 조건 50%에 못 미치면 84.75%다. {term:技能} 레벨 대신 공격력%여도 차이가 작아 다시 맞출 필요는 없다."
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 162,
+   "item": "{motive:小飞侠之谜}",
+   "value": "90.15%",
+   "basis": {
+    "en": "Team damage with the Detective at refinement 1, against {motive:镜中你我之谜} at refinement 1 = 100%; {dupe:2} Detective, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯} and {dupe:2} {chr:梭闪}, level 80 fully built, enemy level 110",
+    "zh-tw": "偵探帶共感 1 時的整隊傷害，以共感 1 的{motive:镜中你我之谜}為 100%；{dupe:2}偵探、{dupe:0}{chr:汀思黎}、{dupe:2}{chr:菲斯}、{dupe:2}{chr:梭闪}，80 級練度全滿，敵方 110 級",
+    "ja": "探偵が共感1で装備したときの編成ダメージ。共感1の{motive:镜中你我之谜}を100%とする。{dupe:2}の探偵、{dupe:0}の{chr:汀思黎}、{dupe:2}の{chr:菲斯}と{chr:梭闪}、レベル80で育成完了、敵レベル110",
+    "ko": "탐정이 공감 1로 착용했을 때의 팀 피해. 공감 1 {motive:镜中你我之谜}를 100%로 본다. {dupe:2} 탐정, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯}와 {chr:梭闪}, 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 162,
+   "item": "{motive:围猎者之谜}",
+   "value": "87.44%",
+   "basis": {
+    "en": "Team damage with the Detective at refinement 1, against {motive:镜中你我之谜} at refinement 1 = 100%; {dupe:2} Detective, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯} and {dupe:2} {chr:梭闪}, level 80 fully built, enemy level 110",
+    "zh-tw": "偵探帶共感 1 時的整隊傷害，以共感 1 的{motive:镜中你我之谜}為 100%；{dupe:2}偵探、{dupe:0}{chr:汀思黎}、{dupe:2}{chr:菲斯}、{dupe:2}{chr:梭闪}，80 級練度全滿，敵方 110 級",
+    "ja": "探偵が共感1で装備したときの編成ダメージ。共感1の{motive:镜中你我之谜}を100%とする。{dupe:2}の探偵、{dupe:0}の{chr:汀思黎}、{dupe:2}の{chr:菲斯}と{chr:梭闪}、レベル80で育成完了、敵レベル110",
+    "ko": "탐정이 공감 1로 착용했을 때의 팀 피해. 공감 1 {motive:镜中你我之谜}를 100%로 본다. {dupe:2} 탐정, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯}와 {chr:梭闪}, 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 162,
+   "item": "{motive:雏鸟破壳之谜}",
+   "value": "85.11%",
+   "basis": {
+    "en": "Team damage with the Detective at refinement 1, against {motive:镜中你我之谜} at refinement 1 = 100%; {dupe:2} Detective, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯} and {dupe:2} {chr:梭闪}, level 80 fully built, enemy level 110",
+    "zh-tw": "偵探帶共感 1 時的整隊傷害，以共感 1 的{motive:镜中你我之谜}為 100%；{dupe:2}偵探、{dupe:0}{chr:汀思黎}、{dupe:2}{chr:菲斯}、{dupe:2}{chr:梭闪}，80 級練度全滿，敵方 110 級",
+    "ja": "探偵が共感1で装備したときの編成ダメージ。共感1の{motive:镜中你我之谜}を100%とする。{dupe:2}の探偵、{dupe:0}の{chr:汀思黎}、{dupe:2}の{chr:菲斯}と{chr:梭闪}、レベル80で育成完了、敵レベル110",
+    "ko": "탐정이 공감 1로 착용했을 때의 팀 피해. 공감 1 {motive:镜中你我之谜}를 100%로 본다. {dupe:2} 탐정, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯}와 {chr:梭闪}, 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 162,
+   "item": "{motive:洞若观火之谜}",
+   "value": "83.32%",
+   "basis": {
+    "en": "Team damage with the Detective at refinement 5, against {motive:镜中你我之谜} at refinement 1 = 100%; {dupe:2} Detective, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯} and {dupe:2} {chr:梭闪}, level 80 fully built, enemy level 110",
+    "zh-tw": "偵探帶共感 5 時的整隊傷害，以共感 1 的{motive:镜中你我之谜}為 100%；{dupe:2}偵探、{dupe:0}{chr:汀思黎}、{dupe:2}{chr:菲斯}、{dupe:2}{chr:梭闪}，80 級練度全滿，敵方 110 級",
+    "ja": "探偵が共感5で装備したときの編成ダメージ。共感1の{motive:镜中你我之谜}を100%とする。{dupe:2}の探偵、{dupe:0}の{chr:汀思黎}、{dupe:2}の{chr:菲斯}と{chr:梭闪}、レベル80で育成完了、敵レベル110",
+    "ko": "탐정이 공감 5로 착용했을 때의 팀 피해. 공감 1 {motive:镜中你我之谜}를 100%로 본다. {dupe:2} 탐정, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯}와 {chr:梭闪}, 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "gain",
+   "at": 162,
+   "item": "{motive:硬币之谜}",
+   "value": "80.75%",
+   "basis": {
+    "en": "Team damage with the Detective at refinement 5, against {motive:镜中你我之谜} at refinement 1 = 100%; {dupe:2} Detective, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯} and {dupe:2} {chr:梭闪}, level 80 fully built, enemy level 110",
+    "zh-tw": "偵探帶共感 5 時的整隊傷害，以共感 1 的{motive:镜中你我之谜}為 100%；{dupe:2}偵探、{dupe:0}{chr:汀思黎}、{dupe:2}{chr:菲斯}、{dupe:2}{chr:梭闪}，80 級練度全滿，敵方 110 級",
+    "ja": "探偵が共感5で装備したときの編成ダメージ。共感1の{motive:镜中你我之谜}を100%とする。{dupe:2}の探偵、{dupe:0}の{chr:汀思黎}、{dupe:2}の{chr:菲斯}と{chr:梭闪}、レベル80で育成完了、敵レベル110",
+    "ko": "탐정이 공감 5로 착용했을 때의 팀 피해. 공감 1 {motive:镜中你我之谜}를 100%로 본다. {dupe:2} 탐정, {dupe:0} {chr:汀思黎}, {dupe:2} {chr:菲斯}와 {chr:梭闪}, 80레벨 육성 완료, 적 110레벨"
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "In every team the creator calculated, 最后一叶 beats 莫戈街惨案: with {chr:汀思黎}, {chr:菲斯} and {chr:梭闪}, the table puts the latter at 93.27% of the former.",
+    "zh-tw": "創作者算過的每種配隊裡，「最後一葉」都強過「莫戈街慘案」：與{chr:汀思黎}、{chr:菲斯}、{chr:梭闪}同隊時，表格中後者是前者的 93.27%。",
+    "ja": "制作者が計算したどの編成でも「最后一叶」が「莫戈街惨案」を上回る。{chr:汀思黎}・{chr:菲斯}・{chr:梭闪}との編成では、表の値で後者は前者の93.27%。",
+    "ko": "제작자가 계산한 모든 팀에서 \"最后一叶\"이 \"莫戈街惨案\"보다 강하다. {chr:汀思黎}, {chr:菲斯}, {chr:梭闪}와 함께한 팀에서 표의 값은 후자가 전자의 93.27%다."
+   },
+   "at": 131
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "en": "In a team of a {dupe:2} Detective, {chr:汀思黎} and {chr:梭闪}, the creator has her replace {chr:菲斯} at any 本性. With {dupe:2} {chr:菲斯} as 100%, {dupe:6} {chr:菲斯} gives 104.05%, {chr:馨西亚二世} 105.37% at {dupe:0} and 112.53% at {dupe:1}. Over {dupe:6} {chr:菲斯} the gain is small until {dupe:1}.",
+    "zh-tw": "在{dupe:2}偵探、{chr:汀思黎}、{chr:梭闪}的隊伍裡，創作者認為她可以換下任意本性的{chr:菲斯}。以{dupe:2}{chr:菲斯}為 100%，{dupe:6}{chr:菲斯}是 104.05%，{dupe:0}{chr:馨西亚二世} 105.37%、{dupe:1} 112.53%；{chr:菲斯}已是{dupe:6}的話，到{dupe:1}之前提升很小。",
+    "ja": "{dupe:2}の探偵・{chr:汀思黎}・{chr:梭闪}の編成では、どの本性の{chr:菲斯}とも入れ替えてよいと制作者は言う。{dupe:2}の{chr:菲斯}を100%とすると、{dupe:6}の{chr:菲斯}は104.05%、{chr:馨西亚二世}は{dupe:0}で105.37%、{dupe:1}で112.53%。{dupe:6}の{chr:菲斯}がいるなら、{dupe:1}になるまで伸びは小さい。",
+    "ko": "{dupe:2} 탐정, {chr:汀思黎}, {chr:梭闪} 팀에서 제작자는 {chr:菲斯}의 本性과 상관없이 그녀로 바꿔도 된다고 한다. {dupe:2} {chr:菲斯}를 100%로 보면 {dupe:6} {chr:菲斯}는 104.05%, {chr:馨西亚二世}는 {dupe:0}에서 105.37%, {dupe:1}에서 112.53%다. {chr:菲斯}가 {dupe:6}이라면 {dupe:1} 전까지는 향상이 작다."
+   },
+   "at": 142
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "cinderella",
+   "kind": "pull",
+   "at": 218,
+   "text": {
+    "en": "Weighing a {chr:厄什栗} team and a Detective team together, from {dupe:0} {chr:厄什栗} with her signature {term:动机}: for one more five-star the creator pulls {chr:红蔷薇} at {dupe:0}, for two, {chr:红蔷薇} and {dupe:1} for {chr:厄什栗}. {chr:红蔷薇} takes {chr:馨西亚二世}'s place, who replaces {chr:菲斯} beside the Detective. The sheet has each team fight a boss with 2 million HP, without stage buffs.",
+    "zh-tw": "把{chr:厄什栗}隊和偵探隊合起來看，已有{dupe:0}加專屬{term:动机}的{chr:厄什栗}時，創作者認為再投入一個五星最好抽{chr:红蔷薇}本體，投入兩個則是{chr:红蔷薇}本體加{chr:厄什栗}的{dupe:1}。{chr:红蔷薇}換下{chr:馨西亚二世}，{chr:馨西亚二世}再到偵探隊換下{chr:菲斯}。試算假設兩隊各打一個 200 萬血的首領，不計關卡增益。",
+    "ja": "{chr:厄什栗}と探偵の2編成を合わせて考え、{dupe:0}で専用{term:动机}持ちの{chr:厄什栗}がいる場合、制作者は星5をあと1つなら{dupe:0}の{chr:红蔷薇}、2つなら{chr:红蔷薇}と{chr:厄什栗}の{dupe:1}を勧める。{chr:红蔷薇}が{chr:馨西亚二世}と入れ替わり、{chr:馨西亚二世}は探偵の編成で{chr:菲斯}と入れ替わる。両編成がHP200万のボスを1体ずつ倒す想定で、ステージのバフは含まない。",
+    "ko": "{chr:厄什栗} 팀과 탐정 팀을 함께 볼 때, {dupe:0}에 전용 {term:动机}를 갖춘 {chr:厄什栗}가 있다면 제작자는 5성 하나를 더 뽑을 경우 {dupe:0} {chr:红蔷薇}, 둘이면 {chr:红蔷薇}와 {chr:厄什栗}의 {dupe:1}을 권한다. {chr:红蔷薇}가 {chr:馨西亚二世}를 대신하고, {chr:馨西亚二世}는 탐정 팀에서 {chr:菲斯}를 대신한다. 두 팀이 각각 HP 200만 보스를 잡는다고 가정하며 스테이지 버프는 제외했다."
+   }
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "detective",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "en": "The creator advises against {suit:火与烬} on the Detective: its 48% crit damage lasts only 20 seconds after {term:绝技}. In the creator's calculation a purple piece with 12% {el:重力} damage gives the team 650,900 damage, {suit:火与烬} about 630,000.",
+    "zh-tw": "創作者不建議偵探穿{suit:火与烬}：48% 暴擊傷害要開{term:绝技}後才有，只持續 20 秒。創作者算出，就算只用 12% {el:重力}傷害的紫色單件，整隊也有 65.09 萬傷害，換成{suit:火与烬}約 63 萬。",
+    "ja": "制作者は探偵に{suit:火与烬}を勧めない。会心ダメージ48%は{term:绝技}の後20秒しか続かないため。制作者の計算では、{el:重力}ダメージ12%の紫装備1つでも編成ダメージは65.09万、{suit:火与烬}では約63万。",
+    "ko": "제작자는 탐정에게 {suit:火与烬}를 권하지 않는다. 치명타 피해 48%가 {term:绝技} 뒤 20초만 유지되기 때문이다. 제작자의 계산으로는 {el:重力} 피해 12%짜리 보라색 장비 하나만으로도 팀 피해가 65.09만, {suit:火与烬}는 약 63만이다."
+   },
+   "reply": "328131478896"
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "cinderella",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "en": "Asked whether {chr:红蔷薇} should replace {chr:考狄莱} instead of {chr:馨西亚二世}, the creator advised against it: damage in a single loop is higher, but once the rotation runs past 35 seconds, DPS falls below the usual 30-second loop in which she replaces {chr:馨西亚二世}.",
+    "zh-tw": "被問到{chr:红蔷薇}能否改換下{chr:考狄莱}而不是{chr:馨西亚二世}，創作者不建議：單輪循環傷害確實更高，但手法一旦超過 35 秒，DPS 就不如換下{chr:馨西亚二世}的 30 秒循環。",
+    "ja": "{chr:红蔷薇}を{chr:馨西亚二世}ではなく{chr:考狄莱}と入れ替えてはどうかと聞かれ、制作者は勧めないと答えた。1周のダメージは上がるが、35秒を超えると、{chr:馨西亚二世}と入れ替える通常の30秒ループよりDPSが下がるため。",
+    "ko": "{chr:红蔷薇}를 {chr:馨西亚二世} 대신 {chr:考狄莱}와 바꾸면 어떠냐는 질문에 제작자는 권하지 않는다고 답했다. 한 사이클 피해는 더 높지만 35초를 넘기면 {chr:馨西亚二世}와 바꾸는 일반적인 30초 루프보다 DPS가 낮아진다."
+   },
+   "reply": "328130754160"
+  },
+  {
+   "source": "hunao-cynthia-detective",
+   "subject": "cynthia-ii",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "en": "The creator does not expect her to replace {chr:汀思黎} beside the Detective, though it was not calculated: in the usual team {chr:汀思黎} deals 28.61% of the damage, the Detective 68.3%.",
+    "zh-tw": "創作者認為她在偵探隊換不下{chr:汀思黎}，不過沒有實際拉表：傳統配隊裡{chr:汀思黎}的輸出占 28.61%，偵探占 68.3%。",
+    "ja": "探偵の編成で{chr:汀思黎}と入れ替えるのは無理だと制作者は見る。ただし計算はしていない。通常の編成では{chr:汀思黎}がダメージの28.61%、探偵が68.3%を占める。",
+    "ko": "제작자는 탐정 팀에서 그녀가 {chr:汀思黎}를 대신하기는 어렵다고 보지만, 직접 계산하지는 않았다. 일반적인 팀에서 {chr:汀思黎}가 피해의 28.61%, 탐정이 68.3%를 차지한다."
+   },
+   "reply": "328105657648"
   }
  ]
 }

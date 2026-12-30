@@ -1,13 +1,13 @@
 ---
 title: "Susan guide"
-description: "Player advice on Susan from 18 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Susan from 19 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "梭閃攻略"
   - "梭闪攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "Version 1.0; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 南边道友TEIO, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 19 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 南边道友TEIO, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -46,6 +46,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -193,6 +195,14 @@ sources:
 | Catalyst | Asphaltnium, Fluorescent Uranium, Lotus Agate |
 | Epiphanies | 神父与面包贼, 少年的烦恼 |
 | Note | In the Detective's 26-second team. Once she has 1,200 ATK, the creator suggests considering 少年的烦恼, which adds 1.34% to the team's total damage. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
+| Main stats | 先整备 头部（固定攻击）；缺效率时副武器 |
+| Substats | 先留 攻击力百分比、绝技准备效率；其次 蓄力攻击伤害、全技能等级 |
+| Note | The creator's example with five-star gear at its initial stats: 100% base, 21% from the Epiphany and 22.5% from the secondary weapon make 143.5% 绝技准备效率, past the 125% the set needs. Once there, add ATK. |
 
 ## Teams and rotations
 

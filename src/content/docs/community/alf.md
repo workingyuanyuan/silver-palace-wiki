@@ -1,12 +1,12 @@
 ---
 title: "Alf guide"
-description: "Player advice on Alf from 18 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Alf from 21 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "阿芙攻略"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "Version 1.0; 18 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵, I啊对对对I, QuichilOvO (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 21 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵, 阿B老师258, I啊对对对I, QuichilOvO, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -39,12 +39,18 @@ sources:
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
   - title: "【白银之城】全网最高dps循环？阿芙38s21铲2大轴教学，比肩冒烟厄。 (Bilibili, QuichilOvO, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1QB1fznEen/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -218,6 +224,10 @@ sources:
 | Tip | In the pinned comment the creator calls The Ordinance Mystery close to a must for [Alf](/characters/alf/): it is clearly ahead of the next choice on paper, and since her effect hits only once, a high Resonance CRIT multiplier easily beats the calculated average in real fights with one extra CRIT. |
 | Tip | The creator replied that To Serve and Protect does not suit [Alf](/characters/alf/) even with that Motive: the stats on its pieces give Fulmen DMG, which she cannot use. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | With The Curiosity Mystery, the creator sees no hurry to exchange for The Peter Pan Mystery: its Skill damage bonus does not raise [Alf](/characters/alf/)'s Ignis Resonance burst, while the Ignis damage of The Curiosity Mystery does. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Ordinance Mystery |
@@ -232,6 +242,14 @@ sources:
 | Gear set | Illusion of Life, To Serve and Protect |
 | Epiphanies | 直到死亡分离我们 |
 | Note | On the creator's chart To Serve and Protect is only a stopgap while Resonance CRIT Rate is short; a finished build with Illusion of Life is about 10% ahead. The Motive is Rex's, borrowed. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Illusion of Life |
+| Epiphanies | 直到死亡分离我们 |
+| Main stats | 先整备 项链（攻击%）、饰品（谐振暴伤） |
+| Substats | 先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级 |
+| Note | For her Ignis Resonance build. Consider normal crit rate and crit damage only when you rely on the direct damage of her shots. The Epiphany stacks per Skill use: a shot that shows several numbers counts once. |
 
 ## Teams and rotations
 
@@ -330,6 +348,20 @@ sources:
 | Note | The creator presents it as a team of three free characters to spare resources. A fourth such as Firtho or Feys helps when the Ultimate charge falls short. Catalyst on the chart: Cordelia Wolframite and Lotus Agate, Cynthia II Asphaltnium and Fluorescent Uranium. |
 | Rotation | hold Skill → Dodge → Charged Skill → Ultimate → Charged Skill (Slide six times (hold Skill, dodge at once) before the first charged skill. Do not open with Ultimate; use it to cut the recovery); Cynthia II: Skill → Ultimate → hold basic attack (Switch out as the hold begins, without waiting for the hit); Cordelia: Ultimate → hold basic attack (Switch out once the charge starts); basic attack string → hold Skill → Dodge → Charged Skill (Attack until the gauge is refilled, then slide six times); Cynthia II: Skill (It need not hit; it times the return so that Alf enters with Tactical Assault); Tactical Assault → hold Skill → Dodge → Charged Skill (Six slides again); Cordelia: Skill → Standard Attack → Parry → Standard Attack (No need to finish the string: return to Alf as soon as the Reactor is full and start over). The creator's principle is to give Alf as much Reactor energy as possible, and every Execution as well. |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Reason | The creator scores [Cynthia II](/characters/cynthia-ii/) 118 and 本性 2 [Gucia](/characters/gucia/) 119 as the second member of [Alf](/characters/alf/)'s team, almost the same, and picks [Gucia](/characters/gucia/) because the [Cinderella](/characters/cinderella/) team needs [Cynthia II](/characters/cynthia-ii/). |
+| Tip | When fielding both teams, the creator gives [Gratia](/characters/gratia/) and [Cordelia](/characters/cordelia/) to [Cinderella](/characters/cinderella/), 本性 2 [Firtho](/characters/firtho/) and [Gucia](/characters/gucia/) to [Alf](/characters/alf/). Each team's score drops from 100 and 119: to 97 and 113 if [Gratia](/characters/gratia/) and [Firtho](/characters/firtho/) swap, to 88 and 100 if [Cordelia](/characters/cordelia/) goes to [Alf](/characters/alf/) and [Tinsley](/characters/tinsley/) fills in, her own damage not counted. |
+
+### Alf team after the December 24 update
+
+|  | 阿B老师258 (2026-12-26) |
+| --- | --- |
+| Members | [Alf](/characters/alf/) + [Gucia](/characters/gucia/) or [Cordelia](/characters/cordelia/) + [Morgane](/characters/morgane/) or [Cynthia II](/characters/cynthia-ii/) + [Firtho](/characters/firtho/) or [Gratia](/characters/gratia/) |
+| Note | The creator scores the full team, with 本性 2 Gucia and 本性 2 Firtho, 119. Without Firtho at 本性 2, Gratia gives 113; without Morgane, Cynthia II 106; without Gucia, Cordelia 100. Score of a single Ignis Resonance hit, not DPS; medium to high investment with four-piece sets and Epiphanies, no stage buffs. |
+| Opening, about 8 seconds | Gucia: Ultimate; Morgane: Skill (Switch as soon as the beam starts; it keeps firing); Firtho: hold Skill → Ultimate → Standard Attack (Fills the Reactor); Tactical Assault entry (Touch and leave); Morgane: hold basic attack → Ultimate; Ultimate → hold basic attack → Skill ×6 → hold basic attack. The creator arranged it from the measured length of each part; the whole order had not been tried in a real fight. |
+| Loop, 12 seconds | Gucia: Tactical Assault entry → hold basic attack → hold Skill (About 4 seconds; leave once the Reactor is full); Tactical Assault entry → Skill ×6 → hold basic attack (About 8 seconds, six slides and one spray; add Execution and Ultimate whenever available). After two loops, bring in Morgane and Firtho once more, since their bonuses last 50 seconds. |
+
 |  | [QuichilOvO](https://www.bilibili.com/video/BV1QB1fznEen/) (2026-12-28) |
 | --- | --- |
 | Reason | Asked about [Firtho](/characters/firtho/) in [Gratia](/characters/gratia/)'s place, the creator replied that it does not matter in a short rotation but hardly works in this long one, where using Ultimate twice leaves the energy just enough: [Firtho](/characters/firtho/)'s passive gives 15 less charge, and [Gratia](/characters/gratia/)'s gear set charges as well. With [Firtho](/characters/firtho/), drop to one Ultimate or use the second when it is ready. |
@@ -383,3 +415,7 @@ sources:
 | Tip | The creator calls the endless slide her best play: hold Skill, tap dodge at once to cut the shot, and repeat. Since she is dodging almost throughout, she is nearly always invulnerable. |
 | Tip | The creator warns of two details: constant dodging drains stamina fast, and the long recovery after her charged Skill cannot be dodged out of, so cut it with Ultimate or by switching characters. |
 | Tip | Asked about playing her in simplified mode, the creator called the gap to the slide enormous: with it, she plays like a 6★. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Tip | [Alf](/characters/alf/) freezes for a moment after her spray. The creator found that dodging does not cancel it and switching has to wait, but Ultimate or Execution cuts the recovery at once. |

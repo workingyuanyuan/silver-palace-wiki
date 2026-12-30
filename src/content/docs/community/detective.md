@@ -1,13 +1,13 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 31 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 31 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 葫闹, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -60,12 +60,18 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清 (Bilibili, 漫语-倾心, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！ (Bilibili, 葫闹, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
   - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1NY2FzCE5o/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -316,6 +322,41 @@ sources:
 | Reason | The reason given for the three pieces: part of the four-piece bonus of Queen's Divine Right needs more than 50% CRIT Rate, which is hard to reach; by the creator's calculation the swap comes out ahead. |
 | Tip | To keep 莫戈街惨案 up, the creator replied, make sure the Detective keeps entering with Tactical Assault, for example by filling the Reactor with [Susan](/characters/susan/) and switching over. |
 
+| Item | Gain: [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| The Peter Pan Mystery | 109.80%–110.04% |
+| Measured against | The Detective's direct damage in one rotation at refinement 1, against The Lucidity Mystery at refinement 5 = 100%; level 80, 本性 2, a full Ultimate, without counting the Skill damage bonus after Tactical Assault |
+
+|  | 黑礼服え (2026-12-23) |
+| --- | --- |
+| Tip | With The Doppelganger Mystery the creator tells Detective players to skip the exchange, since it is stronger than The Peter Pan Mystery; if you use The Lucidity Mystery, The Peter Pan Mystery is worth considering. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| Motive | The Doppelganger Mystery |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 最后一叶 |
+| Substats | 全技能等级+3、技能等级+3、暴击率、暴击伤害 |
+| Note | The creator wears three pieces plus a loose crit rate accessory. Counting that as 100%, the full four-piece set gives 97.69%, or 84.75% if crit rate falls short of the set's 50% condition. ATK% instead of Skill level is only slightly worse, not worth re-rolling. |
+
+| Item | Gain: 葫闹 (2026-12-25) |
+| --- | --- |
+| The Peter Pan Mystery | 90.15% |
+| The Hunted Hunter Mystery | 87.44% |
+| The Hatching Fledgling Mystery | 85.11% |
+| Measured against | Team damage with the Detective at refinement 1, against The Doppelganger Mystery at refinement 1 = 100%; 本性 2 Detective, 本性 0 Tinsley, 本性 2 Feys and 本性 2 Susan, level 80 fully built, enemy level 110 |
+
+| Item | Gain: 葫闹 (2026-12-25) |
+| --- | --- |
+| The Lucidity Mystery | 83.32% |
+| The Coin Mystery | 80.75% |
+| Measured against | Team damage with the Detective at refinement 5, against The Doppelganger Mystery at refinement 1 = 100%; 本性 2 Detective, 本性 0 Tinsley, 本性 2 Feys and 本性 2 Susan, level 80 fully built, enemy level 110 |
+
+|  | 葫闹 (2026-12-25) |
+| --- | --- |
+| Tip | In every team the creator calculated, 最后一叶 beats 莫戈街惨案: with [Tinsley](/characters/tinsley/), [Feys](/characters/feys/) and [Susan](/characters/susan/), the table puts the latter at 93.27% of the former. |
+| Tip | The creator advises against Embers and Flame on the Detective: its 48% crit damage lasts only 20 seconds after Ultimate. In the creator's calculation a purple piece with 12% Gravitas damage gives the team 650,900 damage, Embers and Flame about 630,000. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Doppelganger Mystery |
@@ -353,6 +394,18 @@ sources:
 |  | 银城攻略事务所 (2026-12-28) |
 | --- | --- |
 | Tip | Asked whether to wear the set rather than loose CRIT Rate pieces, the creator confirmed the set. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Queen's Divine Right |
+| Epiphanies | 莫戈街惨案, 最后一叶 |
+| Main stats | 先整备 副武器（重力伤害）、项链（攻击%） |
+| Substats | 先留 暴击率、暴击伤害；其次 全技能等级、攻击力百分比 |
+| Note | 莫戈街惨案 is for switching in often with Tactical Assault. To land one heavy shot on a stunned enemy, the creator changes to 最后一叶: hit with Skill first, then fire at the same enemy within 8 seconds. Crit rate must be above 50%, not exactly 50%, for the set's extra 12% damage. |
+
+|  | 漫语-倾心 (2026-12-29) |
+| --- | --- |
+| Tip | Asked how to pass 50% crit rate with Queen's Divine Right, the creator replied that maxed substats give 40.8%, the base 5% and the two talent nodes at levels 75 and 80 another 3.6% each, 53% in all. Falling short early on is normal; the set's 15% Skill damage is enough until then. |
 
 ## Teams and rotations
 

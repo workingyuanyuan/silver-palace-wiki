@@ -1,12 +1,12 @@
 ---
 title: "Gucia guide"
-description: "Player advice on Gucia from 12 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Gucia from 15 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "古科攻略"
   - "グシア攻略"
   - "구시아 공략"
-appliesTo: "Version 1.0; 12 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0; 15 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 南边道友TEIO, 黑礼服え, 阿B老师258, 卡比恶灵, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -31,8 +31,14 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -74,6 +80,10 @@ sources:
 | --- | --- |
 | Reason | The creator replied that [Gucia](/characters/gucia/), left off the chart, is a dedicated support for [Tinsley](/characters/tinsley/). |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Reason | The creator has [Gucia](/characters/gucia/) take over filling the Reactor, since [Firtho](/characters/firtho/)'s quick charge at the start was fixed on December 24: she fills it once in about 4.5 seconds, so the next character enters with Tactical Assault. |
+
 ## Level, skills and copies
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -100,6 +110,11 @@ sources:
 |  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
 | --- | --- |
 | 本性 | 本性 5 |
+
+| Item | Gain: [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 本性 1 | Chance of a ×5 or higher Ignis Resonance hit: 13% → 21.5% |
+| Measured against | In Alf's team; 97.2% Resonance crit rate and fully geared supports |
 
 ## Motives and gear
 
@@ -150,6 +165,16 @@ sources:
 | Epiphanies | 变虫记 |
 | Note | For Gucia as a support beside slide-style Alf. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | The creator lists The Snow White Mystery as an option for [Gucia](/characters/gucia/) too. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Gear set | Séance Whispers |
+| Epiphanies | 变虫记 |
+| Note | Support in Alf's team. The video gave her Born With a Silver Spoon; the creator corrected the set in a reply, but fears that without it she may be slow to charge Ultimate. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Ivory Tower Mystery |
@@ -157,6 +182,14 @@ sources:
 | Epiphanies | 变虫记 |
 | Substats | 缺大招补效率；补伤害可留全技能等级 |
 | Note | The creator lists this for a Alba Resonance team, where holding Skill makes enemies take more Alba damage. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Séance Whispers, The Pre-Argent Light |
+| Epiphanies | 变虫记 |
+| Main stats | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| Substats | 先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级 |
+| Note | The second set is for direct-damage teams. The creator holds Skill once her 学术热忱 is full, and has Tinsley attack the enemy it hit. |
 
 ## Teams and rotations
 
