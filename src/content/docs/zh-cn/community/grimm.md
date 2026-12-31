@@ -1,11 +1,11 @@
 ---
 title: "格林攻略"
-description: "17 份 Bilibili 玩家攻略对格林的建议：评价、养成、动机与装备、配队、操作。"
+description: "19 份 Bilibili 玩家攻略对格林的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Grimm guide"
   - "グリム攻略"
   - "그림 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、长风ei、卡比恶灵、I啊对对对I、漫语-倾心的 17 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30、2026-12-31 读取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、长风ei、卡比恶灵、I啊对对对I、漫语-倾心的 19 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30、2026-12-31 读取）"
 lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
@@ -35,6 +35,10 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili，长风ei，2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
@@ -54,6 +58,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T1（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |

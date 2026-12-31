@@ -1,11 +1,11 @@
 ---
 title: "신데렐라 공략"
-description: "Bilibili 플레이어 공략 31건의 신데렐라 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 34건의 신데렐라 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Cinderella guide"
   - "灰姑娘攻略"
   - "シンデレラ攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心의 공략 31건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 银城攻略事务所, 卡比恶灵, 艾莱-Aileseryas, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心의 공략 34건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
 lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 春风满马 2026-12-12, 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 打游戏的老二 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 午觉已到 2026-12-12, 小琨爱小蛊 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
@@ -53,10 +53,14 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
@@ -69,6 +73,8 @@ sources:
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -82,6 +88,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -163,6 +171,10 @@ sources:
 | 이유 | 제작자에 따르면 그녀는 단독 本性 0에서도 한 로테이션의 총 피해가 출시 시점의 모든 딜러를 크게 앞서며, 콤보 중 무적 구간도 여러 번 있다. 제작자는 그녀를 출시 환경의 '휠체어(쉬운 캐리)' 그 자체라고 부른다. |
 | 팁 | 영상에 나온 졸업 세팅으로 제작자의 本性 0 단독 한 로테이션 총 피해는 692,368이며, 제작자는 메인 딜러 중 거의 독보적으로 앞선다고 본다. 그 대부분은 처형과 스킬 피해가 차지한다. |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 이유 | 제작자가 T0로 둔 이유는 화력, 손맛, 조작 난도가 모두 뛰어나기 때문이다. 레벨 60, 本性 0에 전용 동기면 깨달음을 맞추지 않아도 10층 후반을 거의 혼자서 2분 30초 안에 깬다고 한다. |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
 | --- | --- |
 | 이유 | 제작자는 [신데렐라](/ko/characters/cinderella/)를 이론상 순간 화력이 게임에서 가장 높고 DPS도 크게 앞서는 직접 피해 딜러로 평가한다. 필드 생존력이 좋고 스킬 범위가 넓어 초반도 편하다고 한다. |
@@ -170,6 +182,12 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | 이유 | 제작자는 전용 서포터 [붉은 장미](/ko/characters/red-rose/) 없이도 종합 성능이 확실한 T0이고 조작도 쉽다고 평가한다. 단점은 성능의 일부가 전용 동기에 달려 있다는 점이다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 이유 | 5성이 本性 0에 전용 동기일 때, 시작과 2루프(약 90초)의 팀 DPS로 매긴 제작자의 순위에서 출시된 팀 1위는 [신데렐라](/ko/characters/cinderella/), [틴슬리](/ko/characters/tinsley/), [신시아 2세](/ko/characters/cynthia-ii/), [퍼소](/ko/characters/firtho/)로 46,566이다. [틴슬리](/ko/characters/tinsley/)와 [퍼소](/ko/characters/firtho/)를 [코델리아](/ko/characters/cordelia/)와 [그라티아](/ko/characters/gratia/)로 바꾸면 45,814다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다. |
+| 이유 | [붉은 장미](/ko/characters/red-rose/) 출시 전에 제작자는 [신데렐라](/ko/characters/cinderella/), [코델리아](/ko/characters/cordelia/), [붉은 장미](/ko/characters/red-rose/), [퍼소](/ko/characters/firtho/)의 DPS를 66,508, [코델리아](/ko/characters/cordelia/) 대신 [신시아 2세](/ko/characters/cynthia-ii/)를 넣으면 65,387로 예측했다(5성은 모두 本性 0에 전용 동기). 그래서 [붉은 장미](/ko/characters/red-rose/)를 적어도 한 명은 뽑으라고 적극 권한다. |
+| 이유 | 전원 本性 6에 동기 공명도 최대일 때, 제작자의 계산에서 출시된 팀 가운데 [신데렐라](/ko/characters/cinderella/) 팀 셋이 나머지를 크게 앞서며 최고는 [코델리아](/ko/characters/cordelia/), [신시아 2세](/ko/characters/cynthia-ii/), [그라티아](/ko/characters/gratia/)와 함께한 147,156 DPS다. [신데렐라](/ko/characters/cinderella/)는 本性으로 오르는 폭이 너무 크고 [틴슬리](/ko/characters/tinsley/)는 버프를 주지 않으므로, [틴슬리](/ko/characters/tinsley/)는 더 이상 최적의 짝이 아니다. |
 
 ## 뽑기
 

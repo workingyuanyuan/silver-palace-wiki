@@ -1,12 +1,12 @@
 ---
 title: "Detective guide"
-description: "Player advice on Detective from 31 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Detective from 34 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "偵探攻略"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "Version 1.0; 31 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 葫闹, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+appliesTo: "Version 1.0; 34 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 钓钩钧XJ, 绝不是dd, 梦轩dada, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 钻石蘑菇Yume, 南边道友TEIO, 松鼠游戏小屋, 卡比恶灵, 漫语-倾心, 艾莱-Aileseryas, 葫闹, 长风ei, 银城攻略事务所 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银之城】主角雾宁/海基保姆级攻略——技能核心|启示|套装|合轴|实战|全面解析 (Bilibili, 松鼠游戏小屋, 2026-12-21)"
@@ -60,6 +62,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清 (Bilibili, 漫语-倾心, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！ (Bilibili, 葫闹, 2026-12-25)"
@@ -68,6 +72,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1NY2FzCE5o/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
@@ -83,6 +89,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5, T0 (本性 6) | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -143,6 +151,14 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Reason | The creator says [Detective (The Raven's Claws)](/characters/detective/), the protagonist every player has, mainly loops a held Skill into her Ultimate, fits a first team for early progress and a second team in the abyss, and is middling among the main DPS available at launch. |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| Reason | The creator finds the Detective's damage unusually high: without farming Epiphanies and with a random gear set, the Detective clears the first half of level 10 almost alone in about three and a half minutes. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| Reason | With [Tinsley](/characters/tinsley/), [Susan](/characters/susan/) and [Cynthia II](/characters/cynthia-ii/), the Detective has the highest opening burst of the creator's released teams, 50,520 DPS in the first 26 seconds, but drops to 43,003 over three rotations. [Feys](/characters/feys/) in place of [Cynthia II](/characters/cynthia-ii/) starts at 37,381 and averages 40,725. The Detective is at 本性 2, 5-stars at 本性 0 with signature Motive. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs. |
 
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
 | --- | --- |
@@ -591,6 +607,13 @@ sources:
 | Note | The creator advises against Tinsley here because she makes the rotation far more fiddly, and leaves her to the Cinderella team. On the chart: Firtho The Resurrection Mystery, Hippocratic Oath, 亡者归途; Cordelia The Prosperity Mystery, Cogs of the City, 苏生的怪物; Susan The Resurrection Mystery and, as stopgaps, 神父与面包贼 and any set. |
 | Opening, once | Ultimate → Charged Attack (Switch during the Charged Attack); Cordelia: Skill (Switch as you press it); Firtho: hold Skill → Ultimate (Release the hold at once. For the lazy opening on the chart, go straight from the Detective's Ultimate to Firtho and tap Skill three times); Susan: Tactical Assault → Skill → hold Skill → Ultimate (Enter on a full Reactor, then go back to the Detective) |
 | Loop | Skill ×2 → Standard Attack → Skill → hold Skill → Ultimate (Play Skill, Skill, Standard Attack, Skill twice, then hold Skill; do all that twice, then the four-input string once more, one Standard Attack and Ultimate. Use Ultimate the moment it is ready, without finishing the string); Firtho: Tactical Assault → hold Skill → Ultimate (Release the hold at once; use Ultimate if it is ready); Return on a full Reactor and repeat the same string; Susan: Tactical Assault → Skill → hold Skill → Ultimate (Then back to the Detective on a full Reactor). Slip Cordelia in while the Detective reloads after a Tactical Assault entry: Ultimate if ready, else one Skill, then straight out. Do not bring her in with Tactical Assault, and skip her when the enemy is already broken. |
+
+### Second team beside Cinderella
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Members | [Detective (The Raven's Claws)](/characters/detective/) + [Cordelia](/characters/cordelia/) + [Susan](/characters/susan/) + [Firtho](/characters/firtho/) |
+| Note | For the abyss stages (深渊), which take two teams; the creator's first team is Cinderella, Tinsley, Cynthia II and Gratia. |
 
 ### Detective, 26-second loop
 

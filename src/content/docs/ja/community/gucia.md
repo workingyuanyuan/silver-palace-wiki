@@ -1,11 +1,11 @@
 ---
 title: "グシア攻略"
-description: "Bilibiliのプレイヤー攻略 15 件によるグシアへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 18 件によるグシアへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Gucia guide"
   - "古科攻略"
   - "구시아 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、黑礼服え、阿B老师258、卡比恶灵、漫语-倾心の攻略 15 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-31 確認）"
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、钻石蘑菇Yume、艾莱-Aileseryas、黑礼服え、阿B老师258、卡比恶灵、漫语-倾心の攻略 18 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-31 確認）"
 lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
@@ -31,10 +31,16 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili、南边道友TEIO、2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili、黑礼服え、2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili、阿B老师258、2026-12-26）"
     url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！（Bilibili、阿B老师258、2026-12-27）"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
@@ -50,6 +56,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T2 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T2 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T1（本性6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -232,3 +240,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | コツ | 通常攻撃で画面の小瓶を溜め（空振りでも溜まる）、スキル短押しで確定させ、溜まったらチャージ攻撃。ゲージが満タンになったらスキル長押しで純化ダメージ10%増加のデバフを付与する。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 理由 | 制作者は当初ループ中のリアクター溜めを[モルガーヌ](/ja/characters/morgane/)に任せたが、1回で共有スタミナの4割を使い、[フウ](/ja/characters/alf/)が回避できなくなった。[グシア](/ja/characters/gucia/)に替えると、彼女は回避しないので、4秒強で37%から86%まで戻る。 |

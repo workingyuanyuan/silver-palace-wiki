@@ -1,11 +1,11 @@
 ---
 title: "Firtho guide"
-description: "Player advice on Firtho from 22 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Firtho from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "法索攻略"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "Version 1.0; 22 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei, 阿B老师258 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-31)"
+appliesTo: "Version 1.0; 25 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 钻石蘑菇Yume, 卡比恶灵, 艾莱-Aileseryas, 长风ei, 阿B老师258 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server)."
 sources:
@@ -43,12 +43,18 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析 (Bilibili, 漫语-倾心, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1ZpmZzbEWT/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！ (Bilibili, 阿B老师258, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
@@ -64,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0.5 (本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -297,6 +305,10 @@ sources:
 | --- | --- |
 | Reason | The creator says she suits every teammate, above all main DPS such as the Detective and [Alf](/characters/alf/) who keep needing Reactor energy to enter with Tactical Assault. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | If your first team already uses [Gratia](/characters/gratia/), the creator has [Firtho](/characters/firtho/) heal the second. |
+
 ## How to play
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -334,3 +346,11 @@ sources:
 | --- | --- |
 | Tip | The creator says you need not hold her Skill to the end: after a Tactical Assault entry, hold it, release at once, use Ultimate if ready and leave. A quick Reactor fill is worth more to the creator than the full ATK buff. |
 | Tip | An advanced trick that the creator credits to 南边道友TEIO: release her held Skill while two teammates are still on the field finishing their moves, then use Ultimate, and the Reactor goes from empty to full in about 2 seconds. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | The creator warns against tapping her Skill when you need healing: a tap uses 6 Special Serum and heals nobody. Wait until 18 are stored, then hold. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| Tip | The creator counts releasing [Firtho](/characters/firtho/)'s held Skill too early as the costliest mistake of the run: it stacked only 4 and 3 times. Holding about a second longer gives all 8 stacks, 12% ATK, and so does being hit once while holding. |

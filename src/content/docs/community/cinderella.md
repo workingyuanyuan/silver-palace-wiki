@@ -1,11 +1,11 @@
 ---
 title: "Cinderella guide"
-description: "Player advice on Cinderella from 31 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cinderella from 34 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "灰姑娘攻略"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "Version 1.0; 31 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+appliesTo: "Version 1.0; 34 guides by 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 银城攻略事务所, 卡比恶灵, 艾莱-Aileseryas, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 午觉已到, 2026-12-12, 小琨爱小蛊, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -53,10 +53,14 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
@@ -69,6 +73,8 @@ sources:
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -82,6 +88,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -163,6 +171,10 @@ sources:
 | Reason | The creator says that at 本性 0, solo, one rotation of hers already deals far more total damage than any other damage dealer at launch, and that her combos hold several invincible stretches; the creator calls her the launch-version carry itself. |
 | Tip | With the end-game loadout shown in the video, the creator's solo dupe-0 rotation deals 692,368 damage, which the creator puts almost a tier ahead of the other main damage dealers; Execution and skill damage make up most of it. |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| Reason | The creator's reason for T0: her damage, feel and ease of play are all excellent. At level 60 and 本性 0 with her signature Motive, before farming Epiphanies, she nearly clears the second half of level 10 alone within two and a half minutes. |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
 | --- | --- |
 | Reason | The creator calls [Cinderella](/characters/cinderella/) the direct-damage character with the highest theoretical burst in the game and a clear DPS lead, and says her survivability and wide area also make the early game comfortable. |
@@ -170,6 +182,12 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | Reason | The creator rates her firmly T0, with simple play, even without [Red Rose](/characters/red-rose/) as a dedicated support; the drawback is that part of her strength sits in her signature Motive. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| Reason | With 本性 0 5-stars on their signature Motive, the creator's ranking of released teams, by DPS over an opening and two loops (about 90 seconds), starts with [Cinderella](/characters/cinderella/), [Tinsley](/characters/tinsley/), [Cynthia II](/characters/cynthia-ii/) and [Firtho](/characters/firtho/) at 46,566. [Cordelia](/characters/cordelia/) and [Gratia](/characters/gratia/) for [Tinsley](/characters/tinsley/) and [Firtho](/characters/firtho/) give 45,814. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs. |
+| Reason | Before [Red Rose](/characters/red-rose/)'s release the creator projected 66,508 DPS for [Cinderella](/characters/cinderella/) with [Cordelia](/characters/cordelia/), [Red Rose](/characters/red-rose/) and [Firtho](/characters/firtho/), and 65,387 with [Cynthia II](/characters/cynthia-ii/) in [Cordelia](/characters/cordelia/)'s place, all 5-stars at 本性 0 with signature Motive. The creator strongly suggests pulling [Red Rose](/characters/red-rose/) at least once. |
+| Reason | With everyone at 本性 6 and Motive at full refinement, the creator puts three [Cinderella](/characters/cinderella/) teams far ahead of the other released teams, the best at 147,156 DPS with [Cordelia](/characters/cordelia/), [Cynthia II](/characters/cynthia-ii/) and [Gratia](/characters/gratia/). [Tinsley](/characters/tinsley/) is no longer the best partner: [Cinderella](/characters/cinderella/) gains too much from her 本性, and [Tinsley](/characters/tinsley/) does not buff her. |
 
 ## Pulls
 

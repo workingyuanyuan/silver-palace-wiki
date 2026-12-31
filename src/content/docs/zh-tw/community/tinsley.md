@@ -1,11 +1,11 @@
 ---
 title: "汀思黎攻略"
-description: "24 份 Bilibili 玩家攻略對汀思黎的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "27 份 Bilibili 玩家攻略對汀思黎的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Tinsley guide"
   - "ティンズリー攻略"
   - "틴슬리 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、艾莱-Aileseryas、卡比恶灵、长风ei、漫语-倾心的 24 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、艾莱-Aileseryas、卡比恶灵、长风ei、葫闹、漫语-倾心的 27 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
 lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -43,18 +43,24 @@ sources:
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili，南边道友TEIO，2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解（Bilibili，艾莱-Aileseryas，2026-12-21）"
     url: https://www.bilibili.com/video/BV17BSAzmEkw/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的（Bilibili，卡比恶灵，2026-12-21）"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！（Bilibili，长风ei，2026-12-28）"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -68,6 +74,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -124,10 +132,9 @@ sources:
 | 理由 | 創作者認為唯一能限制她的只有敵人暈得太快，讓她吃不到擊破增勢的增傷。 |
 | 技巧 | 創作者提到公測所有壓制角色除了[咯噔隊長](/zh-tw/characters/captain-kaboom/)能在本性 2點出聚怪外，功能性上都相差不大，所以壓制角色進隊後對總傷的提升基本就看自己能打多少傷害。按各自的壓制傷害最大化配置，創作者的一輪總傷：[汀思黎](/zh-tw/characters/tinsley/)366,428（14.35秒，每秒25,535），[咯噔隊長](/zh-tw/characters/captain-kaboom/)265,378、[勞倫](/zh-tw/characters/lorin/)259,409、[考狄萊](/zh-tw/characters/cordelia/)221,114（每秒14,743、14,091、13,193）；數據來自創作者體驗服，置頂留言說公測實際傷害會低一些。 |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| 技巧 | 創作者把[汀思黎](/zh-tw/characters/tinsley/)定位為諧振壓制角色：她拿著巨大的武器，手感偏重劍、沒那麼流暢，但削韌幅度非常高。 |
-| 理由 | 創作者的理由是：她有被動反擊的功能，所以即使常規攻擊被打斷，也能打出不俗的傷害和削韌。 |
+| 理由 | 創作者把她排在 T0.5，因為在壓制手裡，她是可以兼當輸出的存在。 |
 
 |  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
 | --- | --- |
@@ -140,6 +147,11 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
 | --- | --- |
 | 理由 | 創作者認為壓制角色當不了隊伍的絕對主C：敵人破防後，壓制角色的傷害反而降低，得由另一名輸出角色補上。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 本性 0加專屬動機時，創作者認為[汀思黎](/zh-tw/characters/tinsley/)在[灰姑娘](/zh-tw/characters/cinderella/)隊的輸出非常可觀，超過[考狄萊](/zh-tw/characters/cordelia/)：占整隊 29.28%，同一位置的[考狄萊](/zh-tw/characters/cordelia/)是 14.55%。 |
+| 理由 | 創作者回覆，[汀思黎](/zh-tw/characters/tinsley/)需要練度，不然不出傷害。 |
 
 ## 抽取
 

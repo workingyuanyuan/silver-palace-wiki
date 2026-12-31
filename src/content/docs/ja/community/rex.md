@@ -1,11 +1,11 @@
 ---
 title: "レックス攻略"
-description: "Bilibiliのプレイヤー攻略 22 件によるレックスへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 25 件によるレックスへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Rex guide"
   - "雷可司攻略"
   - "렉스 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、长风ei、卡比恶灵、I啊对对对I、漫语-倾心の攻略 22 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-29、2026-12-30、2026-12-31 確認）"
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、长风ei、卡比恶灵、葫闹、I啊对对对I、漫语-倾心の攻略 25 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-29、2026-12-30、2026-12-31 確認）"
 lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）、在下油甘 2026-12-12。"
 sources:
@@ -43,12 +43,18 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili、钻石蘑菇Yume、2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili、黑礼服え、2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili、长风ei、2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili、葫闹、2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？（Bilibili、I啊对对对I、2026-12-28）"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
@@ -64,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -120,9 +128,13 @@ sources:
 | 理由 | 制作者は彼を電撃の共振アタッカーと呼び、このゲームの共振は『ゼンレスゾーンゼロ』の異常と考えればよいとしている。 |
 | 理由 | 制作者は、彼の火力は正直高くなく、他の爆発型5つ星アタッカーと比べて数値が低すぎるとする。制作者の全編成テストでは、フル育成の[レックス](/ja/characters/rex/)は[ティンズリー](/ja/characters/tinsley/)の約3/5に相当した。 |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| コツ | 制作者によれば[レックス](/ja/characters/rex/)は恒常キャラで唯一の純アタッカーで、通常攻撃の操作感がとても良く、攻撃頻度が高く、扱いやすい。 |
+| 理由 | 制作者は火力も操作感もとても良いとするが、共振アタッカーなので味方をある程度選ぶ。ときどき[ローレン](/ja/characters/lorin/)を出してスキルを使うと、火力が目に見えて上がるという。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 本性6の[ローレン](/ja/characters/lorin/)・[グリム](/ja/characters/grimm/)・[ファソ](/ja/characters/firtho/)と組む、本性0で専用モーティヴの[レックス](/ja/characters/rex/)は、制作者の表の実装済み編成で下から2番目。開幕と2ループのDPSは39,591で、長期戦でも平凡という。原因は味方の弱さにあるとし、今後の電撃共振の味方に期待している。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。 |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
 | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: "Beginner guide"
-description: "Silver Palace beginner advice from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear."
+description: "Silver Palace beginner advice from 27 Bilibili guides: rating, pulls, level and skills, Motives and gear."
 aliases:
   - "新手攻略"
   - "初心者攻略"
@@ -11,7 +11,7 @@ aliases:
   - "開荒攻略"
   - "开荒攻略"
   - "入坑攻略"
-appliesTo: "Version 1.0; 25 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31)"
+appliesTo: "Version 1.0; 27 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 春风满马, 钓钩钧XJ, 卡特亚, 打游戏的老二, 凉夏喵, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 黑礼服え, 老懂是我了_DongGaming, 棉花大哥哥, 午觉已到, 钻石蘑菇Yume, 艾莱-Aileseryas, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 春风满马, 2026-12-12, 钓钩钧XJ, 2026-12-12 (creator preview server), 卡特亚, 2026-12-12 (creator preview server), 打游戏的老二, 2026-12-12 (creator preview server), 凉夏喵, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -61,6 +61,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
@@ -152,9 +156,13 @@ sources:
 | Tip | Do not spread character levels evenly: the creator maxes the main DPS first, lets the suppressor stay lower and a support lower still, and levels the survival character only if survival falls short, since early resources pay off most on the main DPS. |
 | Tip | The creator's Skill advice: unlock every character's Passive first, then max the damage dealers' damage Skill; early on, when resources are short, the other, less important Skill can stay at level 4, and supports can even skip Skill upgrades. |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) |
 | --- | --- |
-| Tip | The creator advises giving limited resources in the early game, as far as possible, first to the characters with higher damage. |
+| Tip | At launch the creator would raise almost only damage dealers: supports work mainly through their Skill, 本性 and Motive, so their level matters little. After about one version, once accounts are built up, the creator expects suppressors and supports to rank higher. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | With a [Cinderella](/characters/cinderella/) team already built, the creator would raise three 4-stars, starting with whatever is lacking: [Firtho](/characters/firtho/) if your damage dealers keep dying, [Cordelia](/characters/cordelia/) if damage is short and stunning takes too long, [Susan](/characters/susan/) if the Detective is your main DPS. |
 
 ## Motives and gear
 

@@ -1,12 +1,12 @@
 ---
 title: "馨西亚二世攻略"
-description: "26 份 Bilibili 玩家攻略对馨西亚二世的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "28 份 Bilibili 玩家攻略对馨西亚二世的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Cynthia II guide"
   - "馨西亞二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume、漫语-倾心、葫闹、黑礼服え、南边道友TEIO、阿B老师258、长风ei、卡比恶灵的 26 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 读取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume、漫语-倾心、葫闹、黑礼服え、南边道友TEIO、艾莱-Aileseryas、阿B老师258、长风ei、卡比恶灵的 28 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 读取）"
 lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
@@ -50,8 +50,12 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流（Bilibili，黑礼服え，2026-12-17）"
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili，南边道友TEIO，2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili，葫闹，2026-12-25）"
     url: https://www.bilibili.com/video/BV18WSuzHEfx/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
@@ -73,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |

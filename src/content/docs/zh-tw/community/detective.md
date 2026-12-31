@@ -1,12 +1,12 @@
 ---
 title: "偵探攻略"
-description: "31 份 Bilibili 玩家攻略對偵探的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "34 份 Bilibili 玩家攻略對偵探的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Detective guide"
   - "侦探攻略"
   - "探偵攻略"
   - "탐정 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、钓钩钧XJ、绝不是dd、梦轩dada、丸子、在下油甘、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、南边道友TEIO、松鼠游戏小屋、卡比恶灵、漫语-倾心、葫闹、长风ei、银城攻略事务所的 31 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、钓钩钧XJ、绝不是dd、梦轩dada、丸子、在下油甘、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、钻石蘑菇Yume、南边道友TEIO、松鼠游戏小屋、卡比恶灵、漫语-倾心、艾莱-Aileseryas、葫闹、长风ei、银城攻略事务所的 34 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
 lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -52,6 +52,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前（Bilibili，树池来了，2026-12-16）"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili，南边道友TEIO，2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银之城】主角雾宁/海基保姆级攻略——技能核心|启示|套装|合轴|实战|全面解析（Bilibili，松鼠游戏小屋，2026-12-21）"
@@ -60,6 +62,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清（Bilibili，漫语-倾心，2026-12-22）"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili，葫闹，2026-12-25）"
@@ -68,6 +72,8 @@ sources:
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！（Bilibili，长风ei，2026-12-28）"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】侦探养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！（Bilibili，银城攻略事务所，2026-12-28）"
     url: https://www.bilibili.com/video/BV1NY2FzCE5o/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
@@ -83,6 +89,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0.5、T0（本性 6） | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -143,6 +151,14 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | 理由 | 創作者說[偵探（烏鴉的利爪）](/zh-tw/characters/detective/)這位人手一個的主角主要以長按技能銜接絕技來循環打傷害，作為開荒一隊和深淵二隊正好合適，強度在一眾開服主C中屬於中規中矩。 |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 理由 | 創作者認為偵探的輸出異常地高：沒刷啟示、行裝隨便帶一套，也差不多能在三分半左右單通 10 層上半。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 偵探搭配[汀思黎](/zh-tw/characters/tinsley/)、[梭閃](/zh-tw/characters/susan/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)，首輪爆發是創作者榜上已上線隊伍的第一，前 26 秒 DPS 50,520，但三輪平均降到 43,003；[馨西亞二世](/zh-tw/characters/cynthia-ii/)換成[菲斯](/zh-tw/characters/feys/)，首輪 37,381、三輪平均 40,725。偵探為本性 2，五星為本性 0加專屬動機。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。 |
 
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1NY2FzCE5o/) (2026-12-28) |
 | --- | --- |
@@ -591,6 +607,13 @@ sources:
 | 備註 | 創作者不建議在這隊放汀思黎，因為操作會繁瑣許多，讓她跟著灰姑娘走。圖上的配置：法索用死體甦生之謎、醫者的宣誓、「亡者歸途」；考狄萊用繁盛輝光之謎、城市的螺絲、「蘇生的怪物」；梭閃用死體甦生之謎，過渡用「神父與麵包賊」和任意套裝。 |
 | 開局啟動，只做一次 | 絕技 → 蓄力攻擊（蓄力攻擊的同時切人）；考狄萊：技能（按下的同時切人）；法索：長按技能 → 絕技（長按後立刻鬆開。圖上另有擺爛啟動：主角放完絕技直接切法索，短按技能 3 次）；梭閃：奇襲技 → 技能 → 長按技能 → 絕技（反應釜滿了再切入，放完切回主角） |
 | 常駐循環 | 技能 ×2 → 常規攻擊 → 技能 → 長按技能 → 絕技（「技能、技能、常規攻擊、技能」打兩遍後長按技能，整組做兩次；再打一遍四連段，接一次常規攻擊和絕技。絕技一滿就放，不用打完後續）；法索：奇襲技 → 長按技能 → 絕技（長按後立刻鬆開，有絕技就放）；反應釜滿了切回，打同一套連段；梭閃：奇襲技 → 技能 → 長按技能 → 絕技（反應釜滿了再切回主角）。主角以奇襲技進場補子彈時插入考狄萊：有絕技就放，沒有就點一下技能，然後切走。別讓她以奇襲技進場；敵人已破防就跳過。 |
+
+### 搭配灰姑娘隊的第二隊
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 成員 | [偵探（烏鴉的利爪）](/zh-tw/characters/detective/) + [考狄萊](/zh-tw/characters/cordelia/) + [梭閃](/zh-tw/characters/susan/) + [法索](/zh-tw/characters/firtho/) |
+| 備註 | 用於需要兩隊的深淵；創作者的第一隊是灰姑娘、汀思黎、馨西亞二世、庫拉蒂。 |
 
 ### 偵探 26 秒循環隊
 

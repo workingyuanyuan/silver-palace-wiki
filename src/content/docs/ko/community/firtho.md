@@ -1,11 +1,11 @@
 ---
 title: "퍼소 공략"
-description: "Bilibili 플레이어 공략 22건의 퍼소 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 25건의 퍼소 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Firtho guide"
   - "法索攻略"
   - "ファソ攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 卡比恶灵, 长风ei, 阿B老师258의 공략 22건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-31 확인)"
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 梦轩dada, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 漫语-倾心, 钻石蘑菇Yume, 卡比恶灵, 艾莱-Aileseryas, 长风ei, 阿B老师258의 공략 25건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-31 확인)"
 lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 梦轩dada 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
@@ -43,12 +43,18 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析 (Bilibili, 漫语-倾心, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1ZpmZzbEWT/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！ (Bilibili, 阿B老师258, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
@@ -64,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0.5(本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -297,6 +305,10 @@ sources:
 | --- | --- |
 | 이유 | 제작자는 그녀가 모든 팀원과 맞으며, 특히 주인공이나 [알프](/ko/characters/alf/)처럼 리액터 에너지로 거듭 기습기 등장이 필요한 메인 딜러에게 좋다고 한다. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 팁 | 1팀에 이미 [그라티아](/ko/characters/gratia/)가 있으면 제작자는 2팀의 회복을 [퍼소](/ko/characters/firtho/)에게 맡긴다. |
+
 ## 조작
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -334,3 +346,11 @@ sources:
 | --- | --- |
 | 팁 | 제작자는 스킬을 끝까지 모을 필요가 없다고 한다. 기습기로 등장해 길게 눌렀다가 바로 떼고, 필살기가 있으면 쓰고 나간다. 공격력 버프를 다 모으는 것보다 리액터를 빨리 채우는 편이 훨씬 이득이라고 한다. |
 | 팁 | 제작자가 南边道友TEIO의 발견이라고 밝힌 고급 테크닉. 아군 두 명이 필드에 남아 동작을 마치는 동안 스킬을 길게 눌렀다 바로 떼고 필살기를 이으면 리액터가 약 2초 만에 0에서 가득 찬다. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 팁 | 회복이 필요할 때 스킬을 짧게 누르지 말라고 제작자는 주의를 준다. 짧게 누르면 회복은 없고 특제 주사만 6개 쓴다. 18개가 모일 때까지 기다렸다가 길게 누른다. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 팁 | 제작자가 이 판에서 가장 손해였다고 꼽는 실수는 [퍼소](/ko/characters/firtho/)의 긴 스킬을 일찍 뗀 것으로, 4중첩과 3중첩에 그쳤다. 1초쯤 더 누르면 8중첩, 공격력 12%를 모두 받고, 누르는 중에 한 번 맞아도 바로 최대가 된다. |

@@ -1,12 +1,12 @@
 ---
 title: "코델리아 공략"
-description: "Bilibili 플레이어 공략 26건의 코델리아 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 28건의 코델리아 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Cordelia guide"
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵, 漫语-倾心, 阿B老师258, 长风ei의 공략 26건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 钻石蘑菇Yume, 卡比恶灵, 漫语-倾心, 艾莱-Aileseryas, 阿B老师258, 长风ei의 공략 28건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
 lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 梦轩dada 2026-12-12(크리에이터 체험 서버), 叫我棉被 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
@@ -48,10 +48,14 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学 (Bilibili, 漫语-倾心, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1s3URzPEhK/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
@@ -73,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0.5(本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -360,6 +366,11 @@ sources:
 | 전기톱 한 세트 동안 신데렐라 두 번 등장 | 일반적인 공격 ×4(4단의 올려베기 도중 교체); 신데렐라: 스킬(바로 돌아간다); 일반 공격 길게 누르기(누른 채로 교체한 뒤 손을 뗀다); 신데렐라: 필드에 남아 공격을 이어 가고, 그동안 톱날이 마저 공격한다 |
 | 신시아 2세 포함, 기습기 2연속 | 일반적인 공격 ×4(4단의 올려베기 도중 교체); 신데렐라: 스킬; 일반 공격 길게 누르기(이때 리액터가 가득 찬다); 신시아 2세: 기습기로 등장(코델리아의 에너지를 쓴다. 자신의 리액터는 이미 가득 차 있다); 신데렐라: 기습기로 등장. 이 연계는 기습기 2연속 시연이다. 실전에서 신시아 2세의 팀 강화가 걸려 있지 않다면 제작자는 강화 도약 공격을 쓰고 나서 교체한다. 적이 이미 쓰러졌는데 신시아 2세의 리액터가 한참 모자라면 발차기를 기다리지 않고 신데렐라로 교체한다. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 팁 | [틴슬리](/ko/characters/tinsley/)가 있고 한 팀만 쓴다면 [코델리아](/ko/characters/cordelia/)는 나중에 키워도 된다고 제작자는 말한다. 두 팀이 필요한 심연(深渊)에서는 [틴슬리](/ko/characters/tinsley/)를 [신데렐라](/ko/characters/cinderella/)에게 두고, 탐정 팀의 기절은 [코델리아](/ko/characters/cordelia/)에게 맡긴다. |
+| 팁 | 왜 [코델리아](/ko/characters/cordelia/)는 탐정과, [틴슬리](/ko/characters/tinsley/)는 [신데렐라](/ko/characters/cinderella/)와 짝지우느냐는 질문에 제작자는 둘을 서로 바꿔도 된다고 답했다. |
+
 ## 조작
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -413,3 +424,7 @@ sources:
 | 팁 | [코델리아](/ko/characters/cordelia/)의 리액터가 가득하면 같은 타이밍의 교체로 [신데렐라](/ko/characters/cinderella/)가 기습기인 날아차기로 등장한다. 제작자는 착지를 기다리지 않고 바로 [코델리아](/ko/characters/cordelia/)로 돌아와 똑같이 일반 공격을 길게 누른다. 이 발차기는 모아 둔 리액터 에너지를 쓰므로 매번 나오지는 않는다. |
 | 팁 | 제작자가 모든 [코델리아](/ko/characters/cordelia/) 사용자에게 권하는 요령이다. 차지 공격이 시작되면 일반 공격을 누른 채 다음 캐릭터로 교체하고 그다음에 손을 뗀다. 그러면 남은 베기와 날아가는 톱날을 필드 밖에서 마저 끝낸다. 먼저 손을 떼면 끊기기 쉽다. 휴대폰에서는 엄지로 누른 채 다른 손가락으로 초상화를 누른다. |
 | 팁 | 매번 전체 연계를 할 필요는 없다. 적이 곧 그로기에 빠지고 [신데렐라](/ko/characters/cinderella/)의 열에너지와 필살기가 준비됐다면, 제작자는 중간 사격을 생략하고 차지 공격을 시작한 뒤 [신데렐라](/ko/characters/cinderella/)로 교체해 필살기를 쓴다. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 팁 | 체인소 회전수 40이면 차지 공격이 나가지만, 제작자는 80까지 기다리라고 권한다. 2단계 뒤에 톱날이 한 번 더 추격하기 때문이다. 필살기가 딱 80을 채워 주므로 쓴 뒤 바로 일반 공격 4타로 잇고, 길게 눌러 2단계까지 낸다. |

@@ -1,12 +1,12 @@
 ---
 title: "邊沁攻略"
-description: "17 份 Bilibili 玩家攻略對邊沁的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "19 份 Bilibili 玩家攻略對邊沁的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Bentham guide"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、黑礼服え、漫语-倾心、卡比恶灵、I啊对对对I的 17 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30、2026-12-31 讀取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、黑礼服え、漫语-倾心、卡比恶灵、I啊对对对I的 19 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30、2026-12-31 讀取）"
 lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -34,6 +34,10 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略（Bilibili，丸子，2026-12-16）"
     url: https://www.bilibili.com/video/BV1HnmDzmEnX/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战（Bilibili，漫语-倾心，2026-12-24）"
@@ -55,6 +59,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2、T1（本性 6） | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T2 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T1.5（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -93,6 +99,10 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
 | --- | --- |
 | 理由 | 創作者的結論：能玩，但剛需本性；創作者說她是1.0版本五個輸出中傷害最低的，在本性 3以上可堪一用；總覽卡上評為T2。 |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 理由 | 創作者排在 T2 的理由：1.0 版本的凝結輔助不太合適，她自身攻擊範圍較小，又非常吃本性。 |
 
 ## 等級、技能與本性
 

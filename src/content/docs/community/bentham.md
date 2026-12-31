@@ -1,12 +1,12 @@
 ---
 title: "Bentham guide"
-description: "Player advice on Bentham from 17 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Bentham from 19 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "邊沁攻略"
   - "边沁攻略"
   - "ベリンダ攻略"
   - "벤담 공략"
-appliesTo: "Version 1.0; 17 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 黑礼服え, 漫语-倾心, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30, 2026-12-31)"
+appliesTo: "Version 1.0; 19 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 黑礼服え, 漫语-倾心, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -34,6 +34,10 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "白银之城边沁攻略丨开服唯一冰C.第二天白给的坏女人强度如何？【白银之城】边沁手法连段.配队.养成攻略 (Bilibili, 丸子, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1HnmDzmEnX/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】边沁一出「零度」就切人？难怪你踢不出最后一脚！各本性连招与合轴实战 (Bilibili, 漫语-倾心, 2026-12-24)"
@@ -55,6 +59,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2, T1 (本性 6) | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T2 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T1.5 (本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -93,6 +99,10 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1HnmDzmEnX/) (2026-12-16) |
 | --- | --- |
 | Reason | The creator's verdict: she is playable but needs 本性; the creator calls her the lowest-damage of the five damage dealers of version 1.0 and considers her usable from 本性 3; her summary card rates her T2. |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| Reason | The creator's reasons for T2: no Glacies support suits her well in version 1.0, her attack range is small, and she depends heavily on her 本性. |
 
 ## Level, skills and copies
 

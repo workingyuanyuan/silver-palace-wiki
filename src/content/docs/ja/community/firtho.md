@@ -1,11 +1,11 @@
 ---
 title: "ファソ攻略"
-description: "Bilibiliのプレイヤー攻略 22 件によるファソへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 25 件によるファソへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Firtho guide"
   - "法索攻略"
   - "퍼소 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、漫语-倾心、卡比恶灵、长风ei、阿B老师258の攻略 22 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-31 確認）"
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、漫语-倾心、钻石蘑菇Yume、卡比恶灵、艾莱-Aileseryas、长风ei、阿B老师258の攻略 25 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-31 確認）"
 lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
@@ -43,12 +43,18 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析（Bilibili、漫语-倾心、2026-12-18）"
     url: https://www.bilibili.com/video/BV1ZpmZzbEWT/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili、卡比恶灵、2026-12-22）"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili、长风ei、2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili、阿B老师258、2026-12-26）"
     url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！（Bilibili、阿B老师258、2026-12-27）"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
@@ -64,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0.5（本性6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -297,6 +305,10 @@ sources:
 | --- | --- |
 | 理由 | 制作者によれば彼女は誰とでも合い、特に主人公や[フウ](/ja/characters/alf/)のように、リアクターエネルギーを使って何度も奇襲で登場するメインアタッカーに向くという。 |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| コツ | 第1チームで[クラティ](/ja/characters/gratia/)を使っているなら、制作者は第2チームの回復役を[ファソ](/ja/characters/firtho/)に任せる。 |
+
 ## 操作
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -334,3 +346,11 @@ sources:
 | --- | --- |
 | コツ | 制作者によればスキルを最後まで溜める必要はない。奇襲で登場し、長押ししてすぐ離し、必殺技があれば使って交代する。攻撃力バフを溜め切るより、リアクターを素早く満たす方がずっと得だという。 |
 | コツ | 制作者が南边道友TEIOの発見として紹介する上級テクニック。味方2人が場に残って攻撃を続けている間に、スキルを長押ししてすぐ離し、必殺技につなぐと、リアクターが約2秒で0から満タンになる。 |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| コツ | 回復が必要なときにスキルを短押ししないよう制作者は注意する。短押しでは回復せず、特製注射薬を6本使ってしまう。18本溜まるのを待って長押しする。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| コツ | 制作者がこの一戦で最も損したミスとするのは、[ファソ](/ja/characters/firtho/)の長押しスキルを早く離したこと。4層と3層しか溜まらなかった。あと1秒ほど押せば8層、攻撃力12%まで溜まり、長押し中に一度被弾しても一気に最大になる。 |

@@ -1,11 +1,11 @@
 ---
 title: "雷可司攻略"
-description: "22 份 Bilibili 玩家攻略對雷可司的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "25 份 Bilibili 玩家攻略對雷可司的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Rex guide"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、长风ei、卡比恶灵、I啊对对对I、漫语-倾心的 22 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-29、2026-12-30、2026-12-31 讀取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、长风ei、卡比恶灵、葫闹、I啊对对对I、漫语-倾心的 25 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-29、2026-12-30、2026-12-31 讀取）"
 lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
@@ -43,12 +43,18 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili，长风ei，2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？（Bilibili，I啊对对对I，2026-12-28）"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
@@ -64,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -120,9 +128,13 @@ sources:
 | 理由 | 創作者稱他是電激諧振C，並說這遊戲的諧振理解成《絕區零》裡的異常就行。 |
 | 理由 | 創作者認為他輸出平心而論不高，相對其他爆炸型5星C給的數值太低；創作者做全陣容測試時，滿配[雷可司](/zh-tw/characters/rex/)強度相當於3/5個[汀思黎](/zh-tw/characters/tinsley/)。 |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| 技巧 | 創作者說[雷可司](/zh-tw/characters/rex/)是常駐角色中唯一的純輸出角色：常規攻擊手感非常好、攻擊頻率高、上手很簡單。 |
+| 理由 | 創作者認為他的輸出量和手感都非常不錯，但身為諧振輸出，對隊友有一定要求：時不時切[勞倫](/zh-tw/characters/lorin/)出來放個技能，就能顯著提高他的輸出。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 本性 0加專屬動機的[雷可司](/zh-tw/characters/rex/)搭配本性 6的[勞倫](/zh-tw/characters/lorin/)、[格林](/zh-tw/characters/grimm/)、[法索](/zh-tw/characters/firtho/)，在創作者榜上的已上線隊伍中排倒數第二，啟動軸加兩輪循環 DPS 39,591，長線也只是平平無奇。創作者認為歸根結底是隊友太弱，期待後續的電激諧振隊友補強。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。 |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
 | --- | --- |

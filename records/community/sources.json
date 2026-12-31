@@ -941,6 +941,72 @@
    "version": "1.0",
    "conditions": "拉表环境：轮椅轴、我方80级练度全满、敌方110级、没有环境增减益；红蔷薇上线前的测算。",
    "note": "口述「最后一叶」比「莫戈街惨案」强9%到10%，表格为100%对93.27%；记录采用表格数值。"
+  },
+  {
+   "id": "hunao-dps-ranking",
+   "creator": "葫闹",
+   "platform": "Bilibili",
+   "title": "白银之城1.0版本主流体系0+1/6+5输出排行榜",
+   "url": "https://www.bilibili.com/video/BV1bT2WzUEF8/",
+   "published": "2026-12-28",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "拉表环境：我方80级练度全满、敌方110级、谐振抗性100%，没有环境增减益。0+1榜四星默认满本性，侦探2本性；6+5榜角色全满本性，动机满共感。所有队考虑直伤+谐振期望伤害，携带最优配装。排名以启动轴+2循环轴为顺序，不代表短线爆发。",
+   "note": "置顶评论的两张榜单（rpid 328343321776）。红蔷薇的两支队伍是上线前按wiki数据的预测。创作者12月30日回复说正在更新榜单，新版阿芙可能超过0+1灰姑娘。"
+  },
+  {
+   "id": "abilaoshi-alf-gucia",
+   "creator": "阿B老师258",
+   "platform": "Bilibili",
+   "title": "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！",
+   "url": "https://www.bilibili.com/video/BV14F2LzHEAD/",
+   "published": "2026-12-27",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "一把头脑风暴7上的实战录像，没打死首领，不报通关时间；加成按技能说明写，古科1命、2命和摩戈1命的几条没到命座就没有。",
+   "note": "摩戈E接右键来回按的攒釜手法，创作者认为像bug，可能被修；中间循环不靠它。当期深渊增益的部分有时限，未记录。"
+  },
+  {
+   "id": "zuanshimogu-tier-list",
+   "creator": "钻石蘑菇Yume",
+   "platform": "Bilibili",
+   "title": "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！",
+   "url": "https://www.bilibili.com/video/BV1FpUezKEwW/",
+   "published": "2026-12-18",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "开服阶段全角色的强度榜。输出排名更高，是因为开服这个阶段基本上只要练输出就可以了；等到一个版本左右、大家练度都上去的时候，压制角色以及支援角色的排名都会有所上升。",
+   "scale": [
+    "T0",
+    "T0.5",
+    "T1",
+    "T1.5",
+    "T2"
+   ]
+  },
+  {
+   "id": "ailai-four-stars",
+   "creator": "艾莱-Aileseryas",
+   "platform": "Bilibili",
+   "title": "【有哪些四星值得培养？】白银之城60秒",
+   "url": "https://www.bilibili.com/video/BV1vWUXz7EDn/",
+   "published": "2026-12-23",
+   "read": "2026-12-31",
+   "server": "unknown",
+   "version": "1.0",
+   "conditions": "图上标注1.0上半；四星以6+1来看。不同定位的角色分开排榜，基本上以该定位最强的角色为基准来排序（创作者回复）。",
+   "scale": [
+    "T0",
+    "T0.5",
+    "T1",
+    "T1.5",
+    "T2",
+    "何意味"
+   ],
+   "note": "排榜方式见创作者回复 rpid 327913799216。图上最低一级「何意味」没有角色。"
   }
  ]
 }

@@ -1,11 +1,11 @@
 ---
 title: "틴슬리 공략"
-description: "Bilibili 플레이어 공략 24건의 틴슬리 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 27건의 틴슬리 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Tinsley guide"
   - "汀思黎攻略"
   - "ティンズリー攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 艾莱-Aileseryas, 卡比恶灵, 长风ei, 漫语-倾心의 공략 24건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 艾莱-Aileseryas, 卡比恶灵, 长风ei, 葫闹, 漫语-倾心의 공략 27건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
 lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
@@ -43,18 +43,24 @@ sources:
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解 (Bilibili, 艾莱-Aileseryas, 2026-12-21)"
     url: https://www.bilibili.com/video/BV17BSAzmEkw/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -68,6 +74,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -124,10 +132,9 @@ sources:
 | 이유 | 제작자는 그녀를 제한하는 것은 적이 너무 빨리 기절하는 것뿐이며, 그러면 击破增势의 피해 증가를 받지 못한다고 본다. |
 | 팁 | 제작자에 따르면 출시 시점의 제압 캐릭터는 本性 2에서 적을 모으는 [덜커덩 팀장](/ko/characters/captain-kaboom/)을 빼면 기능 차이가 작아, 파티 기여는 대부분 자신의 피해로 정해진다. 각자의 피해 극대화 세팅으로 제작자의 한 로테이션은 그녀가 14.35초에 366,428(초당 25,535), [덜커덩 팀장](/ko/characters/captain-kaboom/) 265,378, [로른](/ko/characters/lorin/) 259,409, [코델리아](/ko/characters/cordelia/) 221,114(초당 14,743·14,091·13,193)이다. 크리에이터 체험 서버 측정치이며, 고정 댓글에 따르면 정식 서비스의 실제 피해는 조금 낮다. |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| 팁 | 제작자는 [틴슬리](/ko/characters/tinsley/)를 공명 제압 캐릭터로 소개한다. 거대한 무기는 대검 같은 손맛이라 덜 매끄럽지만 강인도 감소(削韧) 폭이 매우 크다. |
-| 이유 | 제작자의 이유는 패시브 반격 기능이 있어 일반적인 공격이 끊겨도 괜찮은 피해와 강인도 감소를 낼 수 있다는 것이다. |
+| 이유 | 제작자가 T0.5로 둔 이유는 제압 캐릭터 가운데 딜러까지 겸할 수 있기 때문이다. |
 
 |  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
 | --- | --- |
@@ -140,6 +147,11 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
 | --- | --- |
 | 이유 | 제작자는 브레이커가 팀의 메인 딜러가 될 수 없다고 본다. 적이 브레이크되면 피해가 오히려 줄어 다른 딜러가 이어받아야 하기 때문이다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 이유 | 本性 0에 전용 동기라면 [신데렐라](/ko/characters/cinderella/) 팀에서 [틴슬리](/ko/characters/tinsley/)의 화력이 [코델리아](/ko/characters/cordelia/)를 웃돈다고 제작자는 본다. 팀 전체의 29.28%를 차지하며, 같은 자리의 [코델리아](/ko/characters/cordelia/)는 14.55%다. |
+| 이유 | 제작자는 [틴슬리](/ko/characters/tinsley/)는 육성하지 않으면 피해가 나오지 않는다고 답했다. |
 
 ## 뽑기
 

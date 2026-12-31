@@ -41040,6 +41040,1040 @@
     "ko": "제작자는 탐정 팀에서 그녀가 {chr:汀思黎}를 대신하기는 어렵다고 보지만, 직접 계산하지는 않았다. 일반적인 팀에서 {chr:汀思黎}가 피해의 28.61%, 탐정이 68.3%를 차지한다."
    },
    "reply": "328105657648"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "cinderella",
+   "kind": "tier",
+   "at": 20,
+   "value": "T0"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "detective",
+   "kind": "tier",
+   "at": 20,
+   "value": "T0.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "rex",
+   "kind": "tier",
+   "at": 20,
+   "value": "T0.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "tinsley",
+   "kind": "tier",
+   "at": 20,
+   "value": "T0.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "cynthia-ii",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "gratia",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "feys",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "firtho",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "captain-kaboom",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "cordelia",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "lorin",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "alf",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "grimm",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "susan",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "morgane",
+   "kind": "tier",
+   "at": 20,
+   "value": "T1.5"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "argos",
+   "kind": "tier",
+   "at": 20,
+   "value": "T2"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "gucia",
+   "kind": "tier",
+   "at": 20,
+   "value": "T2"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "skink",
+   "kind": "tier",
+   "at": 20,
+   "value": "T2"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "bentham",
+   "kind": "tier",
+   "at": 20,
+   "value": "T2"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cinderella",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0",
+   "group": "输出"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "detective",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "输出"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "rex",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "输出"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "alf",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "输出",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "bentham",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1.5",
+   "group": "输出",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "tinsley",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0",
+   "group": "压制"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cordelia",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "压制",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "captain-kaboom",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "压制",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "lorin",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "压制",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cynthia-ii",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0",
+   "group": "辅助"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "morgane",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "辅助"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "susan",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "辅助",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "gucia",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "辅助",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "grimm",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "辅助",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "argos",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1.5",
+   "group": "辅助",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "skink",
+   "kind": "tier",
+   "at": 16,
+   "value": "T2",
+   "group": "辅助",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "gratia",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0",
+   "group": "生存"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "firtho",
+   "kind": "tier",
+   "at": 16,
+   "value": "T0.5",
+   "group": "生存",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "feys",
+   "kind": "tier",
+   "at": 16,
+   "value": "T1",
+   "group": "生存",
+   "cond": "{dupe:6}"
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 37,
+   "topic": "role",
+   "text": {
+    "en": "The creator's reason for T0: her damage, feel and ease of play are all excellent. At level 60 and {dupe:0} with her signature {term:动机}, before farming {term:启示}, she nearly clears the second half of level 10 alone within two and a half minutes.",
+    "zh-tw": "創作者排在 T0 的理由：輸出能力、手感和操作簡易程度都十分優秀。60 級、{dupe:0}加專屬{term:动机}，不用刷{term:启示}，就差不多能在兩分半內單通 10 層下半。",
+    "ja": "T0の理由として制作者は、火力・操作感・扱いやすさがどれも優れている点を挙げる。レベル60、{dupe:0}で専用{term:动机}なら、{term:启示}を厳選しなくても10層後半をほぼ単独で2分半以内にクリアできるという。",
+    "ko": "제작자가 T0로 둔 이유는 화력, 손맛, 조작 난도가 모두 뛰어나기 때문이다. 레벨 60, {dupe:0}에 전용 {term:动机}면 {term:启示}를 맞추지 않아도 10층 후반을 거의 혼자서 2분 30초 안에 깬다고 한다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 55,
+   "topic": "role",
+   "text": {
+    "en": "The creator finds the Detective's damage unusually high: without farming {term:启示} and with a random gear set, the Detective clears the first half of level 10 almost alone in about three and a half minutes.",
+    "zh-tw": "創作者認為偵探的輸出異常地高：沒刷{term:启示}、行裝隨便帶一套，也差不多能在三分半左右單通 10 層上半。",
+    "ja": "制作者は探偵の火力が際立って高いとみる。{term:启示}を厳選せず、セットも適当なままで、10層前半をほぼ単独で約3分半でクリアできたという。",
+    "ko": "제작자는 탐정의 화력이 유난히 높다고 본다. {term:启示}를 맞추지 않고 세트도 아무거나 낀 상태로 10층 전반을 거의 혼자서 약 3분 30초에 깬다고 한다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "rex",
+   "kind": "reason",
+   "at": 70,
+   "topic": "role",
+   "text": {
+    "en": "The creator rates both his damage and his feel very good, but as a {term:谐振} damage dealer he asks something of his teammates: bringing in {chr:劳伦} now and then for a {term:技能} raises his output noticeably.",
+    "zh-tw": "創作者認為他的輸出量和手感都非常不錯，但身為{term:谐振}輸出，對隊友有一定要求：時不時切{chr:劳伦}出來放個{term:技能}，就能顯著提高他的輸出。",
+    "ja": "制作者は火力も操作感もとても良いとするが、{term:谐振}アタッカーなので味方をある程度選ぶ。ときどき{chr:劳伦}を出して{term:技能}を使うと、火力が目に見えて上がるという。",
+    "ko": "제작자는 화력과 손맛 모두 아주 좋다고 보지만, {term:谐振} 딜러라 동료를 어느 정도 가린다고 한다. 가끔 {chr:劳伦}을 꺼내 {term:技能}을 쓰면 화력이 눈에 띄게 오른다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 86,
+   "topic": "role",
+   "text": {
+    "en": "The creator puts her at T0.5 because, among the suppressors, she is the one who can double as a damage dealer.",
+    "zh-tw": "創作者把她排在 T0.5，因為在壓制手裡，她是可以兼當輸出的存在。",
+    "ja": "制作者がT0.5とするのは、制圧役の中でアタッカーも兼ねられる存在だから。",
+    "ko": "제작자가 T0.5로 둔 이유는 제압 캐릭터 가운데 딜러까지 겸할 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 126,
+   "topic": "role",
+   "text": {
+    "en": "The creator sees {chr:阿芙} as a lesser stand-in for {chr:厄什栗}. Players saving their pulls at launch need only raise the Detective and {chr:阿芙}, who can each carry a team.",
+    "zh-tw": "創作者把{chr:阿芙}看作{chr:厄什栗}的下位替代。開服想囤抽的玩家，只練偵探和{chr:阿芙}，就能各自撐起一隊。",
+    "ja": "制作者は{chr:阿芙}を{chr:厄什栗}の下位互換とみる。リリース時にガチャを温存したいなら、探偵と{chr:阿芙}だけ育てれば、それぞれが1チームを支えられるという。",
+    "ko": "제작자는 {chr:阿芙}를 {chr:厄什栗}의 하위 대체로 본다. 출시 때 뽑기를 아끼려면 탐정과 {chr:阿芙}만 키워도 각자 한 팀을 이끌 수 있다고 한다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "susan",
+   "kind": "reason",
+   "at": 140,
+   "topic": "role",
+   "text": {
+    "en": "The creator puts her at T1.5 because she depends on the team: with the Detective she lowers enemies' {el:重力} resistance for free, but she does not fit just any team.",
+    "zh-tw": "創作者把她排在 T1.5，因為她比較吃體系：在偵探隊能平白提供{el:重力}減抗，但沒有那麼通用，不是哪隊都能即插即用。",
+    "ja": "制作者がT1.5とするのは、編成に左右されるから。探偵の編成では{el:重力}耐性ダウンを手軽に与えられるが、どの編成にもそのまま入るほどの汎用性はないという。",
+    "ko": "제작자가 T1.5로 둔 이유는 편성을 타기 때문이다. 탐정 팀에서는 {el:重力} 저항 감소를 손쉽게 주지만, 아무 팀에나 바로 넣을 만큼 범용적이지는 않다고 한다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "bentham",
+   "kind": "reason",
+   "at": 172,
+   "topic": "role",
+   "text": {
+    "en": "The creator's reasons for T2: no {el:凝结} support suits her well in version 1.0, her attack range is small, and she depends heavily on her 本性.",
+    "zh-tw": "創作者排在 T2 的理由：1.0 版本的{el:凝结}輔助不太合適，她自身攻擊範圍較小，又非常吃本性。",
+    "ja": "T2の理由として制作者は、1.0では{el:凝结}のサポーターがあまり噛み合わないこと、攻撃範囲が狭いこと、本性への依存が大きいことを挙げる。",
+    "ko": "제작자가 T2로 둔 이유는 1.0 버전의 {el:凝结} 서포터가 잘 맞지 않고, 공격 범위가 좁으며, 本性 의존도가 매우 높기 때문이다."
+   }
+  },
+  {
+   "source": "zuanshimogu-tier-list",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 6,
+   "topic": "build",
+   "text": {
+    "en": "At launch the creator would raise almost only damage dealers: supports work mainly through their {term:技能}, 本性 and {term:动机}, so their level matters little. After about one version, once accounts are built up, the creator expects suppressors and supports to rank higher.",
+    "zh-tw": "開服階段，創作者認為基本上只要練輸出：輔助主要靠{term:技能}，以及本性和{term:动机}，等級關係不大。大約過一個版本、練度都上來後，創作者預期壓制和支援角色的排名會上升。",
+    "ja": "リリース直後は、育てるのはほぼアタッカーだけでよいと制作者は言う。サポーターの働きは主に{term:技能}と本性、{term:动机}で決まり、レベルはあまり関係ない。1バージョンほど経って育成が進めば、制圧役とサポーターの順位は上がるとみている。",
+    "ko": "출시 초반에는 거의 딜러만 키우면 된다고 제작자는 말한다. 서포터의 역할은 주로 {term:技能}과 本性, {term:动机}에 달려 있어 레벨은 크게 상관없다. 한 버전쯤 지나 육성이 쌓이면 제압과 서포터의 순위가 오를 것으로 본다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "beginner",
+   "kind": "tip",
+   "at": 92,
+   "topic": "build",
+   "text": {
+    "en": "With a {chr:厄什栗} team already built, the creator would raise three 4-stars, starting with whatever is lacking: {chr:法索} if your damage dealers keep dying, {chr:考狄莱} if damage is short and stunning takes too long, {chr:梭闪} if the Detective is your main DPS.",
+    "zh-tw": "已經組好{chr:厄什栗}隊之後，創作者推薦培養三名四星，先練哪個看缺什麼：輸出角色常暴斃先練{chr:法索}；傷害不足、破條太慢優先{chr:考狄莱}；主要用偵探當主C則優先{chr:梭闪}。",
+    "ja": "{chr:厄什栗}の編成ができた後、制作者は星4の3人の育成を勧め、足りないものから選ぶ。アタッカーがよく倒れるなら{chr:法索}、火力が足りずスタンに時間がかかるなら{chr:考狄莱}、探偵をメインアタッカーにするなら{chr:梭闪}が先。",
+    "ko": "{chr:厄什栗} 팀을 갖춘 뒤 제작자는 4성 셋을 키우라고 권하며, 부족한 것부터 고른다. 딜러가 자주 쓰러지면 {chr:法索}, 피해가 모자라고 기절이 느리면 {chr:考狄莱}, 탐정을 메인 딜러로 쓰면 {chr:梭闪}이 먼저다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "detective",
+   "kind": "team",
+   "at": 108,
+   "key": "侦探四星队",
+   "label": {
+    "en": "Second team beside {chr:厄什栗}",
+    "zh-tw": "搭配{chr:厄什栗}隊的第二隊",
+    "ja": "{chr:厄什栗}編成と並べる第2チーム",
+    "ko": "{chr:厄什栗} 팀과 함께 쓰는 2팀"
+   },
+   "members": [
+    [
+     "{chr:雾宁}"
+    ],
+    [
+     "{chr:考狄莱}"
+    ],
+    [
+     "{chr:梭闪}"
+    ],
+    [
+     "{chr:法索}"
+    ]
+   ],
+   "note": {
+    "en": "For the abyss stages (深渊), which take two teams; the creator's first team is {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世} and {chr:库拉蒂}.",
+    "zh-tw": "用於需要兩隊的深淵；創作者的第一隊是{chr:厄什栗}、{chr:汀思黎}、{chr:馨西亚二世}、{chr:库拉蒂}。",
+    "ja": "2チームが必要な深淵（深渊）用。制作者の第1チームは{chr:厄什栗}・{chr:汀思黎}・{chr:馨西亚二世}・{chr:库拉蒂}。",
+    "ko": "두 팀이 필요한 심연(深渊)용. 제작자의 1팀은 {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世}, {chr:库拉蒂}이다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 16,
+   "topic": "teams",
+   "text": {
+    "en": "If you have {chr:汀思黎} and play only one team, the creator says {chr:考狄莱} can wait. Once the abyss stages (深渊) call for two, the creator leaves {chr:汀思黎} with {chr:厄什栗} and has {chr:考狄莱} do the stunning for the Detective.",
+    "zh-tw": "已有{chr:汀思黎}、又只用到一隊時，創作者認為{chr:考狄莱}可以先不練；到了深淵要分兩隊，創作者會把{chr:汀思黎}留給{chr:厄什栗}，偵探隊交給{chr:考狄莱}破條。",
+    "ja": "{chr:汀思黎}がいて1チームしか使わないうちは、{chr:考狄莱}の育成は後回しでよいと制作者は言う。2チーム必要な深淵（深渊）では{chr:汀思黎}を{chr:厄什栗}に残し、探偵の編成のスタン役を{chr:考狄莱}に任せる。",
+    "ko": "{chr:汀思黎}가 있고 한 팀만 쓴다면 {chr:考狄莱}는 나중에 키워도 된다고 제작자는 말한다. 두 팀이 필요한 심연(深渊)에서는 {chr:汀思黎}를 {chr:厄什栗}에게 두고, 탐정 팀의 기절은 {chr:考狄莱}에게 맡긴다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cordelia",
+   "kind": "tip",
+   "reply": "327916849536",
+   "topic": "teams",
+   "text": {
+    "en": "Asked why {chr:考狄莱} goes with the Detective and {chr:汀思黎} with {chr:厄什栗}, the creator replied that the two can be swapped.",
+    "zh-tw": "被問到為什麼{chr:考狄莱}跟偵探一隊、{chr:汀思黎}跟{chr:厄什栗}一隊，創作者回覆兩人可以互換。",
+    "ja": "{chr:考狄莱}を探偵と、{chr:汀思黎}を{chr:厄什栗}と組ませる理由を聞かれ、制作者は2人は入れ替えてもよいと返信した。",
+    "ko": "왜 {chr:考狄莱}는 탐정과, {chr:汀思黎}는 {chr:厄什栗}와 짝지우느냐는 질문에 제작자는 둘을 서로 바꿔도 된다고 답했다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "cordelia",
+   "kind": "tip",
+   "at": 30,
+   "topic": "play",
+   "text": {
+    "en": "40 Chainsaw Speed is enough for a {term:蓄力攻击}, but the creator waits for 80, so that a saw blade chases the enemy after the second stage. Her {term:绝技} restores exactly 80: after it, tap the fourth basic attack, then hold for the second stage.",
+    "zh-tw": "鏈鋸轉速 40 點就能蓄力，但創作者建議等到 80 點，打完二段蓄力後鋸片還會追擊一次。她的{term:绝技}剛好回 80 點：放完直接接普攻第四段，再長按打出二段蓄力。",
+    "ja": "チェーンソー回転数は40で{term:蓄力攻击}を出せるが、制作者は80まで待つよう勧める。2段目の後に鋸刃が追撃するためだ。{term:绝技}でちょうど80回復するので、直後に通常攻撃4段目へつなぎ、長押しで2段目まで出す。",
+    "ko": "체인소 회전수 40이면 {term:蓄力攻击}이 나가지만, 제작자는 80까지 기다리라고 권한다. 2단계 뒤에 톱날이 한 번 더 추격하기 때문이다. {term:绝技}가 딱 80을 채워 주므로 쓴 뒤 바로 일반 공격 4타로 잇고, 길게 눌러 2단계까지 낸다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "susan",
+   "kind": "tip",
+   "at": 47,
+   "topic": "play",
+   "text": {
+    "en": "The creator mainly pairs her with the Detective: enter with {term:奇袭技}, use {term:绝技} to gather the small enemies that can be pulled where the arrow lands, then switch back to the Detective for {term:绝技}. Her two team buffs, 8% damage and 15% {el:重力} damage, last 50 seconds.",
+    "zh-tw": "創作者主要把她和偵探放在同一隊：先用{term:奇袭技}進場，再開{term:绝技}把拉得動的小怪聚到箭的落點，然後切回偵探放{term:绝技}。她給全隊的 8% 傷害加深和 15% {el:重力}傷害都維持 50 秒。",
+    "ja": "制作者は主に探偵と組ませる。{term:奇袭技}で登場し、{term:绝技}で引き寄せられる雑魚を矢の着弾点に集め、探偵に戻って{term:绝技}を使う。味方全体への与ダメージ8%と{el:重力}ダメージ15%のバフは、どちらも50秒続く。",
+    "ko": "제작자는 주로 탐정과 짝지운다. {term:奇袭技}로 등장해 {term:绝技}로 끌려오는 잡몹을 화살이 떨어지는 곳에 모은 뒤, 탐정으로 돌아가 {term:绝技}를 쓴다. 팀 전체에 주는 피해 심화 8%와 {el:重力} 피해 15%는 모두 50초 유지된다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 68,
+   "topic": "teams",
+   "text": {
+    "en": "If your first team already uses {chr:库拉蒂}, the creator has {chr:法索} heal the second.",
+    "zh-tw": "第一隊已經帶著{chr:库拉蒂}時，創作者讓{chr:法索}到第二隊補血。",
+    "ja": "第1チームで{chr:库拉蒂}を使っているなら、制作者は第2チームの回復役を{chr:法索}に任せる。",
+    "ko": "1팀에 이미 {chr:库拉蒂}가 있으면 제작자는 2팀의 회복을 {chr:法索}에게 맡긴다."
+   }
+  },
+  {
+   "source": "ailai-four-stars",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 74,
+   "topic": "play",
+   "text": {
+    "en": "The creator warns against tapping her {term:技能} when you need healing: a tap uses 6 Special Serum and heals nobody. Wait until 18 are stored, then hold.",
+    "zh-tw": "創作者提醒，要補血時別短按{term:技能}：短按不會補血，還會用掉 6 支特製針劑。等存到 18 支再長按。",
+    "ja": "回復が必要なときに{term:技能}を短押ししないよう制作者は注意する。短押しでは回復せず、特製注射薬を6本使ってしまう。18本溜まるのを待って長押しする。",
+    "ko": "회복이 필요할 때 {term:技能}을 짧게 누르지 말라고 제작자는 주의를 준다. 짧게 누르면 회복은 없고 특제 주사만 6개 쓴다. 18개가 모일 때까지 기다렸다가 길게 누른다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 129,
+   "topic": "role",
+   "text": {
+    "en": "With {dupe:0} 5-stars on their signature {term:动机}, the creator's ranking of released teams, by DPS over an opening and two loops (about 90 seconds), starts with {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世} and {chr:法索} at 46,566. {chr:考狄莱} and {chr:库拉蒂} for {chr:汀思黎} and {chr:法索} give 45,814. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "五星{dupe:0}加專屬{term:动机}時，創作者按啟動軸加兩輪循環（約 90 秒）的整隊 DPS 排名，已上線隊伍的第一是{chr:厄什栗}、{chr:汀思黎}、{chr:馨西亚二世}、{chr:法索}，46,566；{chr:汀思黎}和{chr:法索}換成{chr:考狄莱}和{chr:库拉蒂}是 45,814。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "星5が{dupe:0}で専用{term:动机}の場合、開幕と2ループ（約90秒）のチームDPSによる制作者の順位で、実装済み編成の1位は{chr:厄什栗}・{chr:汀思黎}・{chr:馨西亚二世}・{chr:法索}の46,566。{chr:汀思黎}と{chr:法索}を{chr:考狄莱}と{chr:库拉蒂}に替えると45,814。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "5성이 {dupe:0}에 전용 {term:动机}일 때, 시작과 2루프(약 90초)의 팀 DPS로 매긴 제작자의 순위에서 출시된 팀 1위는 {chr:厄什栗}, {chr:汀思黎}, {chr:馨西亚二世}, {chr:法索}로 46,566이다. {chr:汀思黎}와 {chr:法索}를 {chr:考狄莱}와 {chr:库拉蒂}로 바꾸면 45,814다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 276,
+   "topic": "role",
+   "text": {
+    "en": "With everyone at {dupe:6} and {term:动机} at full refinement, the creator puts three {chr:厄什栗} teams far ahead of the other released teams, the best at 147,156 DPS with {chr:考狄莱}, {chr:馨西亚二世} and {chr:库拉蒂}. {chr:汀思黎} is no longer the best partner: {chr:厄什栗} gains too much from her 本性, and {chr:汀思黎} does not buff her.",
+    "zh-tw": "全隊{dupe:6}、{term:动机}共感全滿時，創作者算出，已上線隊伍裡三支{chr:厄什栗}隊遙遙領先，最高是搭配{chr:考狄莱}、{chr:馨西亚二世}、{chr:库拉蒂}的 147,156 DPS。這時帶{chr:汀思黎}不再是最優解：{chr:厄什栗}的本性提升太高，{chr:汀思黎}又沒有給她增益。",
+    "ja": "全員{dupe:6}で{term:动机}の精錬も最大の場合、制作者の計算では、実装済み編成のうち{chr:厄什栗}の3編成が他を大きく引き離し、最高は{chr:考狄莱}・{chr:馨西亚二世}・{chr:库拉蒂}との147,156 DPS。{chr:厄什栗}は本性による伸びが大きすぎ、{chr:汀思黎}は彼女を強化しないため、{chr:汀思黎}は最適の相方ではなくなる。",
+    "ko": "전원 {dupe:6}에 {term:动机} 공명도 최대일 때, 제작자의 계산에서 출시된 팀 가운데 {chr:厄什栗} 팀 셋이 나머지를 크게 앞서며 최고는 {chr:考狄莱}, {chr:馨西亚二世}, {chr:库拉蒂}와 함께한 147,156 DPS다. {chr:厄什栗}는 本性으로 오르는 폭이 너무 크고 {chr:汀思黎}는 버프를 주지 않으므로, {chr:汀思黎}는 더 이상 최적의 짝이 아니다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "cinderella",
+   "kind": "reason",
+   "at": 234,
+   "topic": "role",
+   "text": {
+    "en": "Before {chr:红蔷薇}'s release the creator projected 66,508 DPS for {chr:厄什栗} with {chr:考狄莱}, {chr:红蔷薇} and {chr:法索}, and 65,387 with {chr:馨西亚二世} in {chr:考狄莱}'s place, all 5-stars at {dupe:0} with signature {term:动机}. The creator strongly suggests pulling {chr:红蔷薇} at least once.",
+    "zh-tw": "{chr:红蔷薇}上線前，創作者預測{chr:厄什栗}、{chr:考狄莱}、{chr:红蔷薇}、{chr:法索}的整隊 DPS 為 66,508，{chr:考狄莱}換成{chr:馨西亚二世}是 65,387（五星都是{dupe:0}加專屬{term:动机}），因此很建議至少抽一個{chr:红蔷薇}本體。",
+    "ja": "{chr:红蔷薇}の実装前に、制作者は{chr:厄什栗}・{chr:考狄莱}・{chr:红蔷薇}・{chr:法索}のDPSを66,508、{chr:考狄莱}を{chr:馨西亚二世}に替えた場合を65,387と予測した（星5はすべて{dupe:0}で専用{term:动机}）。そのうえで{chr:红蔷薇}を最低1人は引くよう強く勧めている。",
+    "ko": "{chr:红蔷薇} 출시 전에 제작자는 {chr:厄什栗}, {chr:考狄莱}, {chr:红蔷薇}, {chr:法索}의 DPS를 66,508, {chr:考狄莱} 대신 {chr:馨西亚二世}를 넣으면 65,387로 예측했다(5성은 모두 {dupe:0}에 전용 {term:动机}). 그래서 {chr:红蔷薇}를 적어도 한 명은 뽑으라고 적극 권한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 140,
+   "topic": "role",
+   "text": {
+    "en": "The creator calls a sliding {chr:阿芙} at {dupe:6} the second-best main DPS, below a {dupe:0} {chr:厄什栗} with her signature {term:动机} and above the Detective: with {chr:考狄莱}, {chr:摩戈} and {chr:法索}, 46,401 DPS over an opening and two loops (about 100 seconds). The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "創作者把{dupe:6}的滑鏟{chr:阿芙}排為第二主C，在{dupe:0}加專屬{term:动机}的{chr:厄什栗}之下、偵探之上：搭配{chr:考狄莱}、{chr:摩戈}、{chr:法索}，啟動軸加兩輪循環（約 100 秒）整隊 DPS 46,401。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "制作者は{dupe:6}のスライディング型{chr:阿芙}を、{dupe:0}で専用{term:动机}の{chr:厄什栗}に次ぎ探偵を上回る2番手のメインアタッカーとする。{chr:考狄莱}・{chr:摩戈}・{chr:法索}との編成で、開幕と2ループ（約100秒）のDPSは46,401。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "제작자는 {dupe:6} 슬라이딩 {chr:阿芙}를, {dupe:0}에 전용 {term:动机}를 든 {chr:厄什栗} 아래, 탐정 위의 두 번째 메인 딜러로 꼽는다. {chr:考狄莱}, {chr:摩戈}, {chr:法索}와 함께 시작과 2루프(약 100초)의 DPS가 46,401이다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "alf",
+   "kind": "reason",
+   "at": 353,
+   "topic": "role",
+   "text": {
+    "en": "With the whole team at {dupe:6} and {term:动机} at full refinement, the creator has {chr:阿芙}'s team fall to about half the damage of {chr:厄什栗}'s: 69,354 DPS over an opening and two loops, 47.7% above the {dupe:0} 5-star version in a long fight.",
+    "zh-tw": "全隊{dupe:6}、{term:动机}共感全滿時，創作者算出{chr:阿芙}隊的輸出只有{chr:厄什栗}隊的一半左右：啟動軸加兩輪循環 DPS 69,354；長線來看，只比五星{dupe:0}時提升 47.7%。",
+    "ja": "全員{dupe:6}で{term:动机}の精錬も最大の場合、制作者の計算では{chr:阿芙}の編成の火力は{chr:厄什栗}の編成の半分ほどに落ちる。開幕と2ループのDPSは69,354で、長期戦での伸びは星5が{dupe:0}のときに比べ47.7%にとどまる。",
+    "ko": "전원 {dupe:6}에 {term:动机} 공명도 최대일 때, 제작자의 계산에서 {chr:阿芙} 팀의 화력은 {chr:厄什栗} 팀의 절반 정도로 떨어진다. 시작과 2루프의 DPS는 69,354이고, 장기전에서는 5성이 {dupe:0}일 때보다 47.7% 오르는 데 그친다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "alf",
+   "kind": "reason",
+   "reply": "328499752336",
+   "topic": "role",
+   "text": {
+    "en": "Two days after the ranking, the creator replied that it was being updated and that the newest {chr:阿芙} may indeed overtake {chr:厄什栗}.",
+    "zh-tw": "排行榜發布兩天後，創作者回覆說正在更新榜單，最新的{chr:阿芙}疑似真的要超過{chr:厄什栗}。",
+    "ja": "ランキング公開の2日後、制作者は表を更新中だと返信し、最新の{chr:阿芙}は本当に{chr:厄什栗}を超えるかもしれないとした。",
+    "ko": "순위를 올린 지 이틀 뒤 제작자는 표를 갱신하는 중이며, 최신 {chr:阿芙}가 정말로 {chr:厄什栗}를 넘어설지도 모른다고 답했다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "detective",
+   "kind": "reason",
+   "at": 189,
+   "topic": "role",
+   "text": {
+    "en": "With {chr:汀思黎}, {chr:梭闪} and {chr:馨西亚二世}, the Detective has the highest opening burst of the creator's released teams, 50,520 DPS in the first 26 seconds, but drops to 43,003 over three rotations. {chr:菲斯} in place of {chr:馨西亚二世} starts at 37,381 and averages 40,725. The Detective is at {dupe:2}, 5-stars at {dupe:0} with signature {term:动机}. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "偵探搭配{chr:汀思黎}、{chr:梭闪}、{chr:馨西亚二世}，首輪爆發是創作者榜上已上線隊伍的第一，前 26 秒 DPS 50,520，但三輪平均降到 43,003；{chr:馨西亚二世}換成{chr:菲斯}，首輪 37,381、三輪平均 40,725。偵探為{dupe:2}，五星為{dupe:0}加專屬{term:动机}。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "{chr:汀思黎}・{chr:梭闪}・{chr:馨西亚二世}と組む探偵は、制作者の表の実装済み編成で開幕の瞬間火力が最も高く、最初の26秒は50,520 DPSだが、3周の平均では43,003に落ちる。{chr:馨西亚二世}を{chr:菲斯}に替えると開幕37,381、平均40,725。探偵は{dupe:2}、星5は{dupe:0}で専用{term:动机}。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "{chr:汀思黎}, {chr:梭闪}, {chr:馨西亚二世}와 함께하는 탐정은 제작자의 표에서 출시된 팀 중 초반 폭딜이 가장 높아 첫 26초에 50,520 DPS지만, 3회전 평균은 43,003으로 떨어진다. {chr:馨西亚二世}를 {chr:菲斯}로 바꾸면 시작 37,381, 평균 40,725다. 탐정은 {dupe:2}, 5성은 {dupe:0}에 전용 {term:动机}. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "captain-kaboom",
+   "kind": "reason",
+   "at": 209,
+   "topic": "teams",
+   "text": {
+    "en": "The Detective with {chr:咯噔队长}, {chr:梭闪} and {chr:菲斯} is the cheapest team in the creator's ranking and the lowest: 33,293 DPS over an opening and two loops, with the Detective at {dupe:2} and the 4-stars at {dupe:6}. The creator adds that two rotations are still enough to kill the abyss (深渊) boss. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "偵探、{chr:咯噔队长}、{chr:梭闪}、{chr:菲斯}是創作者榜上成本最低的隊伍，輸出也最低：{dupe:2}偵探配{dupe:6}四星，啟動軸加兩輪循環 DPS 33,293。不過創作者說，兩輪之內也足夠擊殺深淵的首領。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "探偵・{chr:咯噔队长}・{chr:梭闪}・{chr:菲斯}は、制作者の順位表で最も安上がりな編成で、火力も最下位。探偵{dupe:2}、星4{dupe:6}で、開幕と2ループのDPSは33,293。それでも2周以内に深淵（深渊）のボスを倒すには足りるという。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "탐정, {chr:咯噔队长}, {chr:梭闪}, {chr:菲斯}는 제작자의 순위에서 가장 저렴한 팀이자 화력도 가장 낮아, 탐정 {dupe:2}, 4성 {dupe:6}일 때 시작과 2루프의 DPS가 33,293이다. 그래도 두 바퀴 안에 심연(深渊) 보스를 잡기에는 충분하다고 한다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "rex",
+   "kind": "reason",
+   "at": 218,
+   "topic": "role",
+   "text": {
+    "en": "With {chr:劳伦}, {chr:格林} and {chr:法索}, the creator ranks a {dupe:0} {chr:雷可司} with his signature {term:动机} second to last among released teams, at 39,591 DPS over an opening and two loops, and only average in a long fight. The 4-stars are at {dupe:6}. The creator blames his teammates and awaits better {el:电激} {term:谐振} partners. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "{dupe:0}加專屬{term:动机}的{chr:雷可司}搭配{dupe:6}的{chr:劳伦}、{chr:格林}、{chr:法索}，在創作者榜上的已上線隊伍中排倒數第二，啟動軸加兩輪循環 DPS 39,591，長線也只是平平無奇。創作者認為歸根結底是隊友太弱，期待後續的{el:电激}{term:谐振}隊友補強。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "{dupe:6}の{chr:劳伦}・{chr:格林}・{chr:法索}と組む、{dupe:0}で専用{term:动机}の{chr:雷可司}は、制作者の表の実装済み編成で下から2番目。開幕と2ループのDPSは39,591で、長期戦でも平凡という。原因は味方の弱さにあるとし、今後の{el:电激}{term:谐振}の味方に期待している。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "{dupe:6} {chr:劳伦}, {chr:格林}, {chr:法索}와 함께하는, {dupe:0}에 전용 {term:动机}를 든 {chr:雷可司}는 제작자의 표에서 출시된 팀 중 끝에서 두 번째로, 시작과 2루프의 DPS가 39,591이며 장기전에서도 평범하다. 제작자는 결국 동료가 약한 탓이라며 앞으로 나올 {el:电激} {term:谐振} 동료를 기대한다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "tinsley",
+   "kind": "reason",
+   "at": 132,
+   "topic": "role",
+   "text": {
+    "en": "At {dupe:0} with her signature {term:动机}, the creator finds {chr:汀思黎}'s damage beside {chr:厄什栗} higher than {chr:考狄莱}'s: 29.28% of the team's total, against 14.55% for {chr:考狄莱} in the same slot.",
+    "zh-tw": "{dupe:0}加專屬{term:动机}時，創作者認為{chr:汀思黎}在{chr:厄什栗}隊的輸出非常可觀，超過{chr:考狄莱}：占整隊 29.28%，同一位置的{chr:考狄莱}是 14.55%。",
+    "ja": "{dupe:0}で専用{term:动机}なら、{chr:厄什栗}の編成での{chr:汀思黎}の火力は{chr:考狄莱}を上回ると制作者は言う。チーム全体の29.28%を占め、同じ枠の{chr:考狄莱}は14.55%。",
+    "ko": "{dupe:0}에 전용 {term:动机}라면 {chr:厄什栗} 팀에서 {chr:汀思黎}의 화력이 {chr:考狄莱}를 웃돈다고 제작자는 본다. 팀 전체의 29.28%를 차지하며, 같은 자리의 {chr:考狄莱}는 14.55%다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "tinsley",
+   "kind": "reason",
+   "reply": "328499736336",
+   "topic": "role",
+   "text": {
+    "en": "The creator replied that {chr:汀思黎} needs investment, or she deals no damage.",
+    "zh-tw": "創作者回覆，{chr:汀思黎}需要練度，不然不出傷害。",
+    "ja": "制作者は返信で、{chr:汀思黎}は育成しないと火力が出ないとした。",
+    "ko": "제작자는 {chr:汀思黎}는 육성하지 않으면 피해가 나오지 않는다고 답했다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "gratia",
+   "kind": "reason",
+   "reply": "328378689584",
+   "topic": "teams",
+   "text": {
+    "en": "The creator replied that in direct-damage teams {chr:库拉蒂} is better than {chr:法索}.",
+    "zh-tw": "創作者回覆，直傷隊裡{chr:库拉蒂}強過{chr:法索}。",
+    "ja": "制作者は返信で、直接ダメージ型の編成では{chr:库拉蒂}が{chr:法索}に勝るとした。",
+    "ko": "제작자는 직접 피해 팀에서는 {chr:库拉蒂}가 {chr:法索}보다 낫다고 답했다."
+   }
+  },
+  {
+   "source": "hunao-dps-ranking",
+   "subject": "gratia",
+   "kind": "reason",
+   "at": 129,
+   "topic": "teams",
+   "text": {
+    "en": "In the creator's chart, {chr:厄什栗} with {chr:考狄莱} and {chr:馨西亚二世} reaches 45,814 DPS over an opening and two loops with {chr:库拉蒂} and 43,716 with {chr:法索}, 5-stars at {dupe:0} with signature {term:动机} and 4-stars at {dupe:6}. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs.",
+    "zh-tw": "創作者的榜單中，{chr:厄什栗}、{chr:考狄莱}、{chr:馨西亚二世}帶{chr:库拉蒂}時，啟動軸加兩輪循環是 45,814 DPS，帶{chr:法索}是 43,716（五星{dupe:0}加專屬{term:动机}，四星{dupe:6}）。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。",
+    "ja": "制作者の表では、{chr:厄什栗}・{chr:考狄莱}・{chr:馨西亚二世}に{chr:库拉蒂}を加えると開幕と2ループで45,814 DPS、{chr:法索}なら43,716（星5は{dupe:0}で専用{term:动机}、星4は{dupe:6}）。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。",
+    "ko": "제작자의 표에서 {chr:厄什栗}, {chr:考狄莱}, {chr:馨西亚二世}에 {chr:库拉蒂}를 넣으면 시작과 2루프에서 45,814 DPS, {chr:法索}를 넣으면 43,716이다(5성은 {dupe:0}에 전용 {term:动机}, 4성은 {dupe:6}). 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "team",
+   "at": 27,
+   "key": "阿芙古科法索摩戈实战",
+   "label": {
+    "en": "{chr:阿芙} and {chr:古科}, played in a real fight",
+    "zh-tw": "{chr:阿芙}{chr:古科}實戰隊",
+    "ja": "{chr:阿芙}と{chr:古科}の実戦編成",
+    "ko": "{chr:阿芙}·{chr:古科} 실전 팀"
+   },
+   "members": [
+    [
+     "{chr:阿芙}"
+    ],
+    [
+     "{chr:古科}"
+    ],
+    [
+     "{chr:法索}"
+    ],
+    [
+     "{chr:摩戈}"
+    ]
+   ],
+   "note": {
+    "en": "In slot order. {chr:摩戈} goes in slot 4 because her {term:绝技} switches to the next slot, which is {chr:阿芙}. Some of the buffs need {chr:古科} at {dupe:1} and {dupe:2} and {chr:摩戈} at {dupe:1}.",
+    "zh-tw": "依站位順序。{chr:摩戈}放四號位，因為她開完{term:绝技}會自動換到下一位，正好是{chr:阿芙}。部分加成需要{chr:古科}{dupe:1}、{dupe:2}和{chr:摩戈}{dupe:1}。",
+    "ja": "並び順のとおり。{chr:摩戈}を4番に置くのは、{term:绝技}の後に自動で次の枠へ交代し、それがちょうど{chr:阿芙}になるため。一部のバフには{chr:古科}の{dupe:1}・{dupe:2}と{chr:摩戈}の{dupe:1}が必要。",
+    "ko": "자리 순서대로다. {chr:摩戈}를 4번에 두는 것은 {term:绝技} 뒤에 자동으로 다음 자리로 교체되고, 그게 바로 {chr:阿芙}이기 때문이다. 일부 버프는 {chr:古科} {dupe:1}·{dupe:2}와 {chr:摩戈} {dupe:1}이 필요하다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 352,
+   "team": "阿芙古科法索摩戈实战",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "啟動軸",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "{chr:摩戈}",
+     "do": "技能",
+     "note": {
+      "en": "Alternate {term:技能} and guard until the {term:反应釜} is full, about 1.5 seconds",
+      "zh-tw": "{term:技能}接格擋來回按，約一秒半攢滿{term:反应釜}",
+      "ja": "{term:技能}とガードを交互に押し、約1.5秒で{term:反应釜}を満タンに",
+      "ko": "{term:技能}과 가드를 번갈아 눌러 약 1.5초 만에 {term:反应釜}를 채운다"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场 > 绝技"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按技能",
+     "note": {
+      "en": "First alternate {term:技能} and guard to half a {term:反应釜}; switch as soon as the beam is out",
+      "zh-tw": "先{term:技能}接格擋來回按，{term:反应釜}攢到一半；光束一出就切人",
+      "ja": "先に{term:技能}とガードを交互に押して{term:反应釜}を半分溜め、光線が出たらすぐ交代",
+      "ko": "먼저 {term:技能}과 가드를 번갈아 눌러 {term:反应釜}를 절반 채우고, 광선이 나오면 바로 교체"
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按普攻 > 绝技",
+     "note": {
+      "en": "Hold once her Thoughts are used up; the {term:绝技} switches to {chr:阿芙} by itself",
+      "zh-tw": "思緒燒空就長按；{term:绝技}放完自動換到{chr:阿芙}",
+      "ja": "思念が尽きたら長押し。{term:绝技}の後は自動で{chr:阿芙}に交代",
+      "ko": "상념이 바닥나면 길게 누른다. {term:绝技} 뒤에는 자동으로 {chr:阿芙}로 교체"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "note": {
+      "en": "Switch in briefly to set off the flower",
+      "zh-tw": "點一下切進來，讓花爆開",
+      "ja": "一瞬だけ出して花を起爆",
+      "ko": "잠깐 꺼내 꽃을 터뜨린다"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "note": {
+      "en": "Start the loop",
+      "zh-tw": "開始循環",
+      "ja": "ループへ",
+      "ko": "루프 시작"
+     }
+    }
+   ],
+   "note": {
+    "en": "{chr:阿芙} starts sliding at 9.3 seconds on the game's clock, 22 seconds in real time, since the clock stops during {term:绝技}. The creator thinks {chr:摩戈}'s quick charging looks like a bug and may be fixed.",
+    "zh-tw": "遊戲內計時 9.3 秒{chr:阿芙}開始滑鏟，實際過了 22 秒，因為開{term:绝技}時計時會停。創作者覺得{chr:摩戈}這種快速攢法看著像 bug，隨時可能被修。",
+    "ja": "ゲーム内時計の9.3秒で{chr:阿芙}がスライディングを始める。{term:绝技}中は時計が止まるため、実時間では22秒。制作者は{chr:摩戈}の素早い溜め方はバグのようで修正されうるとみている。",
+    "ko": "게임 시계로 9.3초에 {chr:阿芙}가 슬라이딩을 시작한다. {term:绝技} 동안 시계가 멈춰 실제로는 22초다. 제작자는 {chr:摩戈}의 빠른 충전이 버그처럼 보여 수정될 수 있다고 본다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 353,
+   "team": "阿芙古科法索摩戈实战",
+   "variant": {
+    "en": "Loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "루프"
+   },
+   "steps": [
+    {
+     "who": "{chr:阿芙}",
+     "do": "技能*6 > 长按普攻 > 绝技 > 长按普攻",
+     "note": {
+      "en": "Dodge after each of the first five slides; {term:绝技} and the second spray when it is ready",
+      "zh-tw": "前五鏟每鏟接閃避；有{term:绝技}就開，落地再噴一口",
+      "ja": "最初の5回のスライディングは直後に回避。{term:绝技}と2回目の放射は使えるときに",
+      "ko": "앞의 다섯 번은 슬라이딩 직후 회피. {term:绝技}와 두 번째 분사는 쓸 수 있을 때"
+     }
+    },
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场 > 长按普攻 > 长按技能",
+     "note": {
+      "en": "Hold basic attack once the bottle lights up, {term:技能} once the yellow bar is full",
+      "zh-tw": "瓶子亮了長按普攻，黃條滿了長按{term:技能}",
+      "ja": "瓶が光ったら通常攻撃を長押し、黄色のゲージが溜まったら{term:技能}を長押し",
+      "ko": "병이 빛나면 일반 공격을, 노란 게이지가 차면 {term:技能}을 길게 누른다"
+     }
+    }
+   ],
+   "note": {
+    "en": "{chr:古科} is out a little over 4 seconds, {chr:阿芙} 8 to 9. Neither leaves before her {term:反应釜} is full, so that the other enters with {term:奇袭技}.",
+    "zh-tw": "{chr:古科}上場四秒多，{chr:阿芙}八九秒。{term:反应釜}不滿不換人，下一位才能帶著{term:奇袭技}進場。",
+    "ja": "{chr:古科}は4秒強、{chr:阿芙}は8〜9秒出る。次の人が{term:奇袭技}で登場できるよう、{term:反应釜}が溜まるまで交代しない。",
+    "ko": "{chr:古科}는 4초 남짓, {chr:阿芙}는 8~9초 나와 있다. 다음 사람이 {term:奇袭技}로 등장하도록 {term:反应釜}가 찰 때까지 교체하지 않는다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "rotation",
+   "at": 354,
+   "team": "阿芙古科法索摩戈实战",
+   "variant": {
+    "en": "Renewing the buffs",
+    "zh-tw": "補加成",
+    "ja": "バフの更新",
+    "ko": "버프 갱신"
+   },
+   "steps": [
+    {
+     "who": "{chr:古科}",
+     "do": "奇袭技入场 > 绝技"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按技能",
+     "note": {
+      "en": "First alternate {term:技能} and guard to half a {term:反应釜}; switch as soon as the beam is out",
+      "zh-tw": "先{term:技能}接格擋來回按，{term:反应釜}攢到一半；光束一出就切人",
+      "ja": "先に{term:技能}とガードを交互に押して{term:反应釜}を半分溜め、光線が出たらすぐ交代",
+      "ko": "먼저 {term:技能}과 가드를 번갈아 눌러 {term:反应釜}를 절반 채우고, 광선이 나오면 바로 교체"
+     }
+    },
+    {
+     "who": "{chr:法索}",
+     "do": "长按技能 > 绝技"
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场",
+     "note": {
+      "en": "Only if {chr:法索}'s {term:反应釜} is full; leave at once",
+      "zh-tw": "{chr:法索}的{term:反应釜}滿了才走這步，出手就換人",
+      "ja": "{chr:法索}の{term:反应釜}が満タンのときだけ。すぐ交代",
+      "ko": "{chr:法索}의 {term:反应釜}가 가득 찼을 때만. 바로 교체"
+     }
+    },
+    {
+     "who": "{chr:摩戈}",
+     "do": "长按普攻 > 绝技",
+     "note": {
+      "en": "Hold once her Thoughts are used up; the {term:绝技} switches to {chr:阿芙} by itself",
+      "zh-tw": "思緒燒空就長按；{term:绝技}放完自動換到{chr:阿芙}",
+      "ja": "思念が尽きたら長押し。{term:绝技}の後は自動で{chr:阿芙}に交代",
+      "ko": "상념이 바닥나면 길게 누른다. {term:绝技} 뒤에는 자동으로 {chr:阿芙}로 교체"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "do": "奇袭技入场"
+    },
+    {
+     "who": "{chr:摩戈}",
+     "note": {
+      "en": "Switch in briefly to set off the flower",
+      "zh-tw": "點一下切進來，讓花爆開",
+      "ja": "一瞬だけ出して花を起爆",
+      "ko": "잠깐 꺼내 꽃을 터뜨린다"
+     }
+    },
+    {
+     "who": "{chr:阿芙}",
+     "note": {
+      "en": "Start the loop",
+      "zh-tw": "開始循環",
+      "ja": "ループへ",
+      "ko": "루프 시작"
+     }
+    }
+   ],
+   "note": {
+    "en": "After {chr:阿芙}'s third turn. The buffs last 50 seconds and about 42 have passed; another loop takes 12, so the creator renews them early.",
+    "zh-tw": "在{chr:阿芙}第三輪打完後。加成都是 50 秒，這時約過了 42 秒，再轉一圈要 12 秒，所以創作者提前補。",
+    "ja": "{chr:阿芙}の3巡目の後に行う。バフは50秒続き、そのうち約42秒が過ぎている。もう1ループには12秒かかるため、制作者は早めに更新する。",
+    "ko": "{chr:阿芙}의 세 번째 차례 뒤에 한다. 버프는 50초인데 이때 약 42초가 지났고, 한 루프를 더 돌면 12초가 걸리므로 제작자는 미리 갱신한다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "at": 196,
+   "topic": "play",
+   "text": {
+    "en": "After a spray {chr:阿芙} stays on the ground for a moment. The creator uses her {term:绝技} there: it gets her up at once, stops the clock and refills six special rounds, so she can spray again right away.",
+    "zh-tw": "{chr:阿芙}噴完會躺在地上，創作者這時才開{term:绝技}：直接站起來、計時停住，還送滿六顆專屬彈，落地馬上能再噴一口。",
+    "ja": "放射の後、{chr:阿芙}はしばらく倒れ込む。制作者はここで{term:绝技}を使う。すぐ起き上がれるうえ、時計が止まり、専用弾6発も補充されるので、着地後すぐにもう一度放射できる。",
+    "ko": "분사한 뒤 {chr:阿芙}는 잠시 바닥에 눕는다. 제작자는 이때 {term:绝技}를 쓴다. 바로 일어나고 시계가 멈추며 전용탄 6발도 채워져, 착지하자마자 다시 분사할 수 있다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "324386304017",
+   "topic": "teams",
+   "text": {
+    "en": "Should {chr:摩戈}'s quick way of filling the {term:反应釜} be fixed, the creator would use {chr:法索}'s basic attacks instead.",
+    "zh-tw": "創作者回覆，{chr:摩戈}快速攢{term:反应釜}的手法要是被修了，就改用{chr:法索}普攻。",
+    "ja": "{chr:摩戈}が{term:反应釜}を素早く溜める方法が修正されたら、{chr:法索}の通常攻撃で代えると制作者は返信している。",
+    "ko": "{chr:摩戈}가 {term:反应釜}를 빠르게 채우는 방법이 수정되면 {chr:法索}의 일반 공격으로 대신한다고 제작자는 답했다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "324414451041",
+   "topic": "teams",
+   "text": {
+    "en": "Asked who to use without {chr:摩戈}, the creator first named {chr:馨西亚二世}.",
+    "zh-tw": "被問到沒有{chr:摩戈}用誰，創作者先回答{chr:馨西亚二世}。",
+    "ja": "{chr:摩戈}がいない場合は誰を使うかと聞かれ、制作者はまず{chr:馨西亚二世}を挙げた。",
+    "ko": "{chr:摩戈}가 없으면 누구를 쓰느냐는 질문에 제작자는 먼저 {chr:馨西亚二世}를 꼽았다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "324464171729",
+   "topic": "teams",
+   "text": {
+    "en": "In a later reply in the same thread the creator also named {chr:咯噔队长} or {chr:考狄莱}, and said {chr:汀思黎} can go to {chr:厄什栗}.",
+    "zh-tw": "在同一串留言裡，創作者後來又提到可用{chr:咯噔队长}或{chr:考狄莱}，{chr:汀思黎}給{chr:厄什栗}用也行。",
+    "ja": "同じスレッドの後の返信では、{chr:咯噔队长}か{chr:考狄莱}も挙げ、{chr:汀思黎}は{chr:厄什栗}に回してもよいとした。",
+    "ko": "같은 댓글 스레드의 이후 답변에서는 {chr:咯噔队长}이나 {chr:考狄莱}도 들며, {chr:汀思黎}는 {chr:厄什栗}에게 줘도 된다고 했다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "324426526289",
+   "topic": "teams",
+   "text": {
+    "en": "Without {chr:古科}, the creator falls back on {chr:考狄莱}: {chr:摩戈} fills the {term:反应釜} and {chr:考狄莱} restores stamina.",
+    "zh-tw": "沒有{chr:古科}時，創作者說只能換回{chr:考狄莱}：由{chr:摩戈}攢{term:反应釜}，{chr:考狄莱}負責回體力。",
+    "ja": "{chr:古科}がいない場合は{chr:考狄莱}に戻すしかないと制作者は言う。{chr:摩戈}が{term:反应釜}を溜め、{chr:考狄莱}がスタミナを回復する。",
+    "ko": "{chr:古科}가 없으면 {chr:考狄莱}로 돌아갈 수밖에 없다고 제작자는 말한다. {chr:摩戈}가 {term:反应釜}를 채우고 {chr:考狄莱}가 스태미나를 회복한다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "alf",
+   "kind": "tip",
+   "reply": "324396507121",
+   "topic": "gear",
+   "text": {
+    "en": "For her {term:启示} substats the creator names four: {term:谐振} crit rate, {term:谐振} crit multiplier, all-skill level and {term:技能} level.",
+    "zh-tw": "{term:启示}附記，創作者認為就選這四個：{term:谐振}暴擊率、{term:谐振}暴擊倍率、全技能等級、{term:技能}等級。",
+    "ja": "{term:启示}のサブ効果として制作者は、{term:谐振}会心率、{term:谐振}会心倍率、全スキルレベル、{term:技能}レベルの4つを挙げる。",
+    "ko": "{term:启示} 부가 옵션으로 제작자는 {term:谐振} 치명타 확률, {term:谐振} 치명타 배율, 전체 스킬 레벨, {term:技能} 레벨 네 가지를 꼽는다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "gucia",
+   "kind": "reason",
+   "at": 223,
+   "topic": "play",
+   "text": {
+    "en": "The creator first had {chr:摩戈} fill the {term:反应釜} in the loop, but one fill cost 40% of the shared stamina and left {chr:阿芙} unable to dodge. With {chr:古科} filling it, stamina rises from 37% to 86% in a little over 4 seconds, as she does not dodge.",
+    "zh-tw": "創作者起初在循環裡讓{chr:摩戈}攢{term:反应釜}，但攢滿一次要吃掉四成體力，{chr:阿芙}就沒體力閃避了。體力是全隊共用的，改由{chr:古科}來攢，她不閃避，四秒多就從 37% 漲回 86%。",
+    "ja": "制作者は当初ループ中の{term:反应釜}溜めを{chr:摩戈}に任せたが、1回で共有スタミナの4割を使い、{chr:阿芙}が回避できなくなった。{chr:古科}に替えると、彼女は回避しないので、4秒強で37%から86%まで戻る。",
+    "ko": "제작자는 처음에 루프에서 {chr:摩戈}로 {term:反应釜}를 채웠지만, 한 번에 공유 스태미나의 40%를 써서 {chr:阿芙}가 회피할 수 없었다. {chr:古科}로 바꾸면 회피를 하지 않으므로 4초 남짓에 37%에서 86%로 회복된다."
+   }
+  },
+  {
+   "source": "abilaoshi-alf-gucia",
+   "subject": "firtho",
+   "kind": "tip",
+   "at": 320,
+   "topic": "play",
+   "text": {
+    "en": "The creator counts releasing {chr:法索}'s held {term:技能} too early as the costliest mistake of the run: it stacked only 4 and 3 times. Holding about a second longer gives all 8 stacks, 12% ATK, and so does being hit once while holding.",
+    "zh-tw": "創作者認為自己這場最虧的失誤，是{chr:法索}的長按{term:技能}鬆早了，兩次只疊到四層和三層。再多按一秒就能疊滿八層、吃滿 12% 攻擊；按住時挨一下打也能直接疊滿。",
+    "ja": "制作者がこの一戦で最も損したミスとするのは、{chr:法索}の長押し{term:技能}を早く離したこと。4層と3層しか溜まらなかった。あと1秒ほど押せば8層、攻撃力12%まで溜まり、長押し中に一度被弾しても一気に最大になる。",
+    "ko": "제작자가 이 판에서 가장 손해였다고 꼽는 실수는 {chr:法索}의 긴 {term:技能}을 일찍 뗀 것으로, 4중첩과 3중첩에 그쳤다. 1초쯤 더 누르면 8중첩, 공격력 12%를 모두 받고, 누르는 중에 한 번 맞아도 바로 최대가 된다."
+   }
   }
  ]
 }

@@ -1,12 +1,12 @@
 ---
 title: "그라티아 공략"
-description: "Bilibili 플레이어 공략 23건의 그라티아 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 26건의 그라티아 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Gratia guide"
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "クラティ攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 长风ei, 阿B老师258, 卡比恶灵, 漫语-倾心의 공략 23건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 打游戏的老二, 丸子, 春风满马, 黑礼服え, 卡特亚, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 长风ei, 艾莱-Aileseryas, 阿B老师258, 卡比恶灵, 葫闹, 漫语-倾心의 공략 26건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
 lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 打游戏的老二 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버)이다."
 sources:
@@ -44,8 +44,12 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？ (Bilibili, 南边道友TEIO, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！ (Bilibili, 长风ei, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
@@ -54,6 +58,8 @@ sources:
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -67,6 +73,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -306,6 +314,11 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 콜드 스타트(약 5.5초) 또는 핫 스타트(5초) | 필살기 → 스킬 → 일반적인 공격(필살기→스킬로 보호막→리액터 에너지가 찰 때까지 일반 공격. 핫 스타트도 같다). 응용: 필살기로 총을 던진 뒤 회수까지 시간이 있으니, 그때 교체해 팀원의 스킬을 끼운다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 이유 | 제작자의 표에서 [신데렐라](/ko/characters/cinderella/), [코델리아](/ko/characters/cordelia/), [신시아 2세](/ko/characters/cynthia-ii/)에 [그라티아](/ko/characters/gratia/)를 넣으면 시작과 2루프에서 45,814 DPS, [퍼소](/ko/characters/firtho/)를 넣으면 43,716이다(5성은 本性 0에 전용 동기, 4성은 本性 6). 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다. |
+| 이유 | 제작자는 직접 피해 팀에서는 [그라티아](/ko/characters/gratia/)가 [퍼소](/ko/characters/firtho/)보다 낫다고 답했다. |
 
 ## 조작
 

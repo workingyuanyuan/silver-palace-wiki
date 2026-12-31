@@ -1,12 +1,12 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 26 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 28 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0; 26 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵, 漫语-倾心, 阿B老师258, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
+appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 钻石蘑菇Yume, 卡比恶灵, 漫语-倾心, 艾莱-Aileseryas, 阿B老师258, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
 lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
@@ -48,10 +48,14 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学 (Bilibili, 漫语-倾心, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1s3URzPEhK/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
@@ -73,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0.5 (本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -360,6 +366,11 @@ sources:
 | Two turns for Cinderella in one chainsaw combo | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill (Switch back at once); hold basic attack (Switch while still holding, then let go); Cinderella: Stays and attacks while the saw blades finish |
 | With Cynthia II, two Tactical Assault in a row | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill; hold basic attack (Her Reactor fills during this); Cynthia II: Tactical Assault entry (Uses Cordelia's energy; her own Reactor is already full); Cinderella: Tactical Assault entry. This run shows the double Tactical Assault. In a real fight, if Cynthia II's team bonus is not up, the creator has her use the Boosted Leaping Strike before leaving; if the enemy is already down and Cynthia II's Reactor is far from full, switch to Cinderella without waiting for the kick. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | If you have [Tinsley](/characters/tinsley/) and play only one team, the creator says [Cordelia](/characters/cordelia/) can wait. Once the abyss stages (深渊) call for two, the creator leaves [Tinsley](/characters/tinsley/) with [Cinderella](/characters/cinderella/) and has [Cordelia](/characters/cordelia/) do the stunning for the Detective. |
+| Tip | Asked why [Cordelia](/characters/cordelia/) goes with the Detective and [Tinsley](/characters/tinsley/) with [Cinderella](/characters/cinderella/), the creator replied that the two can be swapped. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -413,3 +424,7 @@ sources:
 | Tip | With [Cordelia](/characters/cordelia/)'s Reactor full, the same switch brings [Cinderella](/characters/cinderella/) in with her Tactical Assault, a flying kick. The creator does not wait for her to land: go back to [Cordelia](/characters/cordelia/) at once and hold basic attack as before. The kick uses up that Reactor energy, so it will not come every time. |
 | Tip | The trick the creator recommends to every [Cordelia](/characters/cordelia/) player: once the Charged Attack starts, keep basic attack held, switch to the next character, and only then let go. She finishes the cuts and the flying blade off the field; letting go first often cuts them short. On a phone, hold with the thumb and tap the portrait with another finger. |
 | Tip | The full sequence is not needed every time. When the enemy is about to be stunned and [Cinderella](/characters/cinderella/) has enough heat and her Ultimate, the creator skips the shots in between: start the Charged Attack, then switch to [Cinderella](/characters/cinderella/) and use the Ultimate. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | 40 Chainsaw Speed is enough for a Charged Attack, but the creator waits for 80, so that a saw blade chases the enemy after the second stage. Her Ultimate restores exactly 80: after it, tap the fourth basic attack, then hold for the second stage. |

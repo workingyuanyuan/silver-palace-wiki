@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2026-12-31: two tier lists, a damage ranking and an Alf rotation
+
+- 125 candidates. Taken: BV1bT2WzUEF8 (葫闹, damage ranking of ten teams), BV14F2LzHEAD (阿B老师258, Alf and Gucia in a real fight), BV1FpUezKEwW (钻石蘑菇Yume, tier list) and BV1vWUXz7EDn (艾莱-Aileseryas, four-stars worth raising, with a tier list); 79 claims in five languages, 38 of them tiers. 4 declined (`records/community/seen.json`): 3 from the title and listing alone, 1 from its description and replies; 117 left unrecorded for a later run. No new creator.
+- Claude Opus 5.6 wrote the claims from captions, sampled frames, the full-size charts, the pinned comments and the creators' replies. Speech recognition garbles names in BV1bT2WzUEF8 and BV1vWUXz7EDn; names and figures come from the charts and frames. The two Red Rose teams of the ranking are its creator's projection from before her release, and the claim says so.
+- On Alf's page 阿B老师258's guide of 12-27 replaces the same creator's guide of 12-26 for teams and play, so the scores of substitute teammates (119, 113, 106, 100) no longer show; those claims stay in the records.
+- Checked by Gemini (`gemini-4-neon-medium`) through `agy` against captions, contact sheets of frames, charts and comments, not the moving video: 77 claims, 71 ok, 6 partly, none wrong. It found a short reply (rpid 324414451041) that the writer's length filter had hidden; the short replies were then read and two claims added. The 8 changed or new claims were read again: 7 ok, 1 partly, reworded. That one and three others of the guide, one with a changed Japanese sentence, were read a last time: all ok.
+- Prose reader (Claude Sonnet via `claude -p`): 214 units over two runs, none flagged. `pnpm verify` passes.
+
 ## 2026-12-31: Bilibili guides on builds, free Motives and two teams
 
 - 127 candidates. Taken: BV1U52AzpETo (漫语-倾心, gear of 19 characters), BV1DbUDzPEps (黑礼服え, the six exchangeable five-star Motives), BV1L3SEzHEpy (阿B老师258, Alf and Cinderella teams after the 12-24 update) and BV18WSuzHEfx (葫闹, the Detective's gear and Cynthia II's place); 63 claims in five languages. 3 declined from the title and listing alone (`records/community/seen.json`); 120 left unrecorded for a later run. New creator in `watch.json`: 阿B老师258.

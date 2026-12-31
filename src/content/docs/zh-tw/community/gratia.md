@@ -1,12 +1,12 @@
 ---
 title: "庫拉蒂攻略"
-description: "23 份 Bilibili 玩家攻略對庫拉蒂的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "26 份 Bilibili 玩家攻略對庫拉蒂的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Gratia guide"
   - "库拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、阿B老师258、卡比恶灵、漫语-倾心的 23 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、艾莱-Aileseryas、阿B老师258、卡比恶灵、葫闹、漫语-倾心的 26 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
 lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）。"
 sources:
@@ -44,8 +44,12 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！（Bilibili，长风ei，2026-12-19）"
     url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
     url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
@@ -54,6 +58,8 @@ sources:
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
     url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
@@ -67,6 +73,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -306,6 +314,11 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 冷啟動（約 5.5 秒）或熱啟動（5 秒） | 絕技 → 技能 → 常規攻擊（冷啟動時開大，接技能套盾，然後一直常規攻擊打滿反應釜能量；熱啟動也是同樣的操作）。想要進階一點：她開大把槍丟出去後，等槍回收有一段時間，這時比較適合切走，塞入其他隊友的技能。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 創作者的榜單中，[灰姑娘](/zh-tw/characters/cinderella/)、[考狄萊](/zh-tw/characters/cordelia/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)帶[庫拉蒂](/zh-tw/characters/gratia/)時，啟動軸加兩輪循環是 45,814 DPS，帶[法索](/zh-tw/characters/firtho/)是 43,716（五星本性 0加專屬動機，四星本性 6）。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。 |
+| 理由 | 創作者回覆，直傷隊裡[庫拉蒂](/zh-tw/characters/gratia/)強過[法索](/zh-tw/characters/firtho/)。 |
 
 ## 操作
 
