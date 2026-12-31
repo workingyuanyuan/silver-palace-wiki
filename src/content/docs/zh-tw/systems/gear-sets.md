@@ -6,7 +6,7 @@ caveat: "套裝的名稱與效果引自 1.0.0.41 版遊戲用戶端。"
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/equipment.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json
 ---
@@ -39,5 +39,5 @@ sources:
 | 副武器 | 生命值 |
 | 飾品 | 防禦力 |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.41 版遊戲用戶端文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json)

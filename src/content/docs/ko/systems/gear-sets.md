@@ -6,7 +6,7 @@ caveat: "세트의 이름과 효과는 게임 클라이언트 1.0.0.41 버전의
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/equipment.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json
 ---
@@ -39,5 +39,5 @@ sources:
 | 보조 무기 | HP |
 | 장신구 | 방어력 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json)
 [^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json)

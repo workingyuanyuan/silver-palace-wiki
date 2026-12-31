@@ -8,7 +8,7 @@ sources:
   - title: "탐정 실전 매뉴얼 1 (2026-12-11)"
     url: https://silverpalace.elementagames.com/ko-kr/newsDetail?id=222
   - title: "AmicBeam/silver_palace_lab: release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json
 ---
 
 ## 공명 효과
@@ -47,4 +47,4 @@ sources:
 | Alba | 純化 | 纯化 | 純化 | 정화 |
 | Ferrugo | 腐化 | 腐化 | 腐食 | 부식 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-roster.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json)

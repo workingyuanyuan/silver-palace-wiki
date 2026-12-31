@@ -16,13 +16,13 @@ sources:
   - title: "「偵探行令」說明 (2026-12-11)"
     url: https://silverpalace.elementagames.com/zh-tw/newsDetail?id=279
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/dungeons_wiki_data.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
@@ -48,10 +48,10 @@ sources:
 | [敵人](/zh-tw/systems/enemies/) | 89 筆敵人基礎數值與各等級倍率[^7] |
 | [禮物](/zh-tw/systems/gifts/) | 27 種可提升默契的禮物，以及偏好各禮物的角色[^6] |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-motives.json)
-[^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-suits.json)
-[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json)
-[^4]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-talents.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json)
+[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json)
+[^4]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json)
 [^5]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json)
 [^6]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)
 [^7]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/enemies.json)

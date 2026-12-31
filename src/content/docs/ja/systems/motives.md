@@ -6,7 +6,7 @@ caveat: "パッシブの数値は段階ごとに異なり、名前はどの段�
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/motives.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/motives.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
@@ -1095,6 +1095,6 @@ sources:
 | 4 | 「装着者の攻撃力が14%上昇し、腐食ダメージが17.5%上昇する。」 |
 | 5 | 「装着者の攻撃力が16%上昇し、腐食ダメージが20%上昇する。」 |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-motives.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json)
 [^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/motives.json)
 [^3]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)

@@ -6,7 +6,7 @@ caveat: "催化劑的名稱與效果引自 1.0.0.41 版遊戲用戶端。"
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/reactor.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json
 ---
@@ -75,5 +75,5 @@ sources:
 | 「瀝青鈾」 | 「施放奇襲技命中目標時，對目標施加【創傷】。【創傷】：承受的傷害增加3%，持續20秒。」[^2] |
 | 「螢光鈾」 | 「與【創傷】一同攜帶時，【創傷】的持續時間增加至50秒。」[^2] |
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/c70734c3d8c65eac3af8ee7a32656239b8acd4c6/packages/engine/src/data/release-catalysts.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json)
 [^2]: 1.0.0.41 版遊戲用戶端文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json)

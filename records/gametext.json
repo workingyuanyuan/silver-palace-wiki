@@ -1,7 +1,7 @@
 {
  "_about": "Written by pipeline/build_gametext.py; do not edit. Game text in every page language (en, zh-TW, zh-CN, ja, ko): zh-CN the pinned game data (records/pins.json lab), en/zh-TW/ja/ko the global client text of the SilverPalaceWiki datasets that sp.csxylic.com is built from (records/pins.json sp, `spData`), Motive effects included (AGENTS.md, Decisions). Names with no string in a language: the Simplified name, zh-TW its s2tw conversion. `sp`: the dataset file each record was read from; `professionsSp`: the file of the class names; `archive`: the silverpalacearchive.com page a Motive was compared with.",
  "gameVersion": "1.0.0.25",
- "commit": "c70734c3d8c65eac3af8ee7a32656239b8acd4c6",
+ "commit": "456865ef6a13c5abcb6ddf5c46816204b13f4f9b",
  "read": "2026-12-15",
  "spData": {
   "repo": "mc-ctrl/SilverPalaceWiki",
