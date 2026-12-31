@@ -1,12 +1,12 @@
 ---
 title: "シンデレラ攻略"
-description: "Bilibiliのプレイヤー攻略 28 件によるシンデレラへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 34 件によるシンデレラへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Cinderella guide"
   - "灰姑娘攻略"
   - "신데렐라 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、春风满马、钓钩钧XJ、绝不是dd、打游戏的老二、丸子、午觉已到、小琨爱小蛊、在下油甘、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、银城攻略事务所、卡比恶灵、葫闹、黑礼服え、长风eiの攻略 28 件（Bilibili、2026-12-12〜2026-12-27 投稿、2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30 確認）"
-lastVerified: 2026-12-30
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、春风满马、钓钩钧XJ、绝不是dd、打游戏的老二、丸子、午觉已到、小琨爱小蛊、在下油甘、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、银城攻略事务所、卡比恶灵、艾莱-Aileseryas、葫闹、黑礼服え、阿B老师258、长风ei、漫语-倾心の攻略 34 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30、2026-12-31 確認）"
+lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）、午觉已到 2026-12-12、小琨爱小蛊 2026-12-12（クリエイター体験サーバー）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -53,18 +53,30 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C（Bilibili、丸子、2026-12-14）"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！（Bilibili、银城攻略事务所、2026-12-19）"
     url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的（Bilibili、卡比恶灵、2026-12-21）"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili、葫闹、2026-12-24）"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？（Bilibili、黑礼服え、2026-12-25）"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili、葫闹、2026-12-25）"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili、阿B老师258、2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili、长风ei、2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili、葫闹、2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 役割と評価
@@ -76,6 +88,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -157,6 +171,10 @@ sources:
 | 理由 | 制作者によると、単独・本性0でも1ローテーションの総ダメージがリリース時のすべてのアタッカーを大きく引き離し、コンボ中に無敵区間も複数ある。制作者は彼女をリリース環境の「お手軽最強枠」そのものと呼ぶ。 |
 | コツ | 動画の最終装備で、制作者の本性0単独1ローテーションの総ダメージは692,368。制作者はメインアタッカーの中でほぼ頭ひとつ抜けているとし、その大半は致命攻撃とスキルダメージが占める。 |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 理由 | T0の理由として制作者は、火力・操作感・扱いやすさがどれも優れている点を挙げる。レベル60、本性0で専用モーティヴなら、啓示を厳選しなくても10層後半をほぼ単独で2分半以内にクリアできるという。 |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
 | --- | --- |
 | 理由 | 制作者は[シンデレラ](/ja/characters/cinderella/)を、理論上の瞬間火力がゲーム中最高でDPSも群を抜く直接ダメージのアタッカーと評する。場に立ったままの生存力と広い攻撃範囲で、序盤も楽だという。 |
@@ -164,6 +182,12 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | 理由 | 制作者は、専用サポートの[レッドローズ](/ja/characters/red-rose/)がいなくても総合力は安定してT0で、操作も簡単と評価する。難点は、強さの一部が専用モーティヴに依存すること。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 星5が本性0で専用モーティヴの場合、開幕と2ループ（約90秒）のチームDPSによる制作者の順位で、実装済み編成の1位は[シンデレラ](/ja/characters/cinderella/)・[ティンズリー](/ja/characters/tinsley/)・[シンシア2世](/ja/characters/cynthia-ii/)・[ファソ](/ja/characters/firtho/)の46,566。[ティンズリー](/ja/characters/tinsley/)と[ファソ](/ja/characters/firtho/)を[コーディリア](/ja/characters/cordelia/)と[クラティ](/ja/characters/gratia/)に替えると45,814。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。 |
+| 理由 | [レッドローズ](/ja/characters/red-rose/)の実装前に、制作者は[シンデレラ](/ja/characters/cinderella/)・[コーディリア](/ja/characters/cordelia/)・[レッドローズ](/ja/characters/red-rose/)・[ファソ](/ja/characters/firtho/)のDPSを66,508、[コーディリア](/ja/characters/cordelia/)を[シンシア2世](/ja/characters/cynthia-ii/)に替えた場合を65,387と予測した（星5はすべて本性0で専用モーティヴ）。そのうえで[レッドローズ](/ja/characters/red-rose/)を最低1人は引くよう強く勧めている。 |
+| 理由 | 全員本性6でモーティヴの精錬も最大の場合、制作者の計算では、実装済み編成のうち[シンデレラ](/ja/characters/cinderella/)の3編成が他を大きく引き離し、最高は[コーディリア](/ja/characters/cordelia/)・[シンシア2世](/ja/characters/cynthia-ii/)・[クラティ](/ja/characters/gratia/)との147,156 DPS。[シンデレラ](/ja/characters/cinderella/)は本性による伸びが大きすぎ、[ティンズリー](/ja/characters/tinsley/)は彼女を強化しないため、[ティンズリー](/ja/characters/tinsley/)は最適の相方ではなくなる。 |
 
 ## ガチャ
 
@@ -220,6 +244,10 @@ sources:
 | --- | --- |
 | 理由 | 制作者は石中を流れる炎の謎の共感上げを勧めない。完成した装備では会心率がすでに約101%で、追加分は無駄になり、共感1から5までの伸びは合計19.16%にとどまるという。 |
 | コツ | 本性2で1回の必殺技中に3回目の強化チャージ攻撃が入るなら、制作者の計算値は+27.78%に上がる。実際に入るかは未検証としている。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 推奨 | [シンデレラ](/ja/characters/cinderella/)と探偵の2編成を合わせて考え、本性0で専用モーティヴ持ちの[シンデレラ](/ja/characters/cinderella/)がいる場合、制作者は星5をあと1つなら本性0の[レッドローズ](/ja/characters/red-rose/)、2つなら[レッドローズ](/ja/characters/red-rose/)と[シンデレラ](/ja/characters/cinderella/)の本性1を勧める。[レッドローズ](/ja/characters/red-rose/)が[シンシア2世](/ja/characters/cynthia-ii/)と入れ替わり、[シンシア2世](/ja/characters/cynthia-ii/)は探偵の編成で[フェイス](/ja/characters/feys/)と入れ替わる。両編成がHP200万のボスを1体ずつ倒す想定で、ステージのバフは含まない。 |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
@@ -692,6 +720,14 @@ sources:
 | サブステータス | 全技能等级 + 普攻等级 + 普通双暴 |
 | 注記 | 制作者によると、クラティと組みモーティヴが共感5のときは、会心率と攻撃力%の価値がほぼ並ぶ。 |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| セット | 炎と灰 |
+| 啓示 | 灰姑娘 |
+| メインステータス | 先整备 饰品（暴击率）、副武器（燃烧伤害） |
+| サブステータス | 先留 暴击率、暴击伤害；其次 全技能等级、常规攻击等级 |
+| 注記 | 焼き入れ（淬火）後に敵を追って斬る戦い方なら、制作者はこの4つで十分とする。銃を構えて掃射することが多いなら、最後の1つを攻撃力%に替える。 |
+
 ## 編成とスキル回し
 
 ### シンデレラ 燃焼直接ダメージ編成
@@ -947,6 +983,17 @@ sources:
 | メンバー | [シンデレラ](/ja/characters/cinderella/) + [コーディリア](/ja/characters/cordelia/) + [シンシア2世](/ja/characters/cynthia-ii/) + [ファソ](/ja/characters/firtho/)または[クラティ](/ja/characters/gratia/) |
 | 注記 | 図の装備は、コーディリアが人魚姫の謎、「神父与面包贼」か「红舞鞋」、街の歯車。シンシア2世が白昼夢の謎、「变虫记」、生まれながらの銀の匙。ファソが心拍数の謎、「通行的代价」、医師の誓い。クラティが騎士道精神の謎か疑似家族の謎、「再见，骑士时代」、銀河よりも早き光。 |
 | スキル回し | スキル（すぐ交代）；コーディリア：スキル長押し；ファソ：スキル長押し → 必殺技 → 通常攻撃一式（長押しはすぐ離す。24日のホットフィックス以降、リアクターを満たすにはこの一式が必要）；シンシア2世：スキル → チャージ攻撃 → 必殺技（リアクターが満ちたら交代）；コーディリア：奇襲（振り下ろしの間にシンデレラのスキルを挟む）；コーディリア：必殺技 → 通常攻撃 → チャージ攻撃（ノコギリを振り上げる動作で交代）；必殺技 → チャージ攻撃 → スキル → 通常攻撃 → チャージ攻撃 → 致命攻撃 → スキル → 通常攻撃（ここで必殺技が終わる。制作者の1周は29.2秒） |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| コツ | [レッドローズ](/ja/characters/red-rose/)を[シンシア2世](/ja/characters/cynthia-ii/)ではなく[コーディリア](/ja/characters/cordelia/)と入れ替えてはどうかと聞かれ、制作者は勧めないと答えた。1周のダメージは上がるが、35秒を超えると、[シンシア2世](/ja/characters/cynthia-ii/)と入れ替える通常の30秒ループよりDPSが下がるため。 |
+
+### フウ編成と併用するシンデレラ編成
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| メンバー | [シンデレラ](/ja/characters/cinderella/) + [コーディリア](/ja/characters/cordelia/) + [シンシア2世](/ja/characters/cynthia-ii/) + [クラティ](/ja/characters/gratia/) |
+| 注記 | 制作者は味方6人から3人を選ぶ20通りをすべて計算し、この組を100とした。レッドローズなしの最高は102だが、フウの編成により必要なファソを使ってしまう。計算時に未実装だったレッドローズを入れると最高142。シンデレラの1回のダメージだけを、会心ダメージ200%で比べた値。 |
 
 ### シンデレラとクラティの24秒ループ編成
 

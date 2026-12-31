@@ -1,13 +1,13 @@
 ---
 title: "馨西亞二世攻略"
-description: "23 份 Bilibili 玩家攻略對馨西亞二世的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "28 份 Bilibili 玩家攻略對馨西亞二世的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Cynthia II guide"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume、漫语-倾心、葫闹、黑礼服え、南边道友TEIO、长风ei、卡比恶灵的 23 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30 讀取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume、漫语-倾心、葫闹、黑礼服え、南边道友TEIO、艾莱-Aileseryas、阿B老师258、长风ei、卡比恶灵的 28 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
+lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -50,12 +50,22 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流（Bilibili，黑礼服え，2026-12-17）"
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili，南边道友TEIO，2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili，葫闹，2026-12-25）"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili，长风ei，2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位與評價
@@ -67,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -266,13 +278,6 @@ sources:
 | 技巧 | 動機直接帶開服就送的午間夢之謎；啟示推薦「变虫记」，能為全隊提供攻擊加成，詞條只推薦絕技充能效率，搭配了生存角色的話也可以不點，還是得看具體配隊缺不缺充能。 |
 | 技巧 | 行裝有三個方向：直傷隊伍推薦天生銀湯匙或比銀河更早的光，諧振隊可以帶降靈的私語；同名套裝的效果不可疊加，別和其他角色穿同一套。 |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
-| --- | --- |
-| 動機 | 午間夢之謎、慶典冷飲之謎 |
-| 套裝 | 比銀河更早的光、降靈的私語 |
-| 啟示 | 變蟲記 |
-| 備註 | 套裝看隊伍的主要傷害：灰姑娘或打直傷的偵探用比銀河更早的光，雷可司用降靈的私語。兩套都要她自己的絕技準備效率達到 125%，並且放出奇襲技；普通換人進場不會觸發。 |
-
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | 動機 | 午間夢之謎、假真心之謎、無魂者之謎、慶典冷飲之謎 |
@@ -287,6 +292,12 @@ sources:
 | 啟示 | 變蟲記 |
 | 備註 | 創作者把慶典冷飲之謎和睡美人之謎標為拿到午間夢之謎前的過渡，並說輔助的動機不用拉等級。 |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 套裝 | 天生銀湯匙 |
+| 啟示 | 變蟲記 |
+| 備註 | 在灰姑娘隊當輔助時的配置。兩本「變蟲記」不疊加：創作者算過，馨西亞二世和古科同隊光這本就虧 4 分。只有一本時給哪隊都行，缺的那隊少不到 4%。 |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | 動機 | 午間夢之謎、睡美人之謎、假真心之謎、慶典冷飲之謎、糊塗之謎 |
@@ -300,6 +311,14 @@ sources:
 | 啟示 | 變蟲記、銀中劍 |
 | 副屬性 | 缺大招補效率；補直傷可留全技能等級 |
 | 備註 | 創作者在跨屬性隊用「變蟲記」；純化隊可換「銀中劍」，絕技命中加 12% 純化傷害。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套裝 | 天生銀湯匙 |
+| 啟示 | 銀中劍、變蟲記 |
+| 主屬性 | 先整備 副武器（絕技效率）、飾品（純化傷害） |
+| 副屬性 | 先留 絕技準備效率、攻擊力百分比；其次 技能攻擊傷害、全技能等級 |
+| 備註 | 輔助其他屬性的主C時（例如跟偵探組隊），創作者把「銀中劍」換成「變蟲記」。 |
 
 ## 配隊與出招順序
 
@@ -401,6 +420,11 @@ sources:
 | --- | --- |
 | 成員 | [雷可司](/zh-tw/characters/rex/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [勞倫](/zh-tw/characters/lorin/) + [格林](/zh-tw/characters/grimm/) |
 | 備註 | 隊伍卡上的配置：雷可司用秩序與罰之謎、服務與保護、「魔犬的詛咒」；勞倫用形式主義之謎、城市的螺絲、「人間悲劇」；格林用閃光燈之謎、降靈的私語、「小辦事員之死」。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 技巧 | 在本性 2偵探、[汀思黎](/zh-tw/characters/tinsley/)、[梭閃](/zh-tw/characters/susan/)的隊伍裡，創作者認為她可以換下任意本性的[菲斯](/zh-tw/characters/feys/)。以本性 2[菲斯](/zh-tw/characters/feys/)為 100%，本性 6[菲斯](/zh-tw/characters/feys/)是 104.05%，本性 0[馨西亞二世](/zh-tw/characters/cynthia-ii/) 105.37%、本性 1 112.53%；[菲斯](/zh-tw/characters/feys/)已是本性 6的話，到本性 1之前提升很小。 |
+| 技巧 | 創作者認為她在偵探隊換不下[汀思黎](/zh-tw/characters/tinsley/)，不過沒有實際拉表：傳統配隊裡[汀思黎](/zh-tw/characters/tinsley/)的輸出占 28.61%，偵探占 68.3%。 |
 
 ## 操作
 

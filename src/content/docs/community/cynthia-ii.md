@@ -1,13 +1,13 @@
 ---
 title: "Cynthia II guide"
-description: "Player advice on Cynthia II from 23 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
+description: "Player advice on Cynthia II from 28 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams."
 aliases:
   - "馨西亞二世攻略"
   - "馨西亚二世攻略"
   - "シンシア2世攻略"
   - "신시아 2세 공략"
-appliesTo: "Version 1.0; 23 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 葫闹, 黑礼服え, 南边道友TEIO, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 绝不是dd, 丸子, 春风满马, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 午觉已到, 钻石蘑菇Yume, 漫语-倾心, 葫闹, 黑礼服え, 南边道友TEIO, 艾莱-Aileseryas, 阿B老师258, 长风ei, 卡比恶灵 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -50,12 +50,22 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】免费5星 馨西亚二世角色攻略，角色机制解析，配装配队一图流 (Bilibili, 黑礼服え, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1J4mXzHEhn/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！ (Bilibili, 葫闹, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -67,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -266,13 +278,6 @@ sources:
 | Tip | Motive: The Daydream Mystery, given at launch; Epiphanies 变虫记 for a team ATK bonus, with Ultimate charge efficiency as the only substat worth it, and not even that with a survival character, depending on whether the team lacks energy. |
 | Tip | Implements by team: Born With a Silver Spoon or The Pre-Argent Light for direct-damage teams, Séance Whispers for Resonance teams; same-name set effects do not stack, so do not share a set with a teammate. |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1E7UTzRE7o/) (2026-12-15) |
-| --- | --- |
-| Motive | The Daydream Mystery, The Festival Drinks Mystery |
-| Gear set | The Pre-Argent Light, Séance Whispers |
-| Epiphanies | 变虫记 |
-| Note | The set follows the team's damage: The Pre-Argent Light for Cinderella or a direct-damage Detective, Séance Whispers for Rex. Either needs 125% 绝技准备效率 on her and a Tactical Assault entry; switching in normally does not trigger it. |
-
 |  | [树池来了](https://www.bilibili.com/video/BV1zWU3zKEuR/) (2026-12-16) |
 | --- | --- |
 | Motive | The Daydream Mystery, The Duplicity Mystery, The Soulless Mystery, The Festival Drinks Mystery |
@@ -287,6 +292,12 @@ sources:
 | Epiphanies | 变虫记 |
 | Note | The creator marks The Festival Drinks Mystery and The Sleeping Beauty Mystery as stand-ins until you have The Daydream Mystery, and says a support's Motive needs no levels. |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 变虫记 |
+| Note | Support in Cinderella's team. 变虫记 does not stack with a second copy: by the creator's scores, Cynthia II and Gucia in one team lose 4 points on it. With only one copy, give it to either team; the other loses less than 4%. |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | Motive | The Daydream Mystery, The Sleeping Beauty Mystery, The Duplicity Mystery, The Festival Drinks Mystery, The Fatuity Mystery |
@@ -300,6 +311,14 @@ sources:
 | Epiphanies | 变虫记, 银中剑 |
 | Substats | 缺大招补效率；补直伤可留全技能等级 |
 | Note | The creator uses 变虫记 in teams of mixed elements. A Alba team can take 银中剑, which adds 12% Alba damage when Ultimate hits. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 银中剑, 变虫记 |
+| Main stats | 先整备 副武器（绝技效率）、饰品（纯化伤害） |
+| Substats | 先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级 |
+| Note | The creator changes 银中剑 to 变虫记 when she supports a damage dealer of another element, as in a Detective team. |
 
 ## Teams and rotations
 
@@ -401,6 +420,11 @@ sources:
 | --- | --- |
 | Members | [Rex](/characters/rex/) + [Cynthia II](/characters/cynthia-ii/) + [Lorin](/characters/lorin/) + [Grimm](/characters/grimm/) |
 | Note | On the team card: Rex The Ordinance Mystery, To Serve and Protect, 魔犬的诅咒; Lorin The Formalism Mystery, Cogs of the City, 人间悲剧; Grimm The Flashbulb Mystery, Séance Whispers, 小办事员之死. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| Tip | In a team of a 本性 2 Detective, [Tinsley](/characters/tinsley/) and [Susan](/characters/susan/), the creator has her replace [Feys](/characters/feys/) at any 本性. With 本性 2 [Feys](/characters/feys/) as 100%, 本性 6 [Feys](/characters/feys/) gives 104.05%, [Cynthia II](/characters/cynthia-ii/) 105.37% at 本性 0 and 112.53% at 本性 1. Over 本性 6 [Feys](/characters/feys/) the gain is small until 本性 1. |
+| Tip | The creator does not expect her to replace [Tinsley](/characters/tinsley/) beside the Detective, though it was not calculated: in the usual team [Tinsley](/characters/tinsley/) deals 28.61% of the damage, the Detective 68.3%. |
 
 ## How to play
 

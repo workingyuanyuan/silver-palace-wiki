@@ -1,13 +1,13 @@
 ---
 title: "劳伦攻略"
-description: "13 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队、操作。"
+description: "16 份 Bilibili 玩家攻略对劳伦的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Lorin guide"
   - "勞倫攻略"
   - "ローレン攻略"
   - "로른 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、长风ei、卡比恶灵的 13 份攻略（Bilibili，2026-12-12 至 2026-12-27 发布，2026-12-14、2026-12-16、2026-12-29 读取）"
-lastVerified: 2026-12-29
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、长风ei、卡比恶灵、漫语-倾心的 16 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-29、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -32,10 +32,16 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili，树池来了，2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili，长风ei，2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -47,6 +53,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T2 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T1（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -171,6 +179,14 @@ sources:
 | 启示 | 雷霆之击 |
 | 副属性 | 全技能等级 + 技能等级 + 破势伤害 + 攻击% |
 | 备注 | 创作者的用法：短按技能，开绝技后接「银拳」，靠成功的闪避或化解叠满「骑士梦」。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 精英主义 |
+| 启示 | 雷霆之击 |
+| 主属性 | 先整备 副武器（破势伤害）、项链（攻击%） |
+| 副属性 | 先留 破势伤害、技能攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| 备注 | 闪避或化解成功一次，启示直接叠满 5 层；平时创作者用上勾拳攒够 2 点「战斗本能」，再长按技能打重击。 |
 
 ## 配队与出招顺序
 

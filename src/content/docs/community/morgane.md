@@ -1,12 +1,12 @@
 ---
 title: "Morgane guide"
-description: "Player advice on Morgane from 17 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Morgane from 22 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "摩戈攻略"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "Version 1.0; 17 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 22 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 阿B老师258, 卡比恶灵, I啊对对对I, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -39,10 +39,20 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评 (Bilibili, 丸子, 2026-12-15)"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -54,6 +64,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -133,6 +145,16 @@ sources:
 | Tip | The creator says her buffs do not grow with skill level, so her skill levels can be left for last. |
 | Tip | The creator notes that to have the 本性 2 team buff in the first rotation you must change her place in the entry order and switch her in again by hand; from 本性 3 that is no longer needed, and a Tactical Assault entry is enough to get all her buffs. 本性 3, 本性 4 and 本性 6 raise her own damage, and 本性 5 adds more Resonance crit damage. |
 
+| Item | Gain: [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 本性 1 | 119 → 130 |
+| 本性 2 | 119 → 139 |
+| Measured against | Against 本性 0, in Alf's team with 本性 2 Gucia. Score of a single Ignis Resonance hit, not DPS; medium to high investment with four-piece sets and Epiphanies, no stage buffs |
+
+|  | 阿B老师258 (2026-12-26) |
+| --- | --- |
+| Tip | The creator replied that [Morgane](/characters/morgane/)'s 本性 are very strong, the first two above all, while at 本性 0 she is only average. |
+
 ## Motives and gear
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -185,6 +207,16 @@ sources:
 | --- | --- |
 | Tip | The five-star Motive The Little Mermaid Mystery from the shop exchange also works, but the creator notes it needs renown (知名度) level 10, so it is not one to plan on early. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | Without her signature The Love and Death Mystery, the creator's first alternative for [Morgane](/characters/morgane/) is The Little Mermaid Mystery. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Gear set | Born With a Silver Spoon |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Note | Support in Alf's team. The video gave her Séance Whispers; the creator corrected the set in a reply. |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | Motive | The Love and Death Mystery |
@@ -192,6 +224,14 @@ sources:
 | Epiphanies | 枯朽之屋的倒塌 |
 | Substats | 缺大招补效率；补伤害可留全技能等级 |
 | Note | The creator reaches ten stacks of 苦痛 before landing the Charged Attack, for the team's 18% Resonance crit rate. The set needs 125% Ultimate charge efficiency before Tactical Assault. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Séance Whispers |
+| Epiphanies | 枯朽之屋的倒塌 |
+| Main stats | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| Substats | 先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级 |
+| Note | Do not switch back to her too soon: her flower lasts 15 seconds but bursts early if she returns, so the creator lets teammates act first to get more hits from it. |
 
 ## Teams and rotations
 

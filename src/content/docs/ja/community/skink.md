@@ -1,13 +1,13 @@
 ---
 title: "ブルータング攻略"
-description: "Bilibiliのプレイヤー攻略 12 件によるブルータングへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 15 件によるブルータングへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Skink guide"
   - "藍舌攻略"
   - "蓝舌攻略"
   - "블루텅 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、卡比恶灵の攻略 12 件（Bilibili、2026-12-12〜2026-12-27 投稿、2026-12-14、2026-12-16、2026-12-29 確認）"
-lastVerified: 2026-12-29
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、卡比恶灵、漫语-倾心の攻略 15 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-29、2026-12-31 確認）"
+lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、钓钩钧XJ 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -32,8 +32,14 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你（Bilibili、树池来了、2026-12-14）"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 役割と評価
@@ -45,6 +51,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T2 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 拉完了 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T2 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T2（本性6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -139,6 +147,14 @@ sources:
 | 啓示 | 卑鄙者的王冠 |
 | サブステータス | 缺大招补效率；补直伤可留全技能等级 |
 | 注記 | 制作者は輝核が2人でも3人でも「卑鄙者的王冠」を使う。セットは必殺技のチャージ効率を125%にしてから奇襲を使う。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| セット | 降霊の囁き、銀河よりも早き光 |
+| 啓示 | 卑鄙者的王冠 |
+| メインステータス | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| サブステータス | 先留 绝技准备效率、攻击力百分比；其次 技能攻击伤害、全技能等级 |
+| 注記 | 共振編成なら1つ目、クランク隊長の直接ダメージを支えるなら2つ目のセット。クランク隊長とファソを合わせて輝核が3人になり、啓示で輝核ダメージが9%上がる。 |
 
 ## 編成とスキル回し
 

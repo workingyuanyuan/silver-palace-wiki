@@ -1,12 +1,12 @@
 ---
 title: "신데렐라 공략"
-description: "Bilibili 플레이어 공략 28건의 신데렐라 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 34건의 신데렐라 조언: 평가, 뽑기, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Cinderella guide"
   - "灰姑娘攻略"
   - "シンデレラ攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 银城攻略事务所, 卡比恶灵, 葫闹, 黑礼服え, 长风ei의 공략 28건(Bilibili, 2026-12-12~2026-12-27 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30 확인)"
-lastVerified: 2026-12-30
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 春风满马, 钓钩钧XJ, 绝不是dd, 打游戏的老二, 丸子, 午觉已到, 小琨爱小蛊, 在下油甘, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 银城攻略事务所, 卡比恶灵, 艾莱-Aileseryas, 葫闹, 黑礼服え, 阿B老师258, 长风ei, 漫语-倾心의 공략 34건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31 확인)"
+lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 春风满马 2026-12-12, 钓钩钧XJ 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 打游戏的老二 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 午觉已到 2026-12-12, 小琨爱小蛊 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -53,18 +53,30 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C (Bilibili, 丸子, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！ (Bilibili, 银城攻略事务所, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的 (Bilibili, 卡比恶灵, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级 (Bilibili, 葫闹, 2026-12-24)"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？ (Bilibili, 黑礼服え, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！ (Bilibili, 葫闹, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 역할과 평가
@@ -76,6 +88,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -157,6 +171,10 @@ sources:
 | 이유 | 제작자에 따르면 그녀는 단독 本性 0에서도 한 로테이션의 총 피해가 출시 시점의 모든 딜러를 크게 앞서며, 콤보 중 무적 구간도 여러 번 있다. 제작자는 그녀를 출시 환경의 '휠체어(쉬운 캐리)' 그 자체라고 부른다. |
 | 팁 | 영상에 나온 졸업 세팅으로 제작자의 本性 0 단독 한 로테이션 총 피해는 692,368이며, 제작자는 메인 딜러 중 거의 독보적으로 앞선다고 본다. 그 대부분은 처형과 스킬 피해가 차지한다. |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 이유 | 제작자가 T0로 둔 이유는 화력, 손맛, 조작 난도가 모두 뛰어나기 때문이다. 레벨 60, 本性 0에 전용 동기면 깨달음을 맞추지 않아도 10층 후반을 거의 혼자서 2분 30초 안에 깬다고 한다. |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
 | --- | --- |
 | 이유 | 제작자는 [신데렐라](/ko/characters/cinderella/)를 이론상 순간 화력이 게임에서 가장 높고 DPS도 크게 앞서는 직접 피해 딜러로 평가한다. 필드 생존력이 좋고 스킬 범위가 넓어 초반도 편하다고 한다. |
@@ -164,6 +182,12 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | 이유 | 제작자는 전용 서포터 [붉은 장미](/ko/characters/red-rose/) 없이도 종합 성능이 확실한 T0이고 조작도 쉽다고 평가한다. 단점은 성능의 일부가 전용 동기에 달려 있다는 점이다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 이유 | 5성이 本性 0에 전용 동기일 때, 시작과 2루프(약 90초)의 팀 DPS로 매긴 제작자의 순위에서 출시된 팀 1위는 [신데렐라](/ko/characters/cinderella/), [틴슬리](/ko/characters/tinsley/), [신시아 2세](/ko/characters/cynthia-ii/), [퍼소](/ko/characters/firtho/)로 46,566이다. [틴슬리](/ko/characters/tinsley/)와 [퍼소](/ko/characters/firtho/)를 [코델리아](/ko/characters/cordelia/)와 [그라티아](/ko/characters/gratia/)로 바꾸면 45,814다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다. |
+| 이유 | [붉은 장미](/ko/characters/red-rose/) 출시 전에 제작자는 [신데렐라](/ko/characters/cinderella/), [코델리아](/ko/characters/cordelia/), [붉은 장미](/ko/characters/red-rose/), [퍼소](/ko/characters/firtho/)의 DPS를 66,508, [코델리아](/ko/characters/cordelia/) 대신 [신시아 2세](/ko/characters/cynthia-ii/)를 넣으면 65,387로 예측했다(5성은 모두 本性 0에 전용 동기). 그래서 [붉은 장미](/ko/characters/red-rose/)를 적어도 한 명은 뽑으라고 적극 권한다. |
+| 이유 | 전원 本性 6에 동기 공명도 최대일 때, 제작자의 계산에서 출시된 팀 가운데 [신데렐라](/ko/characters/cinderella/) 팀 셋이 나머지를 크게 앞서며 최고는 [코델리아](/ko/characters/cordelia/), [신시아 2세](/ko/characters/cynthia-ii/), [그라티아](/ko/characters/gratia/)와 함께한 147,156 DPS다. [신데렐라](/ko/characters/cinderella/)는 本性으로 오르는 폭이 너무 크고 [틴슬리](/ko/characters/tinsley/)는 버프를 주지 않으므로, [틴슬리](/ko/characters/tinsley/)는 더 이상 최적의 짝이 아니다. |
 
 ## 뽑기
 
@@ -220,6 +244,10 @@ sources:
 | --- | --- |
 | 이유 | 제작자는 돌 속의 흐르는 불 수수께끼의 공감 강화를 권하지 않는다. 완성된 세팅의 치명타 확률이 이미 약 101%라 추가분이 모두 낭비되고, 공감 1에서 5까지의 상승은 합계 19.16%라고 한다. |
 | 팁 | 本性 2에서 필살기 한 번에 강화 차지 공격을 세 번 넣을 수 있다면 제작자의 계산값은 +27.78%로 오른다. 실제로 가능한지는 제작자가 시험하지 않았다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 추천 | [신데렐라](/ko/characters/cinderella/) 팀과 탐정 팀을 함께 볼 때, 本性 0에 전용 동기를 갖춘 [신데렐라](/ko/characters/cinderella/)가 있다면 제작자는 5성 하나를 더 뽑을 경우 本性 0 [붉은 장미](/ko/characters/red-rose/), 둘이면 [붉은 장미](/ko/characters/red-rose/)와 [신데렐라](/ko/characters/cinderella/)의 本性 1을 권한다. [붉은 장미](/ko/characters/red-rose/)가 [신시아 2세](/ko/characters/cynthia-ii/)를 대신하고, [신시아 2세](/ko/characters/cynthia-ii/)는 탐정 팀에서 [페시](/ko/characters/feys/)를 대신한다. 두 팀이 각각 HP 200만 보스를 잡는다고 가정하며 스테이지 버프는 제외했다. |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
@@ -692,6 +720,14 @@ sources:
 | 부 능력치 | 全技能等级 + 普攻等级 + 普通双暴 |
 | 비고 | 제작자는 그라티아와 함께 쓰고 동기 공감 5일 때 치명타 확률과 공격력%의 가치가 비슷하다고 한다. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 세트 | 불꽃과 재 |
+| 깨달음 | 灰姑娘 |
+| 주 능력치 | 先整备 饰品（暴击率）、副武器（燃烧伤害） |
+| 부 능력치 | 先留 暴击率、暴击伤害；其次 全技能等级、常规攻击等级 |
+| 비고 | 담금질(淬火) 후 적을 쫓아 베는 방식이라면 제작자는 이 네 가지로 충분하다고 본다. 총을 들고 난사하는 일이 많다면 마지막 하나를 공격력%로 바꾼다. |
+
 ## 파티와 스킬 순서
 
 ### 신데렐라 연소 직접 피해 파티
@@ -947,6 +983,17 @@ sources:
 | 멤버 | [신데렐라](/ko/characters/cinderella/) + [코델리아](/ko/characters/cordelia/) + [신시아 2세](/ko/characters/cynthia-ii/) + [퍼소](/ko/characters/firtho/) 또는 [그라티아](/ko/characters/gratia/) |
 | 비고 | 표의 장비: 코델리아 인어공주 수수께끼, '神父与面包贼' 또는 '红舞鞋', 도시의 나사; 신시아 2세 한낮의 꿈 수수께끼, '变虫记', 타고난 은수저; 퍼소 심박수의 수수께끼, '通行的代价', 의사의 선서; 그라티아 기사도 수수께끼 또는 들개 팸 수수께끼, '再见，骑士时代', 실버 스트림 이전의 빛. |
 | 스킬 순서 | 스킬(바로 교체); 코델리아: 스킬 길게 누르기; 퍼소: 스킬 길게 누르기 → 필살기 → 일반 공격 한 세트(길게 누른 뒤 바로 뗀다. 24일 핫픽스 이후에는 이 한 세트를 넣어야 리액터가 찬다); 신시아 2세: 스킬 → 차지 공격 → 필살기(리액터가 차면 교체); 코델리아: 기습기(내려찍는 동안 신데렐라의 스킬을 끼워 넣는다); 코델리아: 필살기 → 일반적인 공격 → 차지 공격(톱을 치켜드는 동작에서 교체); 필살기 → 차지 공격 → 스킬 → 일반적인 공격 → 차지 공격 → 처형 → 스킬 → 일반적인 공격(여기서 필살기가 끝난다. 제작자의 한 바퀴는 29.2초였다) |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 팁 | [붉은 장미](/ko/characters/red-rose/)를 [신시아 2세](/ko/characters/cynthia-ii/) 대신 [코델리아](/ko/characters/cordelia/)와 바꾸면 어떠냐는 질문에 제작자는 권하지 않는다고 답했다. 한 사이클 피해는 더 높지만 35초를 넘기면 [신시아 2세](/ko/characters/cynthia-ii/)와 바꾸는 일반적인 30초 루프보다 DPS가 낮아진다. |
+
+### 알프 팀과 함께 쓰는 신데렐라 팀
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 멤버 | [신데렐라](/ko/characters/cinderella/) + [코델리아](/ko/characters/cordelia/) + [신시아 2세](/ko/characters/cynthia-ii/) + [그라티아](/ko/characters/gratia/) |
+| 비고 | 제작자는 팀원 여섯 중 셋을 고르는 20가지 조합을 모두 계산해 이 조합을 100으로 잡았다. 붉은 장미 없이 가장 높은 조합은 102지만 알프 팀에 더 필요한 퍼소를 쓴다. 계산 당시 미출시였던 붉은 장미를 넣으면 최고 142다. 신데렐라의 1회 피해만 치명타 피해 200%로 비교한 값이다. |
 
 ### 신데렐라·그라티아 24초 루프 팀
 

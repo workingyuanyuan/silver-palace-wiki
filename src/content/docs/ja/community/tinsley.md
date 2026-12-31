@@ -1,12 +1,12 @@
 ---
 title: "ティンズリー攻略"
-description: "Bilibiliのプレイヤー攻略 22 件によるティンズリーへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 27 件によるティンズリーへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Tinsley guide"
   - "汀思黎攻略"
   - "틴슬리 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、艾莱-Aileseryas、卡比恶灵、长风eiの攻略 22 件（Bilibili、2026-12-12〜2026-12-28 投稿、2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30 確認）"
-lastVerified: 2026-12-30
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、艾莱-Aileseryas、卡比恶灵、长风ei、葫闹、漫语-倾心の攻略 27 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30、2026-12-31 確認）"
+lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、钓钩钧XJ 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -43,16 +43,26 @@ sources:
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili、钻石蘑菇Yume、2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili、南边道友TEIO、2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银鉴识室#01】开服第一压制角？汀思黎 全网最全攻略 养成/配队/技能详解（Bilibili、艾莱-Aileseryas、2026-12-21）"
     url: https://www.bilibili.com/video/BV17BSAzmEkw/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的（Bilibili、卡比恶灵、2026-12-21）"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili、黑礼服え、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！（Bilibili、长风ei、2026-12-28）"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili、葫闹、2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 役割と評価
@@ -64,6 +74,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -120,10 +132,9 @@ sources:
 | 理由 | 制作者いわく、彼女を制限するのは敵の気絶が早すぎることだけで、そうなると击破增势のダメージアップを受けられない。 |
 | コツ | 制作者によれば、リリース時の制圧役は本性2で敵を集められる[クランク隊長](/ja/characters/captain-kaboom/)を除き機能面の差が小さく、編成への貢献はほぼ自身のダメージで決まる。各自のダメージ最大化構成で、制作者の1ローテーションは彼女が14.35秒で366,428（毎秒25,535）、[クランク隊長](/ja/characters/captain-kaboom/)265,378、[ローレン](/ja/characters/lorin/)259,409、[コーディリア](/ja/characters/cordelia/)221,114（毎秒14,743・14,091・13,193）。制作者体験サーバーでの計測で、固定コメントによれば正式サービスでの実ダメージはやや低い。 |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| コツ | 制作者は[ティンズリー](/ja/characters/tinsley/)を共振の制圧キャラとして紹介する。巨大な武器は大剣寄りの操作感でやや滑らかさに欠けるが、靭性削り（削韧）の幅はとても大きい。 |
-| 理由 | 制作者の理由は、パッシブの反撃があるため、通常攻撃が中断されても十分なダメージと靭性削りを出せること。 |
+| 理由 | 制作者がT0.5とするのは、制圧役の中でアタッカーも兼ねられる存在だから。 |
 
 |  | [南边道友TEIO](https://www.bilibili.com/video/BV1GfUGzwEpo/) (2026-12-19) |
 | --- | --- |
@@ -136,6 +147,11 @@ sources:
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1awUfzdEn7/) (2026-12-21) |
 | --- | --- |
 | 理由 | 制作者の見方では、ブレイク役は編成の主力火力にはなれない。敵がブレイクすると与ダメージがかえって下がるため、別のアタッカーが引き継ぐ必要がある。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 本性0で専用モーティヴなら、[シンデレラ](/ja/characters/cinderella/)の編成での[ティンズリー](/ja/characters/tinsley/)の火力は[コーディリア](/ja/characters/cordelia/)を上回ると制作者は言う。チーム全体の29.28%を占め、同じ枠の[コーディリア](/ja/characters/cordelia/)は14.55%。 |
+| 理由 | 制作者は返信で、[ティンズリー](/ja/characters/tinsley/)は育成しないと火力が出ないとした。 |
 
 ## ガチャ
 
@@ -294,6 +310,10 @@ sources:
 | 理由 | 代替の啓示は、スキル火力の編成なら「苏生的怪物」、共振火力の編成なら「血海深仇」を勧めている。 |
 | コツ | 啓示のサブステータスについて、制作者が返信で挙げた順は、「破势伤害」、攻撃力%、全スキルレベル、スキルダメージ。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| コツ | [ティンズリー](/ja/characters/tinsley/)自身の火力を補いたいとき、制作者はシンデレラの謎を専用モーティヴの代わりになると見る。専用があれば不要。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | モーティヴ | 隠された歯車の謎 |
@@ -310,6 +330,14 @@ sources:
 | 啓示 | 圣骑士之歌 |
 | サブステータス | 全技能等级 / 破势伤害 / 攻击% / 技能等级 |
 | 注記 | 探偵の26秒ループ編成での装備。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| セット | 百年にわたる学術の蓄積 |
+| 啓示 | 圣骑士之歌 |
+| メインステータス | 先整备 副武器（破势伤害）、饰品（纯化伤害） |
+| サブステータス | 先留 破势伤害、技能攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| 注記 | 先にチャージ攻撃を当てて敵に印を付け、同じ敵にスキルを使う。途中で標的を替えたら、制作者はチャージをもう一度当て直す。 |
 
 ## 編成とスキル回し
 

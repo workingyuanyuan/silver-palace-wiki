@@ -1,13 +1,13 @@
 ---
 title: "Cordelia guide"
-description: "Player advice on Cordelia from 23 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Cordelia from 28 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "考狄萊攻略"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "Version 1.0; 23 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 卡比恶灵, 漫语-倾心, 长风ei (Bilibili, published 2026-12-12 to 2026-12-27; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 28 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 梦轩dada, 叫我棉被, 丸子, 在下油甘, 春风满马, 黑礼服え, 卡特亚, 老懂是我了_DongGaming, 凉夏喵, 棉花大哥哥, 缥缈群星, 树池来了, 午觉已到, 钻石蘑菇Yume, 卡比恶灵, 漫语-倾心, 艾莱-Aileseryas, 阿B老师258, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 梦轩dada, 2026-12-12 (creator preview server), 叫我棉被, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -48,14 +48,24 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯 (Bilibili, 午觉已到, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切 (Bilibili, 卡比恶灵, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学 (Bilibili, 漫语-倾心, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1s3URzPEhK/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！ (Bilibili, 阿B老师258, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！ (Bilibili, 长风ei, 2026-12-26)"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -67,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0.5 (本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -236,6 +248,16 @@ sources:
 | Tip | Motive: The Love and Death Mystery and The Little Mermaid Mystery have higher base stats, a team ATK buff and an energy stat, which the creator says suit her needs; next are The Adolescence Mystery or The Rite of Awakening Mystery. |
 | Tip | She depends heavily on energy: without [Gratia](/characters/gratia/) in the team, make the last Epiphanies substat Ultimate charge efficiency; if energy is not short, Crit Rate gains slightly more than Ultimate level. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | For supporting [Cinderella](/characters/cinderella/), the creator puts The Little Mermaid Mystery on [Cordelia](/characters/cordelia/): Tactical Assault plus Ultimate gives the whole team 8% ATK, more useful than a Motive that raises only her own damage. A refinement 5 The Prosperity Mystery gives 10%, so with one you can save the 古董币. |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| Gear set | Flora and Fate |
+| Epiphanies | 神父与面包贼 |
+| Note | Support in Cinderella's team, where the creator picks gear that raises the team's ATK and crit damage. |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | Motive | The Little Mermaid Mystery, The Love and Death Mystery, The Prosperity Mystery, The Adolescence Mystery, The Protection Mystery |
@@ -254,6 +276,14 @@ sources:
 | Epiphanies | 奉承与真心, 红舞鞋 |
 | Substats | 全技能等级 + 普攻等级 + 破势伤害 + 攻击% |
 | Note | With 奉承与真心, the creator spends stamina before the double saw to raise Ignis damage by 24%. To support an Ignis team, 红舞鞋 is the alternative, stacked by the Ignis damage of Ultimate. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | Cogs of the City |
+| Epiphanies | 奉承与真心 |
+| Main stats | 先整备 副武器（破势伤害）、项链（攻击%） |
+| Substats | 先留 破势伤害、蓄力攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| Note | The creator notes that riding her motorcycle spends stamina, which triggers the Epiphany. The 500 the set asks for is 击破增势; 破势伤害 from substats does not count toward it. |
 
 ## Teams and rotations
 
@@ -336,6 +366,11 @@ sources:
 | Two turns for Cinderella in one chainsaw combo | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill (Switch back at once); hold basic attack (Switch while still holding, then let go); Cinderella: Stays and attacks while the saw blades finish |
 | With Cynthia II, two Tactical Assault in a row | Standard Attack ×4 (Switch out during the upward cut of the 4th strike); Cinderella: Skill; hold basic attack (Her Reactor fills during this); Cynthia II: Tactical Assault entry (Uses Cordelia's energy; her own Reactor is already full); Cinderella: Tactical Assault entry. This run shows the double Tactical Assault. In a real fight, if Cynthia II's team bonus is not up, the creator has her use the Boosted Leaping Strike before leaving; if the enemy is already down and Cynthia II's Reactor is far from full, switch to Cinderella without waiting for the kick. |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | If you have [Tinsley](/characters/tinsley/) and play only one team, the creator says [Cordelia](/characters/cordelia/) can wait. Once the abyss stages (深渊) call for two, the creator leaves [Tinsley](/characters/tinsley/) with [Cinderella](/characters/cinderella/) and has [Cordelia](/characters/cordelia/) do the stunning for the Detective. |
+| Tip | Asked why [Cordelia](/characters/cordelia/) goes with the Detective and [Tinsley](/characters/tinsley/) with [Cinderella](/characters/cinderella/), the creator replied that the two can be swapped. |
+
 ## How to play
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -389,3 +424,7 @@ sources:
 | Tip | With [Cordelia](/characters/cordelia/)'s Reactor full, the same switch brings [Cinderella](/characters/cinderella/) in with her Tactical Assault, a flying kick. The creator does not wait for her to land: go back to [Cordelia](/characters/cordelia/) at once and hold basic attack as before. The kick uses up that Reactor energy, so it will not come every time. |
 | Tip | The trick the creator recommends to every [Cordelia](/characters/cordelia/) player: once the Charged Attack starts, keep basic attack held, switch to the next character, and only then let go. She finishes the cuts and the flying blade off the field; letting go first often cuts them short. On a phone, hold with the thumb and tap the portrait with another finger. |
 | Tip | The full sequence is not needed every time. When the enemy is about to be stunned and [Cinderella](/characters/cinderella/) has enough heat and her Ultimate, the creator skips the shots in between: start the Charged Attack, then switch to [Cinderella](/characters/cinderella/) and use the Ultimate. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | 40 Chainsaw Speed is enough for a Charged Attack, but the creator waits for 80, so that a saw blade chases the enemy after the second stage. Her Ultimate restores exactly 80: after it, tap the fourth basic attack, then hold for the second stage. |

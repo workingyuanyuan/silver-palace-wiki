@@ -1,12 +1,12 @@
 ---
 title: "摩戈攻略"
-description: "17 份 Bilibili 玩家攻略对摩戈的建议：评价、养成、动机与装备、配队、操作。"
+description: "22 份 Bilibili 玩家攻略对摩戈的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Morgane guide"
   - "モルガーヌ攻略"
   - "모르가네 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、卡比恶灵、I啊对对对I的 17 份攻略（Bilibili，2026-12-12 至 2026-12-28 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、阿B老师258、卡比恶灵、I啊对对对I、漫语-倾心的 22 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -39,10 +39,20 @@ sources:
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
   - title: "白银之城摩戈攻略♿️丨对谐振C伤害提升拉表全计算.手法.配队.养成.动机推荐.附全支援角色伤害提升横评（Bilibili，丸子，2026-12-15）"
     url: https://www.bilibili.com/video/BV191UKz1ERq/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？（Bilibili，I啊对对对I，2026-12-28）"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -54,6 +64,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -133,6 +145,16 @@ sources:
 | 技巧 | 创作者说她的增益不会随技能等级提升，所以技能升级可以放到最后考虑。 |
 | 技巧 | 创作者提到本性 2的全队增益如果想在第一轮触发，就需要调整[摩戈](/zh-cn/characters/morgane/)的出场顺序并手动重复入场；本性 3解决了这个问题，不需要调整顺序，只要奇袭技出场就能吃全增益。本性 3、本性 4和本性 6都是提高她自身伤害，本性 5会再增加更多谐振暴击倍率。 |
 
+| 项目 | 收益：[阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 本性 1 | 119 → 130 |
+| 本性 2 | 119 → 139 |
+| 比较基准 | 对比本性 0，阿芙队、配本性 2古科。只比单次燃烧谐振（极温）伤害，不是 DPS；中高练度、已带四件套和启示，不计关卡增益 |
+
+|  | 阿B老师258 (2026-12-26) |
+| --- | --- |
+| 技巧 | 创作者回复，[摩戈](/zh-cn/characters/morgane/)的本性非常强，尤其是前两个；本性 0的话确实一般。 |
+
 ## 动机与装备
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -185,6 +207,16 @@ sources:
 | --- | --- |
 | 技巧 | 商店里还能兑换五星动机小美人鱼之谜，也可以使用，但创作者提到需要知名度10级，前期就不用考虑。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| 技巧 | [摩戈](/zh-cn/characters/morgane/)没有专属的爱与死之谜时，创作者首选的替代是小美人鱼之谜。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 套装 | 天生银汤匙 |
+| 启示 | 枯朽之屋的倒塌 |
+| 备注 | 在阿芙队当辅助时的配置。视频里给的是降灵的私语，创作者在留言更正为这套。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | 动机 | 爱与死之谜 |
@@ -192,6 +224,14 @@ sources:
 | 启示 | 枯朽之屋的倒塌 |
 | 副属性 | 缺大招补效率；补伤害可留全技能等级 |
 | 备注 | 创作者先叠满 10 层「苦痛」再让蓄力攻击命中，全队谐振暴击增加 18%。套装要绝技准备效率达到 125%，再放奇袭技。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 降灵的私语 |
+| 启示 | 枯朽之屋的倒塌 |
+| 主属性 | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| 副属性 | 先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级 |
+| 备注 | 别太快切回她：巨花持续 15 秒，提前换回会先炸掉。想让花多打几下，创作者会先让队友在场上忙一会儿。 |
 
 ## 配队与出招顺序
 

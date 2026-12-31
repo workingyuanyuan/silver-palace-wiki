@@ -1,13 +1,13 @@
 ---
 title: "库拉蒂攻略"
-description: "20 份 Bilibili 玩家攻略对库拉蒂的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "26 份 Bilibili 玩家攻略对库拉蒂的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Gratia guide"
   - "庫拉蒂攻略"
   - "クラティ攻略"
   - "그라티아 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、卡比恶灵的 20 份攻略（Bilibili，2026-12-12 至 2026-12-27 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、艾莱-Aileseryas、阿B老师258、卡比恶灵、葫闹、漫语-倾心的 26 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -44,12 +44,24 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！（Bilibili，长风ei，2026-12-19）"
     url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili，长风ei，2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -61,6 +73,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -208,6 +222,20 @@ sources:
 | 启示 | 再见，骑士时代 |
 | 备注 | 用于滑铲流阿芙队里的库拉蒂。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 创作者不建议[库拉蒂](/zh-cn/characters/gratia/)带灰姑娘之谜，因为只增幅自己；有专属先带专属，没有就选套盾时给全队加攻的四星野家族之谜或小聪明之谜。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 套装 | 比银河更早的光 |
+| 启示 | 丰草区的理发师 |
+| 备注 | 在灰姑娘队当辅助时的配置；套装需要绝技准备效率 125%。 |
+
+|  | 阿B老师258 (2026-12-26) |
+| --- | --- |
+| 技巧 | 创作者测过[库拉蒂](/zh-cn/characters/gratia/)怎么叠「丰草区的理发师」：开绝技后切人，放在后台就能叠满。 |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | 动机 | 骑士精神之谜、野家族之谜、小聪明之谜、死体苏生之谜、醇厚之谜 |
@@ -221,6 +249,14 @@ sources:
 | 启示 | 再见，骑士时代 |
 | 副属性 | 全技能等级 + 技能等级 + 生命% + 固定生命 |
 | 备注 | 绝技跟不上时，创作者把固定生命换成绝技准备效率，新盾少约 3.0%。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 街头泥土联盟 |
+| 启示 | 再见，骑士时代 |
+| 主属性 | 先整备 项链（生命%）、饰品（生命%） |
+| 副属性 | 先留 生命值百分比、技能等级；其次 全技能等级、绝技准备效率 |
+| 备注 | 她的盾看生命，所以创作者堆生命；先用凝结伤害把套装的花簇攒多再给盾，拿盾的队友加成更高。 |
 
 ## 配队与出招顺序
 
@@ -278,6 +314,11 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | 冷启动（约 5.5 秒）或热启动（5 秒） | 绝技 → 技能 → 常规攻击（冷启动时开大，接技能套盾，然后一直常规攻击打满反应釜能量；热启动也是同样的操作）。想要进阶一点：她开大把枪丢出去后，等枪回收有一段时间，这时比较适合切走，塞入其他队友的技能。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 创作者的榜单中，[灰姑娘](/zh-cn/characters/cinderella/)、[考狄莱](/zh-cn/characters/cordelia/)、[馨西亚二世](/zh-cn/characters/cynthia-ii/)带[库拉蒂](/zh-cn/characters/gratia/)时，启动轴加两轮循环是 45,814 DPS，带[法索](/zh-cn/characters/firtho/)是 43,716（五星本性 0加专属动机，四星本性 6）。创作者的试算以 80 级练度全满、敌方 110 级、不计关卡增益为准。 |
+| 理由 | 创作者回复，直伤队里[库拉蒂](/zh-cn/characters/gratia/)强过[法索](/zh-cn/characters/firtho/)。 |
 
 ## 操作
 

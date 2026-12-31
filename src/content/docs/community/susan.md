@@ -1,13 +1,13 @@
 ---
 title: "Susan guide"
-description: "Player advice on Susan from 18 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
+description: "Player advice on Susan from 21 Bilibili guides: rating, level and skills, Motives and gear, teams, play."
 aliases:
   - "梭閃攻略"
   - "梭闪攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "Version 1.0; 18 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 南边道友TEIO, 漫语-倾心, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 21 guides by 阿酷Cool, 北夏咯咯, 钓钩钧XJ, 绝不是dd, 丸子, 春风满马, 凉夏喵, 梦轩dada, 叫我棉被, 棉花大哥哥, 缥缈群星, 树池来了, 钻石蘑菇Yume, 南边道友TEIO, 漫语-倾心, 艾莱-Aileseryas, 卡比恶灵, 长风ei (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-18, 2026-12-27, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 钓钩钧XJ, 2026-12-12 (creator preview server), 绝不是dd, 2026-12-12, 丸子, 2026-12-12 (creator preview server)."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -38,14 +38,20 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前 (Bilibili, 树池来了, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧 (Bilibili, 南边道友TEIO, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清 (Bilibili, 漫语-倾心, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！ (Bilibili, 长风ei, 2026-12-28)"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -57,6 +63,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0.5 (本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -91,6 +99,10 @@ sources:
 | --- | --- |
 | Reason | The creator calls her a dedicated Gravitas support, in 1.0 for [Detective (The Raven's Claws)](/characters/detective/), and thinks a ranged archer like her would also make a good main damage dealer. |
 | Reason | Like [Grimm](/characters/grimm/), the creator says she sits in 人上人 only because the damage dealer she supports deals a little less; with a damage dealer like [Tinsley](/characters/tinsley/) or [Cinderella](/characters/cinderella/) she would reach 顶级 at once. |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| Reason | The creator puts her at T1.5 because she depends on the team: with the Detective she lowers enemies' Gravitas resistance for free, but she does not fit just any team. |
 
 ## Level, skills and copies
 
@@ -194,6 +206,14 @@ sources:
 | Epiphanies | 神父与面包贼, 少年的烦恼 |
 | Note | In the Detective's 26-second team. Once she has 1,200 ATK, the creator suggests considering 少年的烦恼, which adds 1.34% to the team's total damage. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | The Pre-Argent Light |
+| Epiphanies | 少年的烦恼 |
+| Main stats | 先整备 头部（固定攻击）；缺效率时副武器 |
+| Substats | 先留 攻击力百分比、绝技准备效率；其次 蓄力攻击伤害、全技能等级 |
+| Note | The creator's example with five-star gear at its initial stats: 100% base, 21% from the Epiphany and 22.5% from the secondary weapon make 143.5% 绝技准备效率, past the 125% the set needs. Once there, add ATK. |
+
 ## Teams and rotations
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -276,3 +296,7 @@ sources:
 | Tip | In real fights you need not finish her string every time. With the enemy already stunned and the Detective ready, the creator brings in a 本性 0 [Susan](/characters/susan/), lets the Tactical Assault finish, uses the Ultimate and goes straight back: her two buffs last 50 seconds, and the half-filled wings can wait. |
 | Tip | From 本性 1 the arrow matters: it must hit the enemy the Detective is about to attack, not just the ones beside it. A boss hit some ten seconds ago needs no second arrow, since the Gravitas RES cut lasts 50 seconds, but a new wave does. |
 | Tip | At 本性 5 the held Skill also gives the team 15% Gravitas DMG for 50 seconds, so the creator reminds you to let the rain of arrows out before switching to the Detective. |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| Tip | The creator mainly pairs her with the Detective: enter with Tactical Assault, use Ultimate to gather the small enemies that can be pulled where the arrow lands, then switch back to the Detective for Ultimate. Her two team buffs, 8% damage and 15% Gravitas damage, last 50 seconds. |

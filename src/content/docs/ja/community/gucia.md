@@ -1,12 +1,12 @@
 ---
 title: "グシア攻略"
-description: "Bilibiliのプレイヤー攻略 12 件によるグシアへの助言：評価、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 18 件によるグシアへの助言：評価、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Gucia guide"
   - "古科攻略"
   - "구시아 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、卡比恶灵の攻略 12 件（Bilibili、2026-12-12〜2026-12-27 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-29 確認）"
-lastVerified: 2026-12-29
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、钻石蘑菇Yume、艾莱-Aileseryas、黑礼服え、阿B老师258、卡比恶灵、漫语-倾心の攻略 18 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-29、2026-12-31 確認）"
+lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -31,8 +31,20 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili、南边道友TEIO、2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili、黑礼服え、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili、阿B老师258、2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！（Bilibili、阿B老师258、2026-12-27）"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 役割と評価
@@ -44,6 +56,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T2 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T2 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T1（本性6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -74,6 +88,10 @@ sources:
 | --- | --- |
 | 理由 | 制作者は、表から漏れた[グシア](/ja/characters/gucia/)は[ティンズリー](/ja/characters/tinsley/)の専属サポートだと返信している。 |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 理由 | [ファソ](/ja/characters/firtho/)の開幕の急速充填が12月24日に修正されたため、制作者はリアクターを溜める役を[グシア](/ja/characters/gucia/)に替えた。約4.5秒で1回溜まり、次のキャラが奇襲で登場できる。 |
+
 ## レベル・スキル・本性
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -100,6 +118,11 @@ sources:
 |  | [南边道友TEIO](https://www.bilibili.com/video/BV1JcmSzkE3a/) (2026-12-16) |
 | --- | --- |
 | 本性 | 本性5 |
+
+| 項目 | 効果：[阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 本性1 | 燃焼共振（极温）が5倍以上になる確率：13%→21.5% |
+| 比較の基準 | フウの編成。共振会心率97.2%、サポートの装備は最大 |
 
 ## モーティヴと装備
 
@@ -150,6 +173,16 @@ sources:
 | 啓示 | 变虫记 |
 | 注記 | スライディング型フウ編成で支援役を務めるグシアの装備。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| コツ | 制作者は白雪姫の謎を[グシア](/ja/characters/gucia/)の選択肢としても挙げる。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| セット | 降霊の囁き |
+| 啓示 | 变虫记 |
+| 注記 | フウの編成でサポートを務めるときの装備。動画では生まれながらの銀の匙だったが、制作者がコメントでこのセットに訂正した。ただし外すと必殺技が溜まりにくいかもしれないとも述べる。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | モーティヴ | 象牙の塔の謎 |
@@ -157,6 +190,14 @@ sources:
 | 啓示 | 变虫记 |
 | サブステータス | 缺大招补效率；补伤害可留全技能等级 |
 | 注記 | 制作者はこれを純化の共振編成向けとし、スキル長押しで敵の受ける純化ダメージを増やす。セットは必殺技のチャージ効率を125%にしてから奇襲を使う。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| セット | 降霊の囁き、銀河よりも早き光 |
+| 啓示 | 变虫记 |
+| メインステータス | 先整备 副武器（绝技效率）、头部（固定攻击） |
+| サブステータス | 先留 绝技准备效率、攻击力百分比；其次 绝技伤害、全技能等级 |
+| 注記 | 直接ダメージ編成では2つ目のセットに替えてよい。制作者は「学术热忱」を溜め切ってからスキルを長押しし、当たった敵をティンズリーに攻撃させる。 |
 
 ## 編成とスキル回し
 
@@ -199,3 +240,7 @@ sources:
 |  | [丸子](https://www.bilibili.com/video/BV1L8CdzGEKK/) (2026-12-12) |
 | --- | --- |
 | コツ | 通常攻撃で画面の小瓶を溜め（空振りでも溜まる）、スキル短押しで確定させ、溜まったらチャージ攻撃。ゲージが満タンになったらスキル長押しで純化ダメージ10%増加のデバフを付与する。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 理由 | 制作者は当初ループ中のリアクター溜めを[モルガーヌ](/ja/characters/morgane/)に任せたが、1回で共有スタミナの4割を使い、[フウ](/ja/characters/alf/)が回避できなくなった。[グシア](/ja/characters/gucia/)に替えると、彼女は回避しないので、4秒強で37%から86%まで戻る。 |

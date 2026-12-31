@@ -1,12 +1,12 @@
 ---
 title: "法索攻略"
-description: "20 份 Bilibili 玩家攻略對法索的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "25 份 Bilibili 玩家攻略對法索的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Firtho guide"
   - "ファソ攻略"
   - "퍼소 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、漫语-倾心、卡比恶灵、长风ei的 20 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29 讀取）"
-lastVerified: 2026-12-29
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、梦轩dada、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、叫我棉被、棉花大哥哥、缥缈群星、树池来了、午觉已到、漫语-倾心、钻石蘑菇Yume、卡比恶灵、艾莱-Aileseryas、长风ei、阿B老师258的 25 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-27、2026-12-29、2026-12-31 讀取）"
+lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -43,12 +43,22 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】法索越奶血越少？挨打反而能救人！四星神奶隐藏机制全解析（Bilibili，漫语-倾心，2026-12-18）"
     url: https://www.bilibili.com/video/BV1ZpmZzbEWT/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-22）"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili，长风ei，2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！（Bilibili，阿B老师258，2026-12-27）"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位與評價
@@ -60,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0.5（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -150,10 +162,6 @@ sources:
 
 |  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
 | --- | --- |
-| 技能加點順序 | 技能 |
-
-|  | 漫语-倾心 (2026-12-18) |
-| --- | --- |
 | 理由 | 創作者按生命上限 1 萬、本性 0、無治療加成估算：一次完整的長按技能，1 級約回復每名隊友 776，6 級約 1140，10 級約 1552；約一半在收招時立即回復，其餘分 12 秒回復。 |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
@@ -208,18 +216,17 @@ sources:
 | 啟示 | 亡者歸途 |
 | 備註 | 主角隊中的配置。創作者說她本性 0完全體，只有進諧振輻射隊，解鎖本性才稍微值得。 |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1ZpmZzbEWT/) (2026-12-18) |
-| --- | --- |
-| 動機 | 心跳率之謎、死體甦生之謎、醇厚之謎 |
-| 套裝 | 醫者的宣誓 |
-| 啟示 | 亡者歸途 |
-| 備註 | 任務送的死體甦生之謎（見創作者回覆）和三星醇厚之謎都是過渡。帶「亡者歸途」時，有機會就讓她以奇襲技入場。升完技能再看生命上限和治療加成。 |
-
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
 | --- | --- |
 | 動機 | 心跳率之謎、死體甦生之謎、醇厚之謎 |
 | 套裝 | 醫者的宣誓 |
 | 啟示 | 致命之胛 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 套裝 | 醫者的宣誓 |
+| 啟示 | 致命之胛 |
+| 備註 | 在阿芙隊當輔助時的配置。啟示讓全隊諧振暴擊倍率加 19.2%，但絕技準備效率要 140%，而且要治療到隊友才生效。 |
 
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
@@ -228,6 +235,14 @@ sources:
 | 啟示 | 亡者歸途 |
 | 副屬性 | 全技能等級 + 技能等級 + 生命% + 固定生命 |
 | 備註 | 絕技跟不上時，創作者把固定生命換成絕技準備效率，整段治療少約 2.6%。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套裝 | 醫者的宣誓 |
+| 啟示 | 亡者歸途 |
+| 主屬性 | 先整備 飾品（治療）、項鍊（生命%） |
+| 副屬性 | 先留 生命值百分比、技能等級；其次 全技能等級、絕技準備效率 |
+| 備註 | 想一針多補一點，創作者優先整備套裝的飾品，因為附記刷不出治療加成。 |
 
 ## 配隊與出招順序
 
@@ -290,6 +305,10 @@ sources:
 | --- | --- |
 | 理由 | 創作者說她適配一切隊友，尤其是偵探、[阿芙](/zh-tw/characters/alf/)這種需要反覆吃反應釜能量、以奇襲技進場的主C。 |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 第一隊已經帶著[庫拉蒂](/zh-tw/characters/gratia/)時，創作者讓[法索](/zh-tw/characters/firtho/)到第二隊補血。 |
+
 ## 操作
 
 |  | [北夏咯咯](https://www.bilibili.com/video/BV15rCtzcEqR/) (2026-12-12) |
@@ -327,3 +346,11 @@ sources:
 | --- | --- |
 | 技巧 | 創作者說實戰中她完全不需要蓄滿：奇襲技入場後長按技能立刻鬆開，有絕技就放，然後離場；快速充滿反應釜的收益比慢慢蓄加攻高得多。 |
 | 技巧 | 創作者介紹的進階技巧，註明是南边道友TEIO發現的：趁兩名隊友還留在場上打完動作時，讓她長按技能立刻鬆開，再接絕技，約 2 秒就能把反應釜從 0 充滿。 |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 創作者提醒，要補血時別短按技能：短按不會補血，還會用掉 6 支特製針劑。等存到 18 支再長按。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 技巧 | 創作者認為自己這場最虧的失誤，是[法索](/zh-tw/characters/firtho/)的長按技能鬆早了，兩次只疊到四層和三層。再多按一秒就能疊滿八層、吃滿 12% 攻擊；按住時挨一下打也能直接疊滿。 |

@@ -1,13 +1,13 @@
 ---
 title: "考狄萊攻略"
-description: "23 份 Bilibili 玩家攻略對考狄萊的建議：評價、養成、動機與裝備、配隊、操作。"
+description: "28 份 Bilibili 玩家攻略對考狄萊的建議：評價、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Cordelia guide"
   - "考狄莱攻略"
   - "コーディリア攻略"
   - "코델리아 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、梦轩dada、叫我棉被、丸子、在下油甘、春风满马、黑礼服え、卡特亚、老懂是我了_DongGaming、凉夏喵、棉花大哥哥、缥缈群星、树池来了、午觉已到、卡比恶灵、漫语-倾心、长风ei的 23 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-26、2026-12-29、2026-12-30 讀取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、梦轩dada、叫我棉被、丸子、在下油甘、春风满马、黑礼服え、卡特亚、老懂是我了_DongGaming、凉夏喵、棉花大哥哥、缥缈群星、树池来了、午觉已到、钻石蘑菇Yume、卡比恶灵、漫语-倾心、艾莱-Aileseryas、阿B老师258、长风ei的 28 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-26、2026-12-29、2026-12-30、2026-12-31 讀取）"
+lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、梦轩dada 2026-12-12（創作者體驗服）、叫我棉被 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -48,14 +48,24 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-19）"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
   - title: "【白银之城】你还在等考狄莱锯完才切人？灰姑娘都能上来打两轮了！考狄莱进阶合轴教学（Bilibili，漫语-倾心，2026-12-21）"
     url: https://www.bilibili.com/video/BV1s3URzPEhK/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili，长风ei，2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位與評價
@@ -67,6 +77,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T0.5（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -236,6 +248,16 @@ sources:
 | 技巧 | 動機推薦愛與死之謎和小美人魚之謎：基礎面板更高，還能提供全隊攻擊buff，再加上自帶充能屬性，創作者認為非常契合她的需求；下位最優選青春期之謎或新生慶典之謎。 |
 | 技巧 | 她對充能的依賴較大：如果隊伍沒帶[庫拉蒂](/zh-tw/characters/gratia/)，最後一個詞條可以考慮帶絕技充能效率；如果不缺充能就帶暴擊率，收益會比絕技等級略高一點。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 輔助[灰姑娘](/zh-tw/characters/cinderella/)時，創作者讓[考狄萊](/zh-tw/characters/cordelia/)帶小美人魚之謎：奇襲技加絕技就能給全隊 8% 攻擊，比只加自身傷害的動機更合適。繁盛輝光之謎共感 5 可給 10%，已有的話能省下古董幣。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 套裝 | 群花與命運 |
+| 啟示 | 神父與麵包賊 |
+| 備註 | 在灰姑娘隊當輔助時的配置，創作者選的是給全隊加攻擊和暴傷的裝備。 |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | 動機 | 小美人魚之謎、愛與死之謎、繁盛輝光之謎、青春期之謎、守護之謎 |
@@ -254,6 +276,14 @@ sources:
 | 啟示 | 奉承與真心、紅舞鞋 |
 | 副屬性 | 全技能等級 + 普攻等級 + 破勢傷害 + 攻擊% |
 | 備註 | 帶「奉承與真心」時，創作者在打雙鋸前先消耗體力，燃燒傷害提高 24%；輔助燃燒隊時可換「紅舞鞋」，用絕技打出的燃燒傷害疊層。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套裝 | 城市的螺絲 |
+| 啟示 | 奉承與真心 |
+| 主屬性 | 先整備 副武器（破勢傷害）、項鍊（攻擊%） |
+| 副屬性 | 先留 破勢傷害、蓄力攻擊傷害；其次 攻擊力百分比、絕技準備效率 |
+| 備註 | 創作者指出她騎車本來就耗體力，正好觸發啟示。套裝要求的 500 看的是擊破增勢，附記的破勢傷害不算。 |
 
 ## 配隊與出招順序
 
@@ -336,6 +366,11 @@ sources:
 | 一套電鋸裡灰姑娘上場兩次 | 常規攻擊 ×4（第四段往上挑時切人）；灰姑娘：技能（點完馬上切回）；長按普攻（按住不放直接切人，切過去再鬆手）；灰姑娘：留在場上接著輸出，鋸片會自己打完 |
 | 加上馨西亞二世，連續兩次奇襲技 | 常規攻擊 ×4（第四段往上挑時切人）；灰姑娘：技能；長按普攻（這時她的反應釜剛好攢滿）；馨西亞二世：奇襲技入場（用的是考狄萊的能量；她自己的反應釜本來就是滿的）；灰姑娘：奇襲技入場。這段主要示範連續奇襲技。實戰中馨西亞二世的全隊增傷還沒掛上，創作者會先補強化躍擊再走；敵人已經倒地、馨西亞二世的反應釜還差很多，就直接切灰姑娘輸出，不為了那一腳乾等。 |
 
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 已有[汀思黎](/zh-tw/characters/tinsley/)、又只用到一隊時，創作者認為[考狄萊](/zh-tw/characters/cordelia/)可以先不練；到了深淵要分兩隊，創作者會把[汀思黎](/zh-tw/characters/tinsley/)留給[灰姑娘](/zh-tw/characters/cinderella/)，偵探隊交給[考狄萊](/zh-tw/characters/cordelia/)破條。 |
+| 技巧 | 被問到為什麼[考狄萊](/zh-tw/characters/cordelia/)跟偵探一隊、[汀思黎](/zh-tw/characters/tinsley/)跟[灰姑娘](/zh-tw/characters/cinderella/)一隊，創作者回覆兩人可以互換。 |
+
 ## 操作
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -389,3 +424,7 @@ sources:
 | 技巧 | [考狄萊](/zh-tw/characters/cordelia/)的反應釜滿了，同一個切人時機會讓[灰姑娘](/zh-tw/characters/cinderella/)用奇襲技飛踢進場。創作者不等她落地就切回[考狄萊](/zh-tw/characters/cordelia/)，照樣長按普攻接電鋸。這一腳會用掉攢好的反應釜能量，所以不是每次切都有。 |
 | 技巧 | 創作者推薦所有[考狄萊](/zh-tw/characters/cordelia/)玩家都學這招：蓄力攻擊開始後按住普攻不放，先切到下一個角色再鬆手，她會在場下把切割和飛鋸打完；先鬆手再切人，後面的切割容易斷。手機上用拇指按住普攻，另一根手指點頭像。 |
 | 技巧 | 不用每次都打完整套。敵人的暈眩條快滿、[灰姑娘](/zh-tw/characters/cinderella/)的熱能夠了、絕技也好了，創作者就省掉中間那幾槍：直接長按普攻，鋸上以後切[灰姑娘](/zh-tw/characters/cinderella/)開絕技。 |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 鏈鋸轉速 40 點就能蓄力，但創作者建議等到 80 點，打完二段蓄力後鋸片還會追擊一次。她的絕技剛好回 80 點：放完直接接普攻第四段，再長按打出二段蓄力。 |

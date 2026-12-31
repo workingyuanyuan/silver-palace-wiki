@@ -1,13 +1,13 @@
 ---
 title: "クラティ攻略"
-description: "Bilibiliのプレイヤー攻略 20 件によるクラティへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
+description: "Bilibiliのプレイヤー攻略 26 件によるクラティへの助言：評価、ガチャ、育成、モーティヴと装備、編成、操作。"
 aliases:
   - "Gratia guide"
   - "庫拉蒂攻略"
   - "库拉蒂攻略"
   - "그라티아 공략"
-appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、卡比恶灵の攻略 20 件（Bilibili、2026-12-12〜2026-12-27 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30 確認）"
-lastVerified: 2026-12-30
+appliesTo: "バージョン1.0；阿酷Cool、北夏咯咯、绝不是dd、打游戏的老二、丸子、春风满马、黑礼服え、卡特亚、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、南边道友TEIO、长风ei、艾莱-Aileseryas、阿B老师258、卡比恶灵、葫闹、漫语-倾心の攻略 26 件（Bilibili、2026-12-12〜2026-12-29 投稿、2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30、2026-12-31 確認）"
+lastVerified: 2026-12-31
 caveat: "どの評価と数値も、名前のある投稿者がプレイしたバージョンとサーバーについてのものである。ランクはその投稿者自身の段階の中でのみ意味を持つ。全世界リリースは 2026-12-14 12:00（JST）。それより前に投稿された攻略：阿酷Cool 2026-12-12（クリエイター体験サーバー）、北夏咯咯 2026-12-12（クリエイター体験サーバー）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（クリエイター体験サーバー）、丸子 2026-12-12（クリエイター体験サーバー）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili、阿酷Cool、2026-12-12）"
@@ -44,12 +44,24 @@ sources:
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili、南边道友TEIO、2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili、钻石蘑菇Yume、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘+库拉蒂：30秒小进阶循环教学！（Bilibili、长风ei、2026-12-19）"
     url: https://www.bilibili.com/video/BV1taUqzdETK/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili、艾莱-Aileseryas、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili、黑礼服え、2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili、阿B老师258、2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili、长风ei、2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili、卡比恶灵、2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili、葫闹、2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili、漫语-倾心、2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 役割と評価
@@ -61,6 +73,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T0.5 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -208,6 +222,20 @@ sources:
 | 啓示 | 再见，骑士时代 |
 | 注記 | スライディング型フウ編成でのクラティの装備。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| コツ | シンデレラの謎は装備者しか強化しないため、制作者は[クラティ](/ja/characters/gratia/)に勧めない。専用があれば専用、なければシールド付与で全員の攻撃力を上げる星4の疑似家族の謎かちゃっかりの謎を選ぶ。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| セット | 銀河よりも早き光 |
+| 啓示 | 丰草区的理发师 |
+| 注記 | シンデレラの編成での装備。セットには绝技准备效率125%が必要。 |
+
+|  | 阿B老师258 (2026-12-26) |
+| --- | --- |
+| コツ | 制作者は[クラティ](/ja/characters/gratia/)で「丰草区的理发师」を溜める方法を試した。必殺技を使って交代すれば、控えにいる間に最大まで溜まる。 |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
 | モーティヴ | 騎士道精神の謎、疑似家族の謎、ちゃっかりの謎、死者蘇生の謎、芳醇の謎 |
@@ -221,6 +249,14 @@ sources:
 | 啓示 | 再见，骑士时代 |
 | サブステータス | 全技能等级 + 技能等级 + 生命% + 固定生命 |
 | 注記 | 必殺技が間に合わないとき、制作者は固定HPを必殺技のチャージ効率に替える。新しく張るシールドは約3.0%減る。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| セット | 街の泥んこ同盟 |
+| 啓示 | 再见，骑士时代 |
+| メインステータス | 先整备 项链（生命%）、饰品（生命%） |
+| サブステータス | 先留 生命值百分比、技能等级；其次 全技能等级、绝技准备效率 |
+| 注記 | シールドがHPを参照するため、制作者はHPを伸ばす。先に凍結ダメージでセットのスタックを溜めてからシールドを付けると、受け取る味方の強化が大きくなる。 |
 
 ## 編成とスキル回し
 
@@ -278,6 +314,11 @@ sources:
 |  | 叫我棉被 (2026-12-14) |
 | --- | --- |
 | コールドスタート（約5.5秒）またはホットスタート（5秒） | 必殺技 → スキル → 通常攻撃（必殺技→スキルでシールド→リアクターエネルギーが満タンになるまで通常攻撃。ホットスタートも同じ）。応用：必殺技で銃を投げてから戻るまで間があるので、そこで交代して仲間のスキルを挟む。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 制作者の表では、[シンデレラ](/ja/characters/cinderella/)・[コーディリア](/ja/characters/cordelia/)・[シンシア2世](/ja/characters/cynthia-ii/)に[クラティ](/ja/characters/gratia/)を加えると開幕と2ループで45,814 DPS、[ファソ](/ja/characters/firtho/)なら43,716（星5は本性0で専用モーティヴ、星4は本性6）。制作者の試算は、味方レベル80の育成完了、敵レベル110、ステージバフなしが前提。 |
+| 理由 | 制作者は返信で、直接ダメージ型の編成では[クラティ](/ja/characters/gratia/)が[ファソ](/ja/characters/firtho/)に勝るとした。 |
 
 ## 操作
 

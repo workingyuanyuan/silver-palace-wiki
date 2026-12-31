@@ -1,12 +1,12 @@
 ---
 title: "Rex guide"
-description: "Player advice on Rex from 20 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
+description: "Player advice on Rex from 25 Bilibili guides: rating, pulls, level and skills, Motives and gear, teams, play."
 aliases:
   - "雷可司攻略"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "Version 1.0; 20 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 长风ei, 卡比恶灵, I啊对对对I (Bilibili, published 2026-12-12 to 2026-12-28; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.0; 25 guides by 阿酷Cool, 北夏咯咯, 冰糖小堃, 绝不是dd, 打游戏的老二, 丸子, 在下油甘, 春风满马, 黑礼服え, 凉夏喵, 梦轩dada, 叫我棉被, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 长风ei, 卡比恶灵, 葫闹, I啊对对对I, 漫语-倾心 (Bilibili, published 2026-12-12 to 2026-12-29; read 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every rating and figure is the named creator's, for the version and server the creator played; a tier counts only on that creator's own scale. The global launch was 2026-12-14 11:00 (UTC+8); published before it: 阿酷Cool, 2026-12-12 (creator preview server), 北夏咯咯, 2026-12-12 (creator preview server), 冰糖小堃, 2026-12-12, 绝不是dd, 2026-12-12, 打游戏的老二, 2026-12-12 (creator preview server), 丸子, 2026-12-12 (creator preview server), 在下油甘, 2026-12-12."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -43,12 +43,22 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！ (Bilibili, 钻石蘑菇Yume, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？ (Bilibili, 黑礼服え, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！ (Bilibili, 长风ei, 2026-12-25)"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？ (Bilibili, I啊对对对I, 2026-12-28)"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## Role and rating
@@ -60,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -116,9 +128,13 @@ sources:
 | Reason | The creator calls him a Fulmen Resonance damage dealer and likens Resonance to the anomaly of Zenless Zone Zero. |
 | Reason | The creator finds his damage not high and his numbers too low beside other burst 5-star damage dealers; in the creator's full-roster test, a fully built [Rex](/characters/rex/) was worth about 3/5 of [Tinsley](/characters/tinsley/). |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| Tip | The creator calls [Rex](/characters/rex/) the only pure damage dealer among the standard characters: his Standard Attack feels very good, attacks quickly and is easy to pick up. |
+| Reason | The creator rates both his damage and his feel very good, but as a Resonance damage dealer he asks something of his teammates: bringing in [Lorin](/characters/lorin/) now and then for a Skill raises his output noticeably. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| Reason | With [Lorin](/characters/lorin/), [Grimm](/characters/grimm/) and [Firtho](/characters/firtho/), the creator ranks a 本性 0 [Rex](/characters/rex/) with his signature Motive second to last among released teams, at 39,591 DPS over an opening and two loops, and only average in a long fight. The 4-stars are at 本性 6. The creator blames his teammates and awaits better Fulmen Resonance partners. The creator's sheet assumes level 80, fully built, against a level 110 enemy, without stage buffs. |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
 | --- | --- |
@@ -262,6 +278,10 @@ sources:
 | Epiphanies | 魔犬的诅咒, 雷霆之击 |
 | Note | The creator calls either Epiphanies fine: in the creator's test the clear took 2:41 with 魔犬的诅咒 and 2:42 with 雷霆之击. For the set, wear one that adds Resonance crit multiplier. |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| Tip | The creator offers The Peter Pan Mystery as a stand-in when [Rex](/characters/rex/) lacks his signature Motive. |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
 | --- | --- |
 | Motive | The Ordinance Mystery, The Doppelganger Mystery, The Peter Pan Mystery, The Hunted Hunter Mystery, The Unsung Merit Mystery |
@@ -289,6 +309,14 @@ sources:
 | Reason | After CRIT Rate, the creator aims for 200% Resonance CRIT DMG: below it a Resonance crit can still land with no bonus at all, which is one reason his damage swings so much; from 200% every crit is at least doubled. |
 | Tip | For the fourth Epiphanies slot the creator accepts either Skill level or ATK%: fully rolled, Skill level adds about 11.3% and 34% ATK about 11.5%, so keep whichever reaches a high roll first. |
 | Tip | The creator treats 50% Resonance CRIT Rate as the entry line, where the full bonuses of To Serve and Protect and 魔犬的诅咒 switch on, not as the place to stop: every point still pays well until 100% in combat. With [Morgane](/characters/morgane/) and a 本性 2 [Firtho](/characters/firtho/) he is close to that already, so those Epiphanies slots can go to other stats. |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| Gear set | To Serve and Protect |
+| Epiphanies | 魔犬的诅咒 |
+| Main stats | 先整备 饰品（谐振暴击）、副武器（电激伤害） |
+| Substats | 先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级 |
+| Note | The creator aims for 50% Resonance crit rate, exactly 50% being enough to trigger 雷霆之怒; normal crit rate does not count. The Epiphany then works at full HP too, so there is no need to take hits on purpose. |
 
 ## Teams and rotations
 

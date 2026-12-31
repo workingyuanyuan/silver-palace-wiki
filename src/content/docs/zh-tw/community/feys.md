@@ -1,12 +1,12 @@
 ---
 title: "菲斯攻略"
-description: "18 份 Bilibili 玩家攻略對菲斯的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "21 份 Bilibili 玩家攻略對菲斯的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Feys guide"
   - "フェイス攻略"
   - "페시 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、漫语-倾心、卡比恶灵、长风ei的 18 份攻略（Bilibili，2026-12-12 至 2026-12-28 發布，2026-12-14、2026-12-16、2026-12-26、2026-12-29、2026-12-30 讀取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、午觉已到、钻石蘑菇Yume、漫语-倾心、卡比恶灵、艾莱-Aileseryas、长风ei的 21 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-26、2026-12-29、2026-12-30、2026-12-31 讀取）"
+lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、丸子 2026-12-12（創作者體驗服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -37,14 +37,20 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】入坑必看！开荒性价比天花板！五大平民战神！侦探 馨西亚二世 考狄莱 法索 菲斯（Bilibili，午觉已到，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xwC9zXEKx/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】菲斯第二轮只开枪不出盾？半管慵懒也够用！6分钟掌握开盾、双雷与推箱技巧！（Bilibili，漫语-倾心，2026-12-19）"
     url: https://www.bilibili.com/video/BV1oBULzGEwe/
   - title: "全网最简单的侦探轮椅轴！输出超高，人人都能学会！另附法索完美角色攻略|一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-22）"
     url: https://www.bilibili.com/video/BV1GVUkz5ETf/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！（Bilibili，长风ei，2026-12-28）"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位與評價
@@ -56,6 +62,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「生存」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | NPC | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「生存」 T1（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -139,10 +147,6 @@ sources:
 
 |  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
 | --- | --- |
-| 技能加點順序 | 技能 |
-
-|  | 漫语-倾心 (2026-12-19) |
-| --- | --- |
 | 技巧 | 創作者提醒，本性 0的[菲斯](/zh-tw/characters/feys/)只給盾、不回血；別人開盾後隊友一直回血，靠的是本性 1，本性 2再給全隊加 10% 攻擊力。 |
 
 |  | [长风ei](https://www.bilibili.com/video/BV18c1fz2EHv/) (2026-12-28) |
@@ -201,13 +205,6 @@ sources:
 | 啟示 | 鑽石項鍊 |
 | 副屬性 | 絕技準備效率 |
 
-|  | [漫语-倾心](https://www.bilibili.com/video/BV1oBULzGEwe/) (2026-12-19) |
-| --- | --- |
-| 動機 | 小聰明之謎 |
-| 套裝 | 侍從的準則 |
-| 副屬性 | 防禦力百分比 |
-| 備註 | 創作者這樣選是為了讓盾更厚，並提醒記得解鎖被動。想吃到套裝的全隊攻擊力，要先用奇襲技進場再套盾；怪第一刀就要下來時，則先開盾保命。 |
-
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | 動機 | 野家族之謎 |
@@ -222,6 +219,14 @@ sources:
 | 套裝 | 天生銀湯匙 |
 | 啟示 | 再見，騎士時代、鑽石項鍊 |
 | 備註 | 用於偵探 26 秒循環隊。創作者不選侍從的準則，是因為要奇襲技加護盾才拿得到攻擊力加成，首輪吃不到。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套裝 | 侍從的準則 |
+| 啟示 | 鑽石項鍊 |
+| 主屬性 | 先整備 副武器（絕技效率）；頭部可暫緩 |
+| 副屬性 | 先留 防禦力百分比、技能等級；其次 全技能等級、絕技準備效率 |
+| 備註 | 創作者提醒她的盾看防禦，項鍊和飾品卻只加生命；要等她在前場把盾套到隊友身上再換人，才能觸發啟示。 |
 
 ## 配隊與出招順序
 

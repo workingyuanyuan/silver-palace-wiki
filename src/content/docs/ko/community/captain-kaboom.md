@@ -1,13 +1,13 @@
 ---
 title: "덜커덩 팀장 공략"
-description: "Bilibili 플레이어 공략 14건의 덜커덩 팀장 조언: 평가, 육성, 동기와 장비, 파티, 조작."
+description: "Bilibili 플레이어 공략 18건의 덜커덩 팀장 조언: 평가, 육성, 동기와 장비, 파티, 조작."
 aliases:
   - "Captain Kaboom guide"
   - "咯噔隊長攻略"
   - "咯噔队长攻略"
   - "クランク隊長攻略"
-appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了, 卡比恶灵의 공략 14건(Bilibili, 2026-12-12~2026-12-27 게시, 2026-12-14, 2026-12-16, 2026-12-29 확인)"
-lastVerified: 2026-12-29
+appliesTo: "1.0 버전; 阿酷Cool, 北夏咯咯, 绝不是dd, 叫我棉被, 丸子, 在下油甘, 春风满马, 凉夏喵, 梦轩dada, 棉花大哥哥, 树池来了, 钻石蘑菇Yume, 艾莱-Aileseryas, 卡比恶灵, 葫闹, 漫语-倾心의 공략 18건(Bilibili, 2026-12-12~2026-12-29 게시, 2026-12-14, 2026-12-16, 2026-12-29, 2026-12-31 확인)"
+lastVerified: 2026-12-31
 caveat: "모든 평가와 수치는 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버를 기준으로 낸 것이다. 티어는 그 제작자 자신의 등급 안에서만 의미가 있다. 글로벌 출시는 2026-12-14 12:00 (KST)이며, 그 전에 게시된 공략은 阿酷Cool 2026-12-12(크리에이터 체험 서버), 北夏咯咯 2026-12-12(크리에이터 체험 서버), 绝不是dd 2026-12-12, 叫我棉被 2026-12-12(크리에이터 체험 서버), 丸子 2026-12-12(크리에이터 체험 서버), 在下油甘 2026-12-12이다."
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码 (Bilibili, 阿酷Cool, 2026-12-12)"
@@ -36,8 +36,16 @@ sources:
     url: https://www.bilibili.com/video/BV1KhCmzzE16/
   - title: "【白银之城】全角色从夯到拉开荒强度排行榜！哪些角色开荒强势？哪些尽量避坑？一个视频教会你 (Bilibili, 树池来了, 2026-12-14)"
     url: https://www.bilibili.com/video/BV1skCQzmERD/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！ (Bilibili, 钻石蘑菇Yume, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒 (Bilibili, 艾莱-Aileseryas, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！ (Bilibili, 卡比恶灵, 2026-12-27)"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜 (Bilibili, 葫闹, 2026-12-28)"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！ (Bilibili, 漫语-倾心, 2026-12-29)"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 역할과 평가
@@ -49,6 +57,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「副C/压制」 T1 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「压制位」 T1, T0.5(本性 6) | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 拉完了 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「压制」 T1(本性 6) | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -185,6 +195,14 @@ sources:
 | 부 능력치 | 全技能等级 + 普攻等级 + 破势伤害 + 攻击% |
 | 비고 | 제작자는 먼저 기습기로 "死亡之影"을 걸고, 이어서 3단계 차지 공격으로 방사 피해 중첩을 쌓는다. |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 세트 | 도시의 나사 |
+| 깨달음 | 荒岛生存记 |
+| 주 능력치 | 先整备 副武器（破势伤害）、项链（攻击%） |
+| 부 능력치 | 先留 破势伤害、蓄力攻击伤害；其次 攻击力百分比、绝技准备效率 |
+| 비고 | 제작자는 기습기가 맞은 적에게 계속 차지 공격을 한다. 스킬 직후 공격 버튼을 길게 누르면 바로 2단계 차지로 이어진다. |
+
 ## 파티와 스킬 순서
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -239,6 +257,10 @@ sources:
 |  | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) |
 | --- | --- |
 | 이유 | 제작자는 방사 팀에 그녀를 이끌 딜러도 서포터도 없다고 덧붙인다. |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 이유 | 탐정, [덜커덩 팀장](/ko/characters/captain-kaboom/), [수잔](/ko/characters/susan/), [페시](/ko/characters/feys/)는 제작자의 순위에서 가장 저렴한 팀이자 화력도 가장 낮아, 탐정 本性 2, 4성 本性 6일 때 시작과 2루프의 DPS가 33,293이다. 그래도 두 바퀴 안에 심연(深渊) 보스를 잡기에는 충분하다고 한다. 제작자의 계산은 레벨 80 육성 완료, 적 레벨 110, 스테이지 버프 없음을 전제로 한다. |
 
 ## 조작
 

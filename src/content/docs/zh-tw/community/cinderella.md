@@ -1,12 +1,12 @@
 ---
 title: "灰姑娘攻略"
-description: "28 份 Bilibili 玩家攻略對灰姑娘的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
+description: "34 份 Bilibili 玩家攻略對灰姑娘的建議：評價、抽取、養成、動機與裝備、配隊、操作。"
 aliases:
   - "Cinderella guide"
   - "シンデレラ攻略"
   - "신데렐라 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、春风满马、钓钩钧XJ、绝不是dd、打游戏的老二、丸子、午觉已到、小琨爱小蛊、在下油甘、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、银城攻略事务所、卡比恶灵、葫闹、黑礼服え、长风ei的 28 份攻略（Bilibili，2026-12-12 至 2026-12-27 發布，2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30 讀取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、春风满马、钓钩钧XJ、绝不是dd、打游戏的老二、丸子、午觉已到、小琨爱小蛊、在下油甘、卡特亚、老懂是我了_DongGaming、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、树池来了、钻石蘑菇Yume、银城攻略事务所、卡比恶灵、艾莱-Aileseryas、葫闹、黑礼服え、阿B老师258、长风ei、漫语-倾心的 34 份攻略（Bilibili，2026-12-12 至 2026-12-29 發布，2026-12-14、2026-12-16、2026-12-27、2026-12-29、2026-12-30、2026-12-31 讀取）"
+lastVerified: 2026-12-31
 caveat: "每項評價與數字都是具名創作者對其所玩版本與伺服器的看法；梯度只在該創作者自己的分級裡有意義。全球公測為 2026-12-14 11:00（UTC+8）；在此之前發布的攻略：阿酷Cool 2026-12-12（創作者體驗服）、北夏咯咯 2026-12-12（創作者體驗服）、春风满马 2026-12-12、钓钩钧XJ 2026-12-12（創作者體驗服）、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（創作者體驗服）、丸子 2026-12-12（創作者體驗服）、午觉已到 2026-12-12、小琨爱小蛊 2026-12-12（創作者體驗服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -53,18 +53,30 @@ sources:
     url: https://www.bilibili.com/video/BV1MxC1zNE5a/
   - title: "白银之城汀思黎攻略丨详细伤害拉表计算.手法教学.机制解析.角色养成【白银之城】T0五星压制角色.进队伤害直逼主C（Bilibili，丸子，2026-12-14）"
     url: https://www.bilibili.com/video/BV1i2CRzrE4f/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】灰姑娘养成作业！动机+启示+行装+加点+配队+本性一次性全讲清！（Bilibili，银城攻略事务所，2026-12-19）"
     url: https://www.bilibili.com/video/BV1MUUVzZEcX/
   - title: "全网最清晰的 灰姑娘&汀思黎 角色攻略！最佳轮椅配队方案！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的（Bilibili，卡比恶灵，2026-12-21）"
     url: https://www.bilibili.com/video/BV1awUfzdEn7/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "全解析！考虑红蔷薇和馨西亚同队的红蔷薇入队提升数值拉表测算！聊聊抽卡优先级（Bilibili，葫闹，2026-12-24）"
     url: https://www.bilibili.com/video/BV14ZSWzsEjA/
   - title: "【白银之城】公测现炒！灰姑娘真实评测 角色配队配装养成攻略 红蔷薇会换下谁？（Bilibili，黑礼服え，2026-12-25）"
     url: https://www.bilibili.com/video/BV1L5SuzbELX/
+  - title: "红蔷薇到来后馨西亚去哪儿？数值解析灰姑娘&主角两队的最优配置与配装！（Bilibili，葫闹，2026-12-25）"
+    url: https://www.bilibili.com/video/BV18WSuzHEfx/
+  - title: "【白银之城】后法索时代，配队何去何从？高手思路怎么用？一个视频讲清满星深渊配队焚诀！（Bilibili，阿B老师258，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1L3SEzHEpy/
   - title: "【白银之城】灰姑娘-24秒循环教学：兼顾伤害与轮椅，流程图详细讲解！（Bilibili，长风ei，2026-12-26）"
     url: https://www.bilibili.com/video/BV1d4S7zHEzq/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位與評價
@@ -76,6 +88,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T0 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 夯 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -157,6 +171,10 @@ sources:
 | 理由 | 創作者表示她在單人本性 0的情況下，一輪手法的總傷就斷檔領先開服所有輸出角色，自身連招中還有多段無敵；創作者稱她就是開服環境下的「輪椅」本身。 |
 | 技巧 | 按影片所示的畢業配置，創作者的本性 0單人一輪總傷為692,368，創作者認為幾乎在主C中斷檔領先；其中處決和技傷佔大頭。 |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 理由 | 創作者排在 T0 的理由：輸出能力、手感和操作簡易程度都十分優秀。60 級、本性 0加專屬動機，不用刷啟示，就差不多能在兩分半內單通 10 層下半。 |
+
 |  | [银城攻略事务所](https://www.bilibili.com/video/BV1MUUVzZEcX/) (2026-12-19) |
 | --- | --- |
 | 理由 | 創作者稱[灰姑娘](/zh-tw/characters/cinderella/)是全遊戲理論爆發最高、DPS 斷檔領先的直傷 C；站場生存能力強、技能範圍大，開荒期也很舒服。 |
@@ -164,6 +182,12 @@ sources:
 |  | [黑礼服え](https://www.bilibili.com/video/BV1L5SuzbELX/) (2026-12-25) |
 | --- | --- |
 | 理由 | 創作者認為她綜合強度穩居 T0、操作簡單，就算沒有專屬輔助[紅薔薇](/zh-tw/characters/red-rose/)也很強；缺點是有一部分強度在專屬動機上。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 五星本性 0加專屬動機時，創作者按啟動軸加兩輪循環（約 90 秒）的整隊 DPS 排名，已上線隊伍的第一是[灰姑娘](/zh-tw/characters/cinderella/)、[汀思黎](/zh-tw/characters/tinsley/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)、[法索](/zh-tw/characters/firtho/)，46,566；[汀思黎](/zh-tw/characters/tinsley/)和[法索](/zh-tw/characters/firtho/)換成[考狄萊](/zh-tw/characters/cordelia/)和[庫拉蒂](/zh-tw/characters/gratia/)是 45,814。創作者的試算以 80 級練度全滿、敵方 110 級、不計關卡增益為準。 |
+| 理由 | [紅薔薇](/zh-tw/characters/red-rose/)上線前，創作者預測[灰姑娘](/zh-tw/characters/cinderella/)、[考狄萊](/zh-tw/characters/cordelia/)、[紅薔薇](/zh-tw/characters/red-rose/)、[法索](/zh-tw/characters/firtho/)的整隊 DPS 為 66,508，[考狄萊](/zh-tw/characters/cordelia/)換成[馨西亞二世](/zh-tw/characters/cynthia-ii/)是 65,387（五星都是本性 0加專屬動機），因此很建議至少抽一個[紅薔薇](/zh-tw/characters/red-rose/)本體。 |
+| 理由 | 全隊本性 6、動機共感全滿時，創作者算出，已上線隊伍裡三支[灰姑娘](/zh-tw/characters/cinderella/)隊遙遙領先，最高是搭配[考狄萊](/zh-tw/characters/cordelia/)、[馨西亞二世](/zh-tw/characters/cynthia-ii/)、[庫拉蒂](/zh-tw/characters/gratia/)的 147,156 DPS。這時帶[汀思黎](/zh-tw/characters/tinsley/)不再是最優解：[灰姑娘](/zh-tw/characters/cinderella/)的本性提升太高，[汀思黎](/zh-tw/characters/tinsley/)又沒有給她增益。 |
 
 ## 抽取
 
@@ -220,6 +244,10 @@ sources:
 | --- | --- |
 | 理由 | 創作者不建議精煉石中流火之謎：畢業配裝的暴擊率已經約 101%，升階多出的暴擊率會全部溢出，從共感 1 到 5 合計只提升 19.16%。 |
 | 技巧 | 如果本性 2能在一次絕技裡打出第三次強化蓄力攻擊，創作者算出的提升會到 27.78%；能不能打出來，創作者沒有實測過。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 建議 | 把[灰姑娘](/zh-tw/characters/cinderella/)隊和偵探隊合起來看，已有本性 0加專屬動機的[灰姑娘](/zh-tw/characters/cinderella/)時，創作者認為再投入一個五星最好抽[紅薔薇](/zh-tw/characters/red-rose/)本體，投入兩個則是[紅薔薇](/zh-tw/characters/red-rose/)本體加[灰姑娘](/zh-tw/characters/cinderella/)的本性 1。[紅薔薇](/zh-tw/characters/red-rose/)換下[馨西亞二世](/zh-tw/characters/cynthia-ii/)，[馨西亞二世](/zh-tw/characters/cynthia-ii/)再到偵探隊換下[菲斯](/zh-tw/characters/feys/)。試算假設兩隊各打一個 200 萬血的首領，不計關卡增益。 |
 
 |  | [长风ei](https://www.bilibili.com/video/BV1d4S7zHEzq/) (2026-12-26) |
 | --- | --- |
@@ -692,6 +720,14 @@ sources:
 | 副屬性 | 全技能等級 + 普攻等級 + 普通雙暴 |
 | 備註 | 創作者註明：配庫拉蒂、動機共感 5 時，暴擊率和攻擊力百分比的收益接近。 |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套裝 | 火與燼 |
+| 啟示 | 灰姑娘 |
+| 主屬性 | 先整備 飾品（暴擊率）、副武器（燃燒傷害） |
+| 副屬性 | 先留 暴擊率、暴擊傷害；其次 全技能等級、常規攻擊等級 |
+| 備註 | 淬火後追著敵人砍，創作者認為這四條就夠用；如果主要端槍掃射，就把最後一條換成攻擊力百分比。 |
+
 ## 配隊與出招順序
 
 ### 灰姑娘火直傷隊
@@ -947,6 +983,17 @@ sources:
 | 成員 | [灰姑娘](/zh-tw/characters/cinderella/) + [考狄萊](/zh-tw/characters/cordelia/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [法索](/zh-tw/characters/firtho/)或[庫拉蒂](/zh-tw/characters/gratia/) |
 | 備註 | 圖上的配置：考狄萊用小美人魚之謎、「神父與麵包賊」或「紅舞鞋」、城市的螺絲；馨西亞二世用午間夢之謎、「變蟲記」、天生銀湯匙；法索用心跳率之謎、「通行的代價」、醫者的宣誓；庫拉蒂用騎士精神之謎或野家族之謎、「再見，騎士時代」、比銀河更早的光。 |
 | 出招順序 | 技能（立刻切人）；考狄萊：長按技能；法索：長按技能 → 絕技 → 一套普攻（長按後立刻取消。24 號熱更新後，要補這一套普攻才能充滿反應釜）；馨西亞二世：技能 → 蓄力攻擊 → 絕技（反應釜滿了切考狄萊）；考狄萊：奇襲技（下砸時合軸穿插灰姑娘的技能）；考狄萊：絕技 → 常規攻擊 → 蓄力攻擊（出現鋸子上抬的動作時切走）；絕技 → 蓄力攻擊 → 技能 → 常規攻擊 → 蓄力攻擊 → 處決 → 技能 → 常規攻擊（剛好絕技結束；創作者這一輪用了 29.2 秒） |
+
+|  | [葫闹](https://www.bilibili.com/video/BV18WSuzHEfx/) (2026-12-25) |
+| --- | --- |
+| 技巧 | 被問到[紅薔薇](/zh-tw/characters/red-rose/)能否改換下[考狄萊](/zh-tw/characters/cordelia/)而不是[馨西亞二世](/zh-tw/characters/cynthia-ii/)，創作者不建議：單輪循環傷害確實更高，但手法一旦超過 35 秒，DPS 就不如換下[馨西亞二世](/zh-tw/characters/cynthia-ii/)的 30 秒循環。 |
+
+### 與阿芙隊並用的灰姑娘隊
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV1L3SEzHEpy/) (2026-12-26) |
+| --- | --- |
+| 成員 | [灰姑娘](/zh-tw/characters/cinderella/) + [考狄萊](/zh-tw/characters/cordelia/) + [馨西亞二世](/zh-tw/characters/cynthia-ii/) + [庫拉蒂](/zh-tw/characters/gratia/) |
+| 備註 | 創作者把六名隊友選三的 20 種搭法全算過，以這組為 100 分。不含紅薔薇的最高是 102 分，但要用掉法索，而阿芙隊更缺；加入紅薔薇（計算於上線前）最高 142 分。只比灰姑娘的單次傷害，暴擊傷害按 200% 算。 |
 
 ### 灰姑娘與庫拉蒂 24 秒循環隊
 

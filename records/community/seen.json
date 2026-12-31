@@ -306,6 +306,14 @@
    "reason": "a count of launch rewards and the banner rules from the launch preview, before launch, not play advice"
   },
   {
+   "id": "BV1xSCGzzEYu",
+   "published": "2026-12-06",
+   "decided": "2026-12-31 08:30",
+   "creator": "银城攻略事务所",
+   "title": "【白银之城】公测全玩法讲解！战斗系统+小游戏+好感度系统一次说清",
+   "reason": "published before launch and before the first preview-build guides of 2026-12-12: a version older than the section shows (from the title and listing alone)"
+  },
+  {
    "id": "BV1K2kSzVEBK",
    "published": "2026-12-07",
    "decided": "2026-12-16 05:13",
@@ -578,6 +586,14 @@
    "reason": "which launch packs to buy, not tier, team, build or pull advice"
   },
   {
+   "id": "BV1GuCXzFEd8",
+   "published": "2026-12-14",
+   "decided": "2026-12-31 07:12",
+   "creator": "你说急急如律令",
+   "title": "谁懂啊！白银之城这主线不是硬堆反转，是真把侦探该有的爽感做出来了",
+   "reason": "praise of the main story, not a guide (from the title and listing alone)"
+  },
+  {
    "id": "BV1HVC9zLEJS",
    "published": "2026-12-14",
    "decided": "2026-12-16 05:12",
@@ -664,6 +680,14 @@
    "creator": "Throne_ICE",
    "title": "【白银之城】从入门讲解到伤害乘区论！公测最全最深度的白银之城战斗系统教学，角色配队、反应釜、养成解析、伤害乘区论一站式全学会！战斗系统，我已解明！",
    "reason": "a general combat-mechanics video, no guide to a character or team; a lead for the fact pages, named in the report"
+  },
+  {
+   "id": "BV1YDCXzcEbc",
+   "published": "2026-12-14",
+   "decided": "2026-12-31 08:30",
+   "creator": "钻石蘑菇Yume",
+   "title": "【白银之城】新手必看！开荒选谁才能无忧？开服输出强度榜！",
+   "reason": "superseded: the creator's list of all characters of 2026-12-18 (BV1FpUezKEwW) is taken, and a page shows only a creator's newest list (from the title and listing alone)"
   },
   {
    "id": "BV1ekCDzZEaK",
@@ -1138,6 +1162,14 @@
    "reason": "superseded: the creator reworked it as BV14ZSWzsEjA, taken in this run, and corrected its conclusions"
   },
   {
+   "id": "BV1iaUszME6T",
+   "published": "2026-12-21",
+   "decided": "2026-12-31 07:12",
+   "creator": "艾莱-Aileseryas",
+   "title": "【古董币怎么赚最快？ 内幕交换又该怎么花】白银之城60秒",
+   "reason": "how to earn and spend 古董币, no advice on characters (from the title and listing alone)"
+  },
+  {
    "id": "BV1y8U9zwEc7",
    "published": "2026-12-21",
    "decided": "2026-12-26 08:04",
@@ -1218,6 +1250,14 @@
    "reason": "explains the damage formula: a lead for the fact pages, which a community run does not change"
   },
   {
+   "id": "BV118StzFE2k",
+   "published": "2026-12-24",
+   "decided": "2026-12-31 08:30",
+   "creator": "阿B老师258",
+   "title": "【白银之城】法索削弱？！策划还我阿芙弹药来！什么，你说我的小猫阿芙也削了！",
+   "reason": "a one-minute reaction to the 2026-12-24 update; the creator's guides of 12-26 and 12-27, both taken, give the teams after it (from the title and listing alone)"
+  },
+  {
    "id": "BV14MSbzPE53",
    "published": "2026-12-24",
    "decided": "2026-12-29 11:47",
@@ -1266,6 +1306,14 @@
    "reason": "commentary on the community dispute over the 12-24 hotfix, not a guide"
   },
   {
+   "id": "BV1k6S8zcEWH",
+   "published": "2026-12-25",
+   "decided": "2026-12-31 08:30",
+   "creator": "阿B老师258",
+   "title": "【白银之城】阿芙的队友到底怎么选？不搞弯弯绕绕，一个视频带你从谐振体系的底层数值逻辑理解！",
+   "reason": "superseded: the creator's guides of 12-26 (BV1L3SEzHEpy) and 12-27 (BV14F2LzHEAD), both taken, cover Alf's teammates, and a page shows only a creator's newest guide on a topic (from the description and replies, the video not watched)"
+  },
+  {
    "id": "BV1AdS7zYEAa",
    "published": "2026-12-26",
    "decided": "2026-12-29 11:47",
@@ -1280,6 +1328,14 @@
    "creator": "艾莱-Aileseryas",
    "title": "【白銀之城】紅藤祕弈怎麼玩？ 全網最全攻略 規則/出牌技巧詳解",
    "reason": "Guide to a card minigame, no advice on characters"
+  },
+  {
+   "id": "BV1gQ2jzvEsW",
+   "published": "2026-12-27",
+   "decided": "2026-12-31 07:12",
+   "creator": "梦之边缘X",
+   "title": "【白银之城】一念神魔！男女主的伤害倍率完全不一样？！",
+   "reason": "explains that the Detective's two forms have different damage multipliers: a lead for the fact pages, which a community run does not change (from the title and listing alone)"
   },
   {
    "id": "BV13P2WzDEWY",

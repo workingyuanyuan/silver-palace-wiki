@@ -1,13 +1,13 @@
 ---
 title: "梭闪攻略"
-description: "18 份 Bilibili 玩家攻略对梭闪的建议：评价、养成、动机与装备、配队、操作。"
+description: "21 份 Bilibili 玩家攻略对梭闪的建议：评价、养成、动机与装备、配队、操作。"
 aliases:
   - "Susan guide"
   - "梭閃攻略"
   - "スーザン攻略"
   - "수잔 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、缥缈群星、树池来了、南边道友TEIO、漫语-倾心、卡比恶灵、长风ei的 18 份攻略（Bilibili，2026-12-12 至 2026-12-28 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、钓钩钧XJ、绝不是dd、丸子、春风满马、凉夏喵、梦轩dada、叫我棉被、棉花大哥哥、缥缈群星、树池来了、钻石蘑菇Yume、南边道友TEIO、漫语-倾心、艾莱-Aileseryas、卡比恶灵、长风ei的 21 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-27、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、钓钩钧XJ 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -38,14 +38,20 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】寻真觅相？重启秘辛？主角侦探直伤队毕业攻略！技能+武器+装备+命座+配队+实战！切入正题吧，在你死无对证之前（Bilibili，树池来了，2026-12-16）"
     url: https://www.bilibili.com/video/BV1zWU3zKEuR/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "【白银之城】侦探+汀思黎 25s流程教学！DPS上限？内含养成+合轴技巧（Bilibili，南边道友TEIO，2026-12-19）"
     url: https://www.bilibili.com/video/BV1GfUGzwEpo/
   - title: "【白银之城】上期侦探那一拳算是白挨了！梭闪合轴，两个切人时机一次讲清（Bilibili，漫语-倾心，2026-12-22）"
     url: https://www.bilibili.com/video/BV1Z7SwzGEDf/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
   - title: "【白银之城】侦探-26秒3强化E教学：侦探高手进阶！（Bilibili，长风ei，2026-12-28）"
     url: https://www.bilibili.com/video/BV18c1fz2EHv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -57,6 +63,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「辅助/支援」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「辅助&生存」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 人上人 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「辅助」 T0.5（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -91,6 +99,10 @@ sources:
 | --- | --- |
 | 理由 | 创作者称她是重力专辅，1.0是[侦探（乌鸦的利爪）](/zh-cn/characters/detective/)的专辅；创作者觉得这种远程射箭角色做成主C也挺好的。 |
 | 理由 | 创作者说她和[格林](/zh-cn/characters/grimm/)一样，在人上人只是因为主C伤害差了一点；但凡来个[汀思黎](/zh-cn/characters/tinsley/)和[灰姑娘](/zh-cn/characters/cinderella/)那种C位，分分钟上顶级。 |
+
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 理由 | 创作者把她排在 T1.5，因为她比较吃体系：在侦探队能平白提供重力减抗，但没有那么通用，不是哪队都能即插即用。 |
 
 ## 等级、技能与本性
 
@@ -194,6 +206,14 @@ sources:
 | 启示 | 神父与面包贼、少年的烦恼 |
 | 备注 | 用于侦探 26 秒循环队。后期攻击力到 1,200 后，创作者建议考虑换成《少年的烦恼》，队伍总伤多 1.34%。 |
 
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 比银河更早的光 |
+| 启示 | 少年的烦恼 |
+| 主属性 | 先整备 头部（固定攻击）；缺效率时副武器 |
+| 副属性 | 先留 攻击力百分比、绝技准备效率；其次 蓄力攻击伤害、全技能等级 |
+| 备注 | 创作者以五星装备的初始属性举例：基础 100%，加启示 21% 和副武器 22.5%，绝技准备效率已有 143.5%，超过套装要求的 125%；够用之后就补攻击。 |
+
 ## 配队与出招顺序
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
@@ -276,3 +296,7 @@ sources:
 | 技巧 | 实战不用每次把整套打完。敌人已经晕眩、侦探也准备好时，创作者切本性 0的[梭闪](/zh-cn/characters/susan/)，打完奇袭技、开绝技就换回侦探：两个加成都有 50 秒，剩下半边翅膀空着就好。 |
 | 技巧 | 开了本性 1，最后那支箭就要重视：必须射中侦探接下来要打的敌人，只串到旁边的小怪就白费了。十几秒前射过的首领不用补，重力抗性降低有 50 秒；换了一波怪就要重新射。 |
 | 技巧 | 到了本性 5，长按技能的箭雨也会给全队加 15% 重力伤害，持续 50 秒；创作者提醒，要让侦探吃满加成，记得下完箭雨再走。 |
+
+|  | [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) |
+| --- | --- |
+| 技巧 | 创作者主要把她和侦探放在同一队：先用奇袭技进场，再开绝技把拉得动的小怪聚到箭的落点，然后切回侦探放绝技。她给全队的 8% 伤害加深和 15% 重力伤害都维持 50 秒。 |

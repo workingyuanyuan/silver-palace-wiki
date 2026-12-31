@@ -1,12 +1,12 @@
 ---
 title: "阿芙攻略"
-description: "18 份 Bilibili 玩家攻略对阿芙的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "24 份 Bilibili 玩家攻略对阿芙的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Alf guide"
   - "フウ攻略"
   - "알프 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、卡比恶灵、I啊对对对I、QuichilOvO的 18 份攻略（Bilibili，2026-12-12 至 2026-12-28 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、绝不是dd、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、南边道友TEIO、钻石蘑菇Yume、卡比恶灵、艾莱-Aileseryas、阿B老师258、葫闹、I啊对对对I、QuichilOvO、漫语-倾心的 24 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-18、2026-12-26、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、绝不是dd 2026-12-12、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -37,14 +37,26 @@ sources:
     url: https://www.bilibili.com/video/BV191UKz1ERq/
   - title: "【白银之城】厄下第一C！滑铲流阿芙 伤害猛涨近50w？（Bilibili，南边道友TEIO，2026-12-16）"
     url: https://www.bilibili.com/video/BV1JcmSzkE3a/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
   - title: "全网最清晰的阿芙&考狄莱 角色攻略！一个视频给你讲清楚两个角色的一图流｜轮椅轴｜操作技巧｜队友选择｜养成｜以及你想知道的一切（Bilibili，卡比恶灵，2026-12-19）"
     url: https://www.bilibili.com/video/BV1qhUVzuE8a/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
+  - title: "【白银之城】末法时代实战教学第一期：阿芙古科实战！一个视频手把手教你玩好阿芙队合轴！（Bilibili，阿B老师258，2026-12-27）"
+    url: https://www.bilibili.com/video/BV14F2LzHEAD/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？（Bilibili，I啊对对对I，2026-12-28）"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
   - title: "【白银之城】全网最高dps循环？阿芙38s21铲2大轴教学，比肩冒烟厄。（Bilibili，QuichilOvO，2026-12-28）"
     url: https://www.bilibili.com/video/BV1QB1fznEen/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -56,6 +68,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0.5 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T2、T1（本性 6） | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T1 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T1（本性 6） | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -99,10 +113,20 @@ sources:
 | --- | --- |
 | 理由 | 创作者称她是燃烧直伤C，既可以当[灰姑娘](/zh-cn/characters/cinderella/)的削韧辅，也能自己做主C输出，相应的有两套装备。 |
 
+|  | 钻石蘑菇Yume (2026-12-18) |
+| --- | --- |
+| 技巧 | 创作者把[阿芙](/zh-cn/characters/alf/)看作[灰姑娘](/zh-cn/characters/cinderella/)的下位替代。开服想囤抽的玩家，只练侦探和[阿芙](/zh-cn/characters/alf/)，就能各自撑起一队。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1qhUVzuE8a/) (2026-12-19) |
 | --- | --- |
 | 理由 | 创作者认为她人人必练：当二队主C没有问题，进[灰姑娘](/zh-cn/characters/cinderella/)队当副C也极好。 |
 | 技巧 | 创作者在回复中承认她的数值还是低了，拼尽全力也不如主角随便按按。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 创作者把本性 6的滑铲[阿芙](/zh-cn/characters/alf/)排为第二主C，在本性 0加专属动机的[灰姑娘](/zh-cn/characters/cinderella/)之下、侦探之上：搭配[考狄莱](/zh-cn/characters/cordelia/)、[摩戈](/zh-cn/characters/morgane/)、[法索](/zh-cn/characters/firtho/)，启动轴加两轮循环（约 100 秒）整队 DPS 46,401。创作者的试算以 80 级练度全满、敌方 110 级、不计关卡增益为准。 |
+| 理由 | 全队本性 6、动机共感全满时，创作者算出[阿芙](/zh-cn/characters/alf/)队的输出只有[灰姑娘](/zh-cn/characters/cinderella/)队的一半左右：启动轴加两轮循环 DPS 69,354；长线来看，只比五星本性 0时提升 47.7%。 |
+| 理由 | 排行榜发布两天后，创作者回复说正在更新榜单，最新的[阿芙](/zh-cn/characters/alf/)疑似真的要超过[灰姑娘](/zh-cn/characters/cinderella/)。 |
 
 |  | [QuichilOvO](https://www.bilibili.com/video/BV1QB1fznEen/) (2026-12-28) |
 | --- | --- |
@@ -218,6 +242,14 @@ sources:
 | 技巧 | 创作者在置顶留言说，[阿芙](/zh-cn/characters/alf/)基本必带秩序与罚之谜：纸面上和下位动机的差距已经很明显，而且她的谐振效应只打一下，谐振暴击倍率高，实战中多暴击一次就容易超出试算的期望值。 |
 | 技巧 | 创作者回复，[阿芙](/zh-cn/characters/alf/)即使带了雷可司的专属动机，也不适合穿服务与保护：部件词条给的是电激伤害加成，她用不上。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| 技巧 | [阿芙](/zh-cn/characters/alf/)已有求知欲之谜时，创作者建议先不换小飞侠之谜：后者的技能增伤加不到燃烧谐振（极温）的爆发，前者的燃烧伤害加得到。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 技巧 | 启示附记，创作者认为就选这四个：谐振暴击率、谐振暴击倍率、全技能等级、技能等级。 |
+
 |  | [卡比恶灵](https://www.bilibili.com/video/BV1ic2jzzEaW/) (2026-12-27) |
 | --- | --- |
 | 动机 | 秩序与罚之谜 |
@@ -232,6 +264,14 @@ sources:
 | 套装 | 生命伪像、服务与保护 |
 | 启示 | 直到死亡分离我们 |
 | 备注 | 创作者的图上，服务与保护只在谐振暴击不够时过渡；成型后换生命伪像反超约 10%。动机是借雷可司的专属。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 生命伪像 |
+| 启示 | 直到死亡分离我们 |
+| 主属性 | 先整备 项链（攻击%）、饰品（谐振暴伤） |
+| 副属性 | 先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级 |
+| 备注 | 用于燃烧谐振（极温）打法；靠霰弹打直伤时，才考虑普通双暴。启示按技能的施放次数叠层，一枪跳出好几个数字也只算一次。 |
 
 ## 配队与出招顺序
 
@@ -330,6 +370,23 @@ sources:
 | 备注 | 为了减轻养成压力，创作者以三名免费角色组队；绝技能量不够时再带法索或菲斯当第四人。图上的催化剂：考狄莱用压缩钨、红莲玉，馨西亚二世用沥青铀、荧光铀。 |
 | 出招顺序 | 长按技能 → 闪避 → 蓄力技能 → 绝技 → 蓄力技能（第一次蓄力技能前先滑铲 6 次（长按技能立刻闪避）。开场别先放绝技，留着打断后摇）；馨西亚二世：技能 → 绝技 → 长按普攻（长按的同时就切人，不用等命中）；考狄莱：绝技 → 长按普攻（开始蓄力就切人）；一套普攻 → 长按技能 → 闪避 → 蓄力技能（先用常规攻击补满，再滑铲 6 次）；馨西亚二世：技能（不用命中，用来对轴，确保阿芙以奇袭技入场）；奇袭技 → 长按技能 → 闪避 → 蓄力技能（同样滑铲 6 次）；考狄莱：技能 → 常规攻击 → 化解 → 常规攻击（不用打完整套，反应釜一满就切回阿芙，从头循环）。创作者的核心思路是让阿芙尽可能多吃反应釜能量，处决也全部交给她。 |
 
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 技巧 | 创作者回复，[摩戈](/zh-cn/characters/morgane/)快速攒反应釜的手法要是被修了，就改用[法索](/zh-cn/characters/firtho/)普攻。 |
+| 技巧 | 被问到没有[摩戈](/zh-cn/characters/morgane/)用谁，创作者先回答[馨西亚二世](/zh-cn/characters/cynthia-ii/)。 |
+| 技巧 | 没有[古科](/zh-cn/characters/gucia/)时，创作者说只能换回[考狄莱](/zh-cn/characters/cordelia/)：由[摩戈](/zh-cn/characters/morgane/)攒反应釜，[考狄莱](/zh-cn/characters/cordelia/)负责回体力。 |
+| 技巧 | 在同一串留言里，创作者后来又提到可用[咯噔队长](/zh-cn/characters/captain-kaboom/)或[考狄莱](/zh-cn/characters/cordelia/)，[汀思黎](/zh-cn/characters/tinsley/)给[灰姑娘](/zh-cn/characters/cinderella/)用也行。 |
+
+### 阿芙古科实战队
+
+|  | 阿B老师258 (2026-12-27) |
+| --- | --- |
+| 成员 | [阿芙](/zh-cn/characters/alf/) + [古科](/zh-cn/characters/gucia/) + [法索](/zh-cn/characters/firtho/) + [摩戈](/zh-cn/characters/morgane/) |
+| 备注 | 依站位顺序。摩戈放四号位，因为她开完绝技会自动换到下一位，正好是阿芙。部分加成需要古科本性 1、本性 2和摩戈本性 1。 |
+| 启动轴 | 摩戈：技能（技能接格挡来回按，约一秒半攒满反应釜）；古科：奇袭技入场 → 绝技；摩戈：长按技能（先技能接格挡来回按，反应釜攒到一半；光束一出就切人）；法索：长按技能 → 绝技；摩戈：长按普攻 → 绝技（思绪烧空就长按；绝技放完自动换到阿芙）；奇袭技入场；摩戈：点一下切进来，让花爆开；开始循环。游戏内计时 9.3 秒阿芙开始滑铲，实际过了 22 秒，因为开绝技时计时会停。创作者觉得摩戈这种快速攒法看着像 bug，随时可能被修。 |
+| 循环轴 | 技能 ×6 → 长按普攻 → 绝技 → 长按普攻（前五铲每铲接闪避；有绝技就开，落地再喷一口）；古科：奇袭技入场 → 长按普攻 → 长按技能（瓶子亮了长按普攻，黄条满了长按技能）。古科上场四秒多，阿芙八九秒。反应釜不满不换人，下一位才能带着奇袭技进场。 |
+| 补加成 | 古科：奇袭技入场 → 绝技；摩戈：长按技能（先技能接格挡来回按，反应釜攒到一半；光束一出就切人）；法索：长按技能 → 绝技；奇袭技入场（法索的反应釜满了才走这步，出手就换人）；摩戈：长按普攻 → 绝技（思绪烧空就长按；绝技放完自动换到阿芙）；奇袭技入场；摩戈：点一下切进来，让花爆开；开始循环。在阿芙第三轮打完后。加成都是 50 秒，这时约过了 42 秒，再转一圈要 12 秒，所以创作者提前补。 |
+
 |  | [QuichilOvO](https://www.bilibili.com/video/BV1QB1fznEen/) (2026-12-28) |
 | --- | --- |
 | 理由 | 被问到能否用[法索](/zh-cn/characters/firtho/)代替[库拉蒂](/zh-cn/characters/gratia/)，创作者回复短轴无所谓，这种长轴不太行：循环的充能刚刚好，[法索](/zh-cn/characters/firtho/)的被动比[库拉蒂](/zh-cn/characters/gratia/)少 15 充能，[库拉蒂](/zh-cn/characters/gratia/)的套装也有充能。真要换，就降级只开一次绝技，或好了再放。 |
@@ -383,3 +440,7 @@ sources:
 | 技巧 | 创作者说无限滑铲是她的最优解：长按技能后立刻短按闪避，取消射击、只滑铲，如此重复；因为几乎全程在闪避，所以也几乎全程无敌。 |
 | 技巧 | 创作者提醒两个细节：一直闪避会很快耗光体力；蓄力技能的后摇很长，闪避取消不了，要用绝技或切人来取消。 |
 | 技巧 | 被问到用简化模式玩她差多少，创作者说天差地别，滑铲的[阿芙](/zh-cn/characters/alf/)像六星。 |
+
+|  | [阿B老师258](https://www.bilibili.com/video/BV14F2LzHEAD/) (2026-12-27) |
+| --- | --- |
+| 技巧 | [阿芙](/zh-cn/characters/alf/)喷完会躺在地上，创作者这时才开绝技：直接站起来、计时停住，还送满六颗专属弹，落地马上能再喷一口。 |

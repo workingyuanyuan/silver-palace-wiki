@@ -1,12 +1,12 @@
 ---
 title: "雷可司攻略"
-description: "20 份 Bilibili 玩家攻略对雷可司的建议：评价、抽取、养成、动机与装备、配队、操作。"
+description: "25 份 Bilibili 玩家攻略对雷可司的建议：评价、抽取、养成、动机与装备、配队、操作。"
 aliases:
   - "Rex guide"
   - "レックス攻略"
   - "렉스 공략"
-appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、长风ei、卡比恶灵、I啊对对对I的 20 份攻略（Bilibili，2026-12-12 至 2026-12-28 发布，2026-12-14、2026-12-16、2026-12-29、2026-12-30 读取）"
-lastVerified: 2026-12-30
+appliesTo: "1.0 版本；阿酷Cool、北夏咯咯、冰糖小堃、绝不是dd、打游戏的老二、丸子、在下油甘、春风满马、黑礼服え、凉夏喵、梦轩dada、叫我棉被、树池来了、钻石蘑菇Yume、艾莱-Aileseryas、长风ei、卡比恶灵、葫闹、I啊对对对I、漫语-倾心的 25 份攻略（Bilibili，2026-12-12 至 2026-12-29 发布，2026-12-14、2026-12-16、2026-12-29、2026-12-30、2026-12-31 读取）"
+lastVerified: 2026-12-31
 caveat: "每项评价与数字都是具名创作者对其所玩版本与服务器的看法；梯度只在该创作者自己的分级里有意义。全球公测为 2026-12-14 11:00（UTC+8）；在此之前发布的攻略：阿酷Cool 2026-12-12（创作者体验服）、北夏咯咯 2026-12-12（创作者体验服）、冰糖小堃 2026-12-12、绝不是dd 2026-12-12、打游戏的老二 2026-12-12（创作者体验服）、丸子 2026-12-12（创作者体验服）、在下油甘 2026-12-12。"
 sources:
   - title: "【白银之城】公测最强阵容推荐！灰姑娘/侦探/雷可司实战手法教学，动机启示武器装备配队保姆级养成攻略 边沁 阿芙 库拉蒂 菲斯 汀斯黎 摩戈 劳伦 白银之城兑换码（Bilibili，阿酷Cool，2026-12-12）"
@@ -43,12 +43,22 @@ sources:
     url: https://www.bilibili.com/video/BV1skCQzmERD/
   - title: "【白银之城】要不要刷初始？常驻五星角色推荐！总有一款适合你！（Bilibili，钻石蘑菇Yume，2026-12-14）"
     url: https://www.bilibili.com/video/BV1xzCQzSEdz/
+  - title: "【白银之城】公测正式强度榜！角色强度一览无余！资源给谁一看就懂！（Bilibili，钻石蘑菇Yume，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1FpUezKEwW/
+  - title: "【有哪些四星值得培养？】白银之城60秒（Bilibili，艾莱-Aileseryas，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1vWUXz7EDn/
+  - title: "【白银之城】城中动向免费5星动机适合谁带？红蔷薇不抽专选什么？（Bilibili，黑礼服え，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1DbUDzPEps/
   - title: "【白银之城】0命雷可司-30秒循环教学：没有数值，全是操作！（Bilibili，长风ei，2026-12-25）"
     url: https://www.bilibili.com/video/BV1GvSbz1EaA/
   - title: "【白银之城】全角色配装介绍！灰姑娘的命座提升究竟是几倍？一个视频解决你所有问题！（Bilibili，卡比恶灵，2026-12-27）"
     url: https://www.bilibili.com/video/BV1ic2jzzEaW/
+  - title: "白银之城1.0版本主流体系0+1/6+5输出排行榜（Bilibili，葫闹，2026-12-28）"
+    url: https://www.bilibili.com/video/BV1bT2WzUEF8/
   - title: "【白银之城】雷可司：你懂我吗？你懂谐振暴伤吗？（Bilibili，I啊对对对I，2026-12-28）"
     url: https://www.bilibili.com/video/BV1kQ27zWEbv/
+  - title: "【白银之城】看看你家主C穿对没！19人行装、启示、附记一人一图直接抄！（Bilibili，漫语-倾心，2026-12-29）"
+    url: https://www.bilibili.com/video/BV1U52AzpETo/
 ---
 
 ## 定位与评价
@@ -60,6 +70,8 @@ sources:
 | [春风满马](https://www.bilibili.com/video/BV1xzCQzSErW/) (2026-12-14) | 「主C/输出」 T0 | T0 > T0.5 > T1 |
 | [叫我棉被](https://www.bilibili.com/video/BV1DNCUzLEXD/) (2026-12-14) | 「主C」 T1 | T0 > T0.5 > T1 > T2 |
 | [树池来了](https://www.bilibili.com/video/BV1skCQzmERD/) (2026-12-14) | 顶级 | 夯 > 顶级 > 人上人 > NPC > 拉完了 |
+| [钻石蘑菇Yume](https://www.bilibili.com/video/BV1FpUezKEwW/) (2026-12-18) | T0.5 | T0 > T0.5 > T1 > T1.5 > T2 |
+| [艾莱-Aileseryas](https://www.bilibili.com/video/BV1vWUXz7EDn/) (2026-12-23) | 「输出」 T0.5 | T0 > T0.5 > T1 > T1.5 > T2 > 何意味 |
 
 |  | [阿酷Cool](https://www.bilibili.com/video/BV1G1ywzxEYy/) (2026-12-12) |
 | --- | --- |
@@ -116,9 +128,13 @@ sources:
 | 理由 | 创作者称他是电激谐振C，并说这游戏的谐振理解成《绝区零》里的异常就行。 |
 | 理由 | 创作者认为他输出平心而论不高，相对其他爆炸型5星C给的数值太低；创作者做全阵容测试时，满配[雷可司](/zh-cn/characters/rex/)强度相当于3/5个[汀思黎](/zh-cn/characters/tinsley/)。 |
 
-|  | [钻石蘑菇Yume](https://www.bilibili.com/video/BV1xzCQzSEdz/) (2026-12-14) |
+|  | 钻石蘑菇Yume (2026-12-18) |
 | --- | --- |
-| 技巧 | 创作者说[雷可司](/zh-cn/characters/rex/)是常驻角色中唯一的纯输出角色：常规攻击手感非常好、攻击频率高、上手很简单。 |
+| 理由 | 创作者认为他的输出量和手感都非常不错，但身为谐振输出，对队友有一定要求：时不时切[劳伦](/zh-cn/characters/lorin/)出来放个技能，就能显著提高他的输出。 |
+
+|  | [葫闹](https://www.bilibili.com/video/BV1bT2WzUEF8/) (2026-12-28) |
+| --- | --- |
+| 理由 | 本性 0加专属动机的[雷可司](/zh-cn/characters/rex/)搭配本性 6的[劳伦](/zh-cn/characters/lorin/)、[格林](/zh-cn/characters/grimm/)、[法索](/zh-cn/characters/firtho/)，在创作者榜上的已上线队伍中排倒数第二，启动轴加两轮循环 DPS 39,591，长线也只是平平无奇。创作者认为归根结底是队友太弱，期待后续的电激谐振队友补强。创作者的试算以 80 级练度全满、敌方 110 级、不计关卡增益为准。 |
 
 |  | [I啊对对对I](https://www.bilibili.com/video/BV1kQ27zWEbv/) (2026-12-28) |
 | --- | --- |
@@ -262,6 +278,10 @@ sources:
 | 启示 | 魔犬的诅咒、雷霆之击 |
 | 备注 | 创作者说两种启示都可以：创作者测试的通关时间，魔犬的诅咒是2分41秒，雷霆之击是2分42秒，差距很小。套装基本都是加谐振暴击倍率的，带就完了。 |
 
+|  | [黑礼服え](https://www.bilibili.com/video/BV1DbUDzPEps/) (2026-12-23) |
+| --- | --- |
+| 技巧 | [雷可司](/zh-cn/characters/rex/)没有专属动机时，创作者认为可用小飞侠之谜替代。 |
+
 |  | [长风ei](https://www.bilibili.com/video/BV1GvSbz1EaA/) (2026-12-25) |
 | --- | --- |
 | 动机 | 秩序与罚之谜、镜中你我之谜、小飞侠之谜、围猎者之谜、功勋之谜 |
@@ -289,6 +309,14 @@ sources:
 | 理由 | 暴击之后，创作者的目标是 200% 谐振暴伤：不到这个数，谐振就算暴击也可能完全没有加成，这是他伤害忽高忽低的原因之一；到 200% 之后，每次暴击至少是两倍。 |
 | 技巧 | 启示第四格，创作者认为技能等级或攻击力百分比都算毕业词条：拉满时技能等级约提升 11.3%，34% 攻击力约提升 11.5%，谁先出高阶就留谁。 |
 | 技巧 | 创作者说 50% 谐振暴击只是服务与保护和「魔犬的诅咒」完整生效的门槛，不是收益上限；实战堆到 100% 之前，每多一点收益都很高。带[摩戈](/zh-cn/characters/morgane/)加本性 2的[法索](/zh-cn/characters/firtho/)时已接近满暴，启示上的暴击格子可以换成别的词条。 |
+
+|  | [漫语-倾心](https://www.bilibili.com/video/BV1U52AzpETo/) (2026-12-29) |
+| --- | --- |
+| 套装 | 服务与保护 |
+| 启示 | 魔犬的诅咒 |
+| 主属性 | 先整备 饰品（谐振暴击）、副武器（电激伤害） |
+| 副属性 | 先留 谐振暴击、攻击力百分比；其次 谐振暴击倍率、全技能等级 |
+| 备注 | 创作者以谐振暴击率 50% 为目标，刚好 50% 就能触发「雷霆之怒」，普通暴击率不算；触发后启示满血也有效，不必故意挨打。 |
 
 ## 配队与出招顺序
 
