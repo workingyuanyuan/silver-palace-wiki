@@ -6,11 +6,11 @@ caveat: "升級消耗按目前等級計算：1 級升到 2 級需要 1,000 經�
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json
 ---
@@ -167,7 +167,7 @@ sources:
 
 節點 1 至 4 是四個技能，節點 5 是被動技能。節點 6 至 17 的項目與數值依角色而定，見各角色頁面。
 
-[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json)
+[^1]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json)
 [^2]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)
-[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json)
+[^3]: 1.0.0.25 版遊戲資料，由 Silver Palace Lab 儲存庫公開: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json)
 [^4]: 1.0.0.41 版遊戲用戶端資料與文字，由 SilverPalaceWiki 儲存庫公開: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json)

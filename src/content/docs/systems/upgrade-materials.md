@@ -6,9 +6,9 @@ caveat: "Ascension materials depend on the character; skill and talent materials
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json
   - title: "AmicBeam/silver_palace_lab, release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/items.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/characters.json"
@@ -100,7 +100,7 @@ sources:
 | 「Embryo in a Bottle」[^3] | Victim, Saviour, Witness | 瓶中小人胚胎 / ホムンクルスの胚 / 병 속의 호문쿨루스 배아 | 「Case Review: The Eternal and the Ephemeral」 | [Argos](/characters/argos/), [Cynthia II](/characters/cynthia-ii/), [Red Rose](/characters/red-rose/), [Grimm](/characters/grimm/), [Captain Kaboom](/characters/captain-kaboom/), [Gucia](/characters/gucia/), [Morgane](/characters/morgane/), [Cordelia](/characters/cordelia/) |
 | 「Twin Argent Strands」[^3] | All classes | 孿生銀河 / 孪生银河 / 双子のシルバーストリーム / 쌍둥이 실버 스트림 | 「Curio Exchange」, 「Mind Shard Exchange」 | [Detective](/characters/detective/), [Alf](/characters/alf/), [Argos](/characters/argos/), [Cinderella](/characters/cinderella/), [Cynthia II](/characters/cynthia-ii/), [Firtho](/characters/firtho/), [Lorin](/characters/lorin/), [Red Rose](/characters/red-rose/), [Gratia](/characters/gratia/), [Rex](/characters/rex/), [Bentham](/characters/bentham/), [Grimm](/characters/grimm/), [Captain Kaboom](/characters/captain-kaboom/), [Gucia](/characters/gucia/), [Morgane](/characters/morgane/), [Cordelia](/characters/cordelia/), [Susan](/characters/susan/), [Feys](/characters/feys/), [Skink](/characters/skink/), [Tinsley](/characters/tinsley/) |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-talents.json)
-[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-roster.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json)
+[^2]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json)
 [^3]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json)
 [^4]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)

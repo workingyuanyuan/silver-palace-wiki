@@ -6,7 +6,7 @@ caveat: "セットの名前と効果はゲームクライアント1.0.0.41版の
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-suits.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-suits.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/equipment.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json
 ---
@@ -39,5 +39,5 @@ sources:
 | サブ武器 | HP |
 | アクセサリー | 防御力 |
 
-[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-suits.json)
+[^1]: バージョン1.0.0.25のゲームデータ（Silver Palace Lab リポジトリが公開）: [release-suits.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-suits.json)
 [^2]: バージョン1.0.0.41のゲームクライアントのテキスト（SilverPalaceWiki リポジトリが公開）: [WikiOutput/equipment.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/equipment.json)

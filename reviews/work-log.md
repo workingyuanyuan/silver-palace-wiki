@@ -2,6 +2,14 @@
 
 Who wrote and checked what. Newest first.
 
+## 2027-01-02: lab pin moved (b37a901129); SilverPalaceWiki 1.0.0.46 still held
+
+- `pnpm upstream` reported new game data (b37a901129, pinned 456865ef6a) and the game text source moved (3bc45c0692, pinned 0543246dee). An unattended run (Claude Opus 5.6) did the work.
+- Lab: the eight pinned files are byte-equal. Only `enemies.json`, the calculator's own targets, changed: seven targets' `stunDurationSec` is now 16 (was 5) and their `weakDurationSec` (11) is gone. The pipeline does not read it, and no Systems page gives a Stun duration. Its `meta.json` still says 1.0.0.25.
+- SilverPalaceWiki: between 69d1ea4c7a, compared on 2027-01-01, and 3bc45c0692 the seven files and `version.json` (1.0.0.46) are byte-equal; in `WikiOutput` only `combat/manifest.json` and `combat/enemies/custom_dummy.json` changed, which are not read. What 1.0.0.46 would change on the pages is in the entry below. Still held, under the new id, for the same reason; the entry of 69d1ea4c7a, no longer reported, is removed.
+- The pipeline, rerun from an empty cache with its cross-checks, changed only the lab commit in records and source links; the Systems index and elements pages got the same link change by script. A script compared every changed file under `src/` and `records/` with its old text after swapping the commits: 144 files, 534 lines, no other change. `lastVerified` stays.
+- The prose reader had 0 units to read. `pnpm verify` passes.
+
 ## 2027-01-01: lab pin moved (456865ef6a); SilverPalaceWiki 1.0.0.46 held
 
 - `pnpm upstream` reported notice 448, new game data (456865ef6a, pinned c70734c3d8) and the game text source moved (69d1ea4c7a, pinned 0543246dee). An unattended run (Claude Opus 5.6) did the work. Notice 448 is the 12-31 list of known issues of version 1.0, not a new version; no page gives a list of issues. The 12-31 fix notice (388 in English, an edited notice that `pnpm upstream` does not report) was read too; its fix 20 (attacks extend the Stun of a Stunned enemy) agrees with the combat page.

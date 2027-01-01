@@ -6,7 +6,7 @@ caveat: "The catalyst names and effects are quoted from game client version 1.0.
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab, release-catalysts.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-catalysts.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/reactor.json"
     url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json
 ---
@@ -75,5 +75,5 @@ sources:
 | 「Asphaltnium」 | 「Grants Trauma when a Tactical Assault hits the target. Trauma: Increases DMG taken by 3% for 20s.」[^2] |
 | 「Fluorescent Uranium」 | 「When equipped alongside Trauma, increases Trauma's duration to 50s.」[^2] |
 
-[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-catalysts.json)
+[^1]: Game data of version 1.0.0.25, as the Silver Palace Lab repository publishes it: [release-catalysts.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-catalysts.json)
 [^2]: Game client text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/reactor.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/reactor.json)

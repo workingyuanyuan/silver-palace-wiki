@@ -6,7 +6,7 @@ caveat: "被动在每个共感阶段的数值不同，名称则都相同。"
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab：release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-motives.json
 ---
 
 ## 5★
@@ -1091,4 +1091,4 @@ sources:
 | 4 | 「启用该动机的角色攻击力提升14%。启用该动机的角色腐化伤害增加17.5%。」 |
 | 5 | 「启用该动机的角色攻击力提升16%。启用该动机的角色腐化伤害增加20%。」 |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/456865ef6a13c5abcb6ddf5c46816204b13f4f9b/packages/engine/src/data/release-motives.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-motives.json)
