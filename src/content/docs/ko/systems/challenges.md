@@ -6,11 +6,11 @@ caveat: "사건 회고는 1회 기력 60을 소모하며 두 그룹 합쳐 주 3
 lastVerified: 2026-12-26
 sources:
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/enemies.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/enemies.json
 ---
 
 ## 탭
@@ -709,6 +709,6 @@ sources:
 | 「영원과 찰나·5단계」 | 삶과 죽음 | 70101 | 70 | 197,388 | 511 | 900 |
 | 「영원과 찰나·6단계」 | 삶과 죽음 | 70101 | 80 | 297,740 | 609 | 1,000 |
 
-[^1]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json)
-[^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json)
-[^3]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json)
+[^1]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json)
+[^2]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json)
+[^3]: 1.0.0.41 버전 게임 클라이언트 데이터와 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/enemies.json)

@@ -6,9 +6,9 @@ caveat: "A dash marks missing data. Base stats precede level scaling. Even at le
 lastVerified: 2026-12-26
 sources:
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/enemies.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/enemies.json
   - title: "mc-ctrl/SilverPalaceWiki, WikiOutput/dungeons_wiki_data.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json
 ---
 
 ## Base stats
@@ -245,5 +245,5 @@ Multiply each base stat by its level multiplier. In [Challenges](/systems/challe
 | 119 | ×526.9163 | ×46.8644 | ×6.9500 |
 | 120 | ×546.8235 | ×47.6558 | ×7.0000 |
 
-[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/enemies.json)
-[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/dungeons_wiki_data.json)
+[^1]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/enemies.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/enemies.json)
+[^2]: Game client data and text of version 1.0.0.41, as the SilverPalaceWiki repository publishes it: [WikiOutput/dungeons_wiki_data.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/dungeons_wiki_data.json)

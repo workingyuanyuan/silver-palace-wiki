@@ -8,13 +8,13 @@ sources:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
   - title: "AmicBeam/silver_palace_lab：release-roster.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json
   - title: "AmicBeam/silver_palace_lab：release-talents.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-talents.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json
   - title: "mc-ctrl/SilverPalaceWiki：WikiOutput/items.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json
 art:
   - title: "官方网站：角色介绍（文字表）"
     url: https://silverpalace.elementagames.com/zh-cn/roles
@@ -207,7 +207,7 @@ art:
 | 「花边杂志」 | 4★ | 200 |
 | 「好运护符」 | 4★ | 200 |
 
-[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-roster.json)
-[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json)
-[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-talents.json)
-[^4]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/items.json)
+[^1]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开: [release-roster.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-roster.json)
+[^2]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)
+[^3]: 1.0.0.25 版游戏数据，由 Silver Palace Lab 仓库公开；每次突破前的生命值、攻击力与防御力，由其成长系数与 release-roster.json 的基础值相乘、四舍五入算出: [release-talents.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-talents.json)
+[^4]: 1.0.0.41 版游戏客户端数据与文字，由 SilverPalaceWiki 仓库公开: [WikiOutput/items.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/items.json)

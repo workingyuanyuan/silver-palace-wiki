@@ -1,6 +1,6 @@
 {
  "_about": "Written by pipeline/build_community.py from the pinned game data (records/pins.json) in cache/lab/: the Simplified names a community claim may use, each with its id and its OpenCC s2tw conversion, so that a clone without cache/ builds the same pages. Do not edit; official names are in records/community-names.json.",
- "commit": "e5204866a927aa711a4c08aa4493440fba66a3f3",
+ "commit": "b37a90112910e96c3ccc7af61e063a9caef43673",
  "roster": {
   "雾宁": {
    "id": "1001",

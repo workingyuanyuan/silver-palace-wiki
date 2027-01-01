@@ -6,11 +6,11 @@ caveat: "패시브의 수치는 단계마다 다르며, 이름은 모든 단계�
 lastVerified: 2026-12-25
 sources:
   - title: "AmicBeam/silver_palace_lab: release-motives.json"
-    url: https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-motives.json
+    url: https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-motives.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/motives.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/motives.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/motives.json
   - title: "mc-ctrl/SilverPalaceWiki: WikiOutput/characters.json"
-    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json
+    url: https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json
 ---
 
 ## 5성
@@ -1095,6 +1095,6 @@ sources:
 | 4 | 「해당 동기를 적용한 캐릭터의 공격력이 14% 증가한다. 해당 동기를 적용한 캐릭터의 부식 피해가 17.5% 증가한다.」 |
 | 5 | 「해당 동기를 적용한 캐릭터의 공격력이 16% 증가한다. 해당 동기를 적용한 캐릭터의 부식 피해가 20% 증가한다.」 |
 
-[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/e5204866a927aa711a4c08aa4493440fba66a3f3/packages/engine/src/data/release-motives.json)
-[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/motives.json)
-[^3]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/441e5d432e86c809832ca988a5a9e009e3f835c7/WikiOutput/characters.json)
+[^1]: 1.0.0.25 버전 게임 데이터(Silver Palace Lab 저장소 공개): [release-motives.json](https://github.com/AmicBeam/silver_palace_lab/blob/b37a90112910e96c3ccc7af61e063a9caef43673/packages/engine/src/data/release-motives.json)
+[^2]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/motives.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/motives.json)
+[^3]: 1.0.0.41 버전 게임 클라이언트 텍스트(SilverPalaceWiki 저장소 공개): [WikiOutput/characters.json](https://github.com/mc-ctrl/SilverPalaceWiki/blob/0543246dee58dde295001a52dd0a01d6cee8a95a/WikiOutput/characters.json)
